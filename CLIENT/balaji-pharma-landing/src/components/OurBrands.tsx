@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import { Search, ChevronRight, Loader2, Pill } from "lucide-react";
 import { useCart } from "../context/CartContext";
 import { searchService, SearchResult, SearchProduct } from "../utils/searchService";
-import { PHONE_VALUE } from "../constants";
+import { openWhatsApp } from "../config/site";
 import { Card } from "./UI/Card";
 import { Button } from "./UI/Button";
 
@@ -142,8 +142,7 @@ const OurBrands: React.FC = () => {
 
     const handleWhatsAppInquiry = (product: SearchProduct) => {
         const message = `Hi Balaji Pharma, I am interested in:\n\n*Product:* ${product.productName}\n*Brand:* ${product.brandName}\n*Packing:* ${product.packing}\n*Rate:* ${product.saleRate}\n\nPlease share availability.`;
-        const url = `https://wa.me/${PHONE_VALUE}?text=${encodeURIComponent(message)}`;
-        window.open(url, '_blank');
+        openWhatsApp(message);
     };
 
     return (
@@ -316,7 +315,7 @@ const OurBrands: React.FC = () => {
                                         <Button
                                             onClick={() => {
                                                 const message = `Hi Balaji Pharma, I am looking for "${searchQuery}". Do you have it?`;
-                                                window.open(`https://wa.me/${PHONE_VALUE}?text=${encodeURIComponent(message)}`, '_blank');
+                                                openWhatsApp(message);
                                             }}
                                             className="!bg-[#25D366]"
                                         >

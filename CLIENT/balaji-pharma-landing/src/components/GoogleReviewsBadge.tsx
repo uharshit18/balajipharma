@@ -1,6 +1,7 @@
 import React from 'react';
 import { Star, Phone } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_VALUE } from '../constants'; // Ensure we use the global phone constant
+import { PHONE_DISPLAY } from '../constants';
+import { SITE, Fact, MOBILE, telHref } from '../config/site';
 
 interface GoogleReviewsBadgeProps {
     className?: string;
@@ -26,7 +27,7 @@ export const GoogleReviewsBadge: React.FC<GoogleReviewsBadgeProps> = ({ classNam
 
                         <div className="flex flex-col">
                             <div className="flex items-center gap-2">
-                                <span className="text-lg font-bold text-slate-800">4.8</span>
+                                <span className="text-lg font-bold text-slate-800"><Fact value={SITE.claims.googleRating} label="Google rating" /></span>
                                 <div className="flex gap-0.5">
                                     {[1, 2, 3, 4, 5].map((star) => (
                                         <Star
@@ -56,7 +57,7 @@ export const GoogleReviewsBadge: React.FC<GoogleReviewsBadgeProps> = ({ classNam
                             <Phone className="w-6 h-6 text-brandBlue animate-pulse" />
                         </div>
                         <div>
-                            <a href={`tel:${PHONE_VALUE}`} className="text-xl md:text-2xl font-bold text-slate-800 hover:text-brandBlue transition-colors font-mono">
+                            <a href={telHref(MOBILE)} className="text-xl md:text-2xl font-bold text-slate-800 hover:text-brandBlue transition-colors font-mono">
                                 {PHONE_DISPLAY}
                             </a>
                             <p className="text-xs md:text-sm text-slate-500 font-medium">Call for Bulk Orders</p>

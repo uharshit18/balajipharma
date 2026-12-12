@@ -1,9 +1,10 @@
-import { NavItem, FeatureItem, TestimonialItem, FooterLink } from './types';
+import { NavItem, FeatureItem, FooterLink } from './types';
+import { SITE, MOBILE, factText, displayPhone, waLink, yearsInBusiness } from './config/site';
 
 export const LOGO_URL = "/assets/LOGO.webp";
-export const PHONE_DISPLAY = "+91 94143-72078";
-export const PHONE_VALUE = '919414372078';
-export const EMAIL_CONTACT = "balajipharmabhl@gmail.com";
+// Contact facts come from site.config.json (shown as "TODO: ..." while blank).
+export const PHONE_DISPLAY = factText(displayPhone(MOBILE), 'mobile number');
+export const EMAIL_CONTACT = factText(SITE.email, 'email');
 
 export const EMAILJS_CONFIG = {
   SERVICE_ID: "service_bq7pvoc",
@@ -21,19 +22,19 @@ export const NAV_ITEMS: NavItem[] = [
 export const FEATURES: FeatureItem[] = [
   {
     title: 'Top Wholesale Medical Supplier',
-    description: 'Recognized as a premier wholesale medical supplier in Rajasthan, we stock 100+ reputable brands to meet every pharmacy and hospital requirement with precision.',
+    description: `Recognized as a premier wholesale medical supplier in Rajasthan, we stock ${factText(SITE.counts.brands, 'brand count')} reputable brands to meet every pharmacy and hospital requirement with precision.`,
     icon: 'box',
     stats: [
-      { value: '100+', label: 'Top Brands' },
-      { value: '1,000+', label: 'Products' },
+      { value: factText(SITE.counts.brands, 'brand count'), label: 'Top Brands' },
+      { value: factText(SITE.counts.products, 'product count'), label: 'Products' },
     ],
   },
   {
     title: 'Genuine Stock & Quality',
-    description: 'Located at Fateh Tower, we are trusted pharma distributors in Bhilwara guaranteeing 100% authentic medicines sourced directly from manufacturers.',
+    description: `Based in ${SITE.address.city}, we are trusted pharma distributors guaranteeing 100% authentic medicines sourced directly from manufacturers.`,
     icon: 'shield',
     stats: [
-      { value: '15+', label: 'Years of Trust' },
+      { value: factText(yearsInBusiness(), 'founding year'), label: 'Years of Trust' },
       { value: '100%', label: 'Authentic' },
     ],
   },
@@ -42,40 +43,18 @@ export const FEATURES: FeatureItem[] = [
     description: 'Our robust network ensures rapid delivery of healthcare products across Rajasthan, specifically serving Bhilwara and surrounding districts.',
     icon: 'truck',
     stats: [
-      { value: '500+', label: 'Retailers' },
+      { value: factText(SITE.counts.retailers, 'retailer count'), label: 'Retailers' },
       { value: '24h', label: 'Dispatch' },
     ],
   },
 ];
 
-export const TESTIMONIALS: TestimonialItem[] = [
-  {
-    id: 1,
-    quote: "Balaji Pharma has completely stabilized our supply chain for critical cardiac injectables immediately. Their response time in emergencies is commendable.",
-    author: "Dr. Purchase Officer",
-    role: "Brijesh Bangar Memorial Hospital",
-    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=100",
-  },
-  {
-    id: 2,
-    quote: "Genuine stock, transparent pricing, and they understand the local market of Bhilwara perfectly. Best wholesaler in Nagori Garden.",
-    author: "Store Manager",
-    role: "Keshav Porwal Hospital",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=100",
-  },
-  {
-    id: 3,
-    quote: "For Ramsnehi Chikitsalya, quality is paramount. Balaji Pharma has consistently delivered 100% original batches for the last 10 years.",
-    author: "Head Pharmacist",
-    role: "Ram Snehi Chikitsalya",
-    image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&q=80&w=100",
-  }
-];
+// Testimonials live in site.config.json ("testimonials") so only real, permitted quotes appear.
 
 export const FOOTER_LINKS: FooterLink[] = [
   { label: 'Our Brands', href: '/wholesale-medicines-rajasthan' },
   { label: 'About Us', href: '/about' },
   { label: 'Compliance & Licenses', href: '/compliance' },
   { label: 'Contact Support', href: '/contact' },
-  { label: 'Place Order', href: `https://wa.me/${PHONE_VALUE}` },
+  { label: 'Place Order', href: waLink() },
 ];

@@ -2,7 +2,8 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_VALUE } from '../constants';
+import { PHONE_DISPLAY } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const BeawarCity: React.FC = () => {
     return (
@@ -11,7 +12,7 @@ export const BeawarCity: React.FC = () => {
                 <title>Pharma Distributor in Beawar | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma connects Beawar's chemists and hospitals with top pharmaceutical brands. Reliable wholesale distribution for Beawar City and surrounding areas." />
                 <meta name="keywords" content="Pharmaceutical distributor Beawar, Wholesale medicine Beawar, Medicine supplier Agarwal market, Pharma stockist Beawar" />
-                <link rel="canonical" href="https://balajipharma.com/city/beawar" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-beawar')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,7 +47,7 @@ export const BeawarCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Brand Range</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-amber-600 mb-1">100+</div>
+                            <div className="text-3xl font-bold text-amber-600 mb-1"><Fact value={SITE.cityStats.beawar.customers} label="Beawar customers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Customers</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -131,7 +132,7 @@ export const BeawarCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-amber-600 text-white font-bold rounded-xl shadow-lg shadow-amber-600/30 hover:bg-amber-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Contact for Beawar Supply

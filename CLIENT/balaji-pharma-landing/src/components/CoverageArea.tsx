@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { Building2, Store } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { SITE, Fact } from '../config/site';
 
 export const CoverageArea: React.FC = () => {
     return (
@@ -92,7 +93,7 @@ export const CoverageArea: React.FC = () => {
                                             Retail Chemists
                                         </h4>
                                         <p className="text-xs text-slate-400 mt-0.5">
-                                            500+ pharmacies, flexible credit & fast delivery.
+                                            <Fact value={SITE.counts.retailers} label="retailer count" /> pharmacies, flexible credit & fast delivery.
                                         </p>
                                     </div>
                                 </motion.div>

@@ -1,51 +1,73 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
-
+import { SITE, Fact } from '../config/site';
+import { LegalPage, H2, BusinessDetailsBlock } from '../components/LegalPage';
 
 export const PrivacyPolicy: React.FC = () => {
+    const p = SITE.policies;
     return (
-        <div className="min-h-screen bg-slate-50 pt-24 pb-12">
-            <Helmet>
-                <title>Privacy Policy | Balaji Pharma Bhilwara</title>
-                <meta name="robots" content="noindex" />
-            </Helmet>
-            <div className="max-w-4xl mx-auto px-4 bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-gray-100">
-                <h1 className="text-3xl font-bold text-slate-900 mb-8">Privacy Policy</h1>
+        <LegalPage
+            title="Privacy Policy"
+            seoTitle={`Privacy Policy | ${SITE.name} ${SITE.address.city}, ${SITE.address.region}`}
+            description={`How ${SITE.name}, a wholesale pharmaceutical distributor in ${SITE.address.city}, ${SITE.address.region}, collects and uses business contact details.`}
+        >
+            <p>
+                This policy explains what information {SITE.name} collects through this website and how we use it.
+            </p>
 
-                <div className="prose prose-slate max-w-none">
-                    <p className="mb-4">Last updated: December 14, 2025</p>
+            <H2>1. What we collect</H2>
+            <p>When you send an enquiry or an order list, we receive the details you enter, such as:</p>
+            <ul className="list-disc pl-6 space-y-1">
+                <li>your name, shop or business name, and drug licence number;</li>
+                <li>phone number, email address and city;</li>
+                <li>the products and quantities you ask about, and your message.</li>
+            </ul>
+            <p>
+                Enquiry forms are delivered to us by email through EmailJS. If you choose WhatsApp, your message goes through
+                WhatsApp and is also subject to WhatsApp's own terms. We do not take card or bank payments on this website.
+            </p>
 
-                    <h2 className="text-xl font-bold mt-6 mb-3">1. Information We Collect</h2>
-                    <p className="mb-4">
-                        At Balaji Pharma, we respect your privacy. We collect minimal information required to facilitate our wholesale distribution services,
-                        including business names, license numbers (DL/GST), contact numbers, and shipping addresses when you inquire or place an order.
-                    </p>
+            <H2>2. What stays on your device</H2>
+            <p>
+                To make pages faster, your browser keeps your order list and a copy of the product catalogue in its local storage.
+                This stays on your device and is sent to us only when you choose to send an order. You can clear it at any time in
+                your browser settings.
+            </p>
+            <p>
+                We use Vercel Web Analytics to count page views. It gives us totals only, without cookies, and does not identify you.
+                Map sections are embedded from Google Maps, which may set its own cookies.
+            </p>
 
-                    <h2 className="text-xl font-bold mt-6 mb-3">2. How We Use Your Information</h2>
-                    <p className="mb-4">
-                        We use your contact details to communication regarding stock availability, orders, and delivery coordination.
-                        We do not sell or rent your personal data to third-party marketing agencies.
-                    </p>
+            <H2>3. How we use your information</H2>
+            <ul className="list-disc pl-6 space-y-1">
+                <li>to reply to your enquiry and process your orders;</li>
+                <li>to check that you hold a valid drug licence before we supply medicines;</li>
+                <li>to issue invoices and keep the records that tax and drug laws require.</li>
+            </ul>
 
-                    <h2 className="text-xl font-bold mt-6 mb-3">3. Data Security</h2>
-                    <p className="mb-4">
-                        We implement appropriate security measures to protect your business information.
-                        However, no method of transmission over the Internet is 100% secure.
-                    </p>
+            <H2>4. Sharing</H2>
+            <p>
+                We do not sell or rent your information. We share it only with services that run this website (Vercel for hosting,
+                EmailJS for email delivery), and with authorities when the law requires it.
+            </p>
 
-                    <h2 className="text-xl font-bold mt-6 mb-3">4. Cookies</h2>
-                    <p className="mb-4">
-                        Our website may use standard cookies to improve user experience and analyze site traffic.
-                        By using our site, you consent to our use of cookies.
-                    </p>
+            <H2>5. How long we keep it</H2>
+            <p>
+                We keep enquiry and order records for <Fact value={p.dataRetentionPeriod} label="retention period" />, or longer
+                where the law requires.
+            </p>
 
-                    <h2 className="text-xl font-bold mt-6 mb-3">5. Contact Us</h2>
-                    <p>
-                        If you have questions about this Privacy Policy, please contact us at our Bhilwara office or via the provided phone numbers.
-                    </p>
-                </div>
-            </div>
-        </div>
+            <H2>6. Your choices</H2>
+            <p>
+                You can ask us to show, correct or delete the information we hold about you, except records we must keep by law.
+            </p>
+
+            <H2>7. Grievance officer and contact</H2>
+            <p>
+                Grievance officer: <Fact value={p.grievanceOfficerName} label="grievance officer name" />. Email:{' '}
+                <Fact value={SITE.email} label="email" />.
+            </p>
+            <BusinessDetailsBlock />
+        </LegalPage>
     );
 };
 

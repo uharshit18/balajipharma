@@ -1,7 +1,18 @@
 import React from 'react';
-import { Facebook, Twitter, Linkedin } from 'lucide-react';
+import { Facebook, Twitter, Linkedin, Instagram, Youtube, Globe } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { FOOTER_LINKS, LOGO_URL, EMAIL_CONTACT, PHONE_DISPLAY } from '../constants';
+import { FOOTER_LINKS, LOGO_URL } from '../constants';
+import { SITE, Fact, LANDLINE, MOBILE, telHref, displayPhone, ADDRESS_LINE_1, ADDRESS_LINE_2 } from '../config/site';
+
+const profileIcon = (url: string) => {
+   const host = url.toLowerCase();
+   if (host.includes('facebook.')) return { Icon: Facebook, name: 'Facebook' };
+   if (host.includes('linkedin.')) return { Icon: Linkedin, name: 'LinkedIn' };
+   if (host.includes('instagram.')) return { Icon: Instagram, name: 'Instagram' };
+   if (host.includes('youtube.')) return { Icon: Youtube, name: 'YouTube' };
+   if (host.includes('twitter.') || host.includes('x.com')) return { Icon: Twitter, name: 'X (Twitter)' };
+   return { Icon: Globe, name: 'Profile' };
+};
 
 export const Footer: React.FC = () => {
    return (
@@ -34,9 +45,18 @@ export const Footer: React.FC = () => {
                      </div>
                   </div>
                   <p className="text-xs leading-relaxed text-slate-400">
-                     Your trusted wholesale medical supplier in Bhilwara, ensuring quality healthcare products reach every doorstep since 2008.<br />
-                     <span className="opacity-70 mt-2 block">GST: 08ABLPU9122B1ZT</span>
+                     Your trusted wholesale medical supplier in {SITE.address.city}, ensuring quality healthcare products reach every doorstep since <Fact value={SITE.foundingYear} label="founding year" />.
                   </p>
+
+                  {/* Licences block: every value comes from site.config.json */}
+                  <div className="mt-5">
+                     <h3 className="text-white font-semibold mb-2 text-sm uppercase tracking-wider">Licences</h3>
+                     <dl className="text-xs space-y-1">
+                        <div><dt className="inline opacity-70">GSTIN: </dt><dd className="inline font-mono"><Fact value={SITE.gstin} label="GSTIN" /></dd></div>
+                        <div><dt className="inline opacity-70">Drug Licence (Form 20B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form20B} label="20B number" /></dd></div>
+                        <div><dt className="inline opacity-70">Drug Licence (Form 21B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form21B} label="21B number" /></dd></div>
+                     </dl>
+                  </div>
                </div>
 
                <div>
@@ -60,20 +80,26 @@ export const Footer: React.FC = () => {
                <div>
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contact Info</h3>
                   <ul className="space-y-3 text-sm">
-                     <li>B-6, Fateh Tower, Nagori Garden</li>
-                     <li>Bhilwara, Rajasthan, 311001</li>
-                     <li>01482-239078</li>
-                     <li>{PHONE_DISPLAY}</li>
-                     <li>{EMAIL_CONTACT}</li>
+                     <li><Fact value={ADDRESS_LINE_1} label="street address" /></li>
+                     <li>{ADDRESS_LINE_2}{!SITE.address.postalCode && <> <Fact label="PIN code" /></>}</li>
+                     <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
+                     <li>{MOBILE ? <a href={telHref(MOBILE)} className="hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
+                     <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="hover:text-white">{SITE.email}</a> : <Fact label="email" />}</li>
                   </ul>
                </div>
 
                <div>
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Social</h3>
                   <div className="flex space-x-4">
-                     <a href="#" aria-label="Facebook" className="hover:text-white transition-colors"><Facebook size={20} /></a>
-                     <a href="#" aria-label="Twitter" className="hover:text-white transition-colors"><Twitter size={20} /></a>
-                     <a href="#" aria-label="LinkedIn" className="hover:text-white transition-colors"><Linkedin size={20} /></a>
+                     {SITE.profileUrls.length === 0 && <Fact label="profile URLs" />}
+                     {SITE.profileUrls.map((url) => {
+                        const { Icon, name } = profileIcon(url);
+                        return (
+                           <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`Balaji Pharma on ${name}`} className="hover:text-white transition-colors">
+                              <Icon size={20} />
+                           </a>
+                        );
+                     })}
                   </div>
                </div>
             </div>
@@ -83,9 +109,11 @@ export const Footer: React.FC = () => {
                   <span className="mx-2 hidden md:inline">|</span>
                   <Link to="/privacy-policy" className="hover:text-white mx-2 block md:inline">Privacy Policy</Link>
                   <span className="mx-2 hidden md:inline">|</span>
-                  <Link to="/terms-of-service" className="hover:text-white mx-2 block md:inline">Terms of Service</Link>
+                  <Link to="/terms-of-service" className="hover:text-white mx-2 block md:inline">Terms of Sale</Link>
+                  <span className="mx-2 hidden md:inline">|</span>
+                  <Link to="/returns-policy" className="hover:text-white mx-2 block md:inline">Returns Policy</Link>
                </p>
-               <p className="mt-2 text-xs opacity-60">Proudly serving Rajasthan since 2008.</p>
+               <p className="mt-2 text-xs opacity-60">Proudly serving Rajasthan since <Fact value={SITE.foundingYear} label="founding year" />.</p>
             </div>
          </div>
       </footer>

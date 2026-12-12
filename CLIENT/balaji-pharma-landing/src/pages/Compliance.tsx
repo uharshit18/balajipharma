@@ -2,7 +2,7 @@
 import React from 'react';
 import SEOHead from '../components/SEOHead';
 import { ShieldCheck, FileText, Award, Building2 } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact } from '../config/site';
 
 const Compliance: React.FC = () => {
     return (
@@ -11,7 +11,6 @@ const Compliance: React.FC = () => {
                 title="Compliance & Certifications - Balaji Pharma"
                 description="View our official drug licenses, GST registration, and compliance documents. Validated wholesale pharmaceutical distributor in Rajasthan."
                 keywords="balaji pharma compliance, drug license rajasthan, wholesale license, gstin"
-                canonicalUrl="https://balaji-pharma.in/compliance"
             />
 
             {/* Header */}
@@ -40,14 +39,15 @@ const Compliance: React.FC = () => {
                     <div className="p-8 grid gap-8 md:grid-cols-2">
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">Wholesale Drug License</p>
-                            <p className="text-2xl font-mono text-slate-900 font-bold">20B/21B-12345</p>
+                            <p className="text-lg font-mono text-slate-900 font-bold">Form 20B: <Fact value={SITE.licences.form20B} label="20B number" /></p>
+                            <p className="text-lg font-mono text-slate-900 font-bold">Form 21B: <Fact value={SITE.licences.form21B} label="21B number" /></p>
                             <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
                                 <CheckCircleIcon /> Status: Active & Valid
                             </p>
                         </div>
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">GSTIN</p>
-                            <p className="text-2xl font-mono text-slate-900 font-bold">08ABLPU9122B1ZT</p>
+                            <p className="text-2xl font-mono text-slate-900 font-bold"><Fact value={SITE.gstin} label="GSTIN" /></p>
                             <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
                                 <CheckCircleIcon /> Verified Business
                             </p>

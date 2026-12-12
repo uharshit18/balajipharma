@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 
@@ -11,9 +11,9 @@ export const JaipurCity: React.FC = () => {
         <div className="min-h-screen bg-slate-50">
             <Helmet>
                 <title>Pharma Distributor in Jaipur | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma is a trusted pharmaceutical distributor in Jaipur. Supplying 100+ brands to top hospitals like SMS and Fortis, and 1000+ retailers across the Pink City." />
+                <meta name="description" content={`Balaji Pharma is a trusted pharmaceutical distributor serving Jaipur, Rajasthan, supplying hospitals and retailers across the Pink City${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`} />
                 <meta name="keywords" content="Pharmaceutical distributor Jaipur, Wholesale medicine Jaipur, Medical supplier MI Road, Pharma stockist Jaipur, Medicine distributor Mansarovar" />
-                <link rel="canonical" href="https://balajipharma.com/city/jaipur" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-jaipur')} />
             </Helmet>
 
             {/* City Hero */}
@@ -66,11 +66,11 @@ export const JaipurCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery in City</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">400+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jaipur.retailers} label="Jaipur retailers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Retailers Served</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">50+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jaipur.hospitals} label="Jaipur hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -155,13 +155,13 @@ export const JaipurCity: React.FC = () => {
 
                             <div className="space-y-6 text-slate-600 text-lg leading-relaxed">
                                 <p>
-                                    Serving Jaipur's hospitals and chemists with <strong className="text-slate-900">100+ global brands</strong>. From <strong className="text-slate-900">MI Road</strong> to <strong className="text-slate-900">Mansarovar</strong>, we are your central warehouse for authentic stock.
+                                    Serving Jaipur's hospitals and chemists with <strong className="text-slate-900"><Fact value={SITE.counts.brands} label="brand count" /> global brands</strong>. From <strong className="text-slate-900">MI Road</strong> to <strong className="text-slate-900">Mansarovar</strong>, we are your central warehouse for authentic stock.
                                 </p>
                             </div>
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Jaipur Network

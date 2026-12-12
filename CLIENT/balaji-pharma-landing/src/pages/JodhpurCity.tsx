@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const JodhpurCity: React.FC = () => {
     return (
@@ -11,7 +11,7 @@ export const JodhpurCity: React.FC = () => {
                 <title>Pharma Distributor in Jodhpur | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma connects Jodhpur's medical network with top-tier pharmaceutical supplies. Serving the Sun City with integrity and speed." />
                 <meta name="keywords" content="Pharmaceutical distributor Jodhpur, Wholesale medicine Jodhpur, Pharma stockist Jodhpur, Medical supplier Jodhpur" />
-                <link rel="canonical" href="https://balajipharma.com/city/jodhpur" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-jodhpur')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,7 +46,7 @@ export const JodhpurCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">200+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jodhpur.clients} label="Jodhpur clients" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Clients</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -131,7 +131,7 @@ export const JodhpurCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Jodhpur Network

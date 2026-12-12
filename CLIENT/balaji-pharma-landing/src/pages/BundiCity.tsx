@@ -2,7 +2,8 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_VALUE } from '../constants';
+import { PHONE_DISPLAY } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const BundiCity: React.FC = () => {
     return (
@@ -11,7 +12,7 @@ export const BundiCity: React.FC = () => {
                 <title>Pharma Distributor in Bundi | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma supplies high-quality medicines to Bundi. Supporting the Hadoti region with consistent pharmaceutical distribution." />
                 <meta name="keywords" content="Pharmaceutical distributor Bundi, Wholesale medicine Bundi, Hadoti pharma supplier, Medicine stockist Bundi" />
-                <link rel="canonical" href="https://balajipharma.com/city/bundi" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-bundi')} />
             </Helmet>
 
             {/* City Hero */}
@@ -55,7 +56,7 @@ export const BundiCity: React.FC = () => {
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-indigo-600 mb-1">Trust</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Since 2008</div>
+                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Since <Fact value={SITE.foundingYear} label="founding year" /></div>
                         </div>
                     </div>
                 </div>
@@ -131,7 +132,7 @@ export const BundiCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-indigo-600 text-white font-bold rounded-xl shadow-lg shadow-indigo-600/30 hover:bg-indigo-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Bundi Network

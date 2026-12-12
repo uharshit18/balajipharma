@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
 import { MapPin, Truck, Phone, CheckCircle2, ArrowRight } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, factText, waLink, absoluteUrl, LANDLINE, MOBILE } from '../config/site';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 
@@ -27,8 +27,8 @@ const CityPage: React.FC = () => {
             "@type": "City",
             "name": cityName
         },
-        "url": `https://balajipharma.com/pharma-wholesaler-${city}`,
-        "telephone": PHONE_VALUE
+        "url": absoluteUrl(`/pharma-wholesaler-${city}`),
+        ...(LANDLINE || MOBILE ? { "telephone": LANDLINE || MOBILE } : {})
     });
 
     return (
@@ -37,7 +37,6 @@ const CityPage: React.FC = () => {
                 title={title}
                 description={description}
                 keywords={keywords}
-                canonicalUrl={`https://balajipharma.com/pharma-wholesaler-${city}`}
                 schema={schema}
             />
 
@@ -57,11 +56,11 @@ const CityPage: React.FC = () => {
                         Pharmaceutical Wholesaler in <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-300">{cityName}</span>
                     </motion.h1>
                     <motion.p variants={fadeInUp} className="text-xl text-slate-300 max-w-2xl mx-auto mb-8">
-                        Authorized stockist for Cipla, Sun Pharma, Glenmark, and 100+ top brands.
+                        Authorized stockist for Cipla, Sun Pharma, Glenmark, and {factText(SITE.counts.brands, 'brand count')} top brands.
                         Fast, reliable delivery to all chemists and hospitals in {cityName}.
                     </motion.p>
                     <motion.div variants={fadeInUp} className="flex flex-wrap justify-center gap-4">
-                        <a href={`https://wa.me/${PHONE_VALUE}?text=Hi, I am a retailer in ${cityName}. I need a price list.`}
+                        <a href={waLink(`Hi, I am a retailer in ${cityName}. I need a price list.`)}
                             className="bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 transition-all shadow-lg hover:shadow-green-500/30">
                             <Phone size={20} /> WhatsApp Order
                         </a>

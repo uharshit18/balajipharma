@@ -2,7 +2,8 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_VALUE } from '../constants';
+import { PHONE_DISPLAY } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const KishangarhCity: React.FC = () => {
     return (
@@ -11,7 +12,7 @@ export const KishangarhCity: React.FC = () => {
                 <title>Pharma Distributor in Kishangarh | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma serves Kishangarh's thriving marble city with efficient pharmaceutical distribution. Supplying to Madanganj, Old City, and industrial zones." />
                 <meta name="keywords" content="Pharmaceutical distributor Kishangarh, Wholesale medicine Kishangarh, Madanganj pharma supplier, Marble city medicine stockist" />
-                <link rel="canonical" href="https://balajipharma.com/city/kishangarh" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-kishangarh')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,11 +47,11 @@ export const KishangarhCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Connectivity</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">100+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.kishangarh.stockists} label="Kishangarh stockists" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Stockists</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">10+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.kishangarh.clinics} label="Kishangarh clinics" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Clinics</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -131,7 +132,7 @@ export const KishangarhCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Partner in Kishangarh

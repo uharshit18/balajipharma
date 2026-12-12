@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { Button } from './Button';
 import { Phone, Mail, MapPin, Send, MessageCircle, Building2, ShoppingBag, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react';
-import { PHONE_VALUE, PHONE_DISPLAY, EMAIL_CONTACT, EMAILJS_CONFIG } from '../constants';
+import { PHONE_DISPLAY, EMAILJS_CONFIG } from '../constants';
+import { SITE, Fact, waLink, openWhatsApp, ADDRESS_LINE_2 } from '../config/site';
 import emailjs from '@emailjs/browser';
 
 type Segment = 'retailer' | 'brand' | null;
@@ -82,8 +83,7 @@ ${formData.message}
             // WhatsApp Logic
             setTimeout(() => {
                 setStatus('success');
-                const encodedMessage = encodeURIComponent(messageBody);
-                window.open(`https://wa.me/${PHONE_VALUE}?text=${encodedMessage}`, '_blank');
+                openWhatsApp(messageBody);
                 resetForm();
             }, 1000);
         } else {
@@ -107,7 +107,7 @@ ${formData.message}
                         message: messageBody,
                         from_name: formData.name,
                         reply_to: formData.email,
-                        to_email: EMAIL_CONTACT
+                        to_email: SITE.email
                     },
                     EMAILJS_CONFIG.PUBLIC_KEY
                 );
@@ -159,25 +159,25 @@ ${formData.message}
                         <div className="relative z-10">
                             <h3 className="text-2xl font-bold mb-6">Quick Contact</h3>
                             <div className="space-y-6">
-                                <a href={`https://wa.me/${PHONE_VALUE}`} target="_blank" rel="noreferrer" className="flex items-center gap-4 bg-white/10 p-4 rounded-xl hover:bg-white/20 transition-all cursor-pointer">
+                                <a href={waLink()} target="_blank" rel="noreferrer" className="flex items-center gap-4 bg-white/10 p-4 rounded-xl hover:bg-white/20 transition-all cursor-pointer">
                                     <MessageCircle className="text-green-400" size={24} />
                                     <div>
                                         <p className="text-xs text-slate-400 uppercase font-semibold">WhatsApp Support</p>
-                                        <p className="text-lg font-bold">{PHONE_DISPLAY}</p>
+                                        <p className="text-lg font-bold"><Fact value={SITE.phones.whatsapp || SITE.phones.mobile ? PHONE_DISPLAY : ''} label="WhatsApp number" /></p>
                                     </div>
                                 </a>
                                 <div className="flex items-start gap-4">
                                     <MapPin className="text-blue-400 mt-1" size={20} />
                                     <div>
                                         <p className="text-sm text-slate-400">Headquarters</p>
-                                        <p className="font-medium">Nagori Garden, Bhilwara, Rajasthan</p>
+                                        <p className="font-medium">{ADDRESS_LINE_2}</p>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">
                                     <Mail className="text-blue-400 mt-1" size={20} />
                                     <div>
                                         <p className="text-sm text-slate-400">Email Us</p>
-                                        <p className="font-medium">{EMAIL_CONTACT}</p>
+                                        <p className="font-medium"><Fact value={SITE.email} label="email" /></p>
                                     </div>
                                 </div>
                             </div>

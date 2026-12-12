@@ -4,6 +4,7 @@ import { Hero } from '../components/Hero';
 import { BrandShowcase } from '../components/BrandShowcase';
 import { BusinessDetails } from '../components/BusinessDetails';
 import SEOHead from '../components/SEOHead';
+import { SITE, absoluteUrl } from '../config/site';
 import { GoogleReviewsBadge } from '../components/GoogleReviewsBadge';
 
 // Lazy Load Below-the-Fold Components
@@ -42,12 +43,12 @@ const Home: React.FC = () => {
     const websiteSchema = JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Balaji Pharma",
-        "alternateName": "Balaji Pharma",
-        "url": "https://balaji-pharma.in/",
+        "name": SITE.name,
+        "alternateName": SITE.name,
+        "url": absoluteUrl('/'),
         "potentialAction": {
             "@type": "SearchAction",
-            "target": "https://balaji-pharma.in/wholesale-medicines-rajasthan?q={search_term_string}",
+            "target": absoluteUrl('/wholesale-medicines-rajasthan?q={search_term_string}'),
             "query-input": "required name=search_term_string"
         }
     });
@@ -56,9 +57,8 @@ const Home: React.FC = () => {
         <div className="min-h-screen bg-white">
             <SEOHead
                 title="Balaji Pharma | Wholesale Medicines & Stockist in Rajasthan"
-                description="Balaji Pharma is Rajasthan's leading wholesale medicine supplier. Authorized distributor for Cipla, Sun Pharma, and 100+ brands. Bulk delivery to Jaipur, Udaipur, and Bhilwara."
+                description={`Balaji Pharma is a wholesale medicine supplier in Bhilwara, Rajasthan. Authorized distributor for Cipla, Sun Pharma${SITE.counts.brands ? ` and ${SITE.counts.brands} brands` : ' and other top brands'}. Bulk delivery to Jaipur, Udaipur and Bhilwara.`}
                 keywords="wholesale pharmaceuticals rajasthan, medicine distributor bhilwara, bulk medicine supplier jaipur, pharma stockist rajasthan, Balaji Pharma"
-                canonicalUrl="https://balaji-pharma.in"
                 schema={websiteSchema}
             />
 

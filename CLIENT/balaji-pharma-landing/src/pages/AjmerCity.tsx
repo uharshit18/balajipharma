@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const AjmerCity: React.FC = () => {
     return (
@@ -11,7 +11,7 @@ export const AjmerCity: React.FC = () => {
                 <title>Pharma Distributor in Ajmer | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma is a leading pharmaceutical distributor in Ajmer. Servicing Kishangarh, Beawar, Pushkar, and Nasirabad with 100% genuine medicines." />
                 <meta name="keywords" content="Pharmaceutical distributor Ajmer, Wholesale medicine Ajmer, Medical supplier Kishangarh, Pharma stockist Beawar" />
-                <link rel="canonical" href="https://balajipharma.com/city/ajmer" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-ajmer')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,11 +46,11 @@ export const AjmerCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Logistics</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-emerald-600 mb-1">300+</div>
+                            <div className="text-3xl font-bold text-emerald-600 mb-1"><Fact value={SITE.cityStats.ajmer.partners} label="Ajmer partners" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Partners</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-emerald-600 mb-1">20+</div>
+                            <div className="text-3xl font-bold text-emerald-600 mb-1"><Fact value={SITE.cityStats.ajmer.hospitals} label="Ajmer hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -131,7 +131,7 @@ export const AjmerCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-emerald-600 text-white font-bold rounded-xl shadow-lg shadow-emerald-600/30 hover:bg-emerald-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Ajmer Network

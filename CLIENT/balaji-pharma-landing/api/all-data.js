@@ -1,3 +1,4 @@
+import { google } from 'googleapis';
 import { getAuth, SPREADSHEET_ID, cors, normalizeHeader } from './_utils.js';
 
 
@@ -123,13 +124,9 @@ export default async function handler(req, res) {
             hasRealNewlines: pk.includes('\n'),
         };
 
-        console.error(`[SearchService] Failed with reason: ${failReason} | Details: ${errorMessage}`);
+        console.error(`[SearchService] Failed with reason: ${failReason} | Details: ${errorMessage}`, keyDebug);
 
-        res.status(500).json({
-            error: errorMessage,
-            failReason: failReason,
-            keyDebug: keyDebug, // Return this so user can see what's wrong with the key format
-            fullError: JSON.stringify(error, Object.getOwnPropertyNames(error))
-        });
+        // Details stay in the server log (Vercel > Logs); the public response says only what failed.
+        res.status(500).json({ error: 'Failed to load product data', failReason });
     }
 }

@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { NAV_ITEMS, LOGO_URL } from '../constants';
 import { Button } from './UI/Button';
 import { useCart } from '../context/CartContext';
+import { Fact, LANDLINE, telHref, displayPhone } from '../config/site';
 
 interface NavbarProps {
   onNavigate?: (view: 'home' | 'about' | 'brands', hash?: string) => void;
@@ -92,11 +93,11 @@ export const Navbar: React.FC<NavbarProps> = () => {
               </button>
 
               <a
-                href="tel:+911482239078"
+                href={telHref(LANDLINE)}
                 className={`hidden xl:flex items-center gap-2 font-medium text-sm transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue' : 'text-white/90 hover:text-white'}`}
               >
                 <Phone size={16} />
-                <span>+91 1482-239078</span>
+                <span><Fact value={displayPhone(LANDLINE)} label="landline" /></span>
               </a>
               <Link to="/contact">
                 <Button variant="primary" size="md" className="shadow-lg shadow-blue-500/20">
@@ -108,7 +109,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
 
           {/* Mobile menu button */}
           <div className="xl:hidden flex-shrink-0 flex items-center gap-3">
-            <a href="tel:+911482239078" aria-label="Call Us" className={`flex items-center justify-center w-10 h-10 rounded-full shadow-sm transition-colors ${showWhiteNavbar ? 'bg-blue-50 text-brandBlue' : 'bg-white/20 text-white backdrop-blur-sm'}`}>
+            <a href={telHref(LANDLINE)} aria-label="Call Balaji Pharma" className={`flex items-center justify-center w-10 h-10 rounded-full shadow-sm transition-colors ${showWhiteNavbar ? 'bg-blue-50 text-brandBlue' : 'bg-white/20 text-white backdrop-blur-sm'}`}>
               <Phone size={20} fill="currentColor" />
             </a>
             <button
@@ -179,8 +180,8 @@ export const Navbar: React.FC<NavbarProps> = () => {
             >
               <div className="h-px bg-slate-100 w-full mb-6"></div>
               <p className="text-slate-500 text-sm uppercase tracking-wider font-semibold">Get in Touch</p>
-              <a href="tel:+911482239078" className="flex items-center gap-3 text-xl font-bold text-slate-900">
-                <Phone className="text-brandBlue" /> +91 1482-239078
+              <a href={telHref(LANDLINE)} className="flex items-center gap-3 text-xl font-bold text-slate-900">
+                <Phone className="text-brandBlue" /> <Fact value={displayPhone(LANDLINE)} label="landline" />
               </a>
               <Link to="/contact" onClick={() => setIsOpen(false)}>
                 <Button fullWidth size="lg" className="mt-4">

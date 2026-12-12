@@ -22,7 +22,7 @@ No code was changed for this audit. On purpose, this file does not repeat any bu
    | Drug licence 20B/21B | **Placeholder `20B/21B-12345`** shown publicly on `/compliance` | `Compliance.tsx` |
    | Phones | Mobile in `constants.tsx`. Landline hard-coded in `Navbar.tsx` (×2) and `Footer.tsx`, in 3 different formats. | — |
    | Email | One Gmail address in `constants.tsx` | — |
-   | Address | "B-6, Fateh Tower…" hard-coded in 6 files | — |
+   | Address | Street address hard-coded in 6 files | — |
    | Profile URLs (sameAs) | `facebook.com/balajipharma` and `linkedin.com/company/balajipharma` in JSON-LD. Footer social icons link to `#`. | `App.tsx`, `Footer.tsx` |
    | Other claims with no source | "Team 50+", "Ann. Turnover", a hard-coded Google rating of **4.8**, testimonials that use Unsplash stock photos and `i.pravatar.cc` avatars, and **two named customers** in the Bhilwara page meta description | `Home`/`BusinessDetails`, `GoogleReviewsBadge.tsx`, `constants.tsx`, `BhilwaraCity.tsx` |
 

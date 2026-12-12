@@ -4,7 +4,7 @@ import SEOHead from '../components/SEOHead';
 import { Phone, CheckCircle2, Search, ArrowLeft, Loader2, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { searchService } from '../utils/searchService';
-import { PHONE_VALUE } from '../constants';
+import { SITE, waLink, absoluteUrl, LANDLINE, MOBILE } from '../config/site';
 import { getBrandData } from '../data/mockData';
 import { useCart } from '../context/CartContext';
 import { Button } from '../components/UI/Button';
@@ -263,13 +263,16 @@ const BrandPriceList: React.FC = () => {
         );
     }
 
+    // 12 brands have two working URLs ("...-ltd-price-list" and "...-ltd--price-list"); both point to the sitemap version.
+    const canonicalPath = `/wholesale-medicines/pharmaceutical-brands/${(slug || '').replace(/-*price-list$/, '').replace(/^-+|-+$/g, '')}-price-list`;
+
     return (
         <div className="min-h-screen bg-slate-50 pb-20">
             <SEOHead
                 title={`Wholesale ${brandName} Price List Rajasthan - Balaji Pharma`}
                 description={seoDescription || `Get the latest ${brandName} medicine price list for retailers in Rajasthan. Bulk discounts on all ${brandName} products.`}
                 keywords={seoKeywords}
-                canonicalUrl={`https://balaji-pharma.in/${slug}`}
+                canonicalPath={canonicalPath}
                 schema={JSON.stringify([
                     {
                         "@context": "https://schema.org",
@@ -279,19 +282,19 @@ const BrandPriceList: React.FC = () => {
                                 "@type": "ListItem",
                                 "position": 1,
                                 "name": "Home",
-                                "item": "https://balaji-pharma.in"
+                                "item": absoluteUrl('/')
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 2,
                                 "name": "Brands",
-                                "item": "https://balaji-pharma.in/wholesale-medicines-rajasthan"
+                                "item": absoluteUrl('/wholesale-medicines-rajasthan')
                             },
                             {
                                 "@type": "ListItem",
                                 "position": 3,
                                 "name": brandName,
-                                "item": `https://balaji-pharma.in/${slug}`
+                                "item": absoluteUrl(canonicalPath)
                             }
                         ]
                     },
@@ -300,14 +303,14 @@ const BrandPriceList: React.FC = () => {
                         "@type": "WholesaleStore",
                         "name": `Balaji Pharma - ${brandName} Distributor`,
                         "description": `Authorized wholesale stockist for ${brandName} medicines in Rajasthan. Serving Jaipur, Jodhpur, Udaipur.`,
-                        "image": brandLogoUrl ? `https://balaji-pharma.in${brandLogoUrl}` : undefined,
-                        "telephone": PHONE_VALUE,
+                        "image": brandLogoUrl ? absoluteUrl(brandLogoUrl) : undefined,
+                        "telephone": LANDLINE || MOBILE || undefined,
                         "address": {
                             "@type": "PostalAddress",
-                            "addressLocality": "Bhilwara",
-                            "addressRegion": "Rajasthan",
-                            "postalCode": "311001",
-                            "addressCountry": "IN"
+                            "addressLocality": SITE.address.city,
+                            "addressRegion": SITE.address.region,
+                            "postalCode": SITE.address.postalCode || undefined,
+                            "addressCountry": SITE.address.country
                         },
                         "priceRange": "₹₹"
                     },
@@ -498,7 +501,7 @@ const BrandPriceList: React.FC = () => {
                     <h3 className="text-2xl font-bold text-blue-900 mb-2">Want to order {brandName} medicines in bulk?</h3>
                     <p className="text-slate-600 mb-6">We provide same-day billing and dispatch for all major wholesale orders.</p>
                     <a
-                        href={`https://wa.me/${PHONE_VALUE}?text=Hi Balaji form, I want to order ${brandName} products.`}
+                        href={waLink(`Hi Balaji Pharma, I want to order ${brandName} products.`)}
                         target="_blank"
                         rel="noreferrer"
                         className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-[#20bd5a] hover:shadow-green-500/30 transition-all transform hover:-translate-y-1"

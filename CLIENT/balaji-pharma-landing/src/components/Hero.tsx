@@ -4,6 +4,7 @@ import { ArrowRight, Clock, CheckCircle2 } from 'lucide-react';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 import { Link } from 'react-router-dom';
 import { Button } from './UI/Button';
+import { SITE, Fact } from '../config/site';
 
 export const Hero: React.FC = () => {
     // Parallax Effect
@@ -108,7 +109,7 @@ export const Hero: React.FC = () => {
                             ))}
                         </div>
                         <div className="text-sm text-slate-400">
-                            <span className="font-bold text-white block mb-0.5">500+ Retailers and Wholesalers</span>
+                            <span className="font-bold text-white block mb-0.5"><Fact value={SITE.counts.retailers} label="retailer count" /> Retailers and Wholesalers</span>
                             Trusted in Rajasthan
                         </div>
                     </motion.div>

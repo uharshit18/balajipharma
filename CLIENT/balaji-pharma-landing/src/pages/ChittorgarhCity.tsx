@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const ChittorgarhCity: React.FC = () => {
     return (
@@ -11,7 +11,7 @@ export const ChittorgarhCity: React.FC = () => {
                 <title>Pharma Distributor in Chittorgarh | Wholesale Medicines | Balaji Pharma</title>
                 <meta name="description" content="Balaji Pharma is a premier pharmaceutical distributor in Chittorgarh. Supplying medicines to Nimbahera, Kapasan, and Rawatbhata. Trusted by local hospitals and retailers." />
                 <meta name="keywords" content="Pharmaceutical distributor Chittorgarh, Wholesale medicine Chittorgarh, Medical supplier Nimbahera, Pharma stockist Rawatbhata" />
-                <link rel="canonical" href="https://balajipharma.com/city/chittorgarh" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-chittorgarh')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,11 +46,11 @@ export const ChittorgarhCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-amber-600 mb-1">150+</div>
+                            <div className="text-3xl font-bold text-amber-600 mb-1"><Fact value={SITE.cityStats.chittorgarh.retailers} label="Chittorgarh retailers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Retailers</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-amber-600 mb-1">15+</div>
+                            <div className="text-3xl font-bold text-amber-600 mb-1"><Fact value={SITE.cityStats.chittorgarh.hospitals} label="Chittorgarh hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -131,7 +131,7 @@ export const ChittorgarhCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-amber-600 text-white font-bold rounded-xl shadow-lg shadow-amber-600/30 hover:bg-amber-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Chittorgarh Network

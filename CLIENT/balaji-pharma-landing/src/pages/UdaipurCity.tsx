@@ -2,16 +2,16 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 
 export const UdaipurCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
             <Helmet>
                 <title>Pharma Distributor in Udaipur | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma is a leading pharmaceutical distributor serving Udaipur. Supplying 100+ brands to hospitals, medical colleges, and retailers in the City of Lakes." />
+                <meta name="description" content={`Balaji Pharma is a pharmaceutical distributor serving Udaipur, Rajasthan, supplying hospitals, medical colleges and retailers in the City of Lakes${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`} />
                 <meta name="keywords" content="Pharmaceutical distributor Udaipur, Wholesale medicine Udaipur, Pharma stockist Udaipur, Medical supplier Udaipur, Medicine distributor Rajasthan" />
-                <link rel="canonical" href="https://balajipharma.com/city/udaipur" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-udaipur')} />
             </Helmet>
 
             {/* City Hero */}
@@ -46,11 +46,11 @@ export const UdaipurCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Pricing</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">150+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.udaipur.retailers} label="Udaipur retailers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Retailers</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">10+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.udaipur.hospitals} label="Udaipur hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
@@ -128,7 +128,7 @@ export const UdaipurCity: React.FC = () => {
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Udaipur Network

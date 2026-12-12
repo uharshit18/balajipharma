@@ -2,7 +2,8 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
-import { PHONE_DISPLAY, PHONE_VALUE } from '../constants';
+import { PHONE_DISPLAY } from '../constants';
+import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 
@@ -11,9 +12,9 @@ export const BhilwaraCity: React.FC = () => {
         <div className="min-h-screen bg-slate-50">
             <Helmet>
                 <title>Pharma Distributor in Bhilwara | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma is the leading pharmaceutical distributor in Bhilwara (08ABLPU9122B1ZT). Supplying 100+ brands to Brijesh Bangar, Keshav Porwal, and 500+ retailers. Same-day delivery in Bhilwara." />
+                <meta name="description" content={`Balaji Pharma is a pharmaceutical distributor in Bhilwara, Rajasthan, supplying retailers and hospitals${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}. Same-day delivery in Bhilwara.`} />
                 <meta name="keywords" content="Pharmaceutical distributor Bhilwara, Wholesale medicine Bhilwara, Medical supplier Nagori Garden, Pharma stockist Bhilwara, Medicine distributor Raipur, Medicine distributor Mohangarh" />
-                <link rel="canonical" href="https://balajipharma.com/city/bhilwara" />
+                <link rel="canonical" href={absoluteUrl('/pharma-distributor-bhilwara')} />
             </Helmet>
 
             {/* City Hero */}
@@ -41,7 +42,7 @@ export const BhilwaraCity: React.FC = () => {
                         Top Pharmaceutical Distributor in <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Bhilwara</span>
                     </motion.h1>
                     <motion.p variants={fadeInUp} className="text-lg text-slate-300 max-w-2xl mx-auto">
-                        Bhilwara's trusted healthcare backbone. Authentic medicines delivered from Nagori Garden to every tehsil.
+                        Bhilwara's trusted healthcare backbone. Authentic medicines delivered from {SITE.address.area || SITE.address.city} to every tehsil.
                     </motion.p>
                     <motion.div variants={fadeInUp} className="mt-8">
                         <Link to="/wholesale-medicines-rajasthan" className="inline-block bg-brandBlue text-white font-bold py-4 px-10 rounded-full shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all transform hover:-translate-y-1">
@@ -66,16 +67,16 @@ export const BhilwaraCity: React.FC = () => {
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery in City</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">250+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.bhilwara.retailers} label="Bhilwara retailers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Local Retailers</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">20+</div>
+                            <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.bhilwara.hospitals} label="Bhilwara hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals Served</div>
                         </motion.div>
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">HQ</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Nagori Garden</div>
+                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">{SITE.address.area || SITE.address.city}</div>
                         </motion.div>
                     </motion.div>
                 </div>
@@ -155,13 +156,13 @@ export const BhilwaraCity: React.FC = () => {
 
                             <div className="space-y-6 text-slate-600 text-lg leading-relaxed">
                                 <p>
-                                    Bhilwara's medical infrastructure relies on us. Authorized stockist for <strong className="text-slate-900">100+ brands</strong>, ensuring <strong className="text-slate-900">Nagori Garden</strong> to <strong className="text-slate-900">Asind</strong> receives 100% authentic stock on time.
+                                    Bhilwara's medical infrastructure relies on us. Authorized stockist for <strong className="text-slate-900"><Fact value={SITE.counts.brands} label="brand count" /> brands</strong>, ensuring <strong className="text-slate-900">{SITE.address.area || SITE.address.city}</strong> to <strong className="text-slate-900">Asind</strong> receives 100% authentic stock on time.
                                 </p>
                             </div>
 
                             <div className="mt-10">
                                 <a
-                                    href={`tel:${PHONE_VALUE}`}
+                                    href={telHref(MOBILE)}
                                     className="inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Bhilwara Network
@@ -191,48 +192,21 @@ export const BhilwaraCity: React.FC = () => {
                         viewport={{ once: true }}
                         className="grid grid-cols-1 md:grid-cols-3 gap-8"
                     >
-                        {/* Testimonial 1 */}
-                        <motion.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
-                            <div className="flex items-center gap-1 text-yellow-500 mb-4">
-                                {[1, 2, 3, 4, 5].map(i => <span key={i}>★</span>)}
-                            </div>
-                            <p className="text-slate-600 italic mb-6">"Balaji Pharma has completely stabilized our supply chain for critical cardiac injectables here at Brijesh Bangar. Their response time in emergencies is commendable."</p>
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 font-bold">BB</div>
+                        {/* Testimonials come from site.config.json; only real, permitted quotes */}
+                        {SITE.testimonials.length === 0 && (
+                            <motion.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100 md:col-span-3">
+                                <Fact label="testimonials - add real, permitted quotes to site.config.json" />
+                            </motion.div>
+                        )}
+                        {SITE.testimonials.map((t, i) => (
+                            <motion.div key={i} variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
+                                <p className="text-slate-600 italic mb-6">"{t.quote}"</p>
                                 <div className="text-sm">
-                                    <p className="font-bold text-slate-900">Dr. Purchase Officer</p>
-                                    <p className="text-slate-500">Brijesh Bangar Memorial Hospital</p>
+                                    <p className="font-bold text-slate-900">{t.author}</p>
+                                    <p className="text-slate-500">{t.role}</p>
                                 </div>
-                            </div>
-                        </motion.div>
-                        {/* Testimonial 2 */}
-                        <motion.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
-                            <div className="flex items-center gap-1 text-yellow-500 mb-4">
-                                {[1, 2, 3, 4, 5].map(i => <span key={i}>★</span>)}
-                            </div>
-                            <p className="text-slate-600 italic mb-6">"Genuine stock, transparent pricing, and they understand the local market of Bhilwara perfectly. Best wholesaler in Nagori Garden."</p>
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 font-bold">KP</div>
-                                <div className="text-sm">
-                                    <p className="font-bold text-slate-900">Store Manager</p>
-                                    <p className="text-slate-500">Keshav Porwal Hospital</p>
-                                </div>
-                            </div>
-                        </motion.div>
-                        {/* Testimonial 3 */}
-                        <motion.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
-                            <div className="flex items-center gap-1 text-yellow-500 mb-4">
-                                {[1, 2, 3, 4, 5].map(i => <span key={i}>★</span>)}
-                            </div>
-                            <p className="text-slate-600 italic mb-6">"For Ramsnehi Chikitsalya, quality is paramount. Balaji Pharma has consistently delivered 100% original batches for the last 10 years."</p>
-                            <div className="flex items-center gap-4">
-                                <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center text-orange-600 font-bold">RC</div>
-                                <div className="text-sm">
-                                    <p className="font-bold text-slate-900">Head Pharmacist</p>
-                                    <p className="text-slate-500">Ram Snehi Chikitsalya</p>
-                                </div>
-                            </div>
-                        </motion.div>
+                            </motion.div>
+                        ))}
                     </motion.div>
                 </div>
             </section>

@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
 import { Building2, Stethoscope, Truck, Phone, ArrowRight, CheckCircle2, ShieldCheck, Users, Activity } from 'lucide-react';
-import { PHONE_VALUE } from '../constants';
+import { SITE, Fact, factText, waLink, yearsInBusiness } from '../config/site';
 import { motion } from 'framer-motion';
 
 const CustomerSegmentPage: React.FC = () => {
@@ -16,11 +16,11 @@ const CustomerSegmentPage: React.FC = () => {
                     title: 'Wholesale Medicines for Retail Chemists',
                     target: 'Retailers',
                     heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=2074",
-                    desc: 'Maximize your pharmacy margins with Balaji Pharma. We are the preferred wholesale partner for 500+ retail chemists in Rajasthan, offering a complete range of ethical and generic medicines.',
+                    desc: `Maximize your pharmacy margins with Balaji Pharma. We are the preferred wholesale partner for ${SITE.counts.retailers ? `${SITE.counts.retailers} ` : ''}retail chemists in Rajasthan, offering a complete range of ethical and generic medicines.`,
                     stats: [
                         { label: "Margins", value: "Best in Market", icon: <Activity className="w-5 h-5 text-green-400" /> },
                         { label: "Delivery", value: "24-48 Hrs", icon: <Truck className="w-5 h-5 text-blue-400" /> },
-                        { label: "Brands", value: "100+", icon: <Building2 className="w-5 h-5 text-purple-400" /> }
+                        { label: "Brands", value: factText(SITE.counts.brands, 'brand count'), icon: <Building2 className="w-5 h-5 text-purple-400" /> }
                     ],
                     benefits: [
                         "Zero-Out-of-Stock Guarantee for Critical Brands",
@@ -39,7 +39,7 @@ const CustomerSegmentPage: React.FC = () => {
                     stats: [
                         { label: "Availability", value: "99.9%", icon: <CheckCircle2 className="w-5 h-5 text-green-400" /> },
                         { label: "Compliance", value: "100%", icon: <ShieldCheck className="w-5 h-5 text-blue-400" /> },
-                        { label: "Hospitals", value: "50+", icon: <Building2 className="w-5 h-5 text-purple-400" /> }
+                        { label: "Hospitals", value: factText(SITE.counts.hospitals, 'hospital count'), icon: <Building2 className="w-5 h-5 text-purple-400" /> }
                     ],
                     benefits: [
                         "Priority Dispatch for Emergency Drugs",
@@ -57,7 +57,7 @@ const CustomerSegmentPage: React.FC = () => {
                     heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=2000",
                     desc: 'Comprehensive pharmaceutical distribution services for all healthcare providers in Rajasthan.',
                     stats: [
-                        { label: "Experience", value: "16+ Years", icon: <Activity className="w-5 h-5" /> },
+                        { label: "Experience", value: yearsInBusiness() ? `${yearsInBusiness()} Years` : factText('', 'founding year'), icon: <Activity className="w-5 h-5" /> },
                         { label: "Network", value: "Wide Reach", icon: <Truck className="w-5 h-5" /> },
                         { label: "Trust", value: "High", icon: <ShieldCheck className="w-5 h-5" /> }
                     ],
@@ -95,7 +95,6 @@ const CustomerSegmentPage: React.FC = () => {
                 title={`${data.title} Rajasthan | Balaji Pharma`}
                 description={data.desc}
                 keywords={`wholesale medicines for ${data.target}, pharma distributor for ${data.target}, bulk medicine supply rajasthan`}
-                canonicalUrl={`https://balajipharma.com/customers-we-serve/${segment}`}
             />
 
             {/* Hero Section */}
@@ -132,7 +131,7 @@ const CustomerSegmentPage: React.FC = () => {
                         </motion.p>
 
                         <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a href={`https://wa.me/${PHONE_VALUE}?text=Hi, I am representing a ${data.target}. I need a quote.`}
+                            <a href={waLink(`Hi, I am representing a ${data.target}. I need a quote.`)}
                                 className="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-blue-500/25 group">
                                 <Phone size={20} className="group-hover:rotate-12 transition-transform" />
                                 Partner With Us
@@ -220,7 +219,7 @@ const CustomerSegmentPage: React.FC = () => {
                                         ))}
                                     </div>
                                     <div>
-                                        <p className="font-bold text-white">Trusted by 500+</p>
+                                        <p className="font-bold text-white">Trusted by <Fact value={SITE.counts.retailers} label="retailer count" /></p>
                                         <p className="text-xs text-slate-500 uppercase tracking-wide">Healthcare Providers</p>
                                     </div>
                                 </div>
@@ -240,7 +239,7 @@ const CustomerSegmentPage: React.FC = () => {
                     <p className="text-slate-400 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
                         Join the fastest growing pharmaceutical network in Rajasthan. Experience transparency, speed, and reliability.
                     </p>
-                    <a href={`https://wa.me/${PHONE_VALUE}?text=Hi, I am interested in partnering.`} className="inline-flex items-center bg-white text-blue-900 text-lg font-bold px-10 py-5 rounded-full shadow-[0_0_40px_-10px_rgba(255,255,255,0.3)] hover:shadow-[0_0_60px_-10px_rgba(255,255,255,0.4)] hover:scale-105 transition-all duration-300">
+                    <a href={waLink('Hi, I am interested in partnering.')} className="inline-flex items-center bg-white text-blue-900 text-lg font-bold px-10 py-5 rounded-full shadow-[0_0_40px_-10px_rgba(255,255,255,0.3)] hover:shadow-[0_0_60px_-10px_rgba(255,255,255,0.4)] hover:scale-105 transition-all duration-300">
                         Start Ordering Today <ArrowRight className="ml-2 w-5 h-5" />
                     </a>
                 </div>

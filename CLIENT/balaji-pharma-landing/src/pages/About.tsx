@@ -1,5 +1,6 @@
 import React from 'react';
 import SEOHead from '../components/SEOHead';
+import { SITE } from '../config/site';
 import { About as AboutComponent } from '../components/About';
 
 const About: React.FC = () => {
@@ -7,8 +8,7 @@ const About: React.FC = () => {
         <>
             <SEOHead
                 title="About Balaji Pharma - Wholesale Distributor"
-                description="Learn about Balaji Pharma, the leading wholesale medicines supplier in Rajasthan. Reliable B2B Pharmaceutical Partner since 2010."
-                canonicalUrl="https://balaji-pharma.in/about"
+                description={`Learn about Balaji Pharma, a wholesale medicines supplier in Bhilwara, Rajasthan. Reliable B2B pharmaceutical partner${SITE.foundingYear ? ` since ${SITE.foundingYear}` : ''}.`}
             />
             <AboutComponent />
         </>

@@ -1,5 +1,5 @@
 import React, { Suspense } from 'react';
-import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import PageTransition from './components/PageTransition';
 import LoadingSpinner from './components/UI/LoadingSpinner';
@@ -28,6 +28,8 @@ const CustomerSegmentPage = React.lazy(() => import('./pages/CustomerSegmentPage
 const PrivacyPolicy = React.lazy(() => import('./pages/PrivacyPolicy'));
 const TermsOfService = React.lazy(() => import('./pages/TermsOfService'));
 const Compliance = React.lazy(() => import('./pages/Compliance'));
+const ReturnsPolicy = React.lazy(() => import('./pages/ReturnsPolicy'));
+const NotFound = React.lazy(() => import('./pages/NotFound'));
 
 const AppRoutes: React.FC = () => {
     const location = useLocation();
@@ -63,9 +65,10 @@ const AppRoutes: React.FC = () => {
                     <Route path="/compliance" element={<PageTransition><Compliance /></PageTransition>} />
                     <Route path="/privacy-policy" element={<PageTransition><PrivacyPolicy /></PageTransition>} />
                     <Route path="/terms-of-service" element={<PageTransition><TermsOfService /></PageTransition>} />
+                    <Route path="/returns-policy" element={<PageTransition><ReturnsPolicy /></PageTransition>} />
 
-                    {/* Fallback */}
-                    <Route path="*" element={<Navigate to="/" replace />} />
+                    {/* Unknown URLs: real 404 page (Vercel serves dist/404.html with status 404) */}
+                    <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />
                 </Routes>
             </AnimatePresence>
         </Suspense>

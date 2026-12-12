@@ -4,6 +4,7 @@ import { Calendar, TrendingUp, Users, ShieldCheck, Truck, HeartHandshake, Quote,
 import { RajasthanMap } from './RajasthanMap';
 import { BrandShowcase } from './BrandShowcase';
 import { BalajiJourneySection } from './BalajiJourneySection';
+import { SITE, Fact, factText, yearsInBusiness } from '../config/site';
 
 export const About: React.FC = () => {
     return (
@@ -26,7 +27,7 @@ export const About: React.FC = () => {
                     <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight">
                         Delivering Health,<br />
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">
-                            Building Trust Since 2008.
+                            Building Trust Since <Fact value={SITE.foundingYear} label="founding year" />.
                         </span>
                     </h1>
                     <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-medium">
@@ -43,13 +44,13 @@ export const About: React.FC = () => {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
                         {[
-                            { label: "Years of Service", value: "16+" },
-                            { label: "Partner Brands", value: "100+" },
-                            { label: "Active Clients", value: "500+" },
-                            { label: "Districts Covered", value: "All Raj." }
+                            { label: "Years of Service", value: yearsInBusiness(), todo: "founding year" },
+                            { label: "Partner Brands", value: SITE.counts.brands, todo: "brand count" },
+                            { label: "Active Clients", value: SITE.counts.retailers, todo: "retailer count" },
+                            { label: "Districts Covered", value: "All Raj.", todo: "districts" }
                         ].map((stat, i) => (
                             <div key={i} className="text-center">
-                                <div className="text-3xl md:text-4xl font-bold text-brandBlue mb-1">{stat.value}</div>
+                                <div className="text-3xl md:text-4xl font-bold text-brandBlue mb-1"><Fact value={stat.value} label={stat.todo} /></div>
                                 <div className="text-xs md:text-sm font-semibold text-slate-500 uppercase tracking-wide">{stat.label}</div>
                             </div>
                         ))}
@@ -108,10 +109,10 @@ export const About: React.FC = () => {
                             <div className="space-y-12">
                                 {[
                                     {
-                                        year: "2008",
+                                        year: factText(SITE.foundingYear, 'founding year'),
                                         title: "Inception & Local Focus",
                                         icon: Calendar,
-                                        desc: "Started in Nagori Garden, Bhilwara with a small team. We focused on serving just a few local pharmacies, establishing a reputation for absolute reliability.",
+                                        desc: `Started in ${SITE.address.city} with a small team. We focused on serving just a few local pharmacies, establishing a reputation for absolute reliability.`,
                                         color: "bg-blue-600"
                                     },
                                     {
@@ -132,7 +133,7 @@ export const About: React.FC = () => {
                                         year: "Present",
                                         title: "Pan-Rajasthan Leader",
                                         icon: Users,
-                                        desc: "Now a stockist for 100+ reputed brands, serving 500+ retailers and hospitals across the entire state of Rajasthan.",
+                                        desc: `Now a stockist for ${factText(SITE.counts.brands, 'brand count')} reputed brands, serving ${factText(SITE.counts.retailers, 'retailer count')} retailers and hospitals across the entire state of Rajasthan.`,
                                         color: "bg-brandBlue"
                                     }
                                 ].map((item, idx) => (
@@ -241,7 +242,7 @@ export const About: React.FC = () => {
                             <h3 className="text-2xl font-bold mb-2">Marketing Team</h3>
                             <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-purple-300 uppercase tracking-wider">Growth</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
-                                Dedicated managers for each of our 100+ brands. They bridge the gap between pharmaceutical manufacturers and local retailers, ensuring seamless product availability.
+                                Dedicated managers for each of our {factText(SITE.counts.brands, 'brand count')} brands. They bridge the gap between pharmaceutical manufacturers and local retailers, ensuring seamless product availability.
                             </p>
                         </div>
 

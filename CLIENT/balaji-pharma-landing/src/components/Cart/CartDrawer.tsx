@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../../context/CartContext';
 import { CartItem } from './CartItem';
 import { Button } from '../UI/Button';
-import { PHONE_VALUE } from '../../constants';
+import { openWhatsApp } from '../../config/site';
 
 export const CartDrawer: React.FC = () => {
     const { isCartOpen, toggleCart, items, cartTotal, partyName, setPartyName } = useCart();
@@ -39,8 +39,7 @@ ${items.map(i => `• ${i.productName} (${i.packing}) - *Qty: ${i.quantity}*`).j
 
 Please confirm availability and dispatch.`;
 
-        const url = `https://wa.me/${PHONE_VALUE}?text=${encodeURIComponent(message)}`;
-        window.open(url, '_blank');
+        openWhatsApp(message);
     };
 
     return (

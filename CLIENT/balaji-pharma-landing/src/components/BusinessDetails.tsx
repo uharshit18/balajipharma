@@ -2,14 +2,16 @@ import React from 'react';
 import { Truck, ThermometerSnowflake, Building, Pill, Syringe, ShieldCheck, Award, FileBadge, CheckCircle, Building2, CalendarRange, Users, FileCheck, TrendingUp } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
+import { SITE, Fact, yearsInBusiness } from '../config/site';
 
 export const BusinessDetails: React.FC = () => {
   const details = [
-    { label: "Business Name", value: "Balaji Pharma", subtext: "Wholesale & Dist.", icon: Building2 },
-    { label: "Est. Year", value: "2008", subtext: "16+ Years Serving", icon: CalendarRange },
-    { label: "Team", value: "50+", subtext: "Dedicated Staff", icon: Users },
-    { label: "GST No", value: "08ABLPU0922B1ZT", subtext: "Govt. Compliant", icon: FileCheck },
-    { label: "Ann. Turnover", value: "10 Cr+", subtext: "Consistent Growth", icon: TrendingUp }
+    // Values come from site.config.json; blank ones render as a visible TODO.
+    { label: "Business Name", value: SITE.name, todo: "business name", subtext: "Wholesale & Dist.", icon: Building2 },
+    { label: "Est. Year", value: SITE.foundingYear, todo: "founding year", subtext: yearsInBusiness() ? `${yearsInBusiness()} Years Serving` : "Years Serving", icon: CalendarRange },
+    { label: "Team", value: SITE.claims.teamSize, todo: "team size", subtext: "Dedicated Staff", icon: Users },
+    { label: "GST No", value: SITE.gstin, todo: "GSTIN", subtext: "Govt. Compliant", icon: FileCheck },
+    { label: "Ann. Turnover", value: SITE.claims.annualTurnover, todo: "turnover", subtext: "Consistent Growth", icon: TrendingUp }
   ];
 
   const services = [
@@ -69,7 +71,7 @@ export const BusinessDetails: React.FC = () => {
                   {item.label}
                 </h3>
                 <p className="text-base md:text-lg font-bold text-white mb-1 whitespace-nowrap leading-tight">
-                  {item.value}
+                  <Fact value={item.value} label={item.todo} />
                 </p>
                 <p className="text-[10px] md:text-xs font-medium text-slate-500">
                   {item.subtext}
@@ -122,7 +124,7 @@ export const BusinessDetails: React.FC = () => {
                   <CheckCircle className="w-6 h-6 text-orange-400" />
                 </div>
                 <h3 className="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">FSSAI License</h3>
-                <div className="text-sm md:text-base font-bold text-white mb-0.5">Registered</div>
+                <div className="text-sm md:text-base font-bold text-white mb-0.5"><Fact value={SITE.licences.fssai} label="FSSAI number" /></div>
                 <div className="text-[10px] text-slate-500">Food Safety India</div>
               </motion.div>
 
@@ -135,7 +137,7 @@ export const BusinessDetails: React.FC = () => {
                   <Award className="w-6 h-6 text-purple-400" />
                 </div>
                 <h3 className="text-[10px] md:text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">Quality Standard</h3>
-                <div className="text-sm md:text-base font-bold text-white mb-0.5">ISO 9001:2015</div>
+                <div className="text-sm md:text-base font-bold text-white mb-0.5">{SITE.certifications.iso9001 ? 'ISO 9001:2015' : <Fact label="ISO 9001 certificate" />}</div>
                 <div className="text-[10px] text-slate-500">Certified Operations</div>
               </motion.div>
 

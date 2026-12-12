@@ -1,0 +1,170 @@
+{
+  "_readme": "The ONLY place business facts live. Every page, schema and script reads from here. An empty value shows as a visible 'TODO' on the site until you fill it in. Phones must be E.164, e.g. +91XXXXXXXXXX. Counts are display text, e.g. \"100+\". Keys starting with _ are notes and are never read by the site.",
+  "name": "Balaji Pharma",
+  "siteUrl": "https://www.balaji-pharma.in",
+  "gstin": "",
+  "foundingYear": "",
+  "address": {
+    "line1": "",
+    "area": "",
+    "city": "Bhilwara",
+    "region": "Rajasthan",
+    "postalCode": "",
+    "country": "IN"
+  },
+  "geo": {
+    "latitude": "",
+    "longitude": ""
+  },
+  "openingHours": {
+    "days": [],
+    "opens": "",
+    "closes": ""
+  },
+  "phones": {
+    "landline": "",
+    "mobile": "",
+    "whatsapp": ""
+  },
+  "email": "",
+  "licences": {
+    "form20B": "",
+    "form21B": "",
+    "fssai": ""
+  },
+  "certifications": {
+    "iso9001": ""
+  },
+  "counts": {
+    "brands": "",
+    "retailers": "",
+    "products": "",
+    "hospitals": ""
+  },
+  "cityStats": {
+    "bhilwara": {
+      "retailers": "",
+      "hospitals": ""
+    },
+    "ajmer": {
+      "partners": "",
+      "hospitals": ""
+    },
+    "beawar": {
+      "customers": ""
+    },
+    "chittorgarh": {
+      "retailers": "",
+      "hospitals": ""
+    },
+    "jaipur": {
+      "retailers": "",
+      "hospitals": ""
+    },
+    "jodhpur": {
+      "clients": ""
+    },
+    "kishangarh": {
+      "stockists": "",
+      "clinics": ""
+    },
+    "udaipur": {
+      "retailers": "",
+      "hospitals": ""
+    }
+  },
+  "profileUrls": [],
+  "claims": {
+    "googleRating": "",
+    "teamSize": "",
+    "annualTurnover": ""
+  },
+  "testimonials": [],
+  "billing": {
+    "software": "",
+    "exportFormat": ""
+  },
+  "hosting": "",
+  "gateTradePricesBehindLogin": "",
+  "policies": {
+    "grievanceOfficerName": "",
+    "dataRetentionPeriod": "",
+    "returnWindow": "",
+    "expiryReturnTerms": "",
+    "nonReturnableItems": "",
+    "creditNoteTimeline": "",
+    "paymentTerms": "",
+    "jurisdictionCity": ""
+  },
+  "_previouslyOnSite": {
+    "_note": "Values the code had hard-coded before Chunk 2, for you to confirm. The site does NOT read this block. Copy a value into the real field above only if it is correct.",
+    "gstin": [
+      "08ABLPU9122B1ZT (App.tsx, Footer, BhilwaraCity, Compliance)",
+      "08ABLPU0922B1ZT (BusinessDetails, shown on homepage)"
+    ],
+    "foundingYear": [
+      "2008 (About, Footer, BusinessDetails, BundiCity)",
+      "2010 (About page meta description)"
+    ],
+    "address": "B-6, Fateh Tower, Nagori Garden, Bhilwara, Rajasthan 311001",
+    "geo": "25.3475, 74.6408",
+    "openingHours": "Mon-Sat 10:00-20:00",
+    "phones": {
+      "landline": "+911482239078",
+      "mobile": "+919414372078 (also used for WhatsApp)"
+    },
+    "email": "balajipharmabhl@gmail.com",
+    "licences": "placeholder '20B/21B-12345' shown on /compliance - not a real number",
+    "certifications": "homepage claimed 'FSSAI License: Registered' and 'ISO 9001:2015 Certified Operations' with no numbers",
+    "counts": {
+      "brands": "75+ (index.html) / 100+ (most pages)",
+      "retailers": "500+ / 1000+ (Jaipur page)",
+      "products": "1,000+",
+      "hospitals": "50+"
+    },
+    "cityStats": {
+      "bhilwara": {
+        "retailers": "250+",
+        "hospitals": "20+"
+      },
+      "ajmer": {
+        "partners": "300+",
+        "hospitals": "20+"
+      },
+      "beawar": {
+        "customers": "100+"
+      },
+      "chittorgarh": {
+        "retailers": "150+",
+        "hospitals": "15+"
+      },
+      "jaipur": {
+        "retailers": "400+",
+        "hospitals": "50+"
+      },
+      "jodhpur": {
+        "clients": "200+"
+      },
+      "kishangarh": {
+        "stockists": "100+",
+        "clinics": "10+"
+      },
+      "udaipur": {
+        "retailers": "150+",
+        "hospitals": "10+"
+      }
+    },
+    "profileUrls": [
+      "https://facebook.com/balajipharma",
+      "https://linkedin.com/company/balajipharma"
+    ],
+    "claims": {
+      "googleRating": "4.8",
+      "teamSize": "50+",
+      "annualTurnover": "10 Cr+",
+      "yearsOfService": "15+ / 16+"
+    },
+    "testimonials": "3 quotes naming hospitals as customers, with stock photos - see git history of src/constants.tsx and src/pages/BhilwaraCity.tsx",
+    "hosting": "Vercel (detected from response headers)"
+  }
+}

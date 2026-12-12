@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { TESTIMONIALS } from '../constants';
+import { SITE, Fact } from '../config/site';
 import { Button } from './Button';
 import { RajasthanMap } from './RajasthanMap';
 
@@ -37,15 +37,17 @@ export const Testimonials: React.FC = () => {
             </div>
 
             <div className="space-y-6">
-              {TESTIMONIALS.map((testimonial) => (
-                <div key={testimonial.id} className="bg-white/10 rounded-xl p-6 backdrop-blur-sm border border-white/5 hover:bg-white/15 transition-colors">
+              {SITE.testimonials.length === 0 && (
+                <div className="bg-white/10 rounded-xl p-6 border border-white/5">
+                  <Fact label="testimonials - add real, permitted quotes to site.config.json" />
+                </div>
+              )}
+              {SITE.testimonials.map((testimonial, idx) => (
+                <div key={idx} className="bg-white/10 rounded-xl p-6 backdrop-blur-sm border border-white/5 hover:bg-white/15 transition-colors">
                   <p className="text-blue-50 italic mb-4">"{testimonial.quote}"</p>
-                  <div className="flex items-center gap-4">
-                    <img src={testimonial.image} alt={testimonial.author} width="40" height="40" className="w-10 h-10 rounded-full object-cover border-2 border-white/20" />
-                    <div>
-                      <div className="font-semibold text-white text-sm">{testimonial.author}</div>
-                      <div className="text-blue-200 text-xs">{testimonial.role}</div>
-                    </div>
+                  <div>
+                    <div className="font-semibold text-white text-sm">{testimonial.author}</div>
+                    <div className="text-blue-200 text-xs">{testimonial.role}</div>
                   </div>
                 </div>
               ))}
