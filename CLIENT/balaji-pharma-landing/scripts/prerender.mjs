@@ -18,20 +18,17 @@ const template = fs
 // Plain app shell for the few URL patterns that accept any value (served via vercel.json rewrites).
 fs.writeFileSync(path.join(dist, 'spa.html'), fs.readFileSync(path.join(dist, 'index.html'), 'utf8'));
 
-const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8'));
-const lookup = ssr.lookupFromArrays(data.products, data.brands);
+// Each brand page embeds only its own small data file (public/data/brands/<slug>.json, alias slugs included).
+const dataDir = path.join(ROOT, 'public', 'data');
+const readData = (rel) => JSON.parse(fs.readFileSync(path.join(dataDir, rel), 'utf8'));
 
 const pageDataFor = (urlPath) => {
     const brandMatch = urlPath.match(/^\/wholesale-medicines\/pharmaceutical-brands\/([^/]+)$/);
     if (brandMatch) {
-        const slug = brandMatch[1];
-        const view = ssr.resolveBrandPage(slug, lookup);
-        if (!view) throw new Error(`No brand data for ${urlPath}`);
-        return { brand: { ...view, slug } };
+        const urlSlug = brandMatch[1];
+        return { brand: { urlSlug, file: readData(`brands/${urlSlug}.json`) } };
     }
-    if (urlPath === '/wholesale-medicines-rajasthan') {
-        return { catalog: { brands: data.brands, products: data.products.slice(0, 50) } };
-    }
+    if (urlPath === '/wholesale-medicines-rajasthan') return { catalog: { brands: readData('brands/index.json') } };
     return {};
 };
 

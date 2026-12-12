@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useEffect, startTransition } from 'react';
-import { SearchProduct } from '../utils/searchService';
+import type { SearchProduct } from '../types';
 
 export interface CartItem extends SearchProduct {
     quantity: number;

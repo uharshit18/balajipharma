@@ -1,52 +1,21 @@
-import logoMap from '../data/logoMap.json';
-import type { SearchBrand, SearchProduct } from './searchService';
+import type { BrandFile, SearchProduct } from '../types';
 
-// How a brand price-list page finds its products, name and SEO text from its URL slug.
+// Turns a compact brand file (/data/brands/<slug>.json) into what the brand page renders.
 // Used by the page in the browser and by the pre-renderer at build time, so both agree.
 
 export interface BrandView {
+    /** Main slug (alias URLs share the main brand's file) */
+    slug: string;
     brandName: string;
+    logo: string | null;
     products: SearchProduct[];
     seoDescription: string;
     seoKeywords: string;
-    /** Set when the brand exists but has no products yet */
-    error?: string;
     /** When this brand's catalogue data last changed (ISO) */
-    updatedAt?: string;
+    updatedAt: string;
     /** Brand no longer in the CRM: last-known product names, no prices */
-    legacy?: boolean;
+    legacy: boolean;
 }
-
-export interface BrandLookup {
-    bySlug: (slug: string) => SearchProduct[];
-    byCompany: (companyName: string) => SearchProduct[];
-    brands: SearchBrand[];
-}
-
-/** Lookup over plain arrays (build time), matching searchService's own rules. */
-export const lookupFromArrays = (products: SearchProduct[], brands: SearchBrand[]): BrandLookup => ({
-    bySlug: (slug) => products.filter((p) => p.brandSlug === slug),
-    byCompany: (companyName) => {
-        const target = companyName.toLowerCase().trim();
-        return products.filter(
-            (p) => (p.brandName && p.brandName.toLowerCase() === target) || (p.division && p.division.toLowerCase() === target),
-        );
-    },
-    brands,
-});
-
-const titleCase = (s: string) => s.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-
-/** Nicer display name from the logo map, e.g. "ABBOTT" -> "Abbott Pharma". */
-const formatPretty = (originalName: string) => {
-    const snakeSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-    const kebabSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-    const filename = (logoMap as Record<string, string>)[snakeSlug] || (logoMap as Record<string, string>)[kebabSlug];
-    if (filename) {
-        return filename.split('.')[0].split('_').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    }
-    return originalName;
-};
 
 const seoFor = (name: string, products: SearchProduct[]) => {
     const topProducts = products.slice(0, 6);
@@ -62,35 +31,25 @@ const seoFor = (name: string, products: SearchProduct[]) => {
     };
 };
 
-/** Exact slug match first, then a loose company-name match. Returns null when no brand matches. */
-export function resolveBrandPage(slug: string, lookup: BrandLookup): BrandView | null {
-    // Alias slugs ("...-ltd--price-list") resolve to their brand's main slug.
-    const brand = lookup.brands.find((b) => b.slug === slug || (b.aliases || []).includes(slug));
-    const meta = brand ? { updatedAt: brand.updatedAt, ...(brand.legacy ? { legacy: true } : {}) } : {};
-    const brandProducts = lookup.bySlug(brand?.slug || slug);
-    if (brandProducts.length > 0) {
-        const brandName = formatPretty(brandProducts[0].division || titleCase(slug.replace('-price-list', '')));
-        return { brandName, products: brandProducts, ...seoFor(brandName, brandProducts), ...meta };
-    }
-
-    const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const targetSlug = normalize(slug.replace('-price-list', ''));
-    const matchingBrand = lookup.brands.find((b) => {
-        const cName = normalize(b.companyName);
-        return cName.includes(targetSlug) || targetSlug.includes(cName);
-    });
-    if (!matchingBrand) return null;
-
-    const fallbackProducts = lookup.byCompany(matchingBrand.companyName);
-    if (fallbackProducts.length > 0) {
-        return { brandName: matchingBrand.companyName, products: fallbackProducts, ...seoFor(matchingBrand.companyName, fallbackProducts), ...meta };
-    }
+export function brandViewFromFile(file: BrandFile): BrandView {
+    const products: SearchProduct[] = file.products.map(([code, name, pack, mrp, composition]) => ({
+        productName: name,
+        packing: pack,
+        mrp: mrp ? String(mrp) : '',
+        composition,
+        productCode: code,
+        saleRate: '',
+        division: file.name,
+        brandName: file.name,
+        brandSlug: file.slug,
+    }));
     return {
-        brandName: matchingBrand.companyName,
-        products: [],
-        seoDescription: '',
-        seoKeywords: '',
-        error: 'Catalog is currently being updated. Please check back shortly.',
-        ...meta,
+        slug: file.slug,
+        brandName: file.name,
+        logo: file.logo,
+        products,
+        updatedAt: file.updatedAt,
+        legacy: Boolean(file.legacy),
+        ...seoFor(file.name, products),
     };
 }

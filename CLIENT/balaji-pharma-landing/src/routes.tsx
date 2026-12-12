@@ -35,7 +35,9 @@ const AppRoutes: React.FC = () => {
     const location = useLocation();
     return (
         <Suspense fallback={<LoadingSpinner />}>
-            <AnimatePresence mode="wait">
+            {/* initial={false}: the first page shows straight from the pre-rendered HTML (no fade-in from invisible);
+                page transitions still animate when navigating inside the site. */}
+            <AnimatePresence mode="wait" initial={false}>
                 <Routes location={location} key={location.pathname}>
                     <Route path="/" element={<PageTransition><Home /></PageTransition>} />
                     <Route path="/wholesale-medicines-rajasthan" element={<PageTransition><WholesaleRajasthan /></PageTransition>} />

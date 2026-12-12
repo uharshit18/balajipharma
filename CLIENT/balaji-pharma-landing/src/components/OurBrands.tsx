@@ -1,11 +1,13 @@
 
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import { Search, ChevronRight, Loader2, Pill } from "lucide-react";
+import { Search, Pill } from "lucide-react";
 import { useCart } from "../context/CartContext";
 import { usePageData } from "../context/PageData";
-import { searchService, SearchResult, SearchProduct } from "../utils/searchService";
-import { openWhatsApp } from "../config/site";
+import { SITE, factText, openWhatsApp } from "../config/site";
+import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
+import { loadStock, applyStock } from "../utils/stockFeed";
+import type { BrandSummary, SearchProduct } from "../types";
 import { Card } from "./UI/Card";
 import { Button } from "./UI/Button";
 
@@ -52,101 +54,71 @@ const QuantityInput: React.FC<{ productName: string; quantity: number }> = ({ pr
 };
 import { Section } from "./UI/Section";
 
-import logoMap from '../data/logoMap.json';
-
-// --- ASSETS: LOGO DATABASE ---
-// Keeping this as a fallback for external URLs if needed, but prioritizing local map
-const BRAND_LOGOS: Record<string, string> = {
-    "Sun Pharma": "https://upload.wikimedia.org/wikipedia/en/5/50/Sun_Pharma_logo.svg",
-    // ... (rest of the list can stay or be removed, but better to keep for now as fallback)
-};
-
-const getBrandLogo = (brandName: string) => {
-    if (!brandName) return null;
-
-    // 1. Try Local Map (New Logic)
-    // slugify: "Sun Pharma" -> "sun_pharma" or "sun-pharma"
-    const snakeSlug = brandName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-    const kebabSlug = brandName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-
-    const localLogo = (logoMap as any)[snakeSlug] || (logoMap as any)[kebabSlug];
-    if (localLogo) {
-        return `/brands/${localLogo}`;
-    }
-
-    // 2. Fallback to Hardcoded List (Old Logic)
-    const lowerName = brandName.toLowerCase();
-    const key = Object.keys(BRAND_LOGOS).find(k =>
-        k.toLowerCase() === lowerName ||
-        lowerName.includes(k.toLowerCase()) ||
-        k.toLowerCase().includes(lowerName)
-    );
-    return key ? BRAND_LOGOS[key] : null;
-};
-
-const getPrettyName = (originalName: string) => {
-    // 1. Try Local Map to get "full" filename
-    const snakeSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-    const kebabSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-
-    // Map keys point to filenames like "abbott_pharma.png"
-    const filename = (logoMap as any)[snakeSlug] || (logoMap as any)[kebabSlug];
-
-    if (filename) {
-        // "abbott_pharma.png" -> "abbott_pharma"
-        const namePart = filename.split('.')[0];
-        // "abbott_pharma" -> "Abbott Pharma"
-        return namePart.split('_')
-            .map(w => w.charAt(0).toUpperCase() + w.slice(1))
-            .join(' ');
-    }
-
-    return originalName;
-};
+const SEARCH_DELAY_MS = 250;
 
 const OurBrands: React.FC = () => {
-    const [searchQuery, setSearchQuery] = useState("");
     // Pre-rendered page ships the brand list, so brand links are in the HTML before scripts run.
     const { catalog } = usePageData();
-    const [results, setResults] = useState<SearchResult>(catalog ? { brands: catalog.brands, products: catalog.products } : { brands: [], products: [] });
-    const [isIndexing, setIsIndexing] = useState(false);
-    const [loading, setLoading] = useState(!catalog);
+    const [allBrands, setAllBrands] = useState<BrandSummary[]>(catalog ? catalog.brands : []);
+    const [searchQuery, setSearchQuery] = useState("");
+    const [brandHits, setBrandHits] = useState<BrandHit[] | null>(null);
+    const [productHits, setProductHits] = useState<SearchProduct[]>([]);
+    const [searching, setSearching] = useState(false);
+    const [searchError, setSearchError] = useState('');
     const { items, addItem, updateQuantity } = useCart();
 
+    // Client-side navigation to this page: load the brand list (small) if it was not pre-rendered in.
     useEffect(() => {
-        const init = async () => {
-            // Mocking index init success if offline, generally searchService handles this.
-            if (searchService.initIndex) await searchService.initIndex();
-            setResults(searchService.search(""));
-            setLoading(false);
-        };
-        init();
-        const unsubscribe = searchService.subscribe(setIsIndexing);
-        return () => unsubscribe();
+        if (allBrands.length) return;
+        fetch('/data/brands/index.json').then((r) => r.json()).then(setAllBrands).catch(() => setAllBrands([]));
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
+    // Debounced, typo-tolerant search; the index itself loads on first focus (or first search).
     useEffect(() => {
-        const handleSearch = () => {
-            // Index not loaded yet: keep the current (pre-rendered) list instead of blanking it.
-            if (!searchQuery && searchService.getAllBrands().length === 0) return;
-            const res = searchService.search(searchQuery);
-            setResults(res);
+        const q = searchQuery.trim();
+        if (q.length < 2) {
+            setBrandHits(null);
+            setProductHits([]);
+            setSearching(false);
+            return;
+        }
+        let cancelled = false;
+        setSearching(true);
+        const timer = setTimeout(async () => {
+            try {
+                const res = await searchCatalog(q);
+                if (cancelled) return;
+                setBrandHits(res.brands);
+                setProductHits(res.products);
+                setSearchError('');
+                // Trade rates + stock for the results (private feed; Chunk 6 will require login).
+                loadStock().then((feed) => !cancelled && setProductHits(applyStock(res.products, feed))).catch(() => {});
+            } catch {
+                if (!cancelled) setSearchError('Search is unavailable right now. Please try again.');
+            } finally {
+                if (!cancelled) setSearching(false);
+            }
+        }, SEARCH_DELAY_MS);
+        return () => {
+            cancelled = true;
+            clearTimeout(timer);
         };
-        const timeoutId = setTimeout(handleSearch, 100);
-        return () => clearTimeout(timeoutId);
     }, [searchQuery]);
 
-    const createBrandSlug = (brandName: string) => {
-        return brandName.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-price-list';
-    };
+    const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
+    const shownBrands: BrandSummary[] = brandHits
+        ? brandHits.map((h) => brandBySlug.get(h.slug) || { slug: h.slug, name: h.name, logo: null, count: 0, updatedAt: '' })
+        : allBrands;
+    const isSearch = brandHits !== null || searching;
 
     const formatPrice = (price: string | number | null | undefined) => {
-        if (!price || price === '0' || price === 0 || price === '') return '₹';
+        if (!price || price === '0' || price === 0 || price === '') return '—';
         return `₹${price}`;
     };
 
     const handleWhatsAppInquiry = (product: SearchProduct) => {
-        const message = `Hi Balaji Pharma, I am interested in:\n\n*Product:* ${product.productName}\n*Brand:* ${product.brandName}\n*Packing:* ${product.packing}\n*Rate:* ${product.saleRate}\n\nPlease share availability.`;
+        const message = `Hi Balaji Pharma, I am interested in:\n\n*Product:* ${product.productName}\n*Brand:* ${product.brandName}\n*Packing:* ${product.packing}\n\nPlease share availability and rate.`;
         openWhatsApp(message);
     };
 
@@ -163,7 +135,7 @@ const OurBrands: React.FC = () => {
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-300">Partner of Giants.</span>
                     </h1>
                     <p className="text-lg text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto">
-                        Instant access to 100+ top pharmaceutical companies. <br className="hidden md:block" /> Search brands or products to see live wholesale rates.
+                        Instant access to {factText(SITE.counts.brands, 'brand count')} top pharmaceutical companies. <br className="hidden md:block" /> Search brands or products to see live wholesale rates.
                     </p>
 
                     <div className="max-w-2xl mx-auto relative group">
@@ -171,64 +143,60 @@ const OurBrands: React.FC = () => {
                         <div className="relative bg-white rounded-xl shadow-2xl flex items-center p-2">
                             <Search className="ml-4 text-slate-400 w-5 h-5" />
                             <input
-                                type="text"
+                                type="search"
+                                aria-label="Search brands, products or compositions"
                                 className="w-full p-4 text-lg outline-none text-slate-800 placeholder:text-slate-400 bg-transparent"
-                                placeholder="Search 'Sun Pharma' or 'Dolo 650'..."
+                                placeholder="Search 'Glenmark', 'Dolo 650' or 'paracetamol'..."
                                 value={searchQuery}
+                                onFocus={() => { loadSearchIndex().catch(() => {}); }}
                                 onChange={(e) => setSearchQuery(e.target.value)}
                             />
-                            {isIndexing && (
-                                <span className="absolute right-4 top-1/2 -translate-y-1/2 text-xs text-emerald-600 flex items-center gap-1 bg-emerald-50 px-2 py-1 rounded-full animate-pulse">
-                                    <Loader2 className="w-3 h-3 animate-spin" /> Indexing
-                                </span>
-                            )}
                         </div>
                     </div>
                 </div>
             </Section>
 
             <Section background="light">
-                {loading ? (
-                    <div className="flex flex-col items-center justify-center py-20">
-                        <Loader2 className="w-10 h-10 animate-spin text-brandBlue mb-4" />
-                        <p className="text-slate-500 font-medium">Loading Catalog...</p>
-                    </div>
-                ) : (
+                {(
+
                     <div className="space-y-16">
                         {/* BRANDS GRID - Show if there are brand matches */}
-                        {results.brands.length > 0 && (
+                        {shownBrands.length > 0 && (
                             <div>
                                 <div className="flex items-center justify-between mb-8">
                                     <h2 className="text-2xl font-bold text-slate-800">
-                                        {searchQuery.length >= 3 ? "Brand Matches" : "Available Brands"}
+                                        {brandHits ? "Brand Matches" : "Available Brands"}
                                     </h2>
                                     <span className="text-sm font-semibold text-slate-500 bg-white border border-slate-200 px-3 py-1 rounded-full shadow-sm">
-                                        {results.brands.length} {results.brands.length === 1 ? 'Company' : 'Companies'}
+                                        {shownBrands.length} {shownBrands.length === 1 ? 'Company' : 'Companies'}
                                     </span>
                                 </div>
                                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
-                                    {results.brands.map((brand) => (
+                                    {shownBrands.map((brand) => (
                                         <Link
-                                            key={brand.sheetName || brand.companyName}
-                                            to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug || createBrandSlug(brand.companyName)}`}
+                                            key={brand.slug}
+                                            to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`}
                                             className="block h-full"
                                         >
                                             <Card className="h-full flex flex-col items-center justify-between !p-5 group cursor-pointer border-slate-200">
                                                 <div className="h-16 w-full flex items-center justify-center mb-4">
-                                                    {getBrandLogo(brand.companyName) || brand.logoUrl ? (
+                                                    {brand.logo ? (
                                                         <img
-                                                            src={getBrandLogo(brand.companyName) || brand.logoUrl}
-                                                            alt={brand.companyName}
+                                                            src={brand.logo}
+                                                            alt={`${brand.name} logo`}
+                                                            loading="lazy"
+                                                            width="96"
+                                                            height="64"
                                                             className="max-h-full max-w-full object-contain filter grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-110"
                                                         />
                                                     ) : (
                                                         <div className="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-xl font-bold text-slate-400 group-hover:bg-blue-50 group-hover:text-brandBlue transition-colors">
-                                                            {brand.companyName.charAt(0)}
+                                                            {brand.name.charAt(0)}
                                                         </div>
                                                     )}
                                                 </div>
                                                 <h3 className="text-sm font-bold text-slate-700 text-center w-full group-hover:text-brandBlue transition-colors">
-                                                    {getPrettyName(brand.companyName)}
+                                                    {brand.name}
                                                 </h3>
                                             </Card>
                                         </Link>
@@ -238,19 +206,32 @@ const OurBrands: React.FC = () => {
                         )}
 
                         {/* PRODUCT RESULTS */}
-                        {(searchQuery.length >= 3 || results.products.length > 0) && (
+                        {isSearch && (
                             <div className="animate-fade-in-up">
                                 <h2 className="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
                                     Search Results
                                     <span className="text-sm font-normal text-slate-500 bg-white border border-slate-200 px-3 py-1 rounded-full">
-                                        {results.products.length} Items Found
+                                        {searching ? 'Searching…' : `${productHits.length} Items Found`}
                                     </span>
                                 </h2>
 
-                                {results.products.length > 0 ? (
+                                {searching ? (
+                                    // Fixed-height placeholder cards while the index loads / the search runs.
+                                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" aria-hidden="true">
+                                        {Array.from({ length: 6 }, (_, i) => (
+                                            <div key={i} className="h-[196px] rounded-xl border border-slate-200 bg-white p-4 space-y-3">
+                                                <div className="h-4 w-2/3 rounded bg-slate-100 animate-pulse" />
+                                                <div className="h-3 w-1/2 rounded bg-slate-100 animate-pulse" />
+                                                <div className="h-12 rounded bg-slate-50 animate-pulse" />
+                                            </div>
+                                        ))}
+                                    </div>
+                                ) : searchError ? (
+                                    <p className="text-center py-12 text-red-500">{searchError}</p>
+                                ) : productHits.length > 0 ? (
                                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                                        {results.products.map((product, idx) => (
-                                            <Card key={idx} className="!p-4 border-slate-200 hover:border-blue-300">
+                                        {productHits.map((product, idx) => (
+                                            <Card key={`${product.productCode}-${idx}`} className="!p-4 border-slate-200 hover:border-blue-300">
                                                 <div className="flex justify-between items-start mb-2">
                                                     <div>
                                                         <h3 className="font-bold text-slate-900 line-clamp-1 text-lg mb-1">{product.productName}</h3>

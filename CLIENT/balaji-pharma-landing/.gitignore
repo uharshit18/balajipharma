@@ -31,7 +31,7 @@ dist-ssr
 
 # CRM private feed (trade rate + stock) - never commit
 data/private/
-# generated at build from data/brands
-public/master-data.json
+# generated at build from data/brands (scripts/build-data-files.mjs)
+public/data/
 # local copy of the CRM product/stock export (contains trade rates) - never commit
 data/crm-snapshot/

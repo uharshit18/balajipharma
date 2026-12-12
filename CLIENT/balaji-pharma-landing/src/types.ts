@@ -22,3 +22,39 @@ export interface FooterLink {
   label: string;
   href: string;
 }
+// ---- Catalogue (built from the CRM export; see scripts/build-data-files.mjs) ----
+
+/** A product as the UI and cart use it. saleRate/stock come from the private /api/stock feed. */
+export interface SearchProduct {
+  productName: string;
+  composition: string;
+  packing: string;
+  mrp: string;
+  saleRate: string;
+  division: string;
+  brandName: string;
+  brandSlug: string;
+  productCode?: string;
+  stock?: string;
+}
+
+/** One brand in the brand index (/data/brands/index.json). */
+export interface BrandSummary {
+  slug: string;
+  name: string;
+  logo: string | null;
+  count: number;
+  updatedAt: string;
+  legacy?: boolean;
+}
+
+/** Compact public brand file (/data/brands/<slug>.json): only the columns the page shows. */
+export interface BrandFile {
+  slug: string;
+  name: string;
+  logo: string | null;
+  updatedAt: string;
+  legacy?: boolean;
+  /** [code, name, pack, mrp (0 = none), composition] */
+  products: [string, string, string, number, string][];
+}

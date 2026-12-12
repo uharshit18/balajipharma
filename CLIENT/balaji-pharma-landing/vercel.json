@@ -1,6 +1,11 @@
 {
     "cleanUrls": true,
     "trailingSlash": false,
+    "functions": {
+        "api/stock.js": {
+            "includeFiles": "data/brands/_manifest.json"
+        }
+    },
     "redirects": [
         {
             "source": "/:path*",
@@ -61,6 +66,15 @@
                 {
                     "key": "X-Robots-Tag",
                     "value": "noindex"
+                }
+            ]
+        },
+        {
+            "source": "/data/(.*)",
+            "headers": [
+                {
+                    "key": "Cache-Control",
+                    "value": "public, max-age=300, stale-while-revalidate=86400"
                 }
             ]
         }

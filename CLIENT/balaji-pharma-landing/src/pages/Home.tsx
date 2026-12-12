@@ -3,8 +3,12 @@ import { useLocation } from 'react-router-dom';
 import { Hero } from '../components/Hero';
 import { BrandShowcase } from '../components/BrandShowcase';
 import { BusinessDetails } from '../components/BusinessDetails';
+import { Helmet } from 'react-helmet-async';
 import SEOHead from '../components/SEOHead';
 import { SITE, absoluteUrl } from '../config/site';
+
+// Hero image (the homepage's largest paint): preloaded here only, with the same sizes as Hero.tsx.
+const HERO = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&fm=webp';
 import { GoogleReviewsBadge } from '../components/GoogleReviewsBadge';
 
 // Lazy Load Below-the-Fold Components
@@ -55,6 +59,18 @@ const Home: React.FC = () => {
 
     return (
         <div className="min-h-screen bg-white">
+            <Helmet>
+                <link
+                    rel="preload"
+                    as="image"
+                    href={`${HERO}&w=1200`}
+                    {...{
+                        imagesrcset: `${HERO}&w=400 400w, ${HERO}&w=800 800w, ${HERO}&w=1200 1200w`,
+                        imagesizes: '(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1200px',
+                        fetchpriority: 'high',
+                    }}
+                />
+            </Helmet>
             <SEOHead
                 title="Balaji Pharma | Wholesale Medicines & Stockist in Rajasthan"
                 description={`Balaji Pharma is a wholesale medicine supplier in Bhilwara, Rajasthan. Authorized distributor for Cipla, Sun Pharma${SITE.counts.brands ? ` and ${SITE.counts.brands} brands` : ' and other top brands'}. Bulk delivery to Jaipur, Udaipur and Bhilwara.`}

@@ -27,10 +27,11 @@ export const SEGMENT_PAGES = ['pharmaceutical-wholesale-retailers', 'hospital-ph
 export const brandSlug = (name) =>
     `${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}-price-list`;
 
+// Built by scripts/build-data-files.mjs from data/brands (the CRM import).
 const loadCatalogBrands = () =>
-    JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8')).brands;
+    JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'data', 'brands', 'index.json'), 'utf8'));
 
-/** Brand pages from data/brands (via the built catalogue); lastmod = when that brand's data last changed. */
+/** Brand pages from data/brands (via the built brand index); lastmod = when that brand's data last changed. */
 export function loadBrandPages() {
     return loadCatalogBrands().map((b) => ({
         path: `/wholesale-medicines/pharmaceutical-brands/${b.slug || brandSlug(b.companyName)}`,

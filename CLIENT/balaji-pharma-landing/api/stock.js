@@ -9,7 +9,17 @@ import { getAuth } from './_utils.js';
 const BUCKET = process.env.STOCK_BUCKET || 'balaji-pharma-stock-data';
 const OBJECT = process.env.STOCK_OBJECT || 'prices.json';
 const TTL_MS = 60 * 1000;
-let cache = { at: 0, body: null };
+let cache = { at: 0, body: null, parsed: null };
+
+// ?brand=<slug>: only that brand's products (codes from the committed manifest, bundled via vercel.json).
+let brandCodes = null;
+const codesFor = (slug) => {
+    if (!brandCodes) {
+        const manifest = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'brands', '_manifest.json'), 'utf8'));
+        brandCodes = new Map(Object.entries(manifest.brands).map(([s, b]) => [s, b.codes || []]));
+    }
+    return brandCodes.get(slug);
+};
 
 async function loadFeed() {
     if (process.env.GOOGLE_PRIVATE_KEY && process.env.GOOGLE_CLIENT_EMAIL) {
@@ -30,11 +40,18 @@ export default async function handler(req, res) {
         if (!cache.body || Date.now() - cache.at > TTL_MS) {
             const body = await loadFeed();
             if (!body) return res.status(503).json({ error: 'Stock feed not configured' });
-            cache = { at: Date.now(), body };
+            cache = { at: Date.now(), body, parsed: null };
         }
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=300');
-        return res.status(200).send(cache.body);
+        const brand = typeof req.query?.brand === 'string' ? req.query.brand : '';
+        if (!brand) return res.status(200).send(cache.body);
+        const codes = codesFor(brand);
+        if (!codes) return res.status(404).json({ error: 'Unknown brand' });
+        cache.parsed ||= JSON.parse(cache.body);
+        const items = {};
+        for (const code of codes) if (cache.parsed.items[code]) items[code] = cache.parsed.items[code];
+        return res.status(200).send(JSON.stringify({ syncedAt: cache.parsed.syncedAt, items }));
     } catch (err) {
         console.error('[api/stock] feed error', err?.message || err);
         return res.status(502).json({ error: 'Stock feed unavailable' });

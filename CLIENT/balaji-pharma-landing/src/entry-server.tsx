@@ -8,7 +8,6 @@ import App from './App';
 import { CartProvider } from './context/CartContext';
 import { PageDataProvider, PageData } from './context/PageData';
 
-export { resolveBrandPage, lookupFromArrays } from './utils/brandPage';
 
 export function render(url: string, pageData: PageData): Promise<{ html: string; head: string }> {
     const helmetContext: { helmet?: HelmetServerState } = {};

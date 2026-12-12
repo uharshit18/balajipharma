@@ -1,16 +1,15 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
-import { Phone, CheckCircle2, Search, ArrowLeft, Loader2, MessageCircle } from 'lucide-react';
+import { Phone, CheckCircle2, Search, ArrowLeft, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { searchService } from '../utils/searchService';
 import { SITE, waLink, absoluteUrl, formatDateTimeIST, LANDLINE, MOBILE } from '../config/site';
-import { getBrandData } from '../data/mockData';
 import { usePageData } from '../context/PageData';
-import { resolveBrandPage } from '../utils/brandPage';
+import { brandViewFromFile, BrandView } from '../utils/brandPage';
+import { loadStock, applyStock, StockFeed } from '../utils/stockFeed';
 import { useCart } from '../context/CartContext';
 import { Button } from '../components/UI/Button';
-import logoMap from '../data/logoMap.json';
+import type { BrandFile } from '../types';
 
 // Inline editable quantity input component for price list table
 const QuantityInput: React.FC<{ productName: string; quantity: number }> = ({ productName, quantity }) => {
@@ -54,130 +53,78 @@ const QuantityInput: React.FC<{ productName: string; quantity: number }> = ({ pr
     );
 };
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || "";
-
-interface Product {
-    productName: string;
-    composition: string;
-    packing: string;
-    mrp: string;
-    saleRate: string;
-    division: string;
-    sku?: string;
-    strength?: string;
-    stock?: string;
-}
-
 // Helper for price display
 const formatPrice = (price: string | number | null | undefined) => {
     if (!price || price === '0' || price === 0 || price === '' || price === '0.00' || price === '0.0') return '—';
     return `₹${price}`;
 };
 
+// Long lists (above 200 products) are shown 100 rows at a time.
+const PAGINATE_ABOVE = 200;
+const PAGE_SIZE = 100;
+const SKELETON_ROWS = 8;
+
 const BrandPriceList: React.FC = () => {
     const { slug } = useParams<{ slug: string }>();
-    // Pre-rendered pages ship this brand's data, so the first render (server and browser) has the table rows.
+    // Pre-rendered pages ship this brand's own (small) data file, so the first render already has the rows.
     const pageData = usePageData();
-    const initial = pageData.brand && pageData.brand.slug === slug ? pageData.brand : null;
-    const [products, setProducts] = useState<Product[]>(initial ? initial.products : []);
-    const { items, addItem, updateQuantity } = useCart();
-    const [brandName, setBrandName] = useState(initial ? initial.brandName : '');
+    const embedded = pageData.brand && pageData.brand.urlSlug === slug ? pageData.brand.file : null;
+    const initialView = useMemo(() => (embedded ? brandViewFromFile(embedded) : null), [embedded]);
+
+    const [view, setView] = useState<BrandView | null>(initialView);
+    const [error, setError] = useState('');
+    // Trade rate + stock arrive from /api/stock after load; until then those columns show "—".
+    const [feed, setFeed] = useState<StockFeed | null>(null);
     const [searchTerm, setSearchTerm] = useState('');
-    const [loading, setLoading] = useState(!initial);
-    const [error, setError] = useState(initial?.error || '');
-    const [seoDescription, setSeoDescription] = useState(initial ? initial.seoDescription : '');
-    const [seoKeywords, setSeoKeywords] = useState(initial ? initial.seoKeywords : '');
-    // Stock arrives from the live stock feed after load; until then the column shows "—".
-    const [stockLoaded, setStockLoaded] = useState(false);
-    // When the catalogue (or, once loaded, the live rate/stock feed) was last updated.
-    const [lastUpdated, setLastUpdated] = useState(initial?.updatedAt || '');
-    const [legacy, setLegacy] = useState(Boolean(initial?.legacy));
+    const [page, setPage] = useState(0);
+    const { items, addItem, updateQuantity } = useCart();
 
+    // Navigating inside the app to a brand that was not pre-rendered into this page: fetch only its file.
     useEffect(() => {
-        const fetchData = async () => {
-            if (!slug) return;
-
-            const hasInitial = pageData.brand && pageData.brand.slug === slug;
-            if (!hasInitial) setLoading(true);
-            setError('');
-
-            try {
-                // Initialize search service to ensure data is loaded (also refreshes stock)
-                await searchService.initIndex();
-
-                const view = resolveBrandPage(slug, {
-                    bySlug: (s) => searchService.getProductsByBrand(s),
-                    byCompany: (name) => searchService.getProductsByCompanyName(name),
-                    brands: searchService.getAllBrands(),
-                });
-                if (!view) throw new Error("Brand not found in live data");
-
-                setBrandName(view.brandName);
-                setLegacy(Boolean(view.legacy));
-                const synced = searchService.stockSyncedAt;
-                setStockLoaded(Boolean(synced)); // feed unavailable: keep "—" rather than claim out of stock
-                setLastUpdated([view.updatedAt, synced].filter(Boolean).sort().pop() || '');
-                if (view.error) {
-                    setError(view.error);
-                } else {
-                    setProducts(view.products);
-                    setSeoDescription(view.seoDescription);
-                    setSeoKeywords(view.seoKeywords);
-                }
-            } catch (err: any) {
-                console.warn("Live data load failed, switching to mock data.", err);
-
-                // Fallback to mock data
-                const cleanSlug = slug.replace('-price-list', '');
-                const readableName = cleanSlug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-                setBrandName(readableName);
-
-                const mockProducts = getBrandData(cleanSlug);
-                if (mockProducts.length > 0) {
-                    const mappedProducts = mockProducts.map(p => ({
-                        productName: p.product_name,
-                        composition: p.strength,
-                        packing: p.pack,
-                        mrp: p.mrp.toString(),
-                        saleRate: p.wholesale_price.toString(),
-                        division: p.brand_name
-                    }));
-                    setProducts(mappedProducts);
-                    setStockLoaded(true);
-
-                    // Mock SEO Logic
-                    const topProducts = mappedProducts.slice(0, 6);
-                    const productNames = topProducts.map(p => p.productName).join(', ');
-                    setSeoDescription(`Authorized stockist and wholesale supplier of ${readableName} medicines in Rajasthan. We supply ${productNames} and more at best rates.`);
-                } else {
-                    setError("Could not load price list. Please try again later.");
-                }
-            } finally {
-                setLoading(false);
-            }
+        if (!slug || (view && (view.slug === slug || embedded))) return;
+        let cancelled = false;
+        setView(null);
+        setError('');
+        fetch(`/data/brands/${encodeURIComponent(slug)}.json`)
+            .then((res) => {
+                if (!res.ok) throw new Error(res.status === 404 ? 'This brand page was not found.' : 'Could not load the price list. Please try again.');
+                return res.json() as Promise<BrandFile>;
+            })
+            .then((file) => !cancelled && setView(brandViewFromFile(file)))
+            .catch((err) => !cancelled && setError(err.message));
+        return () => {
+            cancelled = true;
         };
-
-        fetchData();
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [slug]);
 
+    // Live trade rate + stock for this brand only.
+    useEffect(() => {
+        if (!view || view.legacy) return; // legacy brands are not in the CRM: keep "—"
+        let cancelled = false;
+        setFeed(null);
+        loadStock(view.slug)
+            .then((f) => !cancelled && setFeed(f))
+            .catch(() => !cancelled && setFeed(null)); // feed unavailable: keep "—" rather than claim out of stock
+        return () => {
+            cancelled = true;
+        };
+    }, [view]);
 
+    useEffect(() => setPage(0), [searchTerm, slug]);
 
-    const getBrandLogo = (slug: string) => {
-        if (!slug) return null;
-        const cleanSlug = slug.replace('-price-list', '');
-        // Try exact match, or snake_case match; map has both
-        const logoFile = (logoMap as any)[cleanSlug];
-        return logoFile ? `/brands/${logoFile}` : null;
-    };
-
-    const brandLogoUrl = getBrandLogo(slug || '');
-
-
-    const filteredProducts = products.filter(p =>
-        (p.productName && p.productName.toLowerCase().includes(searchTerm.toLowerCase())) ||
-        (p.composition && p.composition.toLowerCase().includes(searchTerm.toLowerCase()))
+    const brandName = view?.brandName || '';
+    const products = useMemo(() => (view ? (feed ? applyStock(view.products, feed) : view.products) : []), [view, feed]);
+    const term = searchTerm.trim().toLowerCase();
+    const filteredProducts = useMemo(
+        () => (term ? products.filter((p) => p.productName.toLowerCase().includes(term) || p.composition.toLowerCase().includes(term)) : products),
+        [products, term],
     );
+    const paginate = filteredProducts.length > PAGINATE_ABOVE;
+    const pageCount = paginate ? Math.ceil(filteredProducts.length / PAGE_SIZE) : 1;
+    const visibleProducts = paginate ? filteredProducts.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE) : filteredProducts;
+    const lastUpdated = [view?.updatedAt, feed?.syncedAt].filter(Boolean).sort().pop() || '';
+    const loading = !view && !error;
 
     if (!slug?.endsWith('-price-list')) {
         return (
@@ -190,15 +137,15 @@ const BrandPriceList: React.FC = () => {
         );
     }
 
-    // 12 brands have two working URLs ("...-ltd-price-list" and "...-ltd--price-list"); both point to the sitemap version.
-    const canonicalPath = `/wholesale-medicines/pharmaceutical-brands/${(slug || '').replace(/-*price-list$/, '').replace(/^-+|-+$/g, '')}-price-list`;
+    // 12 brands have two working URLs ("...-ltd-price-list" and "...-ltd--price-list"); both point to the main one.
+    const canonicalPath = `/wholesale-medicines/pharmaceutical-brands/${view?.slug || slug.replace(/-*price-list$/, '').replace(/^-+|-+$/g, '') + '-price-list'}`;
 
     return (
         <div className="min-h-screen bg-slate-50 pb-20">
             <SEOHead
                 title={`Wholesale ${brandName} Price List Rajasthan - Balaji Pharma`}
-                description={seoDescription || `Get the latest ${brandName} medicine price list for retailers in Rajasthan. Bulk discounts on all ${brandName} products.`}
-                keywords={seoKeywords}
+                description={view?.seoDescription || `Get the latest ${brandName} medicine price list for retailers in Rajasthan. Bulk discounts on all ${brandName} products.`}
+                keywords={view?.seoKeywords}
                 canonicalPath={canonicalPath}
                 schema={JSON.stringify([
                     {
@@ -230,7 +177,7 @@ const BrandPriceList: React.FC = () => {
                         "@type": "WholesaleStore",
                         "name": `Balaji Pharma - ${brandName} Distributor`,
                         "description": `Authorized wholesale stockist for ${brandName} medicines in Rajasthan. Serving Jaipur, Jodhpur, Udaipur.`,
-                        "image": brandLogoUrl ? absoluteUrl(brandLogoUrl) : undefined,
+                        "image": view?.logo ? absoluteUrl(view.logo) : undefined,
                         "telephone": LANDLINE || MOBILE || undefined,
                         "address": {
                             "@type": "PostalAddress",
@@ -241,7 +188,8 @@ const BrandPriceList: React.FC = () => {
                         },
                         "priceRange": "₹₹"
                     },
-                    ...products.slice(0, 10).map(product => ({
+                    // Built from the public catalogue only: the trade rate and stock never go into schema or HTML.
+                    ...(view?.products || []).slice(0, 10).map(product => ({
                         "@context": "https://schema.org",
                         "@type": "Product",
                         "name": product.productName,
@@ -249,7 +197,6 @@ const BrandPriceList: React.FC = () => {
                             "@type": "Brand",
                             "name": brandName
                         },
-                        // Public MRP only: the trade rate and stock are private (never in schema or HTML).
                         ...(product.mrp ? {
                             "offers": {
                                 "@type": "Offer",
@@ -277,11 +224,13 @@ const BrandPriceList: React.FC = () => {
                     </Link>
 
                     <div className="flex flex-col md:flex-row items-start md:items-center gap-6 mb-6">
-                        {brandLogoUrl && (
+                        {view?.logo && (
                             <div className="bg-white p-3 rounded-xl shadow-lg w-24 h-24 flex items-center justify-center shrink-0">
                                 <img
-                                    src={brandLogoUrl}
+                                    src={view.logo}
                                     alt={`${brandName} logo`}
+                                    width="72"
+                                    height="72"
                                     className="max-w-full max-h-full object-contain"
                                 />
                             </div>
@@ -290,7 +239,6 @@ const BrandPriceList: React.FC = () => {
                     </div>
 
 
-                    {/* Rich Content for SEO */}
                     {/* Rich Content for SEO */}
                     <div className="max-w-4xl text-lg text-slate-300 leading-relaxed mb-8">
                         <p>
@@ -304,9 +252,9 @@ const BrandPriceList: React.FC = () => {
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">100% Genuine</span>
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">Latest Batch</span>
                     </div>
-                    {lastUpdated && (
-                        <p className="mt-4 text-sm text-slate-400">Last updated: {formatDateTimeIST(lastUpdated)}</p>
-                    )}
+                    <p className="mt-4 text-sm text-slate-400 min-h-[1.25rem]">
+                        {lastUpdated && <>Last updated: {formatDateTimeIST(lastUpdated)}</>}
+                    </p>
                 </div>
             </div>
 
@@ -319,6 +267,7 @@ const BrandPriceList: React.FC = () => {
                             <Search className="absolute left-3 top-3.5 text-slate-400 w-5 h-5" />
                             <input
                                 type="text"
+                                aria-label={`Search ${brandName} products`}
                                 placeholder={`Search ${brandName} products...`}
                                 className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl outline-none focus:ring-2 focus:ring-brandBlue/50 transition-all"
                                 value={searchTerm}
@@ -330,7 +279,7 @@ const BrandPriceList: React.FC = () => {
                         </div>
                     </div>
 
-                    {legacy && (
+                    {view?.legacy && (
                         <p className="px-6 py-4 bg-amber-50 border-b border-amber-100 text-sm text-amber-800">
                             These {brandName} products are from our earlier list and are not in our current stock system. Please contact us for availability and rates.
                         </p>
@@ -351,21 +300,25 @@ const BrandPriceList: React.FC = () => {
                             </thead>
                             <tbody className="divide-y divide-slate-100">
                                 {loading ? (
-                                    <tr>
-                                        <td colSpan={6} className="p-12 text-center text-slate-500">
-                                            <Loader2 className="w-8 h-8 animate-spin mx-auto mb-2 text-brandBlue" />
-                                            Fetching latest {brandName} rates...
-                                        </td>
-                                    </tr>
+                                    // Fixed-height placeholder rows: the table does not jump when the data arrives.
+                                    Array.from({ length: SKELETON_ROWS }, (_, i) => (
+                                        <tr key={i} className="h-16" aria-hidden="true">
+                                            {[60, 30, 25, 25, 25, 30].map((w, j) => (
+                                                <td key={j} className="p-2 md:p-5">
+                                                    <div className="h-3 rounded bg-slate-100 animate-pulse" style={{ width: `${w}%` }} />
+                                                </td>
+                                            ))}
+                                        </tr>
+                                    ))
                                 ) : error ? (
                                     <tr>
                                         <td colSpan={6} className="p-12 text-center text-red-500 font-medium">
                                             {error}
                                         </td>
                                     </tr>
-                                ) : filteredProducts.length > 0 ? (
-                                    filteredProducts.map((product, idx) => (
-                                        <tr key={idx} className="hover:bg-blue-50/50 transition-colors group">
+                                ) : visibleProducts.length > 0 ? (
+                                    visibleProducts.map((product) => (
+                                        <tr key={product.productCode || product.productName} className="hover:bg-blue-50/50 transition-colors group">
                                             <td className="p-2 md:p-5 align-top">
                                                 <div className="font-bold text-slate-800 text-xs md:text-base group-hover:text-brandBlue transition-colors whitespace-normal break-words">{product.productName}</div>
                                                 <div className="text-[10px] md:text-xs text-slate-500 mt-0.5 md:mt-1">{product.composition}</div>
@@ -376,7 +329,7 @@ const BrandPriceList: React.FC = () => {
                                                 </span>
                                             </td>
                                             <td className="p-2 md:p-5 align-top">
-                                                {!stockLoaded ? (
+                                                {!feed ? (
                                                     <span className="inline-block text-[10px] md:text-xs px-1.5 py-0.5 md:px-2 md:py-1 rounded border whitespace-nowrap font-medium bg-slate-50 text-slate-400 border-slate-200">—</span>
                                                 ) : (
                                                 <span className={`inline-block text-[10px] md:text-xs px-1.5 py-0.5 md:px-2 md:py-1 rounded border whitespace-nowrap font-medium ${!product.stock || product.stock === '0'
@@ -396,6 +349,7 @@ const BrandPriceList: React.FC = () => {
                                                         <div className="flex items-center justify-center gap-2 bg-blue-50 border border-blue-200 rounded-lg p-1 min-w-[100px] mx-auto">
                                                             <button
                                                                 onClick={() => updateQuantity(product.productName, -1)}
+                                                                aria-label={`One less ${product.productName}`}
                                                                 className="w-6 h-6 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
                                                             >
                                                                 -
@@ -403,6 +357,7 @@ const BrandPriceList: React.FC = () => {
                                                             <QuantityInput productName={product.productName} quantity={cartItem.quantity} />
                                                             <button
                                                                 onClick={() => updateQuantity(product.productName, 1)}
+                                                                aria-label={`One more ${product.productName}`}
                                                                 className="w-6 h-6 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
                                                             >
                                                                 +
@@ -412,11 +367,7 @@ const BrandPriceList: React.FC = () => {
                                                         <Button
                                                             variant="primary"
                                                             size="sm"
-                                                            onClick={() => addItem({
-                                                                ...product,
-                                                                brandName: product.division || brandName,
-                                                                brandSlug: slug || ''
-                                                            })}
+                                                            onClick={() => addItem(product)}
                                                             className="!px-4 !py-1 !text-xs"
                                                         >
                                                             Add
@@ -429,13 +380,42 @@ const BrandPriceList: React.FC = () => {
                                 ) : (
                                     <tr>
                                         <td colSpan={6} className="p-12 text-center text-slate-400">
-                                            No products found matching "{searchTerm}"
+                                            {searchTerm ? `No products found matching "${searchTerm}"` : 'No products listed for this brand yet.'}
                                         </td>
                                     </tr>
                                 )}
                             </tbody>
                         </table>
                     </div>
+
+                    {paginate && (
+                        <nav className="flex items-center justify-between gap-4 p-4 border-t border-slate-100 text-sm text-slate-600" aria-label="Price list pages">
+                            <span>
+                                {page * PAGE_SIZE + 1}–{Math.min((page + 1) * PAGE_SIZE, filteredProducts.length)} of {filteredProducts.length} products
+                            </span>
+                            <div className="flex items-center gap-2">
+                                <button
+                                    type="button"
+                                    onClick={() => setPage((p) => Math.max(0, p - 1))}
+                                    disabled={page === 0}
+                                    aria-label="Previous page"
+                                    className="min-w-12 h-12 px-3 flex items-center justify-center rounded-lg border border-slate-200 disabled:opacity-40"
+                                >
+                                    <ChevronLeft size={18} />
+                                </button>
+                                <span>Page {page + 1} of {pageCount}</span>
+                                <button
+                                    type="button"
+                                    onClick={() => setPage((p) => Math.min(pageCount - 1, p + 1))}
+                                    disabled={page >= pageCount - 1}
+                                    aria-label="Next page"
+                                    className="min-w-12 h-12 px-3 flex items-center justify-center rounded-lg border border-slate-200 disabled:opacity-40"
+                                >
+                                    <ChevronRight size={18} />
+                                </button>
+                            </div>
+                        </nav>
+                    )}
                 </div>
 
                 {/* CTA */}

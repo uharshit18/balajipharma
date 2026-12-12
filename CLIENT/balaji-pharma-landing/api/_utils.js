@@ -1,29 +1,7 @@
 import { google } from 'googleapis';
 
-export const cors = (res) => {
-    res.setHeader('Access-Control-Allow-Credentials', true);
-    res.setHeader('Access-Control-Allow-Origin', '*');
-    res.setHeader('Access-Control-Allow-Methods', 'GET,OPTIONS,PATCH,DELETE,POST,PUT');
-    res.setHeader(
-        'Access-Control-Allow-Headers',
-        'X-CSRF-Token, X-Requested-With, Accept, Accept-Version, Content-Length, Content-MD5, Content-Type, Date, X-Api-Version'
-    );
-};
-
-export const normalizeHeader = (header) => {
-    if (!header) return '';
-    const h = header.toString().toLowerCase().trim();
-    if (h.includes('code') || h.includes('sku') || h.includes('id')) return 'productCode'; // Moved to top
-    if (h.includes('product') || h.includes('item') || h.includes('name') || h.includes('description')) return 'productName';
-    if (h.includes('pack')) return 'packing';
-    if (h.includes('mrp')) return 'mrp';
-    if (h.includes('sale') || h.includes('rate') || h.includes('ptr') || h.includes('price')) return 'saleRate';
-    if (h.includes('div')) return 'division';
-    if (h.includes('comp') || h.includes('generic')) return 'composition';
-    return h.replace(/\s+/g, '');
-};
-
-export const getAuth = (scopes = ['https://www.googleapis.com/auth/spreadsheets.readonly']) => {
+// Service-account auth from the Vercel env vars GOOGLE_CLIENT_EMAIL + GOOGLE_PRIVATE_KEY (used by api/stock.js).
+export const getAuth = (scopes = ['https://www.googleapis.com/auth/devstorage.read_only']) => {
     // Vercel Environment Variables need to handle newlines in private keys correctly
     let privateKey = process.env.GOOGLE_PRIVATE_KEY;
 
@@ -81,4 +59,3 @@ export const getAuth = (scopes = ['https://www.googleapis.com/auth/spreadsheets.
     });
 };
 
-export const SPREADSHEET_ID = '12N4UwzTV0f6s5T_4JtxRwbh9bIir5IU3DgOLepqblnk'; // Updated ID
