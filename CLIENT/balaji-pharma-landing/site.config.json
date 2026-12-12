@@ -2,99 +2,123 @@
   "_readme": "The ONLY place business facts live. Every page, schema and script reads from here. An empty value shows as a visible 'TODO' on the site until you fill it in. Phones must be E.164, e.g. +91XXXXXXXXXX. Counts are display text, e.g. \"100+\". Keys starting with _ are notes and are never read by the site.",
   "name": "Balaji Pharma",
   "siteUrl": "https://www.balaji-pharma.in",
-  "gstin": "",
-  "foundingYear": "",
+  "_valueConvention": "\"\" = not known yet (site shows a visible TODO). null = you decided it should not be shown (site hides it).",
+  "_confirmedBy": "Owner, 2026-12-12",
+  "gstin": "08ABLPU0922B1ZT",
+  "foundingYear": "2008",
   "address": {
-    "line1": "",
-    "area": "",
+    "line1": "B-6, Fateh Tower",
+    "area": "Nagori Garden",
     "city": "Bhilwara",
     "region": "Rajasthan",
-    "postalCode": "",
+    "postalCode": "311001",
     "country": "IN"
   },
   "geo": {
-    "latitude": "",
-    "longitude": ""
+    "latitude": "25.3475",
+    "longitude": "74.6408"
   },
   "openingHours": {
-    "days": [],
-    "opens": "",
-    "closes": ""
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "10:00",
+    "closes": "20:00"
   },
   "phones": {
-    "landline": "",
-    "mobile": "",
-    "whatsapp": ""
+    "landline": "+911482239078",
+    "mobile": "+918955591735",
+    "mobileAlt": "+919414372078",
+    "whatsapp": "+918955591735"
   },
-  "email": "",
+  "email": "balajipharmabhl@gmail.com",
   "licences": {
-    "form20B": "",
-    "form21B": "",
-    "fssai": ""
+    "form20B": "3882",
+    "form21B": "3883",
+    "drugLicenceValidUntil": "2029-12-08",
+    "fssai": "22221062000862",
+    "fssaiValidUntil": "2031-07-22"
   },
   "certifications": {
-    "iso9001": ""
+    "iso9001": null
   },
   "counts": {
-    "brands": "",
-    "retailers": "",
-    "products": "",
-    "hospitals": ""
+    "brands": "100+",
+    "retailers": "500+",
+    "products": "8,000+",
+    "hospitals": "50+"
   },
   "cityStats": {
     "bhilwara": {
-      "retailers": "",
-      "hospitals": ""
+      "retailers": null,
+      "hospitals": null
     },
     "ajmer": {
-      "partners": "",
-      "hospitals": ""
+      "partners": null,
+      "hospitals": null
     },
     "beawar": {
-      "customers": ""
+      "customers": null
     },
     "chittorgarh": {
-      "retailers": "",
-      "hospitals": ""
+      "retailers": null,
+      "hospitals": null
     },
     "jaipur": {
-      "retailers": "",
-      "hospitals": ""
+      "retailers": null,
+      "hospitals": null
     },
     "jodhpur": {
-      "clients": ""
+      "clients": null
     },
     "kishangarh": {
-      "stockists": "",
-      "clinics": ""
+      "stockists": null,
+      "clinics": null
     },
     "udaipur": {
-      "retailers": "",
-      "hospitals": ""
+      "retailers": null,
+      "hospitals": null
     }
   },
-  "profileUrls": [],
+  "profileUrls": [
+    "https://facebook.com/balajipharma",
+    "https://linkedin.com/company/balajipharma"
+  ],
   "claims": {
-    "googleRating": "",
-    "teamSize": "",
-    "annualTurnover": ""
+    "googleRating": "4.8",
+    "teamSize": "50+",
+    "annualTurnover": null
   },
-  "testimonials": [],
+  "testimonials": [
+    {
+      "quote": "Balaji Pharma has completely stabilized our supply chain for critical cardiac injectables immediately. Their response time in emergencies is commendable.",
+      "author": "Dr. Purchase Officer",
+      "role": "Brijesh Bangar Memorial Hospital"
+    },
+    {
+      "quote": "Genuine stock, transparent pricing, and they understand the local market of Bhilwara perfectly. Best wholesaler in Nagori Garden.",
+      "author": "Store Manager",
+      "role": "Keshav Porwal Hospital"
+    },
+    {
+      "quote": "For Ramsnehi Chikitsalya, quality is paramount. Balaji Pharma has consistently delivered 100% original batches for the last 10 years.",
+      "author": "Head Pharmacist",
+      "role": "Ram Snehi Chikitsalya"
+    }
+  ],
   "billing": {
-    "software": "",
-    "exportFormat": ""
+    "software": "Unisolve (SWIL ERP)",
+    "exportFormat": "CSV"
   },
-  "hosting": "",
-  "gateTradePricesBehindLogin": "",
+  "hosting": "Vercel",
+  "gateTradePricesBehindLogin": "yes",
   "policies": {
-    "grievanceOfficerName": "",
+    "grievanceOfficerName": "The Proprietor, Balaji Pharma",
     "dataRetentionPeriod": "",
-    "returnWindow": "",
-    "expiryReturnTerms": "",
+    "returnWindow": "2 days",
+    "expiryReturnTerms": "Expiry returns are accepted when the manufacturer accepts them; a credit note is issued after the company settles.",
     "nonReturnableItems": "",
     "creditNoteTimeline": "",
-    "paymentTerms": "",
-    "jurisdictionCity": ""
+    "paymentTerms": "New accounts pay cash; credit is offered to approved regular retailers.",
+    "jurisdictionCity": null
   },
   "_previouslyOnSite": {
     "_note": "Values the code had hard-coded before Chunk 2, for you to confirm. The site does NOT read this block. Copy a value into the real field above only if it is correct.",

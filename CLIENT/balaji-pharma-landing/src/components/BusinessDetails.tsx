@@ -55,9 +55,9 @@ export const BusinessDetails: React.FC = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: "-50px" }}
-            className="grid grid-cols-2 lg:grid-cols-5 gap-3 md:gap-6"
+            className="grid grid-cols-2 lg:grid-cols-none lg:grid-flow-col lg:auto-cols-fr gap-3 md:gap-6"
           >
-            {details.map((item, index) => (
+            {details.filter((item) => item.value !== null).map((item, index) => (
               <motion.div
                 key={index}
                 variants={fadeInUp}
@@ -101,7 +101,7 @@ export const BusinessDetails: React.FC = () => {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
+            <div className="grid grid-cols-2 lg:grid-cols-none lg:grid-flow-col lg:auto-cols-fr gap-3 md:gap-6">
               {/* Badge 1: Drug License */}
               <motion.div
                 whileHover={{ y: -5 }}
@@ -128,7 +128,8 @@ export const BusinessDetails: React.FC = () => {
                 <div className="text-[10px] text-slate-500">Food Safety India</div>
               </motion.div>
 
-              {/* Badge 3: ISO */}
+              {/* Badge 3: ISO (hidden when certifications.iso9001 is null) */}
+              {SITE.certifications.iso9001 !== null && (
               <motion.div
                 whileHover={{ y: -5 }}
                 className="group relative bg-slate-900/50 backdrop-blur-sm border border-slate-800 rounded-xl p-4 md:p-6 hover:bg-slate-800/80 hover:border-purple-500/30 transition-all duration-300 flex flex-col items-center text-center"
@@ -140,6 +141,7 @@ export const BusinessDetails: React.FC = () => {
                 <div className="text-sm md:text-base font-bold text-white mb-0.5">{SITE.certifications.iso9001 ? 'ISO 9001:2015' : <Fact label="ISO 9001 certificate" />}</div>
                 <div className="text-[10px] text-slate-500">Certified Operations</div>
               </motion.div>
+              )}
 
               {/* Badge 4: Make in India */}
               <motion.div

@@ -2,7 +2,7 @@
 import React from 'react';
 import SEOHead from '../components/SEOHead';
 import { ShieldCheck, FileText, Award, Building2 } from 'lucide-react';
-import { SITE, Fact } from '../config/site';
+import { SITE, Fact, formatDate } from '../config/site';
 
 const Compliance: React.FC = () => {
     return (
@@ -36,13 +36,13 @@ const Compliance: React.FC = () => {
                         <FileText className="text-white w-6 h-6" />
                         <h2 className="text-xl font-bold text-white">Official Registrations</h2>
                     </div>
-                    <div className="p-8 grid gap-8 md:grid-cols-2">
+                    <div className="p-8 grid gap-8 md:grid-cols-3">
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">Wholesale Drug License</p>
                             <p className="text-lg font-mono text-slate-900 font-bold">Form 20B: <Fact value={SITE.licences.form20B} label="20B number" /></p>
                             <p className="text-lg font-mono text-slate-900 font-bold">Form 21B: <Fact value={SITE.licences.form21B} label="21B number" /></p>
                             <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
-                                <CheckCircleIcon /> Status: Active & Valid
+                                <CheckCircleIcon /> Valid until <Fact value={formatDate(SITE.licences.drugLicenceValidUntil)} label="drug licence expiry" />
                             </p>
                         </div>
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
@@ -52,6 +52,15 @@ const Compliance: React.FC = () => {
                                 <CheckCircleIcon /> Verified Business
                             </p>
                         </div>
+                        {SITE.licences.fssai !== null && (
+                        <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
+                            <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">FSSAI Licence</p>
+                            <p className="text-lg font-mono text-slate-900 font-bold"><Fact value={SITE.licences.fssai} label="FSSAI number" /></p>
+                            <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
+                                <CheckCircleIcon /> Valid until <Fact value={formatDate(SITE.licences.fssaiValidUntil)} label="FSSAI expiry" />
+                            </p>
+                        </div>
+                        )}
                     </div>
                 </div>
 

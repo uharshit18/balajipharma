@@ -19,12 +19,15 @@ export const SITE = raw as Omit<Raw, 'testimonials' | 'profileUrls' | 'openingHo
 
 export const todoText = (label: string) => `TODO: ${label}`;
 
-/** Plain-text value, or "TODO: label" when the fact is blank. Use in meta tags and strings. */
-export const factText = (value: string | undefined, label: string) => (value ? value : todoText(label));
+// Convention in site.config.json: "" = not known yet (show a TODO); null = decided not to show (render nothing).
 
-/** Visible value, or an amber TODO badge when the fact is blank. Use in JSX. */
-export const Fact: React.FC<{ value?: string; label: string }> = ({ value, label }) =>
-  value ? (
+/** Plain-text value, "TODO: label" when blank, or "" when the fact is null (decided not to show). */
+export const factText = (value: string | null | undefined, label: string) =>
+  value === null ? '' : value ? value : todoText(label);
+
+/** Visible value, an amber TODO badge when blank, or nothing when null (decided not to show). Use in JSX. */
+export const Fact: React.FC<{ value?: string | null; label: string }> = ({ value, label }) =>
+  value === null ? null : value ? (
     <>{value}</>
   ) : (
     <span
@@ -48,7 +51,16 @@ export const displayPhone = (e164: string) => {
 
 export const MOBILE = SITE.phones.mobile;
 export const LANDLINE = SITE.phones.landline;
+export const MOBILE_ALT = SITE.phones.mobileAlt;
 export const WHATSAPP = SITE.phones.whatsapp || SITE.phones.mobile;
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+/** "2029-12-08" -> "8 Dec 2029" (fixed format, same in every browser); returns input unchanged if not ISO. */
+export const formatDate = (iso: string | null | undefined) => {
+  if (!iso) return iso ?? '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso);
+  return m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : iso;
+};
 
 /** tel: link in E.164, or a "#todo" anchor when the number is not set. */
 export const telHref = (e164: string) => (e164 ? `tel:${e164}` : '#todo-phone');

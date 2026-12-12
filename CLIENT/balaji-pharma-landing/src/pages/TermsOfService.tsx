@@ -67,8 +67,10 @@ export const TermsOfService: React.FC = () => {
 
             <H2>9. Law and jurisdiction</H2>
             <p>
-                These terms are governed by the laws of India. Courts at{' '}
-                <Fact value={p.jurisdictionCity} label="jurisdiction city" /> have jurisdiction.
+                These terms are governed by the laws of India.
+                {p.jurisdictionCity !== null && (
+                    <> Courts at <Fact value={p.jurisdictionCity} label="jurisdiction city" /> have jurisdiction.</>
+                )}
             </p>
 
             <H2>10. Our details</H2>

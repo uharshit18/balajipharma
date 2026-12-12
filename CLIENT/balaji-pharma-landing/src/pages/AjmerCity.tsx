@@ -40,19 +40,23 @@ export const AjmerCity: React.FC = () => {
             {/* Local Stats */}
             <section className="py-12 bg-white border-b border-gray-100">
                 <div className="max-w-7xl mx-auto px-4">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-emerald-600 mb-1">Fast</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Logistics</div>
                         </div>
+                        {SITE.cityStats.ajmer.partners !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-emerald-600 mb-1"><Fact value={SITE.cityStats.ajmer.partners} label="Ajmer partners" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Partners</div>
                         </div>
+                        )}
+                        {SITE.cityStats.ajmer.hospitals !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-emerald-600 mb-1"><Fact value={SITE.cityStats.ajmer.hospitals} label="Ajmer hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </div>
+                        )}
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-emerald-600 mb-1">100%</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Genuine</div>

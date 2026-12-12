@@ -40,15 +40,17 @@ export const JodhpurCity: React.FC = () => {
             {/* Local Stats */}
             <section className="py-12 bg-white border-b border-gray-100">
                 <div className="max-w-7xl mx-auto px-4">
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Next Day</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery</div>
                         </div>
+                        {SITE.cityStats.jodhpur.clients !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jodhpur.clients} label="Jodhpur clients" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Clients</div>
                         </div>
+                        )}
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Certified</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Wholesaler</div>

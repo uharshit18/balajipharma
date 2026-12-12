@@ -2,7 +2,7 @@ import React from 'react';
 import { Facebook, Twitter, Linkedin, Instagram, Youtube, Globe } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { FOOTER_LINKS, LOGO_URL } from '../constants';
-import { SITE, Fact, LANDLINE, MOBILE, telHref, displayPhone, ADDRESS_LINE_1, ADDRESS_LINE_2 } from '../config/site';
+import { SITE, Fact, LANDLINE, MOBILE, MOBILE_ALT, telHref, displayPhone, formatDate, ADDRESS_LINE_1, ADDRESS_LINE_2 } from '../config/site';
 
 const profileIcon = (url: string) => {
    const host = url.toLowerCase();
@@ -55,6 +55,9 @@ export const Footer: React.FC = () => {
                         <div><dt className="inline opacity-70">GSTIN: </dt><dd className="inline font-mono"><Fact value={SITE.gstin} label="GSTIN" /></dd></div>
                         <div><dt className="inline opacity-70">Drug Licence (Form 20B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form20B} label="20B number" /></dd></div>
                         <div><dt className="inline opacity-70">Drug Licence (Form 21B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form21B} label="21B number" /></dd></div>
+                        <div><dt className="inline opacity-70">Drug Licence valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.drugLicenceValidUntil)} label="drug licence expiry" /></dd></div>
+                        <div><dt className="inline opacity-70">FSSAI Licence: </dt><dd className="inline font-mono"><Fact value={SITE.licences.fssai} label="FSSAI number" /></dd></div>
+                        <div><dt className="inline opacity-70">FSSAI valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.fssaiValidUntil)} label="FSSAI expiry" /></dd></div>
                      </dl>
                   </div>
                </div>
@@ -84,6 +87,7 @@ export const Footer: React.FC = () => {
                      <li>{ADDRESS_LINE_2}{!SITE.address.postalCode && <> <Fact label="PIN code" /></>}</li>
                      <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
                      <li>{MOBILE ? <a href={telHref(MOBILE)} className="hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
+                     {MOBILE_ALT && <li><a href={telHref(MOBILE_ALT)} className="hover:text-white">{displayPhone(MOBILE_ALT)}</a></li>}
                      <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="hover:text-white">{SITE.email}</a> : <Fact label="email" />}</li>
                   </ul>
                </div>

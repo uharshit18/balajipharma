@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Button } from './Button';
 import { Phone, Mail, MapPin, Send, MessageCircle, Building2, ShoppingBag, ArrowRight, ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { PHONE_DISPLAY, EMAILJS_CONFIG } from '../constants';
-import { SITE, Fact, waLink, openWhatsApp, ADDRESS_LINE_2 } from '../config/site';
+import { SITE, Fact, waLink, openWhatsApp, telHref, displayPhone, LANDLINE, MOBILE, MOBILE_ALT, ADDRESS_LINE_1, ADDRESS_LINE_2 } from '../config/site';
 import emailjs from '@emailjs/browser';
 
 type Segment = 'retailer' | 'brand' | null;
@@ -170,7 +170,17 @@ ${formData.message}
                                     <MapPin className="text-blue-400 mt-1" size={20} />
                                     <div>
                                         <p className="text-sm text-slate-400">Headquarters</p>
-                                        <p className="font-medium">{ADDRESS_LINE_2}</p>
+                                        <p className="font-medium">{ADDRESS_LINE_1 && <>{ADDRESS_LINE_1}, </>}{ADDRESS_LINE_2}</p>
+                                    </div>
+                                </div>
+                                <div className="flex items-start gap-4">
+                                    <Phone className="text-blue-400 mt-1" size={20} />
+                                    <div>
+                                        <p className="text-sm text-slate-400">Call Us</p>
+                                        {[LANDLINE, MOBILE, MOBILE_ALT].filter(Boolean).length === 0 && <Fact label="phone" />}
+                                        {[LANDLINE, MOBILE, MOBILE_ALT].filter(Boolean).map((num) => (
+                                            <a key={num} href={telHref(num)} className="block font-medium hover:text-blue-300">{displayPhone(num)}</a>
+                                        ))}
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">

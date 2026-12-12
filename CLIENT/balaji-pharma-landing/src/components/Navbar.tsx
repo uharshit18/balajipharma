@@ -5,7 +5,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { NAV_ITEMS, LOGO_URL } from '../constants';
 import { Button } from './UI/Button';
 import { useCart } from '../context/CartContext';
-import { Fact, LANDLINE, telHref, displayPhone } from '../config/site';
+import { Fact, LANDLINE, MOBILE, MOBILE_ALT, telHref, displayPhone } from '../config/site';
 
 interface NavbarProps {
   onNavigate?: (view: 'home' | 'about' | 'brands', hash?: string) => void;
@@ -183,6 +183,11 @@ export const Navbar: React.FC<NavbarProps> = () => {
               <a href={telHref(LANDLINE)} className="flex items-center gap-3 text-xl font-bold text-slate-900">
                 <Phone className="text-brandBlue" /> <Fact value={displayPhone(LANDLINE)} label="landline" />
               </a>
+              {[MOBILE, MOBILE_ALT].filter(Boolean).map((num) => (
+                <a key={num} href={telHref(num)} className="flex items-center gap-3 text-lg font-semibold text-slate-700">
+                  <Phone className="text-brandBlue" size={20} /> {displayPhone(num)}
+                </a>
+              ))}
               <Link to="/contact" onClick={() => setIsOpen(false)}>
                 <Button fullWidth size="lg" className="mt-4">
                   Start Enquiry

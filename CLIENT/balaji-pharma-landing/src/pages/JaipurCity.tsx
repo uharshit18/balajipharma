@@ -59,20 +59,24 @@ export const JaipurCity: React.FC = () => {
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
-                        className="grid grid-cols-2 md:grid-cols-4 gap-8"
+                        className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8"
                     >
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Same Day</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery in City</div>
                         </motion.div>
+                        {SITE.cityStats.jaipur.retailers !== null && (
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jaipur.retailers} label="Jaipur retailers" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Retailers Served</div>
                         </motion.div>
+                        )}
+                        {SITE.cityStats.jaipur.hospitals !== null && (
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.jaipur.hospitals} label="Jaipur hospitals" /></div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals</div>
                         </motion.div>
+                        )}
                         <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Full</div>
                             <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Range Stockist</div>
