@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState, useEffect, startTransition } from 'react';
 import { SearchProduct } from '../utils/searchService';
 
 export interface CartItem extends SearchProduct {
@@ -22,24 +22,36 @@ interface CartContextType {
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
 export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-    const [items, setItems] = useState<CartItem[]>(() => {
-        const saved = localStorage.getItem('cart_items');
-        return saved ? JSON.parse(saved) : [];
-    });
-
-    const [partyName, setPartyName] = useState(() => {
-        return localStorage.getItem('cart_party_name') || '';
-    });
+    // Start empty so the pre-rendered HTML and the first browser render match;
+    // the saved cart is restored right after the page loads.
+    const [items, setItems] = useState<CartItem[]>([]);
+    const [partyName, setPartyName] = useState('');
+    const [restored, setRestored] = useState(false);
 
     const [isCartOpen, setIsCartOpen] = useState(false);
 
     useEffect(() => {
-        localStorage.setItem('cart_items', JSON.stringify(items));
-    }, [items]);
+        // A transition lets React finish attaching to the pre-rendered HTML before this update,
+        // instead of discarding that HTML and redrawing (React error #421).
+        startTransition(() => {
+            try {
+                const saved = localStorage.getItem('cart_items');
+                if (saved) setItems(JSON.parse(saved));
+                setPartyName(localStorage.getItem('cart_party_name') || '');
+            } catch {
+                // ignore unreadable storage
+            }
+            setRestored(true);
+        });
+    }, []);
 
     useEffect(() => {
-        localStorage.setItem('cart_party_name', partyName);
-    }, [partyName]);
+        if (restored) localStorage.setItem('cart_items', JSON.stringify(items));
+    }, [items, restored]);
+
+    useEffect(() => {
+        if (restored) localStorage.setItem('cart_party_name', partyName);
+    }, [partyName, restored]);
 
     const addItem = (product: SearchProduct) => {
         setItems(prev => {

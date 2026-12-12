@@ -100,6 +100,7 @@ class SearchService {
     }
 
     private loadFromCache() {
+        if (typeof window === 'undefined') return; // pre-rendering at build time: no browser storage
         try {
             const cached = localStorage.getItem(CACHE_KEY);
             if (cached) {

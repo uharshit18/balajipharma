@@ -1,8 +1,8 @@
-// Runs after `vite build`: writes sitemap.xml, robots.txt and 404.html into dist/.
+// Runs last in the build: writes sitemap.xml and robots.txt into dist/ (404.html comes from prerender.mjs).
 // All URLs use siteUrl from site.config.json (the www host).
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, SITE, indexablePages, absoluteUrl } from './site-routes.mjs';
+import { ROOT, indexablePages, absoluteUrl } from './site-routes.mjs';
 
 const dist = path.join(ROOT, 'dist');
 if (!fs.existsSync(path.join(dist, 'index.html'))) {
@@ -26,12 +26,5 @@ fs.writeFileSync(
     `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${absoluteUrl('/sitemap.xml')}\n`,
 );
 
-// 404.html: the app shell marked noindex; Vercel serves it with status 404 for unknown URLs
-// and the app renders its Not Found page.
-const shell = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
-const notFound = shell
-    .replace(/<title>[^<]*<\/title>/, `<title>Page not found | ${SITE.name}</title>`)
-    .replace('</head>', '  <meta name="robots" content="noindex" />\n</head>');
-fs.writeFileSync(path.join(dist, '404.html'), notFound);
 
-console.log(`postbuild: sitemap.xml (${pages.length} URLs), robots.txt, 404.html written`);
+console.log(`postbuild: sitemap.xml (${pages.length} URLs), robots.txt written`);

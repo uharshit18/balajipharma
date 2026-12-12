@@ -6,6 +6,8 @@ import { Link } from 'react-router-dom';
 import { searchService } from '../utils/searchService';
 import { SITE, waLink, absoluteUrl, LANDLINE, MOBILE } from '../config/site';
 import { getBrandData } from '../data/mockData';
+import { usePageData } from '../context/PageData';
+import { resolveBrandPage } from '../utils/brandPage';
 import { useCart } from '../context/CartContext';
 import { Button } from '../components/UI/Button';
 import logoMap from '../data/logoMap.json';
@@ -74,130 +76,46 @@ const formatPrice = (price: string | number | null | undefined) => {
 
 const BrandPriceList: React.FC = () => {
     const { slug } = useParams<{ slug: string }>();
-    const [products, setProducts] = useState<Product[]>([]);
+    // Pre-rendered pages ship this brand's data, so the first render (server and browser) has the table rows.
+    const pageData = usePageData();
+    const initial = pageData.brand && pageData.brand.slug === slug ? pageData.brand : null;
+    const [products, setProducts] = useState<Product[]>(initial ? initial.products : []);
     const { items, addItem, updateQuantity } = useCart();
-    const [brandName, setBrandName] = useState('');
+    const [brandName, setBrandName] = useState(initial ? initial.brandName : '');
     const [searchTerm, setSearchTerm] = useState('');
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState('');
-    const [seoDescription, setSeoDescription] = useState('');
-    const [seoKeywords, setSeoKeywords] = useState('');
+    const [loading, setLoading] = useState(!initial);
+    const [error, setError] = useState(initial?.error || '');
+    const [seoDescription, setSeoDescription] = useState(initial ? initial.seoDescription : '');
+    const [seoKeywords, setSeoKeywords] = useState(initial ? initial.seoKeywords : '');
+    // Stock arrives from the live stock feed after load; until then the column shows "—".
+    const [stockLoaded, setStockLoaded] = useState(false);
 
     useEffect(() => {
         const fetchData = async () => {
             if (!slug) return;
 
-            setLoading(true);
+            const hasInitial = pageData.brand && pageData.brand.slug === slug;
+            if (!hasInitial) setLoading(true);
             setError('');
 
             try {
-                // Initialize search service to ensure data is loaded
+                // Initialize search service to ensure data is loaded (also refreshes stock)
                 await searchService.initIndex();
 
-                // Get products directly using the slug
-                const brandProducts = searchService.getProductsByBrand(slug);
+                const view = resolveBrandPage(slug, {
+                    bySlug: (s) => searchService.getProductsByBrand(s),
+                    byCompany: (name) => searchService.getProductsByCompanyName(name),
+                    brands: searchService.getAllBrands(),
+                });
+                if (!view) throw new Error("Brand not found in live data");
 
-                if (brandProducts.length > 0) {
-                    setProducts(brandProducts);
-
-                    // Derive brand name from the first product
-                    // Use division or fallback to formatted slug
-                    let derivedBrandName = brandProducts[0].division ||
-                        slug.replace('-price-list', '').split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-
-                    // Try to improve name using logoMap (New Logic)
-                    const formatPretty = (originalName: string) => {
-                        const snakeSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
-                        const kebabSlug = originalName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-                        const filename = (logoMap as any)[snakeSlug] || (logoMap as any)[kebabSlug];
-                        if (filename) {
-                            return filename.split('.')[0].split('_')
-                                .map((w: string) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-                        }
-                        return originalName;
-                    };
-
-                    derivedBrandName = formatPretty(derivedBrandName);
-
-                    setBrandName(derivedBrandName);
-
-                    // SEO Logic - KEYWORD EXPLOSION
-                    const topProducts = brandProducts.slice(0, 6);
-                    const productNames = topProducts.map((p: Product) => p.productName).join(', ');
-
-                    const cities = ["Jaipur", "Jodhpur", "Udaipur", "Kota", "Bikaner", "Ajmer", "Bhilwara", "Alwar", "Sikar", "Pali"];
-                    const roles = ["Stockist", "Distributor", "Wholesaler", "Supplier", "Agency", "C&F"];
-
-                    // Generate permutations
-                    const keywordPermutations = [];
-                    cities.forEach(city => {
-                        roles.forEach(role => {
-                            keywordPermutations.push(`${derivedBrandName} ${role} in ${city}`);
-                        });
-                    });
-
-                    // Add product specific keywords
-                    topProducts.forEach(p => {
-                        keywordPermutations.push(`${p.productName} wholesale price`);
-                    });
-
-                    const seoKeywordsString = keywordPermutations.slice(0, 40).join(', ') + ", " +
-                        `${derivedBrandName} price list rajasthan, wholesale medicine supplier`;
-
-                    setSeoDescription(`Authorized ${derivedBrandName} Stockist & Wholesaler in Rajasthan. Supply to Jaipur, Jodhpur, Udaipur, Kota. Best rates for ${productNames}. Direct bulk order.`);
-                    setSeoKeywords(seoKeywordsString);
+                setBrandName(view.brandName);
+                if (view.error) {
+                    setError(view.error);
                 } else {
-                    // Fallback to finding brand in list if no products found (might be empty brand)
-                    const cleanSlug = slug.replace('-price-list', '');
-                    const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-                    const targetSlug = normalize(cleanSlug);
-
-                    const allBrands = searchService.getAllBrands();
-                    const matchingBrand = allBrands.find(b => {
-                        const cName = normalize(b.companyName);
-                        return cName.includes(targetSlug) || targetSlug.includes(cName);
-                    });
-
-                    if (matchingBrand) {
-                        setBrandName(matchingBrand.companyName);
-
-                        // Fallback: Try to find products by company name since slug match failed
-                        const fallbackProducts = searchService.getProductsByCompanyName(matchingBrand.companyName);
-
-                        if (fallbackProducts.length > 0) {
-                            setProducts(fallbackProducts);
-                            // We already know the brand name, so we can skip setting it again
-
-                            // Run SEO Logic for fallback products
-                            const topProducts = fallbackProducts.slice(0, 6);
-                            const productNames = topProducts.map((p: Product) => p.productName).join(', ');
-
-                            const cities = ["Jaipur", "Jodhpur", "Udaipur", "Kota", "Bikaner", "Ajmer", "Bhilwara", "Alwar", "Sikar", "Pali"];
-                            const roles = ["Stockist", "Distributor", "Wholesaler", "Supplier", "Agency", "C&F"];
-
-                            const keywordPermutations = [];
-                            cities.forEach(city => {
-                                roles.forEach(role => {
-                                    keywordPermutations.push(`${matchingBrand.companyName} ${role} in ${city}`);
-                                });
-                            });
-
-                            topProducts.forEach(p => {
-                                keywordPermutations.push(`${p.productName} wholesale price`);
-                            });
-
-                            const seoKeywordsString = keywordPermutations.slice(0, 40).join(', ') + ", " +
-                                `${matchingBrand.companyName} price list rajasthan, wholesale medicine supplier`;
-
-                            setSeoDescription(`Authorized ${matchingBrand.companyName} Stockist & Wholesaler in Rajasthan. Supply to Jaipur, Jodhpur, Udaipur, Kota. Best rates for ${productNames}. Direct bulk order.`);
-                            setSeoKeywords(seoKeywordsString);
-                        } else {
-                            setError("Catalog is currently being updated. Please check back shortly.");
-                        }
-                    } else {
-                        // Final fallback to mock data
-                        throw new Error("Brand not found in live data");
-                    }
+                    setProducts(view.products);
+                    setSeoDescription(view.seoDescription);
+                    setSeoKeywords(view.seoKeywords);
                 }
             } catch (err: any) {
                 console.warn("Live data load failed, switching to mock data.", err);
@@ -228,10 +146,12 @@ const BrandPriceList: React.FC = () => {
                 }
             } finally {
                 setLoading(false);
+                setStockLoaded(true);
             }
         };
 
         fetchData();
+        // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [slug]);
 
 
@@ -438,12 +358,16 @@ const BrandPriceList: React.FC = () => {
                                                 </span>
                                             </td>
                                             <td className="p-2 md:p-5 align-top">
+                                                {!stockLoaded ? (
+                                                    <span className="inline-block text-[10px] md:text-xs px-1.5 py-0.5 md:px-2 md:py-1 rounded border whitespace-nowrap font-medium bg-slate-50 text-slate-400 border-slate-200">—</span>
+                                                ) : (
                                                 <span className={`inline-block text-[10px] md:text-xs px-1.5 py-0.5 md:px-2 md:py-1 rounded border whitespace-nowrap font-medium ${!product.stock || product.stock === '0'
                                                     ? 'bg-red-50 text-red-600 border-red-100'
                                                     : 'bg-emerald-50 text-emerald-600 border-emerald-100'
                                                     }`}>
                                                     {!product.stock || product.stock === '0' ? 'Out of Stock' : `${product.stock} Qty`}
                                                 </span>
+                                                )}
                                             </td>
                                             <td className="p-2 md:p-5 text-right text-slate-600 font-bold text-xs md:text-sm align-top">{formatPrice(product.mrp)}</td>
                                             <td className="p-2 md:p-5 text-right font-bold text-emerald-600 text-sm md:text-lg align-top">{formatPrice(product.saleRate)}</td>

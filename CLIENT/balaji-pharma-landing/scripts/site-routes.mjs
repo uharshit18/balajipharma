@@ -36,6 +36,19 @@ export function loadBrandPages() {
     }));
 }
 
+/**
+ * The 12 brands whose sheet name ends in punctuation also answer at a double-hyphen slug
+ * ("...-ltd--price-list"), which the app links to. They get a static page too; its canonical
+ * points at the sitemap version.
+ */
+export function brandAliasPages() {
+    const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8'));
+    return data.brands
+        .map((b) => ({ alias: `${b.companyName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-price-list`, clean: brandSlug(b.companyName) }))
+        .filter(({ alias, clean }) => alias !== clean)
+        .map(({ alias }) => `/wholesale-medicines/pharmaceutical-brands/${alias}`);
+}
+
 /** Every indexable page as { path, lastmod? }. */
 export function indexablePages() {
     return [

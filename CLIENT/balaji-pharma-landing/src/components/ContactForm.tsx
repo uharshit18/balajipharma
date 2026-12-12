@@ -8,7 +8,9 @@ import emailjs from '@emailjs/browser';
 type Segment = 'retailer' | 'brand' | null;
 type SubmissionMethod = 'whatsapp' | 'email' | null;
 
-export const ContactForm: React.FC = () => {
+/** asPageTitle: render the heading as the page's H1 (on /contact); it stays an H2 on the homepage. */
+export const ContactForm: React.FC<{ asPageTitle?: boolean }> = ({ asPageTitle = false }) => {
+    const Heading = asPageTitle ? 'h1' : 'h2';
     const [activeSegment, setActiveSegment] = useState<Segment>(null);
     const [submissionMethod, setSubmissionMethod] = useState<SubmissionMethod>(null);
     const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
@@ -145,7 +147,7 @@ ${formData.message}
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                 <div className="text-center mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Partner with Balaji Pharma</h2>
+                    <Heading className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Partner with Balaji Pharma</Heading>
                     <p className="text-slate-600 max-w-2xl mx-auto text-lg">
                         Select your profile to get started with the most relevant inquiry process.
                     </p>

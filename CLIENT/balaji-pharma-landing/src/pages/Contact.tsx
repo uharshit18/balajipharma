@@ -10,7 +10,7 @@ const Contact: React.FC = () => {
                 description="Contact Balaji Pharma for bulk orders and distributor inquiries."
             />
             <div className="pt-8">
-                <ContactForm />
+                <ContactForm asPageTitle />
             </div>
         </>
     );

@@ -3,6 +3,7 @@ import React, { useState, useEffect, useCallback } from "react";
 import { Link } from "react-router-dom";
 import { Search, ChevronRight, Loader2, Pill } from "lucide-react";
 import { useCart } from "../context/CartContext";
+import { usePageData } from "../context/PageData";
 import { searchService, SearchResult, SearchProduct } from "../utils/searchService";
 import { openWhatsApp } from "../config/site";
 import { Card } from "./UI/Card";
@@ -105,9 +106,11 @@ const getPrettyName = (originalName: string) => {
 
 const OurBrands: React.FC = () => {
     const [searchQuery, setSearchQuery] = useState("");
-    const [results, setResults] = useState<SearchResult>({ brands: [], products: [] });
+    // Pre-rendered page ships the brand list, so brand links are in the HTML before scripts run.
+    const { catalog } = usePageData();
+    const [results, setResults] = useState<SearchResult>(catalog ? { brands: catalog.brands, products: catalog.products } : { brands: [], products: [] });
     const [isIndexing, setIsIndexing] = useState(false);
-    const [loading, setLoading] = useState(true);
+    const [loading, setLoading] = useState(!catalog);
     const { items, addItem, updateQuantity } = useCart();
 
     useEffect(() => {
@@ -124,6 +127,8 @@ const OurBrands: React.FC = () => {
 
     useEffect(() => {
         const handleSearch = () => {
+            // Index not loaded yet: keep the current (pre-rendered) list instead of blanking it.
+            if (!searchQuery && searchService.getAllBrands().length === 0) return;
             const res = searchService.search(searchQuery);
             setResults(res);
         };
