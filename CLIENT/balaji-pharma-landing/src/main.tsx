@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import App from './App';
 import { CartProvider } from './context/CartContext';
+import { AccountProvider } from './context/AccountContext';
 import { PageDataProvider, PageData } from './context/PageData';
 import './index.css';
 
@@ -20,9 +21,11 @@ const app = (
     <HelmetProvider>
       <BrowserRouter>
         <PageDataProvider value={pageData}>
-          <CartProvider>
-            <App />
-          </CartProvider>
+          <AccountProvider>
+            <CartProvider>
+              <App />
+            </CartProvider>
+          </AccountProvider>
         </PageDataProvider>
       </BrowserRouter>
     </HelmetProvider>

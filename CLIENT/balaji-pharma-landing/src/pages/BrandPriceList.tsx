@@ -1,13 +1,14 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, useLocation } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
-import { Phone, CheckCircle2, Search, ArrowLeft, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Phone, CheckCircle2, Search, ArrowLeft, ChevronLeft, ChevronRight, Lock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { SITE, waLink, absoluteUrl, formatDateTimeIST, LANDLINE, MOBILE } from '../config/site';
 import { usePageData } from '../context/PageData';
 import { brandViewFromFile, BrandView } from '../utils/brandPage';
 import { loadStock, applyStock, StockFeed } from '../utils/stockFeed';
 import { useCart } from '../context/CartContext';
+import { useAccount } from '../context/AccountContext';
 import { Button } from '../components/UI/Button';
 import type { BrandFile } from '../types';
 
@@ -78,6 +79,9 @@ const BrandPriceList: React.FC = () => {
     const [searchTerm, setSearchTerm] = useState('');
     const [page, setPage] = useState(0);
     const { items, addItem, updateQuantity } = useCart();
+    // Trade rate + stock only for approved, logged-in retailers (Chunk 6).
+    const { canSeeTrade, status } = useAccount();
+    const location = useLocation();
 
     // Navigating inside the app to a brand that was not pre-rendered into this page: fetch only its file.
     useEffect(() => {
@@ -100,16 +104,16 @@ const BrandPriceList: React.FC = () => {
 
     // Live trade rate + stock for this brand only.
     useEffect(() => {
-        if (!view || view.legacy) return; // legacy brands are not in the CRM: keep "—"
-        let cancelled = false;
         setFeed(null);
+        if (!view || view.legacy || !canSeeTrade) return; // legacy brands are not in the CRM: keep "—"
+        let cancelled = false;
         loadStock(view.slug)
             .then((f) => !cancelled && setFeed(f))
             .catch(() => !cancelled && setFeed(null)); // feed unavailable: keep "—" rather than claim out of stock
         return () => {
             cancelled = true;
         };
-    }, [view]);
+    }, [view, canSeeTrade]);
 
     useEffect(() => setPage(0), [searchTerm, slug]);
 
@@ -125,6 +129,7 @@ const BrandPriceList: React.FC = () => {
     const visibleProducts = paginate ? filteredProducts.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE) : filteredProducts;
     const lastUpdated = [view?.updatedAt, feed?.syncedAt].filter(Boolean).sort().pop() || '';
     const loading = !view && !error;
+    const columns = canSeeTrade ? 6 : 4;
 
     if (!slug?.endsWith('-price-list')) {
         return (
@@ -274,9 +279,22 @@ const BrandPriceList: React.FC = () => {
                                 onChange={(e) => setSearchTerm(e.target.value)}
                             />
                         </div>
-                        <div className="flex items-center gap-2 text-sm text-emerald-600 font-medium bg-emerald-50 px-4 py-2 rounded-full">
-                            <CheckCircle2 size={16} /> Live Stock Status
-                        </div>
+                        {canSeeTrade ? (
+                            <div className="flex items-center gap-2 text-sm text-emerald-600 font-medium bg-emerald-50 px-4 py-2 rounded-full">
+                                <CheckCircle2 size={16} /> Live Stock Status
+                            </div>
+                        ) : status === 'pending' ? (
+                            <Link to="/account" className="flex items-center h-12 px-4 text-sm font-medium text-amber-800 bg-amber-50 rounded-full">
+                                Account awaiting approval
+                            </Link>
+                        ) : (
+                            <Link
+                                to={`/login?next=${encodeURIComponent(location.pathname)}`}
+                                className="flex items-center gap-2 h-12 px-5 text-sm font-semibold text-white bg-brandBlue rounded-full shadow"
+                            >
+                                <Lock size={16} /> Login for trade price
+                            </Link>
+                        )}
                     </div>
 
                     {view?.legacy && (
@@ -292,9 +310,9 @@ const BrandPriceList: React.FC = () => {
                                 <tr>
                                     <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[35%]">Product Name</th>
                                     <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[15%]">Packing</th>
-                                    <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[10%]">Stock</th>
+                                    {canSeeTrade && <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[10%]">Stock</th>}
                                     <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">MRP</th>
-                                    <th className="p-3 md:p-5 font-semibold text-brandBlue uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">Net Rate</th>
+                                    {canSeeTrade && <th className="p-3 md:p-5 font-semibold text-brandBlue uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">Net Rate</th>}
                                     <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-center w-[20%]">Order</th>
                                 </tr>
                             </thead>
@@ -303,7 +321,7 @@ const BrandPriceList: React.FC = () => {
                                     // Fixed-height placeholder rows: the table does not jump when the data arrives.
                                     Array.from({ length: SKELETON_ROWS }, (_, i) => (
                                         <tr key={i} className="h-16" aria-hidden="true">
-                                            {[60, 30, 25, 25, 25, 30].map((w, j) => (
+                                            {(canSeeTrade ? [60, 30, 25, 25, 25, 30] : [60, 30, 25, 30]).map((w, j) => (
                                                 <td key={j} className="p-2 md:p-5">
                                                     <div className="h-3 rounded bg-slate-100 animate-pulse" style={{ width: `${w}%` }} />
                                                 </td>
@@ -312,7 +330,7 @@ const BrandPriceList: React.FC = () => {
                                     ))
                                 ) : error ? (
                                     <tr>
-                                        <td colSpan={6} className="p-12 text-center text-red-500 font-medium">
+                                        <td colSpan={columns} className="p-12 text-center text-red-500 font-medium">
                                             {error}
                                         </td>
                                     </tr>
@@ -328,7 +346,7 @@ const BrandPriceList: React.FC = () => {
                                                     {product.packing}
                                                 </span>
                                             </td>
-                                            <td className="p-2 md:p-5 align-top">
+                                            {canSeeTrade && <td className="p-2 md:p-5 align-top">
                                                 {!feed ? (
                                                     <span className="inline-block text-[10px] md:text-xs px-1.5 py-0.5 md:px-2 md:py-1 rounded border whitespace-nowrap font-medium bg-slate-50 text-slate-400 border-slate-200">—</span>
                                                 ) : (
@@ -339,9 +357,9 @@ const BrandPriceList: React.FC = () => {
                                                     {!product.stock || product.stock === '0' ? 'Out of Stock' : `${product.stock} Qty`}
                                                 </span>
                                                 )}
-                                            </td>
+                                            </td>}
                                             <td className="p-2 md:p-5 text-right text-slate-600 font-bold text-xs md:text-sm align-top">{formatPrice(product.mrp)}</td>
-                                            <td className="p-2 md:p-5 text-right font-bold text-emerald-600 text-sm md:text-lg align-top">{formatPrice(product.saleRate)}</td>
+                                            {canSeeTrade && <td className="p-2 md:p-5 text-right font-bold text-emerald-600 text-sm md:text-lg align-top">{formatPrice(product.saleRate)}</td>}
                                             <td className="p-2 md:p-5 align-top text-center">
                                                 {(() => {
                                                     const cartItem = items.find(i => i.productName === product.productName);
@@ -379,7 +397,7 @@ const BrandPriceList: React.FC = () => {
                                     ))
                                 ) : (
                                     <tr>
-                                        <td colSpan={6} className="p-12 text-center text-slate-400">
+                                        <td colSpan={columns} className="p-12 text-center text-slate-400">
                                             {searchTerm ? `No products found matching "${searchTerm}"` : 'No products listed for this brand yet.'}
                                         </td>
                                     </tr>

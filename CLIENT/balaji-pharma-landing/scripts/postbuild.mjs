@@ -23,7 +23,7 @@ fs.writeFileSync(
 // robots.txt
 fs.writeFileSync(
     path.join(dist, 'robots.txt'),
-    `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${absoluteUrl('/sitemap.xml')}\n`,
+    `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /account\nDisallow: /admin/\n\nSitemap: ${absoluteUrl('/sitemap.xml')}\n`,
 );
 
 

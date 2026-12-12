@@ -2,10 +2,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { google } from 'googleapis';
 import { getAuth } from './_utils.js';
+import { currentUser, canSeeTrade } from './_auth.js';
 
 // Trade rate + stock per CRM product code: { syncedAt, items: { [code]: [stock, rate] } }.
 // The office sync agent (scripts/crm/sync.mjs) uploads it to a PRIVATE Google Cloud Storage bucket;
-// it is never committed to the repo. Chunk 6 will restrict this endpoint to approved, logged-in retailers.
+// it is never committed to the repo. Only approved, signed-in retailers (and admins) may read it.
 const BUCKET = process.env.STOCK_BUCKET || 'balaji-pharma-stock-data';
 const OBJECT = process.env.STOCK_OBJECT || 'prices.json';
 const TTL_MS = 60 * 1000;
@@ -36,14 +37,21 @@ async function loadFeed() {
 }
 
 export default async function handler(req, res) {
+    // Per-user answer: never stored by the CDN or shared caches.
+    res.setHeader('Cache-Control', 'private, no-store');
+    res.setHeader('Vary', 'Cookie');
     try {
+        let user = await currentUser(req, res);
+        if (!user) return res.status(401).json({ error: 'Login required' });
+        if (!canSeeTrade(user)) user = await currentUser(req, res, true); // just approved? check the database
+        if (!user) return res.status(401).json({ error: 'Login required' });
+        if (!canSeeTrade(user)) return res.status(403).json({ error: 'Account awaiting approval' });
         if (!cache.body || Date.now() - cache.at > TTL_MS) {
             const body = await loadFeed();
             if (!body) return res.status(503).json({ error: 'Stock feed not configured' });
             cache = { at: Date.now(), body, parsed: null };
         }
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
-        res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=300');
         const brand = typeof req.query?.brand === 'string' ? req.query.brand : '';
         if (!brand) return res.status(200).send(cache.body);
         const codes = codesFor(brand);

@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROOT, indexablePages, brandAliasPages } from './site-routes.mjs';
+import { ROOT, indexablePages, brandAliasPages, ACCOUNT_PAGES } from './site-routes.mjs';
 
 const dist = path.join(ROOT, 'dist');
 const ssr = await import(pathToFileURL(path.join(ROOT, 'dist-ssr', 'entry-server.js')).href);
@@ -38,7 +38,7 @@ const safeJson = (value) => JSON.stringify(value).replace(/</g, '\\u003c');
 const outFile = (urlPath) =>
     urlPath === '/' ? path.join(dist, 'index.html') : path.join(dist, `${urlPath.replace(/^\//, '')}.html`);
 
-const pages = [...indexablePages().map((p) => p.path), ...brandAliasPages(), '/404'];
+const pages = [...indexablePages().map((p) => p.path), ...brandAliasPages(), ...ACCOUNT_PAGES, '/404'];
 let count = 0;
 for (const urlPath of pages) {
     const pageData = pageDataFor(urlPath);

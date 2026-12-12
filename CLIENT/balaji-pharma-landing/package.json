@@ -10,14 +10,19 @@
     "crm:import": "node scripts/crm/import.mjs",
     "crm:sync": "node scripts/crm/sync.mjs",
     "test:crm": "node --test scripts/crm/",
-    "crm:snapshot": "node scripts/crm/snapshot.mjs"
+    "crm:snapshot": "node scripts/crm/snapshot.mjs",
+    "auth:migrate": "node scripts/auth-migrate.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@libsql/client": "^0.18.0",
+    "@libsql/kysely-libsql": "^0.4.1",
     "@vercel/analytics": "^1.6.1",
+    "better-auth": "^1.7.30",
     "framer-motion": "^12.23.26",
     "googleapis": "^129.0.0",
     "gsap": "^3.12.5",
+    "kysely": "^0.29.9",
     "lucide-react": "^0.292.0",
     "minisearch": "^7.2.0",
     "react": "^18.2.0",

@@ -6,6 +6,7 @@ import { StaticRouter } from 'react-router-dom/server';
 import { HelmetProvider, HelmetServerState } from 'react-helmet-async';
 import App from './App';
 import { CartProvider } from './context/CartContext';
+import { AccountProvider } from './context/AccountContext';
 import { PageDataProvider, PageData } from './context/PageData';
 
 
@@ -30,9 +31,11 @@ export function render(url: string, pageData: PageData): Promise<{ html: string;
             <HelmetProvider context={helmetContext}>
                 <StaticRouter location={url}>
                     <PageDataProvider value={pageData}>
-                        <CartProvider>
-                            <App />
-                        </CartProvider>
+                        <AccountProvider>
+                            <CartProvider>
+                                <App />
+                            </CartProvider>
+                        </AccountProvider>
                     </PageDataProvider>
                 </StaticRouter>
             </HelmetProvider>,

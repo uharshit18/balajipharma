@@ -6,6 +6,7 @@ import { NAV_ITEMS, LOGO_URL } from '../constants';
 import { Button } from './UI/Button';
 import { useCart } from '../context/CartContext';
 import { Fact, LANDLINE, MOBILE, MOBILE_ALT, telHref, displayPhone } from '../config/site';
+import { useAccount } from '../context/AccountContext';
 
 interface NavbarProps {
   onNavigate?: (view: 'home' | 'about' | 'brands', hash?: string) => void;
@@ -15,6 +16,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { toggleCart, cartTotal } = useCart();
+  const account = useAccount();
   const location = useLocation();
   const currentPath = location.pathname;
 
@@ -99,6 +101,12 @@ export const Navbar: React.FC<NavbarProps> = () => {
                 <Phone size={16} />
                 <span><Fact value={displayPhone(LANDLINE)} label="landline" /></span>
               </a>
+              <Link
+                to={account.user ? '/account' : '/login'}
+                className={`font-medium text-sm transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue' : 'text-white/90 hover:text-white'}`}
+              >
+                {account.user ? 'My account' : 'Retailer login'}
+              </Link>
               <Link to="/contact">
                 <Button variant="primary" size="md" className="shadow-lg shadow-blue-500/20">
                   Enquire Now
@@ -188,6 +196,9 @@ export const Navbar: React.FC<NavbarProps> = () => {
                   <Phone className="text-brandBlue" size={20} /> {displayPhone(num)}
                 </a>
               ))}
+              <Link to={account.user ? '/account' : '/login'} onClick={() => setIsOpen(false)} className="flex items-center h-12 text-lg font-semibold text-brandBlue">
+                {account.user ? 'My account' : 'Retailer login (trade rates)'}
+              </Link>
               <Link to="/contact" onClick={() => setIsOpen(false)}>
                 <Button fullWidth size="lg" className="mt-4">
                   Start Enquiry

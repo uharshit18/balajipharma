@@ -23,6 +23,9 @@ export const CITY_PAGES = ['bhilwara', 'jaipur', 'chittorgarh', 'ajmer', 'udaipu
 export const SEGMENT_PAGES = ['pharmaceutical-wholesale-retailers', 'hospital-pharmaceutical-supply']
     .map((segment) => `/medical-distributor/${segment}`);
 
+/** Retailer account pages: pre-rendered (so they load as files) but noindex and not in the sitemap. */
+export const ACCOUNT_PAGES = ['/login', '/register', '/account', '/admin/retailers'];
+
 /** Same slug rule as the sitemap has always used (leading/trailing hyphens stripped). */
 export const brandSlug = (name) =>
     `${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}-price-list`;

@@ -30,6 +30,10 @@ const TermsOfService = React.lazy(() => import('./pages/TermsOfService'));
 const Compliance = React.lazy(() => import('./pages/Compliance'));
 const ReturnsPolicy = React.lazy(() => import('./pages/ReturnsPolicy'));
 const NotFound = React.lazy(() => import('./pages/NotFound'));
+const Login = React.lazy(() => import('./pages/account/Login'));
+const Register = React.lazy(() => import('./pages/account/Register'));
+const Account = React.lazy(() => import('./pages/account/Account'));
+const AdminRetailers = React.lazy(() => import('./pages/account/AdminRetailers'));
 
 const AppRoutes: React.FC = () => {
     const location = useLocation();
@@ -68,6 +72,12 @@ const AppRoutes: React.FC = () => {
                     <Route path="/privacy-policy" element={<PageTransition><PrivacyPolicy /></PageTransition>} />
                     <Route path="/terms-of-service" element={<PageTransition><TermsOfService /></PageTransition>} />
                     <Route path="/returns-policy" element={<PageTransition><ReturnsPolicy /></PageTransition>} />
+
+                    {/* Retailer accounts (noindex) */}
+                    <Route path="/login" element={<PageTransition><Login /></PageTransition>} />
+                    <Route path="/register" element={<PageTransition><Register /></PageTransition>} />
+                    <Route path="/account" element={<PageTransition><Account /></PageTransition>} />
+                    <Route path="/admin/retailers" element={<PageTransition><AdminRetailers /></PageTransition>} />
 
                     {/* Unknown URLs: real 404 page (Vercel serves dist/404.html with status 404) */}
                     <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />

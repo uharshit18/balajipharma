@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Search, Pill } from "lucide-react";
 import { useCart } from "../context/CartContext";
+import { useAccount } from "../context/AccountContext";
 import { usePageData } from "../context/PageData";
 import { SITE, factText, openWhatsApp } from "../config/site";
 import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
@@ -66,6 +67,7 @@ const OurBrands: React.FC = () => {
     const [searching, setSearching] = useState(false);
     const [searchError, setSearchError] = useState('');
     const { items, addItem, updateQuantity } = useCart();
+    const { canSeeTrade } = useAccount();
 
     // Client-side navigation to this page: load the brand list (small) if it was not pre-rendered in.
     useEffect(() => {
@@ -92,8 +94,8 @@ const OurBrands: React.FC = () => {
                 setBrandHits(res.brands);
                 setProductHits(res.products);
                 setSearchError('');
-                // Trade rates + stock for the results (private feed; Chunk 6 will require login).
-                loadStock().then((feed) => !cancelled && setProductHits(applyStock(res.products, feed))).catch(() => {});
+                // Trade rates + stock for the results: approved, logged-in retailers only.
+                if (canSeeTrade) loadStock().then((feed) => !cancelled && setProductHits(applyStock(res.products, feed))).catch(() => {});
             } catch {
                 if (!cancelled) setSearchError('Search is unavailable right now. Please try again.');
             } finally {
@@ -104,7 +106,7 @@ const OurBrands: React.FC = () => {
             cancelled = true;
             clearTimeout(timer);
         };
-    }, [searchQuery]);
+    }, [searchQuery, canSeeTrade]);
 
     const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
     const shownBrands: BrandSummary[] = brandHits
@@ -244,9 +246,16 @@ const OurBrands: React.FC = () => {
                                                     <div className="flex items-center gap-1 text-slate-600">
                                                         <Pill size={14} className="text-slate-400" /> {product.packing}
                                                     </div>
-                                                    <div className="ml-auto font-semibold text-slate-900 text-base">
-                                                        {formatPrice(product.saleRate)} <span className="text-xs font-medium text-slate-400 line-through ml-1">{formatPrice(product.mrp)}</span>
-                                                    </div>
+                                                    {canSeeTrade ? (
+                                                        <div className="ml-auto font-semibold text-slate-900 text-base">
+                                                            {formatPrice(product.saleRate)} <span className="text-xs font-medium text-slate-400 line-through ml-1">{formatPrice(product.mrp)}</span>
+                                                        </div>
+                                                    ) : (
+                                                        <div className="ml-auto text-right">
+                                                            <div className="font-semibold text-slate-900">MRP {formatPrice(product.mrp)}</div>
+                                                            <Link to="/login?next=/wholesale-medicines-rajasthan" className="text-xs font-semibold text-brandBlue underline">Login for trade price</Link>
+                                                        </div>
+                                                    )}
                                                 </div>
 
                                                 <div className="flex gap-3">
