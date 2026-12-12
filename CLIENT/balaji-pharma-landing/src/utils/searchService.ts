@@ -1,17 +1,21 @@
 import Fuse from 'fuse.js';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || "";
-const CACHE_KEY = 'balaji_search_index_v8_static'; // Incremented to v8 to clear poisoned cache
+const CACHE_KEY = 'balaji_search_index_v9_crm'; // v9: catalogue now built from the CRM export
 const CACHE_DURATION = 1000 * 60 * 60 * 24; // 24 hours (for master data)
 const STOCK_POLL_INTERVAL = 60 * 60 * 1000; // 60 minutes
 
-// Google Cloud Storage URL for stock data (synced hourly from office server)
-const GCS_STOCK_URL = 'https://storage.googleapis.com/balaji-pharma-stock-data/ADMINStocks.json';
 
 export interface SearchBrand {
     companyName: string;
     sheetName: string;
     logoUrl?: string;
+    /** Brand page slug and its alternative (alias) slugs */
+    slug?: string;
+    aliases?: string[];
+    /** When this brand's catalogue data last changed (ISO) */
+    updatedAt?: string;
+    legacy?: boolean;
 }
 
 export interface SearchProduct {
@@ -146,85 +150,34 @@ class SearchService {
         }, STOCK_POLL_INTERVAL);
     }
 
+    /** When the live trade-rate/stock feed was last synced from the CRM (ISO); null until loaded. */
+    public stockSyncedAt: string | null = null;
+
     public async updateStockStatus() {
         if (this.products.length === 0) return;
 
         try {
-            let stockList: any[] = [];
-            let fetchSource: 'gcs' | 'api' | 'static' = 'static';
+            // Trade rate + stock come from /api/stock (the private CRM feed), keyed by CRM product code.
+            const res = await fetch(`${API_BASE_URL}/api/stock`);
+            if (!res.ok) throw new Error(`stock feed returned ${res.status}`);
+            const feed: { syncedAt?: string; items?: Record<string, [number, number | null]> } = await res.json();
+            const items = feed.items || {};
 
-            // PRIORITY 1: Try Google Cloud Storage first (synced hourly from office server)
-            try {
-                const res = await fetch(`${GCS_STOCK_URL}?v=${Date.now()}`);
-                if (!res.ok) throw new Error(`GCS fetch failed: ${res.status}`);
-                stockList = await res.json();
-
-                if (Array.isArray(stockList) && stockList.length > 0) {
-                    fetchSource = 'gcs';
-                    console.log('[SearchService] Stock loaded from Google Cloud Storage');
-                } else {
-                    throw new Error('GCS returned empty stock list');
-                }
-            } catch (gcsError) {
-                console.warn('[SearchService] GCS stock fetch failed, trying Vercel API...', gcsError);
-
-                // PRIORITY 2: Try Vercel API as backup
-                try {
-                    const res = await fetch(`${API_BASE_URL}/api/stock-status`);
-                    if (!res.ok) throw new Error('API failed');
-                    stockList = await res.json();
-
-                    if (Array.isArray(stockList) && stockList.length > 0) {
-                        fetchSource = 'api';
-                        console.log('[SearchService] Stock loaded from Vercel API');
-                    } else {
-                        throw new Error('API returned empty stock list');
-                    }
-                } catch (apiError) {
-                    console.warn('[SearchService] API stock fetch also failed, using static file fallback...', apiError);
-
-                    // PRIORITY 3: Fallback to Static File (deployed with site)
-                    try {
-                        const res = await fetch(`/assets/ADMINStocks.json?v=${Date.now()}`);
-                        if (!res.ok) throw new Error("Failed to fetch static ADMINStocks.json");
-                        stockList = await res.json();
-                        fetchSource = 'static';
-                        console.log('[SearchService] Stock loaded from static fallback');
-                    } catch (staticError) {
-                        console.error('[SearchService] All stock fetch attempts failed', staticError);
-                        return;
-                    }
-                }
-            }
-
-            if (!Array.isArray(stockList)) return;
-
-            // Create Map
-            const stockMap = new Map<string, string>();
-            stockList.forEach((item: any) => {
-                if (item.ProductCode) {
-                    // Support both field names: 'TotalStock' (static/API fallback) and 'Closing' (new GCS source)
-                    const stockValue = item.TotalStock !== undefined ? item.TotalStock : item.Closing;
-                    stockMap.set(String(item.ProductCode).trim().toLowerCase(), String(stockValue || '0'));
-                }
-            });
-
-            // Update Products
+            let matched = 0;
             this.products.forEach(p => {
-                if (p.productCode) {
-                    const normalized = p.productCode.trim().toLowerCase();
-                    if (stockMap.has(normalized)) {
-                        p.stock = stockMap.get(normalized);
-                    } else {
-                        p.stock = undefined;
-                    }
-                }
+                const item = p.productCode ? items[p.productCode.trim()] : undefined;
+                if (item) matched++;
+                p.stock = item ? String(item[0]) : undefined;
+                p.saleRate = item && item[1] ? String(item[1]) : '';
             });
 
-            console.log(`[SearchService] Stock updated. Matched against ${stockList.length} entries.`);
-
+            this.stockSyncedAt = feed.syncedAt || null;
+            this.lastStockStats.fetchSource = 'api';
+            this.lastStockStats.stockEntries = Object.keys(items).length;
+            this.lastStockStats.matchCount = matched;
+            console.log(`[SearchService] Stock + rates updated for ${matched} products (synced ${feed.syncedAt}).`);
         } catch (err) {
-            console.error("[SearchService] Failed to update stock status", err);
+            console.warn("[SearchService] Live stock feed unavailable", err);
         }
     }
 

@@ -1,0 +1,142 @@
+{
+ "slug": "hbl-lifesciences-price-list",
+ "name": "Hbl Lifesciences",
+ "sheetName": "Hbl Lifesciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "HBLL001017",
+   "name": "CUBCEF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 79.69,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001003",
+   "name": "DELAYSPAS TAB",
+   "pack": "1010",
+   "mrp": 175,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001019",
+   "name": "DYSPEP-DSR",
+   "pack": "1 × 10",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001014",
+   "name": "HB GESIC AP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001008",
+   "name": "HB GESIC MR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001009",
+   "name": "HB GESIC SP TAB   2",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001004",
+   "name": "HB GESIC-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001010",
+   "name": "HB PEN DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001018",
+   "name": "IKKY-LM SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001015",
+   "name": "LB 1OZ TAB",
+   "pack": "1 × 10",
+   "mrp": 135.94,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001006",
+   "name": "LB CEF 200 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001007",
+   "name": "LB CEFF SS",
+   "pack": "1 × 60 ml",
+   "mrp": 74.06,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001005",
+   "name": "LB CLAV SS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001001",
+   "name": "LB CLAV-625MG TAB",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001012",
+   "name": "LHIST -DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 98.44,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001011",
+   "name": "LHIST-MONT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001002",
+   "name": "PEDIACAF SYP 6ML",
+   "pack": "1 × 60 ml",
+   "mrp": 83.44,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001016",
+   "name": "PEDIACEF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 117.19,
+   "composition": ""
+  },
+  {
+   "code": "HBLL001013",
+   "name": "RELEX ENT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

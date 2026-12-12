@@ -1,0 +1,632 @@
+{
+ "slug": "ind-price-list",
+ "name": "Ind Pharma Company",
+ "sheetName": "Ind",
+ "aliases": [],
+ "products": [
+  {
+   "code": "INIF02",
+   "name": "AGICAL SG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "26664G",
+   "name": "ANAPROCT CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 127.5,
+   "composition": ""
+  },
+  {
+   "code": "INSFT69",
+   "name": "ANGIGURD 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT75",
+   "name": "ANGITOL PLUS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF021",
+   "name": "ANICH-3",
+   "pack": "1 strip",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF05",
+   "name": "ANIN 250 INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF04",
+   "name": "ANIN 500 INJ.",
+   "pack": "2 ml",
+   "mrp": 398.07,
+   "composition": ""
+  },
+  {
+   "code": "INST12",
+   "name": "ANIN 500 PFS INJ",
+   "pack": "1 × 1",
+   "mrp": 418.36,
+   "composition": ""
+  },
+  {
+   "code": "INSF03",
+   "name": "ANIN TAB.",
+   "pack": "1 × 10",
+   "mrp": 204.48,
+   "composition": ""
+  },
+  {
+   "code": "INSFT35",
+   "name": "CITAL SYP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF06",
+   "name": "CLARIE -250 TAB.",
+   "pack": "1 × 2",
+   "mrp": 257.03,
+   "composition": ""
+  },
+  {
+   "code": "INSF012",
+   "name": "CLARIE 125 DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT46",
+   "name": "CLARIE 250DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND*12",
+   "name": "CLARIE-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 425.56,
+   "composition": ""
+  },
+  {
+   "code": "INSFT50",
+   "name": "COZY COOL DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT",
+   "name": "COZY KID SYP",
+   "pack": "60 ml",
+   "mrp": 73.5,
+   "composition": ""
+  },
+  {
+   "code": "INSF",
+   "name": "COZY-PLUS TAB.",
+   "pack": "1 × 10",
+   "mrp": 53.23,
+   "composition": ""
+  },
+  {
+   "code": "INSF057",
+   "name": "DECA NEUROPHEN -25",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF011",
+   "name": "DECANEUROPHEN-50 INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 371.25,
+   "composition": ""
+  },
+  {
+   "code": "INS",
+   "name": "DISTONE CAP",
+   "pack": "1 × 24",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "142IND",
+   "name": "DOXSYM 100MG INJ.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT88",
+   "name": "DUROVIT -200GM",
+   "pack": "1 × 200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT74",
+   "name": "EXPODOX 200DT",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INS2",
+   "name": "EXPODOX CV SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INSFT98",
+   "name": "EXPODOX CV TAB",
+   "pack": "1 × 10",
+   "mrp": 340.31,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INSFT72",
+   "name": "EXPODOX DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INASD",
+   "name": "EXPODOX FORTE SUSP.",
+   "pack": "30 × 1",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INSFT91",
+   "name": "EXPODOX-100MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INSFT96",
+   "name": "EXPODOX-O TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INSFT3",
+   "name": "FLEXIDINE SUSP 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": 111.38,
+   "composition": ""
+  },
+  {
+   "code": "INSF056",
+   "name": "G.D.SAFE SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT64",
+   "name": "INDCEF 200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "INSFT71",
+   "name": "INDCEF-O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "3004IN",
+   "name": "LEVAZ I V.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LIVEN11",
+   "name": "LIVEN-600 TAB",
+   "pack": "1",
+   "mrp": 381.23,
+   "composition": ""
+  },
+  {
+   "code": "INSFT82",
+   "name": "MEDANIN TAB",
+   "pack": "0 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL018",
+   "name": "MENOGARD MF TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INS23",
+   "name": "MONSWIFT -AF TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT93",
+   "name": "MONSWIFT -LC TAB",
+   "pack": "1 × 10",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "INIS3",
+   "name": "MONSWIFT FX TAB",
+   "pack": "1 × 10",
+   "mrp": 190.3,
+   "composition": ""
+  },
+  {
+   "code": "INISF01",
+   "name": "MONSWIFT LC KID SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT61",
+   "name": "NEO PHYTUS",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT34",
+   "name": "NETAZOX 500 TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT48",
+   "name": "NETAZOX OF SYP",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT33",
+   "name": "NETAZOX OF TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT31",
+   "name": "NETAZOX SYP.",
+   "pack": "30 ml",
+   "mrp": 74.81,
+   "composition": ""
+  },
+  {
+   "code": "INSFT022",
+   "name": "NEUROPHEN 25MG",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF 78",
+   "name": "NEUROSPAS CD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF07",
+   "name": "NEUROSPAS DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF13",
+   "name": "OLIADE  OIL",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INS CAR002",
+   "name": "OLISWIFT -40TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INS CAR010",
+   "name": "OLISWIFT H 40",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INS123",
+   "name": "ONSWIFT -MD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11QQ",
+   "name": "OZODOM DSR CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT23",
+   "name": "PENTAZEN TAB.",
+   "pack": "10 t",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "INSF02",
+   "name": "PHENA -P SYP.",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT97",
+   "name": "PHENA KID SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 47.18,
+   "composition": ""
+  },
+  {
+   "code": "INSFT90",
+   "name": "PYLORAB  -DSR",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF09",
+   "name": "STEMIN  FORTE TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT76",
+   "name": "STEMIN DF6 TAB",
+   "pack": "1 × 10",
+   "mrp": 231.38,
+   "composition": ""
+  },
+  {
+   "code": "INSF38",
+   "name": "STEMIN GM OINT.",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF33",
+   "name": "STEMIN MF OINT.",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF08",
+   "name": "STEMIN TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF11",
+   "name": "SUPROX SR TAB.",
+   "pack": "1 × 10",
+   "mrp": 151.59,
+   "composition": ""
+  },
+  {
+   "code": "INSF10",
+   "name": "SUPROX TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT95",
+   "name": "SWIFINE TAB",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSI01",
+   "name": "SWIFT FEWASH",
+   "pack": "1 × 100 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INS CAR021",
+   "name": "SWIFTIN-100 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND-SW",
+   "name": "SWIMOL-DS SUSP.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDSW",
+   "name": "SWIMOL-M SUSP.",
+   "pack": "60 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF3",
+   "name": "SWITHRO 500TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT81",
+   "name": "TOPCLAV 300MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF12",
+   "name": "TOSS G.P",
+   "pack": "1 × 8 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSF31",
+   "name": "TOSS PASTE",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT32",
+   "name": "TOSS-K PAST.",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT59",
+   "name": "TRUCLAR 125 D S",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT55",
+   "name": "TRUCLAR 250 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT53",
+   "name": "TRUCLAR 500 MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT83",
+   "name": "UDOXYL 150TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INISF003",
+   "name": "UDOXYL 300TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT012",
+   "name": "UTGARD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT47",
+   "name": "VORANIN 100 AMP",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT73",
+   "name": "VORANIN 100 SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT99",
+   "name": "VORANIN 200INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT92",
+   "name": "VORANIN 300SR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT45",
+   "name": "WAX-D EAR DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT70",
+   "name": "XIFT 250MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT78",
+   "name": "XIFT 500MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSFT67",
+   "name": "XIFT-1 GM INJ",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

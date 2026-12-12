@@ -1,0 +1,331 @@
+{
+ "slug": "shreya-price-list",
+ "name": "Shreya Life Sciences",
+ "sheetName": "Shreya",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SHREY004",
+   "name": "APTIPLEX LIQUID 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 163,
+   "composition": ""
+  },
+  {
+   "code": "SHREY13",
+   "name": "AZON 500 TAB",
+   "pack": "15",
+   "mrp": 126.74,
+   "composition": ""
+  },
+  {
+   "code": "SHREYAP001",
+   "name": "BENEFICIAL CAP",
+   "pack": "1 × 15",
+   "mrp": 226.05,
+   "composition": ""
+  },
+  {
+   "code": "SHREY022",
+   "name": "BENEFLORA S CAP",
+   "pack": "1 × 10",
+   "mrp": 169.73,
+   "composition": ""
+  },
+  {
+   "code": "SHREY021",
+   "name": "BENEFLORA SUSPENSION",
+   "pack": "15 ml",
+   "mrp": 51.33,
+   "composition": ""
+  },
+  {
+   "code": "SHREY005",
+   "name": "DEXAMET INJECTION 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 10.94,
+   "composition": ""
+  },
+  {
+   "code": "SHRY12",
+   "name": "DIGEPLEX 100 ML.SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHRY11",
+   "name": "DIGEPLEX 200ML. SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHERYA",
+   "name": "DOLCERA-650MG TAB",
+   "pack": "1 × 15",
+   "mrp": 32.13,
+   "composition": ""
+  },
+  {
+   "code": "SHERYAEM",
+   "name": "EMIDOXYN-MD TAB",
+   "pack": "1 × 10",
+   "mrp": 110.45,
+   "composition": ""
+  },
+  {
+   "code": "SHREYA 2",
+   "name": "HEALEX PLUS",
+   "pack": "1 spray",
+   "mrp": 342.46,
+   "composition": ""
+  },
+  {
+   "code": "SHREYAHI",
+   "name": "HIBRID DRY SYRUP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 65.2,
+   "composition": ""
+  },
+  {
+   "code": "SERHIB",
+   "name": "HIBRID FORTE DRY SYRUP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "625SHRE",
+   "name": "HIBRID-625MG TAB",
+   "pack": "1 × 10",
+   "mrp": 196.77,
+   "composition": ""
+  },
+  {
+   "code": "SHREY008",
+   "name": "HYNIDASE INJ 2 ML",
+   "pack": "1 × 2 ml",
+   "mrp": 242.42,
+   "composition": ""
+  },
+  {
+   "code": "CNM236789",
+   "name": "IMFERON 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 181.64,
+   "composition": ""
+  },
+  {
+   "code": "SHRY13",
+   "name": "IMFERON IM IV  INJ.",
+   "pack": "2 ml",
+   "mrp": 53.06,
+   "composition": ""
+  },
+  {
+   "code": "CNM23653",
+   "name": "IMFERON SUSP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 272.11,
+   "composition": ""
+  },
+  {
+   "code": "SHRYAS1",
+   "name": "IMFERON TAB",
+   "pack": "1 × 10",
+   "mrp": 187.97,
+   "composition": ""
+  },
+  {
+   "code": "SHREY009",
+   "name": "IMFERON-S INJ 5ML",
+   "pack": "15 ml",
+   "mrp": 306.65,
+   "composition": ""
+  },
+  {
+   "code": "SHRY14",
+   "name": "LEE-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 48.04,
+   "composition": ""
+  },
+  {
+   "code": "SHREY001",
+   "name": "MINICYCLINE  CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEREYANIMI",
+   "name": "NIMI RAPI TABLETS",
+   "pack": "1 × 10",
+   "mrp": 102.91,
+   "composition": ""
+  },
+  {
+   "code": "SETEYS",
+   "name": "PLANOKUF D SYP.060ML",
+   "pack": "1 × 60 ml",
+   "mrp": 115.6,
+   "composition": ""
+  },
+  {
+   "code": "SHRY05",
+   "name": "RECOFAST PLUS TAB.",
+   "pack": "1 × 10",
+   "mrp": 81.09,
+   "composition": ""
+  },
+  {
+   "code": "RLY26ORS",
+   "name": "RELYTE 21.5G ORS",
+   "pack": "121.5 g",
+   "mrp": 23.35,
+   "composition": ""
+  },
+  {
+   "code": "SHREY010",
+   "name": "RELYTE 5   4.2 GM SACHET",
+   "pack": "14.2 g",
+   "mrp": 22.25,
+   "composition": ""
+  },
+  {
+   "code": "SHREY007",
+   "name": "RELYTE ENERGY DRINK APPLE 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 31.5,
+   "composition": ""
+  },
+  {
+   "code": "SHREY012",
+   "name": "RELYTE RTU LIQUID",
+   "pack": "1 × 200 ml",
+   "mrp": 51,
+   "composition": ""
+  },
+  {
+   "code": "SHRY02",
+   "name": "REZ Q 300 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHRY01",
+   "name": "REZ Q 600 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHRY04",
+   "name": "REZIZ SYP.",
+   "pack": "1X10ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHRY03",
+   "name": "REZIZ TAB.",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHREY013",
+   "name": "RIBOFLAVINE TAB 10 S",
+   "pack": "1 × 10",
+   "mrp": 12.38,
+   "composition": ""
+  },
+  {
+   "code": "SHREY023",
+   "name": "SARIL TAB",
+   "pack": "1 × 10",
+   "mrp": 185.62,
+   "composition": ""
+  },
+  {
+   "code": "SHREY019",
+   "name": "SWIFTOLAC  SOLU",
+   "pack": "1 × 200 ml",
+   "mrp": 198.45,
+   "composition": ""
+  },
+  {
+   "code": "SHREY014",
+   "name": "XENOBID NEW 275 TAB",
+   "pack": "1 × 10",
+   "mrp": 65.21,
+   "composition": ""
+  },
+  {
+   "code": "SBHKO23",
+   "name": "XTUM 1.5 INJ",
+   "pack": "1 × 1 g",
+   "mrp": 239.2,
+   "composition": ""
+  },
+  {
+   "code": "SHREYA 1",
+   "name": "XTUM 187.5 MG INJ",
+   "pack": "1 vial",
+   "mrp": 62.49,
+   "composition": ""
+  },
+  {
+   "code": "SHREY015",
+   "name": "XTUM 375 MG INJ",
+   "pack": "1 × 1",
+   "mrp": 87.5,
+   "composition": ""
+  },
+  {
+   "code": "SHREY016",
+   "name": "XTUM 750 MG INJ",
+   "pack": "1 × 1",
+   "mrp": 153.35,
+   "composition": ""
+  },
+  {
+   "code": "SHREY018",
+   "name": "XTUM CS 1.5GM INJ",
+   "pack": "1 × 1",
+   "mrp": 385.99,
+   "composition": ""
+  },
+  {
+   "code": "XTYUMS",
+   "name": "XTUM T 1GM INJ",
+   "pack": "1 vial",
+   "mrp": 263.4,
+   "composition": ""
+  },
+  {
+   "code": "SHREY017",
+   "name": "XTUM T 250 MG INJ",
+   "pack": "1 × 1",
+   "mrp": 71.95,
+   "composition": ""
+  },
+  {
+   "code": "SHREY024",
+   "name": "XTUM-O 100 DRY SYP 6G 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 218.39,
+   "composition": ""
+  },
+  {
+   "code": "SHREY025",
+   "name": "XTUM-O 50 DRY SYP 5.5G 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 118.05,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,39 @@
+{
+ "slug": "cu-card-skincare-div-price-list",
+ "name": "Cu Card Skincare Div",
+ "sheetName": "Cu-Card Skincare Div.",
+ "aliases": [
+  "cu-card-skincare-div--price-list"
+ ],
+ "products": [
+  {
+   "code": "CUU005",
+   "name": "CLIF-F FACE WASH",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CUU003",
+   "name": "CUHAIR GEL",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CUU001",
+   "name": "MOISCU CREAM",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CUU002",
+   "name": "SOFTY CREAM",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

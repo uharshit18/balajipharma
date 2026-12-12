@@ -1,0 +1,86 @@
+{
+ "slug": "emcure-gen-div-price-list",
+ "name": "Emcure Gen Div",
+ "sheetName": "Emcure Gen Div",
+ "aliases": [],
+ "products": [
+  {
+   "code": "EHD2420",
+   "name": "C-LET O 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN010",
+   "name": "CALOSHEL-SG CAP",
+   "pack": "1 × 15",
+   "mrp": 326.6,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN001",
+   "name": "CHYEMRYL AP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN006",
+   "name": "CONSICAL D3 CAP - 4C",
+   "pack": "2014",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN009",
+   "name": "MONAST-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 179.55,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN002",
+   "name": "OROFER SYP 150 ML",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN008",
+   "name": "PANSALVE-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 169.41,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN007",
+   "name": "PANSLAVE D TAB",
+   "pack": "2010 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN003",
+   "name": "RIFACLEAN 200 TAB 10T",
+   "pack": "1 × 10",
+   "mrp": 180.28,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN004",
+   "name": "ZORESO D SR CAP",
+   "pack": "1 × 10 c",
+   "mrp": 163.4,
+   "composition": ""
+  },
+  {
+   "code": "EMCGEN005",
+   "name": "ZORESO L CAP 10 S",
+   "pack": "1 × 10",
+   "mrp": 300.47,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

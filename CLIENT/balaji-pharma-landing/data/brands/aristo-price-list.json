@@ -1,0 +1,1255 @@
+{
+ "slug": "aristo-price-list",
+ "name": "Aristo Pharma",
+ "sheetName": "Aristo",
+ "aliases": [],
+ "products": [
+  {
+   "code": "AP104",
+   "name": "ACECLO  PLUS",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP112",
+   "name": "ACECLO PLUS TAB",
+   "pack": "0 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP146",
+   "name": "ACECLO SR TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP083",
+   "name": "AMBRODIL 30 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP082",
+   "name": "AMBRODIL DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP084",
+   "name": "AMBRODIL LX SYP SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP094",
+   "name": "AMBRODIL S SYRUP",
+   "pack": "100 ml",
+   "mrp": 40,
+   "composition": ""
+  },
+  {
+   "code": "AP081",
+   "name": "AMBRODIL SYRUP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SS2",
+   "name": "AMLOSAFE-3D TAB",
+   "pack": "1 × 10",
+   "mrp": 87.5,
+   "composition": ""
+  },
+  {
+   "code": "AR25",
+   "name": "ARISTOCILLIN 500 MG",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP012",
+   "name": "ARISTOGYL F SYRUP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP099",
+   "name": "ARISTOZYME CAPSULE",
+   "pack": "15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP015",
+   "name": "ARISTOZYME DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP014",
+   "name": "ARISTOZYME SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP134",
+   "name": "AZENAM 1 GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP135",
+   "name": "AZENAM 250 MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP136",
+   "name": "AZENAM 500 MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP022",
+   "name": "BACIGYL 30 ML SYRUP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP020",
+   "name": "BACIGYL 60 ML SYRUP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP063",
+   "name": "BACIGYL N 30 ML SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP062",
+   "name": "BACIGYL N 60 ML SYP.",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP078",
+   "name": "BACIGYL N TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP125",
+   "name": "BUTRUM 1 INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP126",
+   "name": "BUTRUM 2 INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP107",
+   "name": "CAFE KIT",
+   "pack": "1 kit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP024",
+   "name": "CEFADROX 125 DRY SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP070",
+   "name": "CEFADROX 125 KID TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP010",
+   "name": "CEFADROX 125 REDIUSE",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP064",
+   "name": "CEFADROX 250 DRY SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP025",
+   "name": "CEFADROX 250 KID TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP127",
+   "name": "CEFADROX 250 REDIUSE",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP023",
+   "name": "CEFADROX 500 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP109",
+   "name": "CITIZOL SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP065",
+   "name": "CITIZOL TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP054",
+   "name": "DAROLAC CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP132",
+   "name": "DUOTAX 1.5 GM INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARIST99",
+   "name": "DUOTAX 375 MG. INJ.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP131",
+   "name": "DUOTAX 750 MG  INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3H",
+   "name": "DURATAZ 4.5 INJ",
+   "pack": "1 × 4.5 inj",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP106",
+   "name": "FEXOFEN 120 TABLET",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP1054",
+   "name": "FEXOFEN 180 TABLET",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP066",
+   "name": "FLEXON MR TABLET",
+   "pack": "10 tab",
+   "mrp": 32.2,
+   "composition": ""
+  },
+  {
+   "code": "AP028",
+   "name": "FLEXON SYRUP",
+   "pack": "60 ml",
+   "mrp": 47.45,
+   "composition": ""
+  },
+  {
+   "code": "AP027",
+   "name": "FLEXON TABLET",
+   "pack": "10 tab",
+   "mrp": 35.25,
+   "composition": ""
+  },
+  {
+   "code": "ABL1",
+   "name": "FLODART PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ABLM1",
+   "name": "FLODART TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARH2",
+   "name": "FOLINEXT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WS2",
+   "name": "GABANEURON GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CBNMKL",
+   "name": "GABANEURON TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP111",
+   "name": "GABANEURON TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP030",
+   "name": "GATICIN 200 TAB",
+   "pack": "5 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP032",
+   "name": "GATICIN 400 TAB",
+   "pack": "5 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP031",
+   "name": "GLYCIGON 80 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP049",
+   "name": "GLYCIGON M SR TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP95",
+   "name": "GLYCIGON M TAB",
+   "pack": "10 tab",
+   "mrp": 115,
+   "composition": ""
+  },
+  {
+   "code": "ARI 11",
+   "name": "GLYCIGON OD 30 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARIST10",
+   "name": "GLYCIGON OD 60 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP006",
+   "name": "GLYROZ 2 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP013",
+   "name": "GLYROZ 4 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP140",
+   "name": "GRANDEM 1 TAB",
+   "pack": "4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP145",
+   "name": "GRANDEM INJECTION",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP144",
+   "name": "GRANDEM SYRUP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "311SS",
+   "name": "HATRIC -3 DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP151",
+   "name": "HATRIC 2 CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP157",
+   "name": "HATRIC 3 SYRUP",
+   "pack": "60 ml",
+   "mrp": 37.75,
+   "composition": ""
+  },
+  {
+   "code": "AP153",
+   "name": "HATRIC SYRUP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP007",
+   "name": "HOPECARD 1.25 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP108",
+   "name": "HOPECARD 10 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP026",
+   "name": "HOPECARD 2.5 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP029",
+   "name": "HOPECARD 5 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP019",
+   "name": "HOPECARD H CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARL6239",
+   "name": "IMAX S INJ",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP080",
+   "name": "LIVAGE CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP051",
+   "name": "MAXICEF 1 GM INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP137",
+   "name": "MAXICEF 250 MG INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP011",
+   "name": "MAXICEF O CAP",
+   "pack": "6 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP110",
+   "name": "MAXICEF O SYP",
+   "pack": "30 mll",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP130",
+   "name": "MEFLOC TABLET",
+   "pack": "4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM3265",
+   "name": "MEGA CV1.2GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "Q",
+   "name": "MEGAHEAL 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM3",
+   "name": "MEGAHEAL GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARIST065",
+   "name": "MEGANEURON CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP040",
+   "name": "MEGAPEN 1 GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP038",
+   "name": "MEGAPEN 250 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP036",
+   "name": "MEGAPEN 500 CAP.",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP039",
+   "name": "MEGAPEN 500 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP037",
+   "name": "MEGAPEN KID TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP088",
+   "name": "MELOSET 3 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP034",
+   "name": "MIKACIN 100 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP033",
+   "name": "MIKACIN 250 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP035",
+   "name": "MIKACIN 500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART16",
+   "name": "MONOCEF - O DROP",
+   "pack": "30ML.",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP120",
+   "name": "MONOCEF -200 TAB",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP089",
+   "name": "MONOCEF 1 GM INJ",
+   "pack": "1 vial",
+   "mrp": 67.05,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP042",
+   "name": "MONOCEF 125 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP087",
+   "name": "MONOCEF 2 GM INJ",
+   "pack": "1 vial",
+   "mrp": 148.48,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP043",
+   "name": "MONOCEF 250 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP058",
+   "name": "MONOCEF 500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP156",
+   "name": "MONOCEF O 100 10 s",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP147",
+   "name": "MONOCEF O 200 10 s",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP016",
+   "name": "MONOCEF O 50 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP119",
+   "name": "MONOCEF O CV TAB",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP122",
+   "name": "MONOCEF O DS 100 SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AP121",
+   "name": "MONOCEF O SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "AR6593",
+   "name": "MONTINA L TAB",
+   "pack": "1 × 10",
+   "mrp": 84.37,
+   "composition": ""
+  },
+  {
+   "code": "AP152",
+   "name": "NEW HATRIC-3 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP150",
+   "name": "NEW HATRIC-3 TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP086",
+   "name": "NIMODOL SYRUP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP044",
+   "name": "NIMODOL TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP047",
+   "name": "OMNICEF 1000 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "AP046",
+   "name": "OMNICEF 250 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "AP072",
+   "name": "OMNICEF 500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "AP045",
+   "name": "OMNICEF O TAB",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "AP128",
+   "name": "ORNIDA I.V.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP103",
+   "name": "ORNIDA TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP005",
+   "name": "ORNOF TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP124",
+   "name": "PANTOP 20 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP118",
+   "name": "PANTOP 40 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP079",
+   "name": "PANTOP D CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP143",
+   "name": "PANTOP D SR CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP018",
+   "name": "PANTOP HP TAB",
+   "pack": "7 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP050",
+   "name": "PANTOP I.V.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP091",
+   "name": "PANTOP M CAP.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP048",
+   "name": "PROMISEC 20 CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP105",
+   "name": "PROTONE POWDER",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART00",
+   "name": "PROTONE SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP008",
+   "name": "QURE 250 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "AP021",
+   "name": "QURE 500 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "AP148",
+   "name": "QURE 750 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "AP129",
+   "name": "QURE I.V.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "AP149",
+   "name": "QURE OZ TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "AP154",
+   "name": "RABITOP 20 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP155",
+   "name": "RABITOP D SR CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP059",
+   "name": "REVUP CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP158",
+   "name": "REVUP PLUS CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP117",
+   "name": "ROFEB 25 MG TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP116",
+   "name": "ROFIB 12.5 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP123",
+   "name": "ROFIB 50 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP001",
+   "name": "ROGLIN 2 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP002",
+   "name": "ROGLIN 4 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP003",
+   "name": "ROGLIN M2 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP004",
+   "name": "ROGLIN M4 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART13",
+   "name": "ROGLIN-2",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART14",
+   "name": "ROGLIN-4 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART15",
+   "name": "ROGLIN-M2",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP056",
+   "name": "ROXEM 150 TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP071",
+   "name": "SCARB CREAM",
+   "pack": "25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP052",
+   "name": "SCARB LOTION",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP068",
+   "name": "SEMI GLYCIGON TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP093",
+   "name": "SMUTH CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP095",
+   "name": "SMUTH CREAM",
+   "pack": "30 g",
+   "mrp": 170.5,
+   "composition": ""
+  },
+  {
+   "code": "AP139",
+   "name": "SMUTH SUPPOSTORIES",
+   "pack": "5 supo",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP165",
+   "name": "SMUTH SUSP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP096",
+   "name": "SOFTERON CAPSULE",
+   "pack": "15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP061",
+   "name": "SOFTERON Z CAPSULE",
+   "pack": "15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP090",
+   "name": "SPARQUIN 100 TAB.",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": "SPARFLOXACIN"
+  },
+  {
+   "code": "AP060",
+   "name": "SPARQUIN 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "SPARFLOXACIN"
+  },
+  {
+   "code": "AP067",
+   "name": "SPASMO FLEXON TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP115",
+   "name": "STRESNIL 0.25 TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP114",
+   "name": "STRESNIL 0.5 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP017",
+   "name": "SURVI SOFGEL CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP100",
+   "name": "SURVI SYRUP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP141",
+   "name": "TELVAS 20 TAB",
+   "pack": "10 tab",
+   "mrp": 55.76,
+   "composition": ""
+  },
+  {
+   "code": "WFW",
+   "name": "TELVAS 3D",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP077",
+   "name": "TELVAS 40 TAB",
+   "pack": "10 tab",
+   "mrp": 94.59,
+   "composition": ""
+  },
+  {
+   "code": "AP101",
+   "name": "TELVAS 80 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2036",
+   "name": "TELVAS AM 40 5 TAB",
+   "pack": "1 × 10",
+   "mrp": 145.26,
+   "composition": ""
+  },
+  {
+   "code": "CNM6598",
+   "name": "TELVAS H  40 12.5 TAB",
+   "pack": "1 × 10",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "AP133",
+   "name": "TELVAS H 80 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "00WFWDX",
+   "name": "TELVAS-BETA 25",
+   "pack": "1 × 10",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "AP074",
+   "name": "TOBACIN 20 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP073",
+   "name": "TOBACIN 60 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP075",
+   "name": "TOBACIN 80 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP092",
+   "name": "TOBACIN EYE DROP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP138",
+   "name": "TOBACIN F EYE DROP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ART103",
+   "name": "ULTRAMOL TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "AS31",
+   "name": "ULTRASPAS TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP055",
+   "name": "VISCO SYRUP",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

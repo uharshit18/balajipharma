@@ -1,0 +1,16 @@
+{
+ "slug": "alkem-price-list",
+ "name": "Alkem Laboratories",
+ "sheetName": "Alkem",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ALK001",
+   "name": "TAXIM 1GM",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

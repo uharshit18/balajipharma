@@ -1,0 +1,51 @@
+{
+ "slug": "kenrox-healthcare-pvt-ltd-price-list",
+ "name": "Kenrox Healthcare Pvt Ltd",
+ "sheetName": "Kenrox Healthcare Pvt. Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "KENROX001",
+   "name": "BGCLAV 625 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KENROX002",
+   "name": "DGCOLD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "KENROX003",
+   "name": "DGPAN D TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 118.13,
+   "composition": ""
+  },
+  {
+   "code": "KENROX004",
+   "name": "ELTACUF-AT SYP",
+   "pack": "1 × 1 syp",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "KENROX006",
+   "name": "KAYATIC-AC DROP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KENROX005",
+   "name": "NACROVIT CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

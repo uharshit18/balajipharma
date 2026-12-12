@@ -1,0 +1,541 @@
+{
+ "slug": "torrent-pharma-price-list",
+ "name": "Torrent Pharma",
+ "sheetName": "Torrent Pharma",
+ "aliases": [],
+ "products": [
+  {
+   "code": "UNCM01",
+   "name": "AMPOXIN -1 GM INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM03",
+   "name": "AMPOXIN -250 MG. INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM47",
+   "name": "AMPOXIN 250 CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM06",
+   "name": "AMPOXIN 250 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM2",
+   "name": "AMPOXIN 500 GM. INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM21",
+   "name": "AMPOXIN LB 500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM064",
+   "name": "AMPOXIN NEONATE VIAL",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM65",
+   "name": "AMPOXIN PLUS CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM04",
+   "name": "AMPOXIN-500 MG. CAP.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCH45",
+   "name": "AMPOXIN-KID TAB.",
+   "pack": "10 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH31",
+   "name": "ARKAMIN H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH26",
+   "name": "ARKAMIN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM48",
+   "name": "AROFF SR 200MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM 11",
+   "name": "AROFF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM14",
+   "name": "AROFF-EZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM13",
+   "name": "AROFF-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCH12",
+   "name": "AROFF-SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM36",
+   "name": "BEPLEX FORTE TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH33",
+   "name": "CORBIS 2.5MG",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH32",
+   "name": "CORBIS 5MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH34",
+   "name": "CORBIS AM 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM23",
+   "name": "DOMADOL INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "UNCM25",
+   "name": "EPRY TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM24",
+   "name": "FIXX DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "UNCM52",
+   "name": "FIXX DT 100MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "UNCM50",
+   "name": "FIXX DT 200MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "UNCM31",
+   "name": "FIXX LB 200 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "UNCM16",
+   "name": "IZRA 20 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM18",
+   "name": "IZRA 40 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM17",
+   "name": "IZRA D 40 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM32",
+   "name": "LANPRO 30 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM68",
+   "name": "LANPRO-15",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM51",
+   "name": "LEZYNCET -D TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM012",
+   "name": "LEZYNCET A TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM56",
+   "name": "LEZYNCET M TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM53",
+   "name": "LEZYNCET SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM29",
+   "name": "LEZYNCET TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM20",
+   "name": "LINOX 600 TAB",
+   "pack": "1 × 4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH18",
+   "name": "LORAM  5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH19",
+   "name": "LORAM H 5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH20",
+   "name": "LORAM-H 5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH14",
+   "name": "LOSAR 25MG TAB",
+   "pack": "15",
+   "mrp": 94.41,
+   "composition": ""
+  },
+  {
+   "code": "UNICH17",
+   "name": "LOSAR A TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH25",
+   "name": "LOSAR BETA",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH27",
+   "name": "LOSAR BETA-H TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH16",
+   "name": "LOSAR H TAB",
+   "pack": "10",
+   "mrp": 311.86,
+   "composition": ""
+  },
+  {
+   "code": "UNCM62",
+   "name": "LOSAR-50 TAB",
+   "pack": "1 × 15",
+   "mrp": 162.28,
+   "composition": ""
+  },
+  {
+   "code": "UNCM35",
+   "name": "LOSAR-H TAB.",
+   "pack": "10",
+   "mrp": 311.86,
+   "composition": ""
+  },
+  {
+   "code": "UNICH35",
+   "name": "OLSAR A 40",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH12",
+   "name": "OTEC-AC DROP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH13",
+   "name": "PREGABA 75 CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM26",
+   "name": "PREGABA M 75 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM09",
+   "name": "PRONIM -100 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM49",
+   "name": "PRONIM SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM10",
+   "name": "PRONIM-200 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM57",
+   "name": "SEFDIN CAP",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": "CEFDINIR"
+  },
+  {
+   "code": "UNICH29",
+   "name": "SERTA-25",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH30",
+   "name": "SERTA-50",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH15",
+   "name": "TGTOR 10MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH22",
+   "name": "TGTOR 20TAB",
+   "pack": "20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM33",
+   "name": "TRIKA 0.25MG TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "UNCM34",
+   "name": "TRIKA 0.50MG TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "UNCM27",
+   "name": "TRINERGIC L CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM55",
+   "name": "UCDEX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM38",
+   "name": "UNIENZYME TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM44",
+   "name": "UNIHEAL GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM07",
+   "name": "UNINZYME MPS TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM19",
+   "name": "VIZYLAC CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM46",
+   "name": "VIZYLAC DRY SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM042",
+   "name": "VIZYLAC DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM28",
+   "name": "XURE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM45",
+   "name": "ZULU FORTE TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM15",
+   "name": "ZULU TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM40",
+   "name": "ZYNCET D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNCM22",
+   "name": "ZYNCET SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 42.2,
+   "composition": ""
+  },
+  {
+   "code": "UNCM39",
+   "name": "ZYNCET TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 20.06,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

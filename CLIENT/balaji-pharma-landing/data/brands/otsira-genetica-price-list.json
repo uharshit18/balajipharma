@@ -1,0 +1,80 @@
+{
+ "slug": "otsira-genetica-price-list",
+ "name": "Otsira Genetica",
+ "sheetName": "OTSIRA GENETICA",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "CADL14      ",
+   "name": "AMLOSAFE 2.5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SS2        ",
+   "name": "AMLOSAFE-3D TAB",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FLODART PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FLODART TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GLIMIPREX MF 1 FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GLIMIPREX MF FORTE 2",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GLIMIPREX MF1/500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GLIMIPREX MF2/500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARIST065    ",
+   "name": "MEGANEURON CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MEGANEURON OD PLUS C",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

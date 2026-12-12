@@ -1,0 +1,597 @@
+{
+ "slug": "westcost-price-list",
+ "name": "Westcost Pharma",
+ "sheetName": "Westcost",
+ "aliases": [],
+ "products": [
+  {
+   "code": "WES DER002",
+   "name": "ACEMOL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER015",
+   "name": "ACEMOL-SP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "22SQS",
+   "name": "B- FOLCIN LM 120ML",
+   "pack": "1 × 120 ml",
+   "mrp": 224,
+   "composition": ""
+  },
+  {
+   "code": "WEST C015",
+   "name": "B-FOLCIN  SYRUP",
+   "pack": "1 × 100",
+   "mrp": 94,
+   "composition": ""
+  },
+  {
+   "code": "WEST C001",
+   "name": "B-FOLCIN DROPS",
+   "pack": "1 × 30 ml",
+   "mrp": 68,
+   "composition": ""
+  },
+  {
+   "code": "WEST C005",
+   "name": "B-FOLCIN FD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C004",
+   "name": "B-FOLCIN GEL",
+   "pack": "1 × 10 g",
+   "mrp": 93,
+   "composition": ""
+  },
+  {
+   "code": "WEST C017",
+   "name": "B-FOLCIN KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C013",
+   "name": "B-FOLCIN PLUS Tab",
+   "pack": "1 × 10",
+   "mrp": 84,
+   "composition": ""
+  },
+  {
+   "code": "WEST C014",
+   "name": "B-FOLCIN TAB",
+   "pack": "1 × 10",
+   "mrp": 41,
+   "composition": ""
+  },
+  {
+   "code": "WEST C031",
+   "name": "C VITAN Z  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST2",
+   "name": "CAL-VITAN TAB",
+   "pack": "1 × 30 tab",
+   "mrp": 289.19,
+   "composition": ""
+  },
+  {
+   "code": "WEST1",
+   "name": "CAL-VITAN TABLET  MINT",
+   "pack": "1 × 30 tab",
+   "mrp": 289.19,
+   "composition": ""
+  },
+  {
+   "code": "RFWC32",
+   "name": "CRADNIL SHAMPOO",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C040",
+   "name": "CRAMNIL  CREAM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C011",
+   "name": "CRAMPNIL POWDER",
+   "pack": "1 × 180 g",
+   "mrp": 33.4,
+   "composition": ""
+  },
+  {
+   "code": "WEST C010",
+   "name": "CRAMPNIL TAB",
+   "pack": "1 × 10",
+   "mrp": 258.05,
+   "composition": ""
+  },
+  {
+   "code": "WEST CO",
+   "name": "DCR CREAM  50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2131",
+   "name": "DCR LOTION 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER010",
+   "name": "DEFLA-6 TAB.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C035",
+   "name": "DEMSON-8MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C018",
+   "name": "DMR -20 TAB",
+   "pack": "1 × 10",
+   "mrp": 47,
+   "composition": ""
+  },
+  {
+   "code": "WEST C019",
+   "name": "DMR 30 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C037",
+   "name": "DMR SYRUP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 103.13,
+   "composition": ""
+  },
+  {
+   "code": "WEST C050",
+   "name": "DMR-AL LOZENGES",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C016",
+   "name": "DMR-CC TAB",
+   "pack": "1 × 10",
+   "mrp": 52,
+   "composition": ""
+  },
+  {
+   "code": "WES DER013",
+   "name": "DOXYSPOR CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER016",
+   "name": "ECNIL LOTION 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C048",
+   "name": "ENZYVITAN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C049",
+   "name": "FATNILE CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER014",
+   "name": "FAZOL-150MG TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER001",
+   "name": "FERINEXT SYP",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER012",
+   "name": "FERINEXT TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER008",
+   "name": "FLUSON CREAM 15GM",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER004",
+   "name": "FUSIWAL CREAM",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C012",
+   "name": "GB-12 TAB",
+   "pack": "1 × 10",
+   "mrp": 137.92,
+   "composition": ""
+  },
+  {
+   "code": "WES DER006",
+   "name": "HALSOL-S OINTMENT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C025",
+   "name": "HB-FOLCIN DROP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C024",
+   "name": "HB-FOLCIN SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C026",
+   "name": "HB-FOLCIN TAB",
+   "pack": "1 × 10",
+   "mrp": 133.47,
+   "composition": ""
+  },
+  {
+   "code": "WES DER011",
+   "name": "ITRANEED 100MG CAP.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER021",
+   "name": "ITRANEED-200MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C033",
+   "name": "IVERCOAST-12 TAB",
+   "pack": "1 × 110 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C032",
+   "name": "KOXMA TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KZ",
+   "name": "KOZICARE CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "0",
+   "name": "KOZICARE SHOP 75GM",
+   "pack": "1",
+   "mrp": 199,
+   "composition": ""
+  },
+  {
+   "code": "KOAMM",
+   "name": "KOZICARE SOAP   PACK OF 3  75GM",
+   "pack": "1 × 75 g",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "WES DER009",
+   "name": "LULIPLY CREAM 30GM",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WACA21001",
+   "name": "MAGNEED -600MG",
+   "pack": "1 × 10",
+   "mrp": 53.39,
+   "composition": ""
+  },
+  {
+   "code": "WEST C034",
+   "name": "MEPRED-8MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER017",
+   "name": "METOS- T CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER007",
+   "name": "METOS-F OINTMENT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER005",
+   "name": "OLIVERA CREAM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER003",
+   "name": "OLIVERA LOTION",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "300412",
+   "name": "ORAMINT PX MOUTWASH",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C008",
+   "name": "OWET SOLUTION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER020",
+   "name": "PANOP-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2RW2RF1W",
+   "name": "POXCARE LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WSTCS22",
+   "name": "PROSCOF AD SYP 100 ML",
+   "pack": "1 × 100 ml",
+   "mrp": 129,
+   "composition": ""
+  },
+  {
+   "code": "WESTC23",
+   "name": "R-COL TAB  60 TAB",
+   "pack": "1 × 60",
+   "mrp": 393.75,
+   "composition": ""
+  },
+  {
+   "code": "WES DER019",
+   "name": "RABZOL-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C006",
+   "name": "RASHTIN CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C007",
+   "name": "RCOL MIX POWDER",
+   "pack": "1 × 50 g",
+   "mrp": 495,
+   "composition": ""
+  },
+  {
+   "code": "2DD",
+   "name": "REGROWEE 5  GEL",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C009",
+   "name": "SALIN NASAL DROP",
+   "pack": "1 × 20 ml",
+   "mrp": 56.25,
+   "composition": ""
+  },
+  {
+   "code": "WEST C041",
+   "name": "SLEEPNEED 10M",
+   "pack": "1",
+   "mrp": 160.16,
+   "composition": ""
+  },
+  {
+   "code": "WEST C042",
+   "name": "SLEEPNEED 5MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C043",
+   "name": "SLEEPNEED SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C002",
+   "name": "SMF LOTION",
+   "pack": "1 × 12 ml",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "WEST C003",
+   "name": "SMF TABLETS",
+   "pack": "1 × 10",
+   "mrp": 216,
+   "composition": ""
+  },
+  {
+   "code": "WEST C022",
+   "name": "STERICLEAN -M 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C021",
+   "name": "STERICLEAN-M 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C023",
+   "name": "STERICLEAN-M 500ML",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C020",
+   "name": "STERICLEAN-M 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C047",
+   "name": "TESTONOID CAPS",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C038",
+   "name": "VEINEED TABLETS",
+   "pack": "1 × 10",
+   "mrp": 186.86,
+   "composition": ""
+  },
+  {
+   "code": "WEST C039",
+   "name": "VEINNEED VEIN GEL",
+   "pack": "1 × 200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C044",
+   "name": "VITICARE DROPS",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C045",
+   "name": "VITICARE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C046",
+   "name": "VITICARE TABLETS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C027",
+   "name": "WETADINE-2  GARGLE",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C029",
+   "name": "ZIA -20TAB",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEST C030",
+   "name": "ZIA-200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WES DER018",
+   "name": "ZITATE TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

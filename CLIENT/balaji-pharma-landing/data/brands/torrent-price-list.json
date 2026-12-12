@@ -1,0 +1,1094 @@
+{
+ "slug": "torrent-price-list",
+ "name": "Torrent Pharma",
+ "sheetName": "Torrent",
+ "aliases": [],
+ "products": [
+  {
+   "code": "TORENT004",
+   "name": "ACYCLOSURE P TAB",
+   "pack": "1 × 10",
+   "mrp": 71.2,
+   "composition": ""
+  },
+  {
+   "code": "TORENT002",
+   "name": "ACYCLOSURE TH 8 TAB",
+   "pack": "1 × 10",
+   "mrp": 397.15,
+   "composition": ""
+  },
+  {
+   "code": "TORENT003",
+   "name": "ACYCLOSURE TH PLUS",
+   "pack": "1 × 10",
+   "mrp": 252.46,
+   "composition": ""
+  },
+  {
+   "code": "TORENT001",
+   "name": "ACYCLOSURE TH4",
+   "pack": "1 × 10",
+   "mrp": 286.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT073",
+   "name": "ACYCLOSURE-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 98.57,
+   "composition": ""
+  },
+  {
+   "code": "TORENT108",
+   "name": "ALLERFEX-M TAB",
+   "pack": "1 × 10",
+   "mrp": 127.5,
+   "composition": ""
+  },
+  {
+   "code": "TORENT101",
+   "name": "AMPOXIN CV 375 TAB 1 10",
+   "pack": "1 × 10",
+   "mrp": 226.82,
+   "composition": ""
+  },
+  {
+   "code": "TORENT111",
+   "name": "AMPOXIN CV 625MG TAB",
+   "pack": "1 × 10",
+   "mrp": 196.71,
+   "composition": ""
+  },
+  {
+   "code": "UNCM05",
+   "name": "AMPOXIN CV DRY SYP.",
+   "pack": "30ML.",
+   "mrp": 65.06,
+   "composition": ""
+  },
+  {
+   "code": "TORENT112",
+   "name": "AMPOXIN CV FORTE SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 159.65,
+   "composition": ""
+  },
+  {
+   "code": "TORENT132",
+   "name": "BILASGO M TAB 1 10",
+   "pack": "1 × 10",
+   "mrp": 197.9,
+   "composition": ""
+  },
+  {
+   "code": "TORENT053",
+   "name": "BINAFIDE DUO RESPESULE",
+   "pack": "1 × 12.5",
+   "mrp": 49.76,
+   "composition": ""
+  },
+  {
+   "code": "TORENT005",
+   "name": "BINAFIDE0.5 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 25.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT054",
+   "name": "BRO CORDINE SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 110.16,
+   "composition": ""
+  },
+  {
+   "code": "TORENT046",
+   "name": "CEFLOCHEMSB 1GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT089",
+   "name": "CHANGE M 60ML",
+   "pack": "1-60ML",
+   "mrp": 154.5,
+   "composition": ""
+  },
+  {
+   "code": "TORENT087",
+   "name": "CHANGE M SUSUPENSION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 84.89,
+   "composition": ""
+  },
+  {
+   "code": "TORENT141",
+   "name": "CHERIMAX TAB",
+   "pack": "1 × 10",
+   "mrp": 69.6,
+   "composition": ""
+  },
+  {
+   "code": "TORENT133",
+   "name": "CHERRIMAX DROP 1 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "TORENT126",
+   "name": "CHERRYMAX JUNIOR DROP 1 15ML",
+   "pack": "1 × 10",
+   "mrp": 85,
+   "composition": ""
+  },
+  {
+   "code": "TORENT042",
+   "name": "CORDINE  LS SYP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 125.67,
+   "composition": ""
+  },
+  {
+   "code": "TORENT056",
+   "name": "CORDINE DX PLUS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 132.38,
+   "composition": ""
+  },
+  {
+   "code": "TORENT055",
+   "name": "CORDINE DX SYP 100ML SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 130.31,
+   "composition": ""
+  },
+  {
+   "code": "TORENT114",
+   "name": "CORDINE LS 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 68.62,
+   "composition": ""
+  },
+  {
+   "code": "TORENT127",
+   "name": "CYPSTAR SYP 200 ML",
+   "pack": "1",
+   "mrp": 101.48,
+   "composition": ""
+  },
+  {
+   "code": "TORENT080",
+   "name": "D3 HIGH CAP",
+   "pack": "1 × 4",
+   "mrp": 110.58,
+   "composition": ""
+  },
+  {
+   "code": "TORENT131",
+   "name": "D3-HIGH CAP 1 4",
+   "pack": "1 × 4",
+   "mrp": 113.23,
+   "composition": ""
+  },
+  {
+   "code": "TORENT099",
+   "name": "D3-HIGH DROP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 82.73,
+   "composition": ""
+  },
+  {
+   "code": "TORENT118",
+   "name": "D3-HIGH NANO SHOT 5ML",
+   "pack": "15 ml",
+   "mrp": 80.29,
+   "composition": ""
+  },
+  {
+   "code": "TORENT082",
+   "name": "D3-HIGH SACHET",
+   "pack": "1 × 1 g",
+   "mrp": 35.67,
+   "composition": ""
+  },
+  {
+   "code": "TRNT5",
+   "name": "DEPLATT CV CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT006",
+   "name": "DICLOGESIC GEL",
+   "pack": "1 × 30 g",
+   "mrp": 136.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT129",
+   "name": "DICLOGESIC MAXX SPRAY 35GM",
+   "pack": "1 × 35 g",
+   "mrp": 158.12,
+   "composition": ""
+  },
+  {
+   "code": "TORENT031",
+   "name": "DICLOGESIC SP TAB",
+   "pack": "1 × 10",
+   "mrp": 123.98,
+   "composition": ""
+  },
+  {
+   "code": "TORENT033",
+   "name": "DICLOGESIC TAB",
+   "pack": "1 × 10",
+   "mrp": 58.7,
+   "composition": ""
+  },
+  {
+   "code": "TORENT094",
+   "name": "DOMSTAL-RD  CAP",
+   "pack": "1 × 15 cap",
+   "mrp": 116.39,
+   "composition": ""
+  },
+  {
+   "code": "TRNT",
+   "name": "DROXYL-250 TAB.",
+   "pack": "1 × 10",
+   "mrp": 58.87,
+   "composition": ""
+  },
+  {
+   "code": "TRNT1",
+   "name": "DROXYL-500 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT113",
+   "name": "DYNAPRESS-D TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT121",
+   "name": "EMLYTE PLUS ORS 20.5GM",
+   "pack": "120.5 g",
+   "mrp": 21.74,
+   "composition": ""
+  },
+  {
+   "code": "TORENT062",
+   "name": "EMSCAB LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT102",
+   "name": "ETOXIB 120 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 223.41,
+   "composition": ""
+  },
+  {
+   "code": "UNCM41",
+   "name": "ETOXIB 60",
+   "pack": "1 × 10 tab",
+   "mrp": 134.15,
+   "composition": ""
+  },
+  {
+   "code": "UNCM42",
+   "name": "ETOXIB 90 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 206.25,
+   "composition": ""
+  },
+  {
+   "code": "TORENT134",
+   "name": "ETOXIB P TAB 1 10",
+   "pack": "1",
+   "mrp": 114.45,
+   "composition": ""
+  },
+  {
+   "code": "TORENT092",
+   "name": "ETOXIB-MR",
+   "pack": "1 × 10",
+   "mrp": 340.55,
+   "composition": ""
+  },
+  {
+   "code": "TORENT142",
+   "name": "FLOMORE KID NASAL SPRAY",
+   "pack": "1 × 10 ml",
+   "mrp": 44.72,
+   "composition": ""
+  },
+  {
+   "code": "TORENT119",
+   "name": "FLOMORE NASAL SPRAY 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 54.7,
+   "composition": ""
+  },
+  {
+   "code": "TORENT034",
+   "name": "FLUCOBIG 150TAB",
+   "pack": "1 × 1",
+   "mrp": 12.87,
+   "composition": ""
+  },
+  {
+   "code": "TORENT007",
+   "name": "FLUCOBIG 200TAB",
+   "pack": "1 × 1",
+   "mrp": 18.73,
+   "composition": ""
+  },
+  {
+   "code": "TORENT106",
+   "name": "GUTQUICK SUSP.170ML",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT063",
+   "name": "KREAMVIN GEL",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT128",
+   "name": "LEZYNCET M SUSU 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 49.08,
+   "composition": ""
+  },
+  {
+   "code": "TORENT043",
+   "name": "LOFECTION LB CAP",
+   "pack": "1 × 10",
+   "mrp": 110.63,
+   "composition": ""
+  },
+  {
+   "code": "TORENT104",
+   "name": "LYON 265ML",
+   "pack": "1 × 265 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT076",
+   "name": "MAXISPAS TAB",
+   "pack": "1 × 10",
+   "mrp": 31.16,
+   "composition": ""
+  },
+  {
+   "code": "TORENT057",
+   "name": "MAXIZONE 1 GM INJ",
+   "pack": "1 1GM VIAL",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "TORENT095",
+   "name": "MOXIF EYE DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 133.94,
+   "composition": ""
+  },
+  {
+   "code": "TORENT123",
+   "name": "MOXIF KT EYE DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 157.5,
+   "composition": ""
+  },
+  {
+   "code": "TORENT120",
+   "name": "MUCOVISC TAB",
+   "pack": "1 × 10",
+   "mrp": 298.55,
+   "composition": ""
+  },
+  {
+   "code": "TORENT085",
+   "name": "NIMUNICE P TAB",
+   "pack": "1 × 10",
+   "mrp": 41.02,
+   "composition": ""
+  },
+  {
+   "code": "TORENT130",
+   "name": "NOCKTUM-250 TAB",
+   "pack": "1 × 10",
+   "mrp": 530.6,
+   "composition": ""
+  },
+  {
+   "code": "TORENT074",
+   "name": "NOCKTUM-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 552.96,
+   "composition": ""
+  },
+  {
+   "code": "TORENT088",
+   "name": "NOCKTUM-CV",
+   "pack": "1 × 10",
+   "mrp": 722.57,
+   "composition": ""
+  },
+  {
+   "code": "TORENT041",
+   "name": "OFLOXIBACT 200TAB",
+   "pack": "1 × 10",
+   "mrp": 79.27,
+   "composition": ""
+  },
+  {
+   "code": "TORENT032",
+   "name": "OFLOXIBACT 50SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT077",
+   "name": "OFLOXIBACT D EYE DROP",
+   "pack": "1",
+   "mrp": 65.67,
+   "composition": ""
+  },
+  {
+   "code": "TORENT078",
+   "name": "OFLOXIBACT EYE DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT047",
+   "name": "OFLOXIBACT OZ TAB",
+   "pack": "1 × 10",
+   "mrp": 161.73,
+   "composition": ""
+  },
+  {
+   "code": "TRNT4",
+   "name": "OLSAR 10 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT035",
+   "name": "PANSPED D 40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT052",
+   "name": "PANSPED D SR CAP",
+   "pack": "1 × 10",
+   "mrp": 158.44,
+   "composition": ""
+  },
+  {
+   "code": "TORENT117",
+   "name": "PANSPED DSR CAP 1 15",
+   "pack": "1 × 15",
+   "mrp": 237.65,
+   "composition": ""
+  },
+  {
+   "code": "DMK020",
+   "name": "PANSPEED 40 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT051",
+   "name": "PANSPEED IV 40MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL21",
+   "name": "PREGASK PURPLE",
+   "pack": "1 kit",
+   "mrp": 82.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT103",
+   "name": "PREGASK TEST KIT",
+   "pack": "1 × 1",
+   "mrp": 61.78,
+   "composition": ""
+  },
+  {
+   "code": "TORENT136",
+   "name": "PROM TORR POWER MULTI PLUG",
+   "pack": "1 × 1",
+   "mrp": 0.01,
+   "composition": ""
+  },
+  {
+   "code": "TORENT124",
+   "name": "PROM-TORR-MILTON-STOOL",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT116",
+   "name": "PROM. TOR - RAIN COAT",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT110",
+   "name": "PROM. TOR- PONDS TALC POWDER",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT096",
+   "name": "PROM. TORG-BEDSHEET",
+   "pack": "1 × 1",
+   "mrp": 328.13,
+   "composition": ""
+  },
+  {
+   "code": "TORENT107",
+   "name": "PROM. TORR COLGET MAXFRESH",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT137",
+   "name": "PROM. TORR. MILTON BOTTLE SET 1 6",
+   "pack": "1 × 1",
+   "mrp": 0.01,
+   "composition": ""
+  },
+  {
+   "code": "TORENT079",
+   "name": "QUINTOR EYE DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 20.96,
+   "composition": ""
+  },
+  {
+   "code": "TRNT2",
+   "name": "RANITIN INJ. 2 ML",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT109",
+   "name": "SMOOTHEYE EYE DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 129.93,
+   "composition": ""
+  },
+  {
+   "code": "GTL076",
+   "name": "TOLDIN 400 TAB",
+   "pack": "1 × 1 ml",
+   "mrp": 119.5,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "TRNT3",
+   "name": "TOLDIN ER 600MG",
+   "pack": "10",
+   "mrp": 260.65,
+   "composition": ""
+  },
+  {
+   "code": "TORENT060",
+   "name": "TOPCEF 100 DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 74.8,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT064",
+   "name": "TOPCEF 100DS SYP",
+   "pack": "1 × 030 ml",
+   "mrp": 75.28,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT008",
+   "name": "TOPCEF 100DT TAB",
+   "pack": "1 × 10",
+   "mrp": 95.5,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT009",
+   "name": "TOPCEF 200DT",
+   "pack": "1 × 10",
+   "mrp": 105.07,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT038",
+   "name": "TOPCEF 50DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 52.38,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT036",
+   "name": "TOPCEF 50DT TAB",
+   "pack": "1 × 10",
+   "mrp": 66.65,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT010",
+   "name": "TOPCEF CLAV 200TAB",
+   "pack": "1 × 10",
+   "mrp": 388.4,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT011",
+   "name": "TOPCEF O 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": 259.78,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "TORENT044",
+   "name": "TOPCID-20",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT045",
+   "name": "TOPCID-40",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT012",
+   "name": "TORHISGO 16 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT013",
+   "name": "TORHISGO 8MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT014",
+   "name": "TORMOXIN 250 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT015",
+   "name": "TORMOXIN 500CAP",
+   "pack": "1 × 10",
+   "mrp": 78.55,
+   "composition": ""
+  },
+  {
+   "code": "TORENT018",
+   "name": "TORMOXIN CLAV  FORT SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 159.65,
+   "composition": ""
+  },
+  {
+   "code": "TORENT020",
+   "name": "TORMOXIN CLAV 30ML SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 65.06,
+   "composition": ""
+  },
+  {
+   "code": "TORENT017",
+   "name": "TORMOXIN CLAV375 TAB",
+   "pack": "1 × 10",
+   "mrp": 248.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT016",
+   "name": "TORMOXIN CLAV625 TYAB",
+   "pack": "1 × 10",
+   "mrp": 195.45,
+   "composition": ""
+  },
+  {
+   "code": "TORENT072",
+   "name": "TORTHROCIN 100SYP 30 ML",
+   "pack": "1 × 30 ml",
+   "mrp": 74.7,
+   "composition": ""
+  },
+  {
+   "code": "TORENT138",
+   "name": "TORTHROCIN 200 SUSP 30 ML",
+   "pack": "1 × 30 ml",
+   "mrp": 97.4,
+   "composition": ""
+  },
+  {
+   "code": "TORENT021",
+   "name": "TORTHROCIN 250 TAB",
+   "pack": "1 × 6",
+   "mrp": 74.75,
+   "composition": ""
+  },
+  {
+   "code": "TORENT022",
+   "name": "TORTHROCIN 500TAB",
+   "pack": "1 × 5",
+   "mrp": 125.85,
+   "composition": ""
+  },
+  {
+   "code": "TORENT023",
+   "name": "TRICUTIS 100 CAP",
+   "pack": "1 × 10",
+   "mrp": 179.2,
+   "composition": ""
+  },
+  {
+   "code": "TORENT037",
+   "name": "TRICUTITIS 200CAP",
+   "pack": "0 × 10",
+   "mrp": 236.25,
+   "composition": ""
+  },
+  {
+   "code": "TORENT024",
+   "name": "UNIBREETH CREAM 60GM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT139",
+   "name": "UNICOBAL TOTAL CAP 1 10",
+   "pack": "1 × 10",
+   "mrp": 280.78,
+   "composition": ""
+  },
+  {
+   "code": "TORENT098",
+   "name": "UNIDERM NM OINT",
+   "pack": "1 × 15 g",
+   "mrp": 93.75,
+   "composition": ""
+  },
+  {
+   "code": "TORENT061",
+   "name": "UNIDERM RF CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT065",
+   "name": "UNIDINE 5  OINTMENT",
+   "pack": "1 × 20 g",
+   "mrp": 42.03,
+   "composition": ""
+  },
+  {
+   "code": "UNCM37",
+   "name": "UNIENZYME DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 126.35,
+   "composition": ""
+  },
+  {
+   "code": "UNCM43",
+   "name": "UNIENZYME SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 174.75,
+   "composition": ""
+  },
+  {
+   "code": "TORENT140",
+   "name": "UNIFERON FORTE SYP 1 225 ML",
+   "pack": "1 × 225 ml",
+   "mrp": 191.25,
+   "composition": ""
+  },
+  {
+   "code": "TORENT097",
+   "name": "UNILAX 200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 264.04,
+   "composition": ""
+  },
+  {
+   "code": "TORENT086",
+   "name": "UNILAX ORAL SOLUTIONS 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 132.02,
+   "composition": ""
+  },
+  {
+   "code": "TORENT025",
+   "name": "UNIMIKA 1002ML",
+   "pack": "1 × 2 ml",
+   "mrp": 43.75,
+   "composition": ""
+  },
+  {
+   "code": "TORENT026",
+   "name": "UNIMIKA 250ML",
+   "pack": "1 × 2 ml",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "TORENT019",
+   "name": "UNIMIKA 500MG",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT069",
+   "name": "UNIVITAL-NF CAP",
+   "pack": "1 × 10",
+   "mrp": 129.55,
+   "composition": ""
+  },
+  {
+   "code": "TORENT040",
+   "name": "UVA CEF CV325 TAB",
+   "pack": "1 × 10",
+   "mrp": 503,
+   "composition": ""
+  },
+  {
+   "code": "TORENT048",
+   "name": "UVACEF 100DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 205.31,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "TORENT039",
+   "name": "UVACEF 100DT TAB",
+   "pack": "1 × 10",
+   "mrp": 158.16,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "TORENT093",
+   "name": "UVACEF CV DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNICH23",
+   "name": "UVACEF-200TAB",
+   "pack": "10",
+   "mrp": 238.62,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "UNICH28",
+   "name": "UVACEF-50DRY SYP",
+   "pack": "30 ml",
+   "mrp": 118.45,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "TORENT068",
+   "name": "UVINIL MONT KID 60M",
+   "pack": "1 × 60 ml",
+   "mrp": 81.33,
+   "composition": ""
+  },
+  {
+   "code": "TORENT027",
+   "name": "UVNIL 5 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 106.1,
+   "composition": ""
+  },
+  {
+   "code": "TORENT028",
+   "name": "UVNIL DTAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT058",
+   "name": "UVNIL MONT  TAB",
+   "pack": "1 × 10",
+   "mrp": 139.07,
+   "composition": ""
+  },
+  {
+   "code": "TORENT100",
+   "name": "UVNIL MONT KID SUSP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 107.81,
+   "composition": ""
+  },
+  {
+   "code": "TORENT081",
+   "name": "UVNIL MONT KID SUSP.",
+   "pack": "1 × 30 ml",
+   "mrp": 53.78,
+   "composition": ""
+  },
+  {
+   "code": "TORENT066",
+   "name": "UVNIL MONT KID TAB",
+   "pack": "1 × 10",
+   "mrp": 99.51,
+   "composition": ""
+  },
+  {
+   "code": "TORENT067",
+   "name": "UVNIL MONT SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 49.09,
+   "composition": ""
+  },
+  {
+   "code": "TORENT029",
+   "name": "UVNIL SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 72.94,
+   "composition": ""
+  },
+  {
+   "code": "TORENT105",
+   "name": "UVNIL SYP 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": 132.75,
+   "composition": ""
+  },
+  {
+   "code": "UNCM08",
+   "name": "VIZYLAC JUNIOR 5ML SYP",
+   "pack": "5ML.",
+   "mrp": 52.26,
+   "composition": ""
+  },
+  {
+   "code": "TORENT091",
+   "name": "VOMILIFE SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 39.68,
+   "composition": ""
+  },
+  {
+   "code": "TORENT143",
+   "name": "XAMIC INJ 5ML",
+   "pack": "15 ml",
+   "mrp": 73.69,
+   "composition": ""
+  },
+  {
+   "code": "TORENT122",
+   "name": "XAMIC MF TAB",
+   "pack": "1 × 10",
+   "mrp": 446.62,
+   "composition": ""
+  },
+  {
+   "code": "TORENT049",
+   "name": "XT PARA 1000MG",
+   "pack": "1 × 12",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT059",
+   "name": "XT PARA 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT030",
+   "name": "XT PARA 650 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT070",
+   "name": "XT PARA COLD DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 74.29,
+   "composition": ""
+  },
+  {
+   "code": "TORENT050",
+   "name": "XT PARA SUSSUP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TORENT083",
+   "name": "XTPARA COLD   FLU TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 48.79,
+   "composition": ""
+  },
+  {
+   "code": "TORENT071",
+   "name": "XTPARA COLD TAB",
+   "pack": "1 × 10",
+   "mrp": 55.25,
+   "composition": ""
+  },
+  {
+   "code": "TORENT125",
+   "name": "XTPARA LIFE IV 1 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 348.23,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

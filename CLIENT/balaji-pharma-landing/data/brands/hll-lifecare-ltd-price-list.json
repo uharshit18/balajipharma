@@ -1,0 +1,298 @@
+{
+ "slug": "hll-lifecare-ltd-price-list",
+ "name": "Hll Lifecare Ltd",
+ "sheetName": "Hll Lifecare Ltd.",
+ "aliases": [
+  "hll-lifecare-ltd--price-list"
+ ],
+ "products": [
+  {
+   "code": "AML1",
+   "name": "AMLODINE TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL027",
+   "name": "CEFPOHIL 50DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL007",
+   "name": "CLOVISTA 625MG TAB",
+   "pack": "10",
+   "mrp": 121.88,
+   "composition": ""
+  },
+  {
+   "code": "HLL033",
+   "name": "DEPOGEN INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL013",
+   "name": "EMILY IUS",
+   "pack": "pcs",
+   "mrp": 3220,
+   "composition": ""
+  },
+  {
+   "code": "HLL028",
+   "name": "EMIOFF TAB",
+   "pack": "10",
+   "mrp": 51.56,
+   "composition": ""
+  },
+  {
+   "code": "HLL004",
+   "name": "FERROPLUS TAB",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL022",
+   "name": "FERTEX-100 TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL22",
+   "name": "GLIPRIDE M TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 39.38,
+   "composition": ""
+  },
+  {
+   "code": "HLL002",
+   "name": "GRAPEZ CAPS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL030",
+   "name": "GRAPEZ Q 10",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL24",
+   "name": "HELIOS D3 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLLNEW",
+   "name": "HEMOLOCK STERILE SOLUTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 541.47,
+   "composition": ""
+  },
+  {
+   "code": "HLL016",
+   "name": "HILCAL 500MG TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL034",
+   "name": "HILCAL XT TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL005",
+   "name": "HILGESTRONE-SR 200",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL017",
+   "name": "HILNOR 5MG TAB",
+   "pack": "10",
+   "mrp": 44.06,
+   "composition": ""
+  },
+  {
+   "code": "HLL025",
+   "name": "HILTHRO-500MG TAB",
+   "pack": "3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL020",
+   "name": "HILZOLE 150MG TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL006",
+   "name": "LACTOHIL 200GM NEW",
+   "pack": "100 g",
+   "mrp": 330,
+   "composition": ""
+  },
+  {
+   "code": "HLL2",
+   "name": "LUVLE-M TAB",
+   "pack": "1 × 15",
+   "mrp": 281.25,
+   "composition": ""
+  },
+  {
+   "code": "HLL010",
+   "name": "M-CARE CU250",
+   "pack": "pl",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL008",
+   "name": "M-PROST TAB",
+   "pack": "1 × 4",
+   "mrp": 57,
+   "composition": ""
+  },
+  {
+   "code": "WZ2SZ",
+   "name": "M-PROST-25",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL011",
+   "name": "MCARE CU-375",
+   "pack": "pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL21",
+   "name": "METFOR 500 SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL035",
+   "name": "MGCYNE D3 TAB",
+   "pack": "1 × 10",
+   "mrp": 234,
+   "composition": ""
+  },
+  {
+   "code": "HLL018",
+   "name": "NEWLIFE SURGICAL KIT",
+   "pack": "1 kit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL019",
+   "name": "NOGESTOL TAB",
+   "pack": "21",
+   "mrp": 69,
+   "composition": ""
+  },
+  {
+   "code": "HLL003",
+   "name": "NOVEX DS TAB",
+   "pack": "15",
+   "mrp": 286,
+   "composition": ""
+  },
+  {
+   "code": "HLL009",
+   "name": "NOVEX TAB",
+   "pack": "1 × 15",
+   "mrp": 126.6,
+   "composition": ""
+  },
+  {
+   "code": "HLL031",
+   "name": "OVORICH TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLLOXY",
+   "name": "OXYRIN-GYN 40MG  0.4ML INJ",
+   "pack": "1 × 1 amp",
+   "mrp": 481.57,
+   "composition": ""
+  },
+  {
+   "code": "HLL1",
+   "name": "PARACEP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL012",
+   "name": "PETOGEN INJ 150MG",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL014",
+   "name": "SETRIGHT DSR CAP",
+   "pack": "10",
+   "mrp": 46.41,
+   "composition": ""
+  },
+  {
+   "code": "HLL015",
+   "name": "TATKAAL-72 TAB",
+   "pack": "2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL032",
+   "name": "ULIXIR SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL001",
+   "name": "XOOM TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL3",
+   "name": "ZAFIXIME-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 102.19,
+   "composition": ""
+  },
+  {
+   "code": "HLL26",
+   "name": "ZEFIXIME-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 102.19,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

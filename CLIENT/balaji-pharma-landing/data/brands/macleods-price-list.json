@@ -1,0 +1,234 @@
+{
+ "slug": "macleods-price-list",
+ "name": "Macleods Pharma",
+ "sheetName": "MACLEODS",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "26666.      ",
+   "name": "AMLOVAS 2.5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMLOVAS-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMLOVAS-AT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "IT-MAC",
+   "pack": "200 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY DX SYP 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY JUNIOR SYP 1X",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY PD SYP 1 *",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY XT SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MACBERY-LS SYP 1*",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONTEMAC-L TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OFLOMAC OZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL",
+   "pack": "40 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL 30MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL DROP 1X",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL SUS 1X",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL-10MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMNACORTIL-5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PANDERM++ CREAM",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "POLYCLAV 625MG TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "POLYPOD 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PRIMACORT-",
+   "pack": "200 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PRIMACORT-",
+   "pack": "100 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "RUBIRED TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THYROX 150MG",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THYROX-",
+   "pack": "25 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THYROX-",
+   "pack": "1 × 25 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THYROX-100 TAB 1X",
+   "pack": "100 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THYROX-12.5",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23698    ",
+   "name": "THYROX-50 TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23698    ",
+   "name": "THYROX-75 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

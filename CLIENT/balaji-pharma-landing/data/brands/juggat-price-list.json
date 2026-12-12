@@ -1,0 +1,30 @@
+{
+ "slug": "juggat-price-list",
+ "name": "Juggat Pharma",
+ "sheetName": "Juggat",
+ "aliases": [],
+ "products": [
+  {
+   "code": "JGT03",
+   "name": "BOTROPASE INJ.",
+   "pack": "1ML.",
+   "mrp": 198.6,
+   "composition": ""
+  },
+  {
+   "code": "JGT01",
+   "name": "SPASMODART TAB.",
+   "pack": "10 t",
+   "mrp": 116,
+   "composition": ""
+  },
+  {
+   "code": "JGT02",
+   "name": "TIDILAN INJ.",
+   "pack": "2ML.",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

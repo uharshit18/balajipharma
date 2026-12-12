@@ -1,0 +1,38 @@
+{
+ "slug": "sun-pharmaceutical-price-list",
+ "name": "Sun Pharmaceutical",
+ "sheetName": "SUN PHARMACEUTICAL",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "ETOSHINE-",
+   "pack": "90 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GLUCORED FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MESACOL OD 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEW TRIGLUCORED FORT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

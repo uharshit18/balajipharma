@@ -1,0 +1,646 @@
+{
+ "slug": "med-manor-organics-pvt-ltd-price-list",
+ "name": "Med Manor Organics Pvt Ltd",
+ "sheetName": "Med Manor Organics Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MED001",
+   "name": "ACNAY GEL",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED032",
+   "name": "ANDROMIN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED035",
+   "name": "ANDROMIN-5 LOTION",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED045",
+   "name": "ARTEE AMP",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED1233",
+   "name": "B-LIV FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": 455,
+   "composition": ""
+  },
+  {
+   "code": "MEDG004",
+   "name": "BABY SKINN 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED101",
+   "name": "BILAMED -M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED112",
+   "name": "BILAMED SYRUP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED111",
+   "name": "BILAMED TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED002",
+   "name": "CALORA LOTION",
+   "pack": "60 ml",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "MED089",
+   "name": "CALORA LOTION 100ML",
+   "pack": "100 ml",
+   "mrp": 259.69,
+   "composition": ""
+  },
+  {
+   "code": "MED1232",
+   "name": "CALORA-AF ANTI-ITCH LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": 386,
+   "composition": ""
+  },
+  {
+   "code": "MED084",
+   "name": "CARIPAP TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED25",
+   "name": "DOXAL PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 72.19,
+   "composition": ""
+  },
+  {
+   "code": "KED085",
+   "name": "FLAVOMED TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED123",
+   "name": "GOFULL SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "MED052",
+   "name": "KEFCEF-O TAB",
+   "pack": "10",
+   "mrp": 138.75,
+   "composition": ""
+  },
+  {
+   "code": "MED030",
+   "name": "KEFMED  O TAB",
+   "pack": "10",
+   "mrp": 255,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "MED033",
+   "name": "KEFMED 325 CV TAB",
+   "pack": "10",
+   "mrp": 345,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "MED029",
+   "name": "KEFMED DRY SYP",
+   "pack": "30 ml",
+   "mrp": 109,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "MED099",
+   "name": "KEFMED DS SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "KEFMEDL",
+   "name": "KEFMED-200 DT TAB",
+   "pack": "1 × 10",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "MED004",
+   "name": "KETO AZ SOLUTION",
+   "pack": "75 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED005",
+   "name": "KETO B CREAM",
+   "pack": "15 g",
+   "mrp": 163,
+   "composition": ""
+  },
+  {
+   "code": "MED051",
+   "name": "KETO B LOTION",
+   "pack": "15 ml",
+   "mrp": 199,
+   "composition": ""
+  },
+  {
+   "code": "MED015",
+   "name": "KETO CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED019",
+   "name": "KETO LOTION",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEDG001",
+   "name": "KETO LOTION 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED006",
+   "name": "KETO POWDER",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEDG003",
+   "name": "KETO POWDER 60GM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED003",
+   "name": "KETO SOAP",
+   "pack": "50 g",
+   "mrp": 146.8,
+   "composition": ""
+  },
+  {
+   "code": "MED061",
+   "name": "KETO SOAP  100GM",
+   "pack": "100GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED091",
+   "name": "KETOMED+ SOAP",
+   "pack": "50 g",
+   "mrp": 128.14,
+   "composition": ""
+  },
+  {
+   "code": "MED007",
+   "name": "KETONATE",
+   "pack": "1 × 15 g",
+   "mrp": 135,
+   "composition": ""
+  },
+  {
+   "code": "MED040",
+   "name": "KETONATE CREAM",
+   "pack": "15 g",
+   "mrp": 126.56,
+   "composition": ""
+  },
+  {
+   "code": "MED008",
+   "name": "KOJIMED CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED048",
+   "name": "KUFRIL  D JUNIOR",
+   "pack": "1 × 60 ml",
+   "mrp": 94,
+   "composition": ""
+  },
+  {
+   "code": "MEDMANORA",
+   "name": "KUFRIL -A DROPS 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 46.5,
+   "composition": ""
+  },
+  {
+   "code": "MED036",
+   "name": "KUFRIL -LS SYP",
+   "pack": "100 ml",
+   "mrp": 138,
+   "composition": ""
+  },
+  {
+   "code": "MED028",
+   "name": "KUFRIL C",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED009",
+   "name": "KUFRIL D SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 130.31,
+   "composition": ""
+  },
+  {
+   "code": "MED016",
+   "name": "KUFRIL DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED010",
+   "name": "KUFRIL EXPECTORENT",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED NKOL",
+   "name": "KUFRIL SF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 139,
+   "composition": ""
+  },
+  {
+   "code": "MED034",
+   "name": "KUFRIL-LS DROPS",
+   "pack": "15 ml",
+   "mrp": 87,
+   "composition": ""
+  },
+  {
+   "code": "MED085",
+   "name": "KUFRIL-LS PLUS SYP",
+   "pack": "100 ml",
+   "mrp": 129.38,
+   "composition": ""
+  },
+  {
+   "code": "MED038",
+   "name": "M-NEURON DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED011",
+   "name": "MEDICLIN SOAP",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED82",
+   "name": "MEDMOX CV 457 SCHET",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED079",
+   "name": "MEDMOX CV DRY SYP",
+   "pack": "30 ml",
+   "mrp": 64.5,
+   "composition": ""
+  },
+  {
+   "code": "MED145",
+   "name": "MEDMOX CV FORTE DRY SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "MED082",
+   "name": "MEDMOX CV625 TAB",
+   "pack": "10 tab",
+   "mrp": 171.09,
+   "composition": ""
+  },
+  {
+   "code": "MEDMOX",
+   "name": "MEDMOX-CV DROPS 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 126,
+   "composition": ""
+  },
+  {
+   "code": "MEDG002",
+   "name": "MEDOGERMINA 5ML",
+   "pack": "1 × 12",
+   "mrp": 51,
+   "composition": ""
+  },
+  {
+   "code": "213",
+   "name": "NIN 2 SIX SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED018",
+   "name": "NOEM 4 MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PARA",
+   "name": "PARAWEL 125 60 ML",
+   "pack": "1",
+   "mrp": 23.94,
+   "composition": ""
+  },
+  {
+   "code": "MED060",
+   "name": "PARAWEL DROPS",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED58",
+   "name": "PARAWEL SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 42.84,
+   "composition": ""
+  },
+  {
+   "code": "MED049",
+   "name": "PARAWEL-325 DT",
+   "pack": "1 × 10",
+   "mrp": 26.25,
+   "composition": ""
+  },
+  {
+   "code": "MED157",
+   "name": "PARAWEL-650 TAB",
+   "pack": "1 × 15",
+   "mrp": 32.13,
+   "composition": ""
+  },
+  {
+   "code": "MED22",
+   "name": "PERMED GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 41.81,
+   "composition": ""
+  },
+  {
+   "code": "MED60",
+   "name": "PERMED LOTION",
+   "pack": "1 × 60 ml",
+   "mrp": 64.22,
+   "composition": ""
+  },
+  {
+   "code": "MED56",
+   "name": "PERMED-75 GM SOAP",
+   "pack": "1 × 75 g",
+   "mrp": 124.58,
+   "composition": ""
+  },
+  {
+   "code": "MED57",
+   "name": "PPL-D CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED037",
+   "name": "RABNOR-D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED23",
+   "name": "RABNOR-O TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED59",
+   "name": "SENSOKARE F GEL",
+   "pack": "50",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MSDD",
+   "name": "SKINN-C SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED024",
+   "name": "SPADE-AP TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED041",
+   "name": "SPADE-D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED013",
+   "name": "TRICHOTON FORTE  TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED014",
+   "name": "TRICHOTON TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED031",
+   "name": "TRU HAIR OIL",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED098",
+   "name": "UMBRELA",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED256",
+   "name": "X-RICH SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEDMAN,S2",
+   "name": "XPCOS PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 224,
+   "composition": ""
+  },
+  {
+   "code": "MED023",
+   "name": "Z-COLD INHALER",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED026",
+   "name": "Z-MONT KID TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED027",
+   "name": "Z-MONT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED021",
+   "name": "ZINCOLD  AF DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED236",
+   "name": "ZINCOLD -AF SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED022",
+   "name": "ZINCOLD DROPS",
+   "pack": "15 ml",
+   "mrp": 79.69,
+   "composition": ""
+  },
+  {
+   "code": "MED025",
+   "name": "ZINCOLD JR.  TAB",
+   "pack": "10",
+   "mrp": 59.8,
+   "composition": ""
+  },
+  {
+   "code": "MED017",
+   "name": "ZINCOLD PD SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED039",
+   "name": "ZINCOLD PLUS SYP",
+   "pack": "60 ml",
+   "mrp": 102,
+   "composition": ""
+  },
+  {
+   "code": "MEDO22",
+   "name": "ZINCOLD PLUS TAB",
+   "pack": "10 tab",
+   "mrp": 55.31,
+   "composition": ""
+  },
+  {
+   "code": "MED012",
+   "name": "ZINCOLD SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED020",
+   "name": "ZINCOLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MED083",
+   "name": "ZINCOLD TABLETS",
+   "pack": "1 × 15",
+   "mrp": 95.63,
+   "composition": ""
+  },
+  {
+   "code": "MED081",
+   "name": "ZVIT-BM SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

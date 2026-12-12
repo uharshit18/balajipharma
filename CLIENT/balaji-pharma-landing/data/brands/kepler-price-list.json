@@ -1,0 +1,905 @@
+{
+ "slug": "kepler-price-list",
+ "name": "Kepler Pharma",
+ "sheetName": "Kepler",
+ "aliases": [],
+ "products": [
+  {
+   "code": "KPEL055",
+   "name": "AAYOG ADVANCE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL065",
+   "name": "AAYOG AV SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL056",
+   "name": "AAYOG PROTECT SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DA SKN",
+   "name": "ADABSD",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL060",
+   "name": "ADMOL 120MG SUSP.",
+   "pack": "1 × 60 ml",
+   "mrp": 38.16,
+   "composition": ""
+  },
+  {
+   "code": "KPEL063",
+   "name": "ADMOL 1GM SR TAB",
+   "pack": "1 × 10",
+   "mrp": 56.72,
+   "composition": ""
+  },
+  {
+   "code": "KPEL057",
+   "name": "ADMOL 250 DT",
+   "pack": "1 × 10",
+   "mrp": 28.36,
+   "composition": ""
+  },
+  {
+   "code": "KPEL061",
+   "name": "ADMOL 250MG SUSP.",
+   "pack": "1 × 60 ml",
+   "mrp": 43.12,
+   "composition": ""
+  },
+  {
+   "code": "KPEL058",
+   "name": "ADMOL 650MG",
+   "pack": "1 × 10",
+   "mrp": 31.5,
+   "composition": ""
+  },
+  {
+   "code": "KPEL059",
+   "name": "ADMOL DROPS",
+   "pack": "1 × 30 ml",
+   "mrp": 62.02,
+   "composition": ""
+  },
+  {
+   "code": "SSS22",
+   "name": "ADMOL-JR 125 DT",
+   "pack": "1 × 10",
+   "mrp": 21.84,
+   "composition": ""
+  },
+  {
+   "code": "KPEL001",
+   "name": "AMOCAV-625 TAB",
+   "pack": "6",
+   "mrp": 157.38,
+   "composition": ""
+  },
+  {
+   "code": "KPEL002",
+   "name": "AMOKAV DRY SYP",
+   "pack": "30 ml",
+   "mrp": 59.44,
+   "composition": ""
+  },
+  {
+   "code": "KPEL042",
+   "name": "AMOKAV DUO DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 134.06,
+   "composition": ""
+  },
+  {
+   "code": "KPEL003",
+   "name": "ARGIMUST SACHET",
+   "pack": "10",
+   "mrp": 79,
+   "composition": ""
+  },
+  {
+   "code": "KEP OPA004",
+   "name": "BEE12 ACTIVE TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP OPA005",
+   "name": "BEE12 AQ INJ",
+   "pack": "1 × 1 ml",
+   "mrp": 154.5,
+   "composition": ""
+  },
+  {
+   "code": "KPEL062",
+   "name": "BI-FOLATE 15GM GEL",
+   "pack": "1 × 15 g",
+   "mrp": 124.69,
+   "composition": ""
+  },
+  {
+   "code": "KEP OPA001",
+   "name": "BI-FOLATE AQ INJ 1ML",
+   "pack": "1 × 1 ml",
+   "mrp": 154.5,
+   "composition": ""
+  },
+  {
+   "code": "KEP369",
+   "name": "BI-FOLATE DC TAB",
+   "pack": "1 × 15",
+   "mrp": 324,
+   "composition": ""
+  },
+  {
+   "code": "KEP OPA002",
+   "name": "BI-FOLATE DROPS",
+   "pack": "1 × 30 ml",
+   "mrp": 180.47,
+   "composition": ""
+  },
+  {
+   "code": "BIKP",
+   "name": "BI-FOLATE PLUS 150ML",
+   "pack": "1 × 150",
+   "mrp": 270,
+   "composition": ""
+  },
+  {
+   "code": "KEP236",
+   "name": "BI-FOLATE SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 324,
+   "composition": ""
+  },
+  {
+   "code": "KPEL004",
+   "name": "BI-FOLATE TAB NEW",
+   "pack": "1 × 15",
+   "mrp": 293.72,
+   "composition": ""
+  },
+  {
+   "code": "KPO",
+   "name": "CCBEST-10",
+   "pack": "1 × 10",
+   "mrp": 51.56,
+   "composition": ""
+  },
+  {
+   "code": "KPO2",
+   "name": "CCBEST-T 10 40",
+   "pack": "1 × 10",
+   "mrp": 51.56,
+   "composition": ""
+  },
+  {
+   "code": "KPEL037",
+   "name": "CENTILUK SUSPENSION",
+   "pack": "60 ml",
+   "mrp": 129.3,
+   "composition": ""
+  },
+  {
+   "code": "KPEL005",
+   "name": "CENTILUK TAB",
+   "pack": "10",
+   "mrp": 170.15,
+   "composition": ""
+  },
+  {
+   "code": "KPEL043",
+   "name": "CHILKEP SUSP",
+   "pack": "1 × 200 ml",
+   "mrp": 205,
+   "composition": ""
+  },
+  {
+   "code": "KEP OPA003",
+   "name": "CHILRAFT SUSP. 150ML",
+   "pack": "1 × 150 ml",
+   "mrp": 149.06,
+   "composition": ""
+  },
+  {
+   "code": "CNM23659",
+   "name": "CODIPRESS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DM1",
+   "name": "DMBEST-10",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "DM2",
+   "name": "DMBEST-L",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DM3",
+   "name": "DMBEST-M 10 500",
+   "pack": "1 × 10",
+   "mrp": 50,
+   "composition": ""
+  },
+  {
+   "code": "DM5",
+   "name": "DMBEST-S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPONX",
+   "name": "DMBEST-TRIO",
+   "pack": "1 × 10",
+   "mrp": 92,
+   "composition": ""
+  },
+  {
+   "code": "DM4",
+   "name": "DMBEST-V",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI001",
+   "name": "DUTAJOY TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML2",
+   "name": "DYDRONIX SR 20 TAB",
+   "pack": "1 × 10",
+   "mrp": 540.94,
+   "composition": ""
+  },
+  {
+   "code": "30DY",
+   "name": "DYDRONIX TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 479,
+   "composition": ""
+  },
+  {
+   "code": "KPEL006",
+   "name": "EASYPREG OD TAB",
+   "pack": "10",
+   "mrp": 140.9,
+   "composition": ""
+  },
+  {
+   "code": "KPEL036",
+   "name": "EASYPREG TAB",
+   "pack": "10",
+   "mrp": 83.91,
+   "composition": ""
+  },
+  {
+   "code": "KPEL008",
+   "name": "ECOTHARAL 500 TAB",
+   "pack": "15",
+   "mrp": 110.4,
+   "composition": ""
+  },
+  {
+   "code": "KPEL007",
+   "name": "ECOTHRAL 250 TAB",
+   "pack": "1 × 10",
+   "mrp": 110.4,
+   "composition": ""
+  },
+  {
+   "code": "KPEL032",
+   "name": "FERIFLOW M TAB",
+   "pack": "10",
+   "mrp": 215.53,
+   "composition": ""
+  },
+  {
+   "code": "KPEL009",
+   "name": "FLOXVIEW EYE DROP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL034",
+   "name": "FORENCIA FACE WASH",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL026",
+   "name": "FRIGERM 250ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL046",
+   "name": "GLAMBAK FACE WASH",
+   "pack": "1 × 100 g",
+   "mrp": 390,
+   "composition": ""
+  },
+  {
+   "code": "KPEL010",
+   "name": "GLAMBAK GEL",
+   "pack": "20 ml",
+   "mrp": 348,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI021",
+   "name": "GLAMBAK OC",
+   "pack": "1 × 100 m",
+   "mrp": 600,
+   "composition": ""
+  },
+  {
+   "code": "S2Q3S2",
+   "name": "GLOBESIL -GG SACHET",
+   "pack": "1 × 1 g",
+   "mrp": 53.8,
+   "composition": ""
+  },
+  {
+   "code": "354551",
+   "name": "GLOBESIL GG DROPS",
+   "pack": "13.5 ml",
+   "mrp": 342,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI015",
+   "name": "HOPJOY EVA",
+   "pack": "1 × 10",
+   "mrp": 203.77,
+   "composition": ""
+  },
+  {
+   "code": "KPEL035",
+   "name": "HOPJOY MAN",
+   "pack": "10",
+   "mrp": 203.76,
+   "composition": ""
+  },
+  {
+   "code": "KPEL040",
+   "name": "ITLER 200 CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL023",
+   "name": "KEP D SYP",
+   "pack": "100 ml",
+   "mrp": 141.8,
+   "composition": ""
+  },
+  {
+   "code": "KPEL022",
+   "name": "KEP X SYP",
+   "pack": "100 ml",
+   "mrp": 128.91,
+   "composition": ""
+  },
+  {
+   "code": "S2SSSD",
+   "name": "KEP-BL SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 117.19,
+   "composition": ""
+  },
+  {
+   "code": "KEP LD",
+   "name": "KEP-LD SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 135,
+   "composition": ""
+  },
+  {
+   "code": "KPEL041",
+   "name": "KEP-LS 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "KPEL047",
+   "name": "KEP-LS DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 78.25,
+   "composition": ""
+  },
+  {
+   "code": "121S125S",
+   "name": "KEP-LS JUN SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 92.8,
+   "composition": ""
+  },
+  {
+   "code": "KPEL021",
+   "name": "KEP-X DROP",
+   "pack": "15 ml",
+   "mrp": 70.13,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI003",
+   "name": "KEPAMINE LOTION 50ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI016",
+   "name": "KEPEASE-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI004",
+   "name": "KEPEASE-25 TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI005",
+   "name": "KEPFIN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 231.56,
+   "composition": ""
+  },
+  {
+   "code": "KPEL028",
+   "name": "KEPODIL 100DRY SYP",
+   "pack": "30 ml",
+   "mrp": 138.75,
+   "composition": ""
+  },
+  {
+   "code": "KPEL025",
+   "name": "KEPODIL 100DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL011",
+   "name": "KEPODIL 200TAB",
+   "pack": "10",
+   "mrp": 170,
+   "composition": ""
+  },
+  {
+   "code": "KPEL024",
+   "name": "KEPODIL 50 DRY SYP",
+   "pack": "30 ml",
+   "mrp": 72.19,
+   "composition": ""
+  },
+  {
+   "code": "KPEL039",
+   "name": "KEPODIL CV 200 TAB",
+   "pack": "10",
+   "mrp": 278.44,
+   "composition": ""
+  },
+  {
+   "code": "KPEL033",
+   "name": "KEPODIL CV DRY SYP",
+   "pack": "30 ml",
+   "mrp": 87.19,
+   "composition": ""
+  },
+  {
+   "code": "KPEL029",
+   "name": "KEPREB 20TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL030",
+   "name": "KEPREB DSR CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL012",
+   "name": "KEPTAFINE TAB",
+   "pack": "7",
+   "mrp": 166.73,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI019",
+   "name": "KEPTOP LOTION",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL013",
+   "name": "KEPTRON SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI007",
+   "name": "KITLER 100MG",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI017",
+   "name": "KITLER 200",
+   "pack": "1 × 10",
+   "mrp": 229.69,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI008",
+   "name": "KITLER SB-50MG CAP.",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEPLEROPEL12",
+   "name": "LAXAPOT PEG ORAL SUSPENSION",
+   "pack": "1 × 200 ml",
+   "mrp": 345,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI018",
+   "name": "LUFINITY XXL  CREAM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI009",
+   "name": "LUFINITY-L 30GM",
+   "pack": "0 × 30 g",
+   "mrp": 229.69,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI010",
+   "name": "LUFINTY CREAM 60GM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI024",
+   "name": "MILOXIR 2.5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI011",
+   "name": "MILOXIR 5  PRO SOLUTION",
+   "pack": "1 × 90 ml",
+   "mrp": 850,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI013",
+   "name": "MILOXIR 5 PRO-F SOLUTION 90ML",
+   "pack": "1 × 90 ml",
+   "mrp": 1050,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI023",
+   "name": "MOISER LOTION 250ML",
+   "pack": "1 × 250 ml",
+   "mrp": 490,
+   "composition": ""
+  },
+  {
+   "code": "KPEL014",
+   "name": "MOKTEL DROP",
+   "pack": "30 ml",
+   "mrp": 142.9,
+   "composition": ""
+  },
+  {
+   "code": "KPEL054",
+   "name": "MOKTEL IMMUNE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL06",
+   "name": "MOKTEL MOM TAB",
+   "pack": "1 × 10",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "KPEL064",
+   "name": "MOKTEL MX TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL016",
+   "name": "MOKTEL SYP",
+   "pack": "200 ml",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "KPEL015",
+   "name": "MOKTEL TAB",
+   "pack": "1 × 15",
+   "mrp": 226,
+   "composition": ""
+  },
+  {
+   "code": "CML56",
+   "name": "MOKTEL ULTRA SG CAP",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "3004W22",
+   "name": "MOKTEL-MAX TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL044",
+   "name": "MOKTEL-WOMAN",
+   "pack": "1 × 10",
+   "mrp": 256,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI012",
+   "name": "MOSONITY CREAM 20GM",
+   "pack": "0 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI022",
+   "name": "MUPINITY",
+   "pack": "1 × 1",
+   "mrp": 151.88,
+   "composition": ""
+  },
+  {
+   "code": "KPEL031",
+   "name": "NOSIER NF TAB",
+   "pack": "10",
+   "mrp": 72.6,
+   "composition": ""
+  },
+  {
+   "code": "KPEL017",
+   "name": "NOSIER SYP",
+   "pack": "60 ml",
+   "mrp": 105.5,
+   "composition": ""
+  },
+  {
+   "code": "KPEL045",
+   "name": "ONAGERS CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP237",
+   "name": "PPBEST-40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEPL238",
+   "name": "PPBEST-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 46.41,
+   "composition": ""
+  },
+  {
+   "code": "REL5",
+   "name": "ROZANEX-10",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "REL",
+   "name": "ROZANEX-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "REL4",
+   "name": "ROZANEX-F",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "32KQP",
+   "name": "RPBEST-20",
+   "pack": "1 × 10",
+   "mrp": 25.78,
+   "composition": ""
+  },
+  {
+   "code": "23KAP23",
+   "name": "RPBEST-D CAP",
+   "pack": "1 × 10",
+   "mrp": 46.41,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI028",
+   "name": "SKOTOS 360 SUNSCREEN GEL 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 785,
+   "composition": ""
+  },
+  {
+   "code": "TREL1",
+   "name": "TELPAX-40",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TEL2",
+   "name": "TELPAX-AM",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "TEL3",
+   "name": "TELPAX-H",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL066",
+   "name": "TISSOT HC",
+   "pack": "1 × 10",
+   "mrp": 328.13,
+   "composition": ""
+  },
+  {
+   "code": "KPEL020",
+   "name": "TISSOT TAB",
+   "pack": "10",
+   "mrp": 279.38,
+   "composition": ""
+  },
+  {
+   "code": "KPEL019",
+   "name": "TWAGIC SP TAB",
+   "pack": "10",
+   "mrp": 147.4,
+   "composition": ""
+  },
+  {
+   "code": "KPEL038",
+   "name": "TWAGIC SPAS TAB",
+   "pack": "10",
+   "mrp": 124.7,
+   "composition": ""
+  },
+  {
+   "code": "KPEL018",
+   "name": "TWAGIC TAB",
+   "pack": "10",
+   "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "KPEL051",
+   "name": "VEDAPRIDE- M2 TAB",
+   "pack": "1 × 10",
+   "mrp": 34,
+   "composition": ""
+  },
+  {
+   "code": "KPEL049",
+   "name": "VEDAPRIDE-M1 TAB",
+   "pack": "1 × 10",
+   "mrp": 34,
+   "composition": ""
+  },
+  {
+   "code": "KPEL048",
+   "name": "VEDAPRIDE-M3",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL052",
+   "name": "VOGIPAX GM1 TAB",
+   "pack": "1 × 10",
+   "mrp": 74,
+   "composition": ""
+  },
+  {
+   "code": "KPEL053",
+   "name": "VOGIPAX GM2 TAB",
+   "pack": "1 × 10",
+   "mrp": 74,
+   "composition": ""
+  },
+  {
+   "code": "DM7",
+   "name": "VOGIPAX-0.2",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DM45",
+   "name": "VOGIPAX-0.3",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KPEL027",
+   "name": "ZAFLART TAB",
+   "pack": "10",
+   "mrp": 155.39,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

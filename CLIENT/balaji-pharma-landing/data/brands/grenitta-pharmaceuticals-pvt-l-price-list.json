@@ -1,0 +1,128 @@
+{
+ "slug": "grenitta-pharmaceuticals-pvt-l-price-list",
+ "name": "Grenitta Pharmaceuticals Pvt L",
+ "sheetName": "Grenitta Pharmaceuticals Pvt L",
+ "aliases": [],
+ "products": [
+  {
+   "code": "GPH24011",
+   "name": "ABELCOX -MR TAB",
+   "pack": "1 × 10",
+   "mrp": 289,
+   "composition": ""
+  },
+  {
+   "code": "GPH24012",
+   "name": "ABELCOX-120 TAB",
+   "pack": "1 × 10",
+   "mrp": 167.81,
+   "composition": ""
+  },
+  {
+   "code": "GPH24001",
+   "name": "ABELCOX-90 TAB",
+   "pack": "1 × 10",
+   "mrp": 142,
+   "composition": ""
+  },
+  {
+   "code": "GPH24002",
+   "name": "ABELCOX-P TAB",
+   "pack": "1 × 10",
+   "mrp": 130,
+   "composition": ""
+  },
+  {
+   "code": "GPH24003",
+   "name": "ABELNOR TAB",
+   "pack": "1 × 10",
+   "mrp": 174.5,
+   "composition": ""
+  },
+  {
+   "code": "GPH24013",
+   "name": "ABELNOR-D 50 20 CAP",
+   "pack": "1 × 10",
+   "mrp": 186.56,
+   "composition": ""
+  },
+  {
+   "code": "GPH24014",
+   "name": "ABENOR-D 75 20 CAP",
+   "pack": "1 × 10",
+   "mrp": 206.25,
+   "composition": ""
+  },
+  {
+   "code": "GPH24016",
+   "name": "ESOWAH -40TAB",
+   "pack": "1 × 10",
+   "mrp": 99,
+   "composition": ""
+  },
+  {
+   "code": "GPH24017",
+   "name": "ESOWAH -D 40 TAB",
+   "pack": "1 × 10",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "GPH24004",
+   "name": "SAVBONE TAB",
+   "pack": "1 × 10",
+   "mrp": 199,
+   "composition": ""
+  },
+  {
+   "code": "GPH24005",
+   "name": "SAVBONE-D3 60K CAP",
+   "pack": "1 × 4",
+   "mrp": 119,
+   "composition": ""
+  },
+  {
+   "code": "GPH24015",
+   "name": "WALK-ONN",
+   "pack": "1 × 10",
+   "mrp": 567.89,
+   "composition": ""
+  },
+  {
+   "code": "GPH24006",
+   "name": "WOWGUT D40 CAP",
+   "pack": "1 × 10",
+   "mrp": 159,
+   "composition": ""
+  },
+  {
+   "code": "GPH24007",
+   "name": "WOWGUT SUSP 150ML",
+   "pack": "1 × 150 ml",
+   "mrp": 153.59,
+   "composition": ""
+  },
+  {
+   "code": "GPH24008",
+   "name": "WOWGUT-D CAP",
+   "pack": "1 × 10",
+   "mrp": 131.25,
+   "composition": ""
+  },
+  {
+   "code": "GPH24010",
+   "name": "WOWGUT-L 25 TAB",
+   "pack": "1 × 10",
+   "mrp": 159,
+   "composition": ""
+  },
+  {
+   "code": "GPH24009",
+   "name": "WOWGUT-L TAB",
+   "pack": "1 × 10",
+   "mrp": 236,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -23,7 +23,7 @@ export const normalizeHeader = (header) => {
     return h.replace(/\s+/g, '');
 };
 
-export const getAuth = () => {
+export const getAuth = (scopes = ['https://www.googleapis.com/auth/spreadsheets.readonly']) => {
     // Vercel Environment Variables need to handle newlines in private keys correctly
     let privateKey = process.env.GOOGLE_PRIVATE_KEY;
 
@@ -77,7 +77,7 @@ export const getAuth = () => {
             client_email: process.env.GOOGLE_CLIENT_EMAIL,
             private_key: privateKey,
         },
-        scopes: ['https://www.googleapis.com/auth/spreadsheets.readonly'],
+        scopes,
     });
 };
 

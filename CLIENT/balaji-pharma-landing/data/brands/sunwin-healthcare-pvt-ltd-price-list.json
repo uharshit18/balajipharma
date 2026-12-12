@@ -1,0 +1,135 @@
+{
+ "slug": "sunwin-healthcare-pvt-ltd-price-list",
+ "name": "Sunwin Healthcare Pvt Ltd",
+ "sheetName": "Sunwin Healthcare Pvt. Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SWIN001",
+   "name": "AFEN-MR TAB",
+   "pack": "1 × 10",
+   "mrp": 83.44,
+   "composition": ""
+  },
+  {
+   "code": "SWIN002",
+   "name": "AFEN-P TAB  ALU-ALU",
+   "pack": "1 × 10",
+   "mrp": 64.69,
+   "composition": ""
+  },
+  {
+   "code": "SWIN003",
+   "name": "AFEN-SP TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 102.19,
+   "composition": ""
+  },
+  {
+   "code": "SWIN004",
+   "name": "BILMARK-M TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "SWIN006",
+   "name": "CLARIGHT-250 TAB",
+   "pack": "1 × 10",
+   "mrp": 250.84,
+   "composition": ""
+  },
+  {
+   "code": "SWIN005",
+   "name": "DFT-6 TAB",
+   "pack": "1 × 10",
+   "mrp": 139.69,
+   "composition": ""
+  },
+  {
+   "code": "SWIN007",
+   "name": "EPICLAV-625 TAB",
+   "pack": "1 × 110",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWIN008",
+   "name": "LEVOGAIN-OZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWIN009",
+   "name": "SUNCOX-120 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWIN010",
+   "name": "SUNCOX-90 TAB",
+   "pack": "1 × 10",
+   "mrp": 103.13,
+   "composition": ""
+  },
+  {
+   "code": "SWIN011",
+   "name": "SUNCOX-PG TAB",
+   "pack": "1 × 10",
+   "mrp": 233.44,
+   "composition": ""
+  },
+  {
+   "code": "SWIN012",
+   "name": "SURAB-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 83.44,
+   "composition": ""
+  },
+  {
+   "code": "SWIN013",
+   "name": "TOPFIN-M TAB",
+   "pack": "1 × 10",
+   "mrp": 139.69,
+   "composition": ""
+  },
+  {
+   "code": "SWIN015",
+   "name": "TOPZIN-AM TAB",
+   "pack": "1 × 10",
+   "mrp": 178.13,
+   "composition": ""
+  },
+  {
+   "code": "SWIN014",
+   "name": "TOPZIN-M TAB",
+   "pack": "1 × 10",
+   "mrp": 112.5,
+   "composition": ""
+  },
+  {
+   "code": "SWIN016",
+   "name": "TRIPNOR TAB",
+   "pack": "1 × 10",
+   "mrp": 139.69,
+   "composition": ""
+  },
+  {
+   "code": "SWIN017",
+   "name": "TRIPSUN-DS TAB",
+   "pack": "1 × 10",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "SWIN018",
+   "name": "WINFEX-O TAB",
+   "pack": "1 × 10",
+   "mrp": 168.75,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

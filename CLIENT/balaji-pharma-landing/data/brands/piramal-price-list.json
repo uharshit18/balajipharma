@@ -1,0 +1,240 @@
+{
+ "slug": "piramal-price-list",
+ "name": "Piramal Pharma",
+ "sheetName": "Piramal",
+ "aliases": [],
+ "products": [
+  {
+   "code": "NPT006",
+   "name": "ALPHADIN-RF",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT14",
+   "name": "AMBISTRYN-S 0.75 GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT18",
+   "name": "BETA STIL 16MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT20",
+   "name": "BETONIN KIDS GUMMIES",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT13",
+   "name": "EPTOIN 100 TAB",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT09",
+   "name": "ERTYCIN 100 SYP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT08",
+   "name": "ERTYCIN 250TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT015",
+   "name": "ERTYCIN 500 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT16",
+   "name": "GENTICYN 10ML VIAL",
+   "pack": "10ML VIAL",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT15",
+   "name": "GENTICYN 20ML VAIL",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT22",
+   "name": "I-KNOW PREGANCY KIT",
+   "pack": "1-1",
+   "mrp": 56.25,
+   "composition": ""
+  },
+  {
+   "code": "NPT004",
+   "name": "LIVBEST 500 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "NPT016",
+   "name": "LIVBEST-AM TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "NPT021",
+   "name": "MEGAMOX CV KID",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT014",
+   "name": "MEGAMOX-CV625MG TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT001",
+   "name": "MEGAMOX-DX CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT024",
+   "name": "NICORT-4MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT",
+   "name": "OMNATAX 1GM INJ",
+   "pack": "1 vial",
+   "mrp": 43.67,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "NPT020",
+   "name": "PIRAFLOX 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT013",
+   "name": "PIRAFLOX O INFU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT002",
+   "name": "PIRAZOLE CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT018",
+   "name": "PIRAZOLE D CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT003",
+   "name": "PIRAZOLE-DSR",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT017",
+   "name": "REBOOT SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT19",
+   "name": "SOLSPRE",
+   "pack": "1 bottle",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT025",
+   "name": "TOPAC FAST GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT007",
+   "name": "TOPAC IM INJ",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT012",
+   "name": "TOPAC IM VIAL",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT005",
+   "name": "TOPAC PLUS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT11",
+   "name": "TRESMOX LB CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT17",
+   "name": "TRIBET 1MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT10",
+   "name": "TRUSTL COLD 500 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NPT019",
+   "name": "TRUSTYL CD SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

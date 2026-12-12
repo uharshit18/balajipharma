@@ -1,0 +1,2039 @@
+{
+ "slug": "lincoln-price-list",
+ "name": "Lincoln Pharma",
+ "sheetName": "Lincoln",
+ "aliases": [],
+ "products": [
+  {
+   "code": "LINCON001",
+   "name": "ABITOL PLUS SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON042",
+   "name": "ACTLIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON092",
+   "name": "ACYLIN CRAM 5MG",
+   "pack": "1 × 5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON093",
+   "name": "ACYLIN-400TAB",
+   "pack": "1 × 10",
+   "mrp": 143.33,
+   "composition": ""
+  },
+  {
+   "code": "LINCON094",
+   "name": "ACYLIN-800TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON233",
+   "name": "ADILIN-SR-40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2011",
+   "name": "ALDASE-OD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON165",
+   "name": "ALLELIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON264",
+   "name": "ALLYTE AP GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 128.44,
+   "composition": ""
+  },
+  {
+   "code": "LINCON125",
+   "name": "ALLYTE GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON185",
+   "name": "ALLYTE GEL 2GM",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON021",
+   "name": "ALPHALIN INJ 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON103",
+   "name": "ANOL-PLUS TABLET",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON126",
+   "name": "ANOXILIN  60 IN",
+   "pack": "1 × 1 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON213",
+   "name": "ANTHEAL-UP TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON144",
+   "name": "ANTHEL 12 TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON212",
+   "name": "ANTHEL UP  SUSPESUIN",
+   "pack": "1 × 10 ml",
+   "mrp": 54.09,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2036",
+   "name": "ARGILINK 5GM SACHET",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON234",
+   "name": "ARH INJ.2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON170",
+   "name": "ARH-L DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON032",
+   "name": "AUGLINK -CV TAB",
+   "pack": "1 × 6",
+   "mrp": 196.67,
+   "composition": ""
+  },
+  {
+   "code": "LINCON195",
+   "name": "AUGLINK C FORTE SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 144.28,
+   "composition": ""
+  },
+  {
+   "code": "LINCON228",
+   "name": "AUGLINK CV PRO  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON099",
+   "name": "AUGLINK-C DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 63.73,
+   "composition": ""
+  },
+  {
+   "code": "LINCON127",
+   "name": "AZILIN -250 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON258",
+   "name": "AZILIN -XL  200SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 109.68,
+   "composition": ""
+  },
+  {
+   "code": "LINCON171",
+   "name": "AZILIN DS SUSUP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON172",
+   "name": "AZILIN XL 100 SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": 96.5,
+   "composition": ""
+  },
+  {
+   "code": "LINCON269",
+   "name": "AZILIN XL 500 TAB",
+   "pack": "15 tab",
+   "mrp": 125.84,
+   "composition": ""
+  },
+  {
+   "code": "LINCON136",
+   "name": "AZILIN-500MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON211",
+   "name": "AZILIN-XL 200",
+   "pack": "1 × 5",
+   "mrp": 108.98,
+   "composition": ""
+  },
+  {
+   "code": "LINCON217",
+   "name": "AZISTAIC-500",
+   "pack": "1 × 3 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON120",
+   "name": "BILLASI -M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON104",
+   "name": "BILLASI TABLET",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON254",
+   "name": "BILLASI- 40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON091",
+   "name": "BIOKER+ TABS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON175",
+   "name": "BOSE 0.2 TAB",
+   "pack": "1 × 10",
+   "mrp": 50.25,
+   "composition": ""
+  },
+  {
+   "code": "LINCON072",
+   "name": "BOSE 0.3 TAB",
+   "pack": "1 × 10",
+   "mrp": 69.28,
+   "composition": ""
+  },
+  {
+   "code": "LINBTC",
+   "name": "BTC FORTE VAGINAL CAP",
+   "pack": "7",
+   "mrp": 173.44,
+   "composition": ""
+  },
+  {
+   "code": "LINCON207",
+   "name": "CALALIN LOTION 50 ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON123",
+   "name": "CALBONE  D3 TABLETS",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON166",
+   "name": "CALBONE -K2 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON150",
+   "name": "CALBONE D 3 DROP",
+   "pack": "1 × 30 ml",
+   "mrp": 59.94,
+   "composition": ""
+  },
+  {
+   "code": "LINCON241",
+   "name": "CALBONE D3 NANO SHOTS",
+   "pack": "45",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "LINCON151",
+   "name": "CALBONE D3 SACHET",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON272",
+   "name": "CALBONE SUSPENSION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 157.78,
+   "composition": ""
+  },
+  {
+   "code": "LINCON238",
+   "name": "CEFTALIN O 250",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFTAZIDIME"
+  },
+  {
+   "code": "LINCON024",
+   "name": "CEFTALIN O 500 TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": "CEFTAZIDIME"
+  },
+  {
+   "code": "LINCON243",
+   "name": "CEFTALIN-O 250",
+   "pack": "1 × 6",
+   "mrp": 159.09,
+   "composition": "CEFTAZIDIME"
+  },
+  {
+   "code": "LINCON096",
+   "name": "CEPY 0100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON205",
+   "name": "CEPY O 100 DT TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON006",
+   "name": "CEPY O 100DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 172.8,
+   "composition": ""
+  },
+  {
+   "code": "LINCON025",
+   "name": "CEPY O CV SYP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON026",
+   "name": "CEPY O CV TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON002",
+   "name": "CEPY O DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 89.9,
+   "composition": ""
+  },
+  {
+   "code": "LINCON003",
+   "name": "CEPY O DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 113.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON087",
+   "name": "CEPY-O 200TAB",
+   "pack": "1 × 10",
+   "mrp": 205.2,
+   "composition": ""
+  },
+  {
+   "code": "LINCON178",
+   "name": "CEPY-O 50DT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON088",
+   "name": "CEPY-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON223",
+   "name": "CERULIN EAR DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON124",
+   "name": "CHARGE UP CAP",
+   "pack": "",
+   "mrp": 327.64,
+   "composition": ""
+  },
+  {
+   "code": "LINC231",
+   "name": "CHARGE UP PLUS DROP",
+   "pack": "1 × 30 ml",
+   "mrp": 124.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCON040",
+   "name": "CHARGE UP SYRUP",
+   "pack": "200 × 1",
+   "mrp": 216.1,
+   "composition": ""
+  },
+  {
+   "code": "LINCON266",
+   "name": "CLOBAVATE-NM CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 79.03,
+   "composition": ""
+  },
+  {
+   "code": "LINCON161",
+   "name": "CLOBAVATE-S OINT.",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON070",
+   "name": "D FLOUR TAB",
+   "pack": "1 × 10",
+   "mrp": 48.56,
+   "composition": ""
+  },
+  {
+   "code": "LINCON044",
+   "name": "DOLASAFE INJ 1ML",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON078",
+   "name": "DOLASAFE ROLL ON",
+   "pack": "1 × 40 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2015",
+   "name": "DOLSAFE INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON190",
+   "name": "DOMI 6 PLUS",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON047",
+   "name": "DOMI BABY DROP 5ML",
+   "pack": "1 × 5 ml",
+   "mrp": 85.78,
+   "composition": ""
+  },
+  {
+   "code": "LINCON253",
+   "name": "DOMI DT TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON090",
+   "name": "DOMI UP INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 12.72,
+   "composition": ""
+  },
+  {
+   "code": "LINCON176",
+   "name": "DOMI UP SPRAY",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON033",
+   "name": "DOMI-UP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 40.32,
+   "composition": ""
+  },
+  {
+   "code": "LINCON231",
+   "name": "DUPHLINK TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON079",
+   "name": "EAK CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON018",
+   "name": "ELLEPRA M TAB.",
+   "pack": "10 × 1",
+   "mrp": 191.44,
+   "composition": ""
+  },
+  {
+   "code": "LINCON199",
+   "name": "EMICA 100MG",
+   "pack": "1 inj",
+   "mrp": 35,
+   "composition": ""
+  },
+  {
+   "code": "LINCON196",
+   "name": "EMIKA 250MG INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 51.1,
+   "composition": ""
+  },
+  {
+   "code": "LINCON020",
+   "name": "EMIKA 500MG INJ",
+   "pack": "1 vial",
+   "mrp": 116.47,
+   "composition": ""
+  },
+  {
+   "code": "LINCON113",
+   "name": "EMMUFAST + TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON157",
+   "name": "EMMUFAST SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON145",
+   "name": "ENERGY Z POWDER",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2034",
+   "name": "ENERGY Z+ DRINK",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2033",
+   "name": "ENERGY+ DRINK  AAPLE",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON105",
+   "name": "ESCRAB CREAM 60 GM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON191",
+   "name": "ESCRAB LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 106.46,
+   "composition": ""
+  },
+  {
+   "code": "LINCON106",
+   "name": "ESCRAB SOAP 75 GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON052",
+   "name": "ETOCOL MR 4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON250",
+   "name": "ETOCOL-90 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON146",
+   "name": "ETRI 1000 MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON128",
+   "name": "FEMOLINK  CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2017",
+   "name": "FENTI  600CAP",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON232",
+   "name": "FERTILINK TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2018",
+   "name": "FET0N SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 171.28,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2019",
+   "name": "FETON TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON221",
+   "name": "FETON XT DROP.",
+   "pack": "015 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON204",
+   "name": "FETONE-XT SYP",
+   "pack": "1 × 150 ml",
+   "mrp": 197.63,
+   "composition": ""
+  },
+  {
+   "code": "LINCON182",
+   "name": "FINLIN -250TAB",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON229",
+   "name": "FOOTLIN CREAM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON142",
+   "name": "G-FORLIN  2 TAB",
+   "pack": "0 × 15 tab",
+   "mrp": 120.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON034",
+   "name": "G-FORLIN 1  TAB",
+   "pack": "1 × 15",
+   "mrp": 126,
+   "composition": ""
+  },
+  {
+   "code": "LINCON180",
+   "name": "G-FORLIN 3 FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON101",
+   "name": "GV FORLIN -2 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON084",
+   "name": "HALU-S OINTMENT",
+   "pack": "1 × 20 g",
+   "mrp": 244.97,
+   "composition": ""
+  },
+  {
+   "code": "LINCON129",
+   "name": "HEPLIVE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON130",
+   "name": "HISTOLIN -DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2039",
+   "name": "HISTOLIN DX SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 64.31,
+   "composition": ""
+  },
+  {
+   "code": "LINCON162",
+   "name": "HISTOLIN PLUS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON215",
+   "name": "HS-100 INJ",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINIBUN",
+   "name": "IBUN PLUS SUS.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 62.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCON249",
+   "name": "IBUN PLUS SYSPENSION 60ML",
+   "pack": "1 × 60 mml",
+   "mrp": 45.1,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2001",
+   "name": "ISL GRANULES",
+   "pack": "1 × 300 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON167",
+   "name": "ITRALIN 100CAP",
+   "pack": "1 × 10",
+   "mrp": 178.08,
+   "composition": ""
+  },
+  {
+   "code": "LINCON076",
+   "name": "ITRALIN 200CAP",
+   "pack": "1 × 10",
+   "mrp": 235.31,
+   "composition": ""
+  },
+  {
+   "code": "LINCON256",
+   "name": "JAKLIIN 11 SR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "LINCON257",
+   "name": "JAKLIN TAB",
+   "pack": "1010",
+   "mrp": 178.13,
+   "composition": ""
+  },
+  {
+   "code": "LINCON004",
+   "name": "JINK SYRUP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 86.25,
+   "composition": ""
+  },
+  {
+   "code": "LINCON122",
+   "name": "KEZOLIN LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2014",
+   "name": "KODEX L SYP",
+   "pack": "1 × 120 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON056",
+   "name": "KODEX LSYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON065",
+   "name": "KODEX T SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON143",
+   "name": "L-BEX FORTE INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 50.5,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2031",
+   "name": "L-BEX FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2023",
+   "name": "L-BEX OD+ CAP.",
+   "pack": "1 × 100 ml",
+   "mrp": 186,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2021",
+   "name": "L-BEX Z SF SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2022",
+   "name": "L-BEX Z SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2020",
+   "name": "LABLIN 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON273",
+   "name": "LAXAJOY EMULSION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 186.56,
+   "composition": ""
+  },
+  {
+   "code": "LINCON274",
+   "name": "LAXAPLUS-PEG ORAL LIQID 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 328.13,
+   "composition": ""
+  },
+  {
+   "code": "LINCON054",
+   "name": "LINCORT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON086",
+   "name": "LINDOX-L CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON022",
+   "name": "LINZON TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON140",
+   "name": "LIVESAFE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 198,
+   "composition": ""
+  },
+  {
+   "code": "LINCON077",
+   "name": "M-FORLIN 500TAB",
+   "pack": "1 × 10",
+   "mrp": 19.2,
+   "composition": ""
+  },
+  {
+   "code": "LINCON200",
+   "name": "MB 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2032",
+   "name": "MCK-E TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON188",
+   "name": "MCK+ INJ.",
+   "pack": "1 × 5 ml",
+   "mrp": 73.23,
+   "composition": ""
+  },
+  {
+   "code": "LINCON236",
+   "name": "MOBYLE NT TAB",
+   "pack": "1 × 10",
+   "mrp": 206.25,
+   "composition": ""
+  },
+  {
+   "code": "LINCON049",
+   "name": "MOBYLE-P 1500 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON224",
+   "name": "MOMALIN-F CREM 10GM",
+   "pack": "1--10GM",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON074",
+   "name": "MOXILINK -C 1.2 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON173",
+   "name": "MOXILINK C DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON230",
+   "name": "NA CLEAR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON235",
+   "name": "NADILIN GEL 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON051",
+   "name": "NAM COLD CP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON030",
+   "name": "NAM P TAB",
+   "pack": "1 × 10",
+   "mrp": 85.78,
+   "composition": ""
+  },
+  {
+   "code": "LINCON202",
+   "name": "NAM PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON013",
+   "name": "NAM SAFE FORTE SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 81.09,
+   "composition": ""
+  },
+  {
+   "code": "LINCON066",
+   "name": "NAM SAFE SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 57.47,
+   "composition": ""
+  },
+  {
+   "code": "LINCON239",
+   "name": "NAM SAFE-FORTE 75ML",
+   "pack": "1 × 75 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON183",
+   "name": "NAM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON267",
+   "name": "NAM-COLD DC NEW TAB",
+   "pack": "1 × 10",
+   "mrp": 120.94,
+   "composition": ""
+  },
+  {
+   "code": "LINCON179",
+   "name": "NAMCOLD  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON174",
+   "name": "NAMCOLD AF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 82.88,
+   "composition": ""
+  },
+  {
+   "code": "LINCON102",
+   "name": "NAMCOLD AF+ SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 72.28,
+   "composition": ""
+  },
+  {
+   "code": "LINCON055",
+   "name": "NAMCOLD FX SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 94.8,
+   "composition": ""
+  },
+  {
+   "code": "LINCON005",
+   "name": "NAMCOLD FX TAB",
+   "pack": "1 × 10",
+   "mrp": 164.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON117",
+   "name": "NAMCOLD NASAL PAED DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": 44.71,
+   "composition": ""
+  },
+  {
+   "code": "LINCON201",
+   "name": "NAMCOLD NEW TAB",
+   "pack": "1 × 10",
+   "mrp": 72,
+   "composition": ""
+  },
+  {
+   "code": "LINCON259",
+   "name": "NAMCOLD NS  SPRAY 20ML",
+   "pack": "1 × 20 ml",
+   "mrp": 65.7,
+   "composition": ""
+  },
+  {
+   "code": "LINCON007",
+   "name": "NAMCOLD NS DROP",
+   "pack": "1 × 20 ml",
+   "mrp": 65.7,
+   "composition": ""
+  },
+  {
+   "code": "LINCON008",
+   "name": "NAMCOLD PAEDATRIC DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 77.4,
+   "composition": ""
+  },
+  {
+   "code": "LINCON009",
+   "name": "NAMCOLD SR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON010",
+   "name": "NAMCOLD VAPO CAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON011",
+   "name": "NAMCOLD Z FORTE SUSP 250",
+   "pack": "1 × 60 ml",
+   "mrp": 71.9,
+   "composition": ""
+  },
+  {
+   "code": "LINCON012",
+   "name": "NAMCOLD Z SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 67.1,
+   "composition": ""
+  },
+  {
+   "code": "LINCON050",
+   "name": "NAMCOLD-DX SUSP.",
+   "pack": "100 × 1",
+   "mrp": 138,
+   "composition": ""
+  },
+  {
+   "code": "LINCON245",
+   "name": "NASONASE SACHET",
+   "pack": "1 × 15 sachet",
+   "mrp": 20.29,
+   "composition": ""
+  },
+  {
+   "code": "LINCON262",
+   "name": "NASONASE+DEVICE KIT",
+   "pack": "1 × 1 kit",
+   "mrp": 469.69,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2016",
+   "name": "NEO-K INJ",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON156",
+   "name": "NEO-K INJ  NEONATAL",
+   "pack": "1 × 0.5 ml",
+   "mrp": 52.69,
+   "composition": ""
+  },
+  {
+   "code": "LINCON192",
+   "name": "OLEVO-250",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "LINCON097",
+   "name": "OLEVO-500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "LINCON216",
+   "name": "OTOLIN -DX EAR DROP",
+   "pack": "15 ml",
+   "mrp": 89.7,
+   "composition": ""
+  },
+  {
+   "code": "LINCON244",
+   "name": "OTOLIN -H EAR DROPS",
+   "pack": "15 ml",
+   "mrp": 82.8,
+   "composition": ""
+  },
+  {
+   "code": "LINCON247",
+   "name": "OTOLIN AC 2  DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 97.97,
+   "composition": ""
+  },
+  {
+   "code": "LINCON107",
+   "name": "OTOLIN EAR DROP 5 ML",
+   "pack": "1 × 5 ml",
+   "mrp": 127.9,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2007",
+   "name": "OVALINK SR",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2012",
+   "name": "PA 12 TAB",
+   "pack": "1 × 10",
+   "mrp": 73.5,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2013",
+   "name": "PA 120 SYP",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON071",
+   "name": "PA 250 SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 42.21,
+   "composition": ""
+  },
+  {
+   "code": "LINCON1",
+   "name": "PA 650 IR TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2002",
+   "name": "PA 650 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2003",
+   "name": "PA COLD PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON115",
+   "name": "PA-100 PAEDTRIC DROPS 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 28.68,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2005",
+   "name": "PA-COLD FORTE SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2004",
+   "name": "PA-COLD PLUS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON057",
+   "name": "PENTALINK D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON035",
+   "name": "PENTALINK I.V 40MG",
+   "pack": "1 40MG IV",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON226",
+   "name": "PENTALINK-D 30 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON155",
+   "name": "PEP-T 4.5GM INJ",
+   "pack": "1 × 4.5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON209",
+   "name": "PRDLIN 4 TAB",
+   "pack": "0 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON214",
+   "name": "PRDLIN-8 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON114",
+   "name": "PROGUT CAPSULES",
+   "pack": "1 × 10",
+   "mrp": 217.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON118",
+   "name": "PROGUT SACHET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON014",
+   "name": "PROGUT SUSP",
+   "pack": "1 × 5 ml",
+   "mrp": 54.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON132",
+   "name": "PROLIN -N TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2009",
+   "name": "PROLIN 300 SR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON046",
+   "name": "PROLIN 500 MG INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON227",
+   "name": "PROLIN NCR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2008",
+   "name": "PROLIN SPRAY",
+   "pack": "1 × 1 spry",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2037",
+   "name": "PROLIN+200SR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP36",
+   "name": "PROLISER SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2028",
+   "name": "PROTOSOL GOLD POWDER",
+   "pack": "1 × 200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2027",
+   "name": "PRULINK 1 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON194",
+   "name": "PRULINK 2 TAB",
+   "pack": "1 × 10",
+   "mrp": 257.81,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2006",
+   "name": "RIFAFIX 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2025",
+   "name": "ROBILINK DSR",
+   "pack": "1 × 10",
+   "mrp": 112.22,
+   "composition": ""
+  },
+  {
+   "code": "LINCON085",
+   "name": "RYNO AZ NASAL SPRAY",
+   "pack": "1",
+   "mrp": 517.1,
+   "composition": ""
+  },
+  {
+   "code": "LINCON109",
+   "name": "RYNO NASAL SPRAY",
+   "pack": "1 × 100 ml",
+   "mrp": 345.94,
+   "composition": ""
+  },
+  {
+   "code": "LINCON255",
+   "name": "RYNO-OXY NASAL SPRAY",
+   "pack": "1 × 70",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "LINCON138",
+   "name": "SALALIN LOTION 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON027",
+   "name": "SALPHYLIN -M  SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 100.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCON029",
+   "name": "SALPHYLIN LS  SYP",
+   "pack": "1 × 100",
+   "mrp": 98.44,
+   "composition": ""
+  },
+  {
+   "code": "LINCON053",
+   "name": "SALPHYLIN M TAB",
+   "pack": "1 × 10",
+   "mrp": 146.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCON048",
+   "name": "SALPHYLIN PAED DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 64.8,
+   "composition": ""
+  },
+  {
+   "code": "LINCON164",
+   "name": "SERTALIN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON068",
+   "name": "SOLU-M OINT.5GM",
+   "pack": "5 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON082",
+   "name": "SOLU-M OINTMENT 5GM",
+   "pack": "1 × 5 g",
+   "mrp": 108.98,
+   "composition": ""
+  },
+  {
+   "code": "LINCON036",
+   "name": "SOLUDINE LOTION 10",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON015",
+   "name": "SOLUDINE PLUS GARGLE",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON184",
+   "name": "SOLUDINE PLUS LOTION  10   100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 103.22,
+   "composition": ""
+  },
+  {
+   "code": "LINCON031",
+   "name": "SOLUDINE- M PLUS",
+   "pack": "1 × 20 g",
+   "mrp": 79.03,
+   "composition": ""
+  },
+  {
+   "code": "LINCON168",
+   "name": "SPASLIN -D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON116",
+   "name": "SPASLIN PEDIATRIC DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 65.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCON149",
+   "name": "STERILINK 500ML",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON073",
+   "name": "STERILINK GEL 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON220",
+   "name": "STROM PLUS INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "LINCON141",
+   "name": "TEMMY AMH TABLETS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON251",
+   "name": "TEMMY-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON252",
+   "name": "TEMMY-40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON159",
+   "name": "TENDFIX TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON152",
+   "name": "TENLIN  M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON181",
+   "name": "TENLIN  MFORTE  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON153",
+   "name": "TENLIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON112",
+   "name": "TETILIN 20MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON016",
+   "name": "TINNEX CAP",
+   "pack": "1 × 28 cap",
+   "mrp": 620.5,
+   "composition": ""
+  },
+  {
+   "code": "LINCON189",
+   "name": "TINNEX INJ",
+   "pack": "1 × 18 ml",
+   "mrp": 1876.22,
+   "composition": ""
+  },
+  {
+   "code": "LINCON268",
+   "name": "TINWIN CL TABLET",
+   "pack": "1 × 10",
+   "mrp": 365.71,
+   "composition": ""
+  },
+  {
+   "code": "LINCON265",
+   "name": "TINWIN NEW TABLET",
+   "pack": "1 × 10",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "LINCON271",
+   "name": "TINWIN PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 293.6,
+   "composition": ""
+  },
+  {
+   "code": "LINCON169",
+   "name": "TOFLOX -OZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON148",
+   "name": "TP INJECTON",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON075",
+   "name": "TRIAMACORT OINTM.5GM",
+   "pack": "5 × 1",
+   "mrp": 73.59,
+   "composition": ""
+  },
+  {
+   "code": "LINCON119",
+   "name": "TRIFLAME PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON193",
+   "name": "TRIFLAME TAB",
+   "pack": "0 × 10",
+   "mrp": 228.94,
+   "composition": ""
+  },
+  {
+   "code": "LINCON203",
+   "name": "TRIXON  O 100 DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 76.77,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON069",
+   "name": "TRIXON -1000 INJ",
+   "pack": "1 vial",
+   "mrp": 66.64,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON139",
+   "name": "TRIXON 500 INJ.",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON242",
+   "name": "TRIXON MAX DRY SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 399,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON023",
+   "name": "TRIXON S 1.5GM",
+   "pack": "1 vial",
+   "mrp": 182.25,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON198",
+   "name": "TRIXON T 562.5MG INJ",
+   "pack": "1 × 1",
+   "mrp": 121.31,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON058",
+   "name": "TRIXONE -CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON062",
+   "name": "TRIXONE -O 100TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON063",
+   "name": "TRIXONE -O 200 TAB",
+   "pack": "1 × 10",
+   "mrp": 105.05,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON037",
+   "name": "TRIXONE -T INJ",
+   "pack": "1 vial",
+   "mrp": 194.5,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LIN12",
+   "name": "TRIXONE 250INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON059",
+   "name": "TRIXONE O DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 74.2,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON060",
+   "name": "TRIXONE O DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 52.26,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON061",
+   "name": "TRIXONE PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON177",
+   "name": "TRIXONE T INJ 281.25MG",
+   "pack": "",
+   "mrp": 68.06,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON197",
+   "name": "TRIXONE250INJ",
+   "pack": "1 × 250 mh",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON160",
+   "name": "UBAX 40 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON133",
+   "name": "UDILINK TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2038",
+   "name": "UT-TONE SYRUP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON222",
+   "name": "UV CARE + LOTION",
+   "pack": "10424",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON110",
+   "name": "VAST R GOLD CAPSULE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON237",
+   "name": "VAST-R 20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON210",
+   "name": "VITA UP TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON064",
+   "name": "VIVIAN  P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON134",
+   "name": "VIVIAN -A  PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON067",
+   "name": "VIVIAN GEL  30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON019",
+   "name": "VIVIAN PLUS INJ.",
+   "pack": "1 × 1",
+   "mrp": 34.3,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2010",
+   "name": "VIVIAN ROL-ON 40GM",
+   "pack": "1 × 1",
+   "mrp": 138.56,
+   "composition": ""
+  },
+  {
+   "code": "LINCON017",
+   "name": "VIVIAN SPRAY 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON260",
+   "name": "VIVIAN XL SPRAY 55GM",
+   "pack": "1 × 55 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON098",
+   "name": "VIVIAN-Plus tab",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON270",
+   "name": "VIZLAV-GG DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 397,
+   "composition": ""
+  },
+  {
+   "code": "LINCON261",
+   "name": "VIZLAV-GG SACHET",
+   "pack": "1 × 10 sache",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON038",
+   "name": "WAXNIL DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2029",
+   "name": "WAXSOFT EAR DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 63.19,
+   "composition": ""
+  },
+  {
+   "code": "LINCON083",
+   "name": "WERTILIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON111",
+   "name": "WERTILIN-24 SR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON028",
+   "name": "WINTIN PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON039",
+   "name": "WINTIN TAB NEW",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON154",
+   "name": "XAVIX 20MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON135",
+   "name": "ZOLU CREAM  10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON080",
+   "name": "ZOLU CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

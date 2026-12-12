@@ -1,0 +1,667 @@
+{
+ "slug": "dr-reddy-price-list",
+ "name": "Dr Reddy",
+ "sheetName": "Dr Reddy",
+ "aliases": [],
+ "products": [
+  {
+   "code": "DR L014",
+   "name": "ACEBROBID 100MG",
+   "pack": "1 × 10",
+   "mrp": 123.28,
+   "composition": ""
+  },
+  {
+   "code": "DR L051",
+   "name": "ACEBROBID SR 200",
+   "pack": "1 × 10",
+   "mrp": 209.53,
+   "composition": ""
+  },
+  {
+   "code": "DR L048",
+   "name": "ACEBROBID-AC",
+   "pack": "1 × 10",
+   "mrp": 229.69,
+   "composition": ""
+  },
+  {
+   "code": "DR L049",
+   "name": "ACEBROBID-M TAB",
+   "pack": "1 × 10",
+   "mrp": 202.4,
+   "composition": ""
+  },
+  {
+   "code": "DR L030",
+   "name": "ACEROC-P",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB001",
+   "name": "ATARAX 10MG",
+   "pack": "10 tab",
+   "mrp": 59.53,
+   "composition": ""
+  },
+  {
+   "code": "UCB002",
+   "name": "ATARAX 25MG",
+   "pack": "10 tab",
+   "mrp": 106.41,
+   "composition": ""
+  },
+  {
+   "code": "UCB004",
+   "name": "ATARAX DROP",
+   "pack": "15 ml",
+   "mrp": 95.12,
+   "composition": ""
+  },
+  {
+   "code": "UCB005",
+   "name": "ATARAX INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB003",
+   "name": "ATARAX SYP",
+   "pack": "100 ml",
+   "mrp": 151.07,
+   "composition": ""
+  },
+  {
+   "code": "UCB020",
+   "name": "ATAREX ANTI ITCH LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": 591,
+   "composition": ""
+  },
+  {
+   "code": "DRL",
+   "name": "BAXYLINZ-600 TAB",
+   "pack": "1 × 10",
+   "mrp": 381,
+   "composition": ""
+  },
+  {
+   "code": "DR L031",
+   "name": "BECOZINC-G TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L044",
+   "name": "CEFIWOK-100 DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L045",
+   "name": "CEFIWOK-200DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L010",
+   "name": "CEFIWOK-O 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "DR L043",
+   "name": "CIPROLET N 500 TAB",
+   "pack": "1 × 10",
+   "mrp": 44.63,
+   "composition": ""
+  },
+  {
+   "code": "DRLDF6",
+   "name": "DEFZACORT-6 TAB",
+   "pack": "1 × 6",
+   "mrp": 140.62,
+   "composition": ""
+  },
+  {
+   "code": "DR L008",
+   "name": "DIALEX COLD SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 124.92,
+   "composition": ""
+  },
+  {
+   "code": "DR L009",
+   "name": "DIALEX DC+ SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 134.06,
+   "composition": ""
+  },
+  {
+   "code": "UCB018",
+   "name": "DILIGAN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L046",
+   "name": "DR EXCEL D3 CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L054",
+   "name": "DR EXCEL D3 CAP 8 S",
+   "pack": "1 × 8",
+   "mrp": 236.05,
+   "composition": ""
+  },
+  {
+   "code": "DR L007",
+   "name": "ECLOSPAN 15GM CREAM",
+   "pack": "1 × 15 g",
+   "mrp": 176.72,
+   "composition": ""
+  },
+  {
+   "code": "DR L013",
+   "name": "ECLOSPAN 5GM CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM89765",
+   "name": "FLUERMA 150",
+   "pack": "1 × 1",
+   "mrp": 12.64,
+   "composition": ""
+  },
+  {
+   "code": "DR L005",
+   "name": "FM-24 TAB",
+   "pack": "1 × 10",
+   "mrp": 279.6,
+   "composition": ""
+  },
+  {
+   "code": "IBUN",
+   "name": "IBUCLIN SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": 49.69,
+   "composition": ""
+  },
+  {
+   "code": "DR L024",
+   "name": "LEVORAC-500MG TAB",
+   "pack": "1 × 10",
+   "mrp": 93.95,
+   "composition": ""
+  },
+  {
+   "code": "UCB006",
+   "name": "MISTABRON INJ",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MUPIREXIN",
+   "name": "MUPREXIN OINTMENT 15GM",
+   "pack": "1 × 15 m",
+   "mrp": 325,
+   "composition": ""
+  },
+  {
+   "code": "DRLNAP",
+   "name": "NAPRONICE-D 250 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 85.07,
+   "composition": ""
+  },
+  {
+   "code": "DR L040",
+   "name": "NICETAMOL JUNIOR 125MG SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 21.37,
+   "composition": ""
+  },
+  {
+   "code": "32DWDC",
+   "name": "NICETAMOL-AP TAB",
+   "pack": "1 × 10",
+   "mrp": 74.77,
+   "composition": ""
+  },
+  {
+   "code": "DR L055",
+   "name": "NICETAMOL-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 153.39,
+   "composition": ""
+  },
+  {
+   "code": "DRLNIMF",
+   "name": "NICETMOL-MF TAB",
+   "pack": "1 × 10",
+   "mrp": 41.05,
+   "composition": ""
+  },
+  {
+   "code": "DR L006",
+   "name": "NISE -AP TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L032",
+   "name": "NISE AT4 TAB",
+   "pack": "1 × 10",
+   "mrp": 268.82,
+   "composition": ""
+  },
+  {
+   "code": "300",
+   "name": "NISE D GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 163.4,
+   "composition": ""
+  },
+  {
+   "code": "DRL123",
+   "name": "NISE D GEL 50G",
+   "pack": "1 × 55 g",
+   "mrp": 247.66,
+   "composition": ""
+  },
+  {
+   "code": "DR L033",
+   "name": "NISE D SPRAY 35GM",
+   "pack": "1 × 35 g",
+   "mrp": 123.48,
+   "composition": ""
+  },
+  {
+   "code": "DR L034",
+   "name": "NISE-D SPRAY 55GM",
+   "pack": "1 × 55 g",
+   "mrp": 178.39,
+   "composition": ""
+  },
+  {
+   "code": "UCB009",
+   "name": "NOOTROPIL 1200MG",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB008",
+   "name": "NOOTROPIL 800MG",
+   "pack": "30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB010",
+   "name": "NOOTROPIL AMP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB007",
+   "name": "NOOTROPIL INJ",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB0010",
+   "name": "NOOTROPIL SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L019",
+   "name": "OMEZ ANTACID  200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L036",
+   "name": "OMEZ FAST REGULAR",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L028",
+   "name": "OMEZ LAX L LEMON",
+   "pack": "1 × 100 nl",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L053",
+   "name": "OMEZ LAX L SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DRLONC",
+   "name": "ONZEN INJ.1ML",
+   "pack": "1 × 1 ml",
+   "mrp": 12.72,
+   "composition": ""
+  },
+  {
+   "code": "DR L023",
+   "name": "ORO-CV TAB",
+   "pack": "1 × 10",
+   "mrp": 192,
+   "composition": ""
+  },
+  {
+   "code": "DR L003",
+   "name": "PODOXIM-200MG TAB",
+   "pack": "1010",
+   "mrp": 177.84,
+   "composition": ""
+  },
+  {
+   "code": "DR L025",
+   "name": "PODOXIM-CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L011",
+   "name": "POWERCEF-1GM INJ",
+   "pack": "1 × 1 g",
+   "mrp": 67,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "DR L012",
+   "name": "PRACTIN SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 180.71,
+   "composition": ""
+  },
+  {
+   "code": "DR L050",
+   "name": "PRACTIN-4 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 48.46,
+   "composition": ""
+  },
+  {
+   "code": "UCB019",
+   "name": "PREGNIDOXIN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L015",
+   "name": "REBALANZ ORS APPLE",
+   "pack": "1 × 200",
+   "mrp": 31.5,
+   "composition": ""
+  },
+  {
+   "code": "DR L016",
+   "name": "REBALANZ ORS ORANGE",
+   "pack": "1 × 200",
+   "mrp": 31.5,
+   "composition": ""
+  },
+  {
+   "code": "VNM87945",
+   "name": "REBALANZ ORS POWDER 21.GM",
+   "pack": "1 × 21 g",
+   "mrp": 22.19,
+   "composition": ""
+  },
+  {
+   "code": "DRLNEW",
+   "name": "REDIHEALTH 20MG INJ 5ML",
+   "pack": "11AMP.5ML",
+   "mrp": 308.58,
+   "composition": ""
+  },
+  {
+   "code": "DR L035",
+   "name": "REDIHEALTH XT TAB",
+   "pack": "1 × 10",
+   "mrp": 198.5,
+   "composition": ""
+  },
+  {
+   "code": "DRLRIF",
+   "name": "RIFNIMX-200",
+   "pack": "1 × 10",
+   "mrp": 235.78,
+   "composition": ""
+  },
+  {
+   "code": "GP11",
+   "name": "SENQUEL F 100 GM PASTE",
+   "pack": "100 g",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "DR L004",
+   "name": "STYPTOCHROME -E INJ",
+   "pack": "1 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DRLSU",
+   "name": "SUPADROT-40 TAB",
+   "pack": "1 × 15",
+   "mrp": 134.05,
+   "composition": ""
+  },
+  {
+   "code": "DRLDS",
+   "name": "SUPADROT-DS  TAB",
+   "pack": "1 × 15",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
+   "code": "DRL88",
+   "name": "TELMISTA 20 MG TAB",
+   "pack": "1 × 15 tab",
+   "mrp": 61.99,
+   "composition": ""
+  },
+  {
+   "code": "DRL2232",
+   "name": "TELMISTA 80 MG TAB",
+   "pack": "1 × 15",
+   "mrp": 163.78,
+   "composition": ""
+  },
+  {
+   "code": "DRL787",
+   "name": "TELMISTA TAB 40 MG",
+   "pack": "1 × 15",
+   "mrp": 108.95,
+   "composition": ""
+  },
+  {
+   "code": "DR L018",
+   "name": "THROATEASY-GT SYP100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 113.68,
+   "composition": ""
+  },
+  {
+   "code": "DR L057",
+   "name": "TRANCYNENE-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L056",
+   "name": "TRI-CEFURO 500 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L022",
+   "name": "VELOCIT TEST DEVICE",
+   "pack": "1 one",
+   "mrp": 62.38,
+   "composition": ""
+  },
+  {
+   "code": "DR L029",
+   "name": "VELOCIT WASH 100ML",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L052",
+   "name": "VIGHODA 30X TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L020",
+   "name": "VITZBECO CAP",
+   "pack": "1 × 30",
+   "mrp": 58.36,
+   "composition": ""
+  },
+  {
+   "code": "DR L021",
+   "name": "WINOFIT GOLD CAP",
+   "pack": "1 × 15",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "DR L039",
+   "name": "WOKADINE OINTMENT 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 23.3,
+   "composition": ""
+  },
+  {
+   "code": "UCB014",
+   "name": "XYZAL SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB013",
+   "name": "XYZAL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L037",
+   "name": "ZEDEX LONGES ORANGE 10S",
+   "pack": "1 × 10",
+   "mrp": 32.81,
+   "composition": ""
+  },
+  {
+   "code": "DR L047",
+   "name": "ZEDEX LOZENGES GINGER",
+   "pack": "1 × 10",
+   "mrp": 32.81,
+   "composition": ""
+  },
+  {
+   "code": "ZDD",
+   "name": "ZEDEX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 197.48,
+   "composition": ""
+  },
+  {
+   "code": "FCWFC",
+   "name": "ZEDEX-SF 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 190.31,
+   "composition": ""
+  },
+  {
+   "code": "DR L001",
+   "name": "ZOVANTA DSR CAP",
+   "pack": "1 × 15",
+   "mrp": 281.27,
+   "composition": ""
+  },
+  {
+   "code": "DR L002",
+   "name": "ZOVANTA INJ",
+   "pack": "1 × 40 inj",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB011",
+   "name": "ZYRCOLD COUGH SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB012",
+   "name": "ZYRCOLD TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB017",
+   "name": "ZYRTEC DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB015",
+   "name": "ZYRTEC SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UCB016",
+   "name": "ZYRTEC TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

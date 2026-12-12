@@ -1,0 +1,38 @@
+{
+ "slug": "aimill-pharama-price-list",
+ "name": "Aimill Pharama",
+ "sheetName": "AIMILL PHARAMA",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "AMLYCURE DS SYP 1X",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEERI 100 ML 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEERI 200ML 1X",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEERI TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

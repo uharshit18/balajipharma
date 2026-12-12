@@ -1,0 +1,842 @@
+{
+ "slug": "unimarck-price-list",
+ "name": "Unimarck Pharma",
+ "sheetName": "Unimarck",
+ "aliases": [],
+ "products": [
+  {
+   "code": "UMK11",
+   "name": "ADONIA ANTI INCH LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": 390,
+   "composition": ""
+  },
+  {
+   "code": "UMK038",
+   "name": "ADONIA CREAM",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK049",
+   "name": "ADONIA CREAM 100GM",
+   "pack": "100 g",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "UMK053",
+   "name": "ADONIA SOAP",
+   "pack": "75 g",
+   "mrp": 166.39,
+   "composition": ""
+  },
+  {
+   "code": "UMK101",
+   "name": "AMBULAX ET HD",
+   "pack": "1 × 10",
+   "mrp": 60.5,
+   "composition": ""
+  },
+  {
+   "code": "UMK051",
+   "name": "AMBULAX FM",
+   "pack": "1 × 10",
+   "mrp": 79,
+   "composition": ""
+  },
+  {
+   "code": "UMK021",
+   "name": "AMBULAX FM RF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK007",
+   "name": "AMBULAX TAB",
+   "pack": "1 × 15",
+   "mrp": 114,
+   "composition": ""
+  },
+  {
+   "code": "UMK061",
+   "name": "AMBULAX-ET TAB",
+   "pack": "1 × 15",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "UMK062",
+   "name": "AMBULAX-ETM TAB",
+   "pack": "1 × 15",
+   "mrp": 83.44,
+   "composition": ""
+  },
+  {
+   "code": "UMK052",
+   "name": "AMBULAX-HD 15",
+   "pack": "15",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "UMK033",
+   "name": "AMBULAX-HD TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK010",
+   "name": "AMBULAX-M TAB",
+   "pack": "1 × 15",
+   "mrp": 101,
+   "composition": ""
+  },
+  {
+   "code": "UMK006",
+   "name": "AMBULAX-Z 10MG",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK082",
+   "name": "AVITIN PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK045",
+   "name": "AVITIN-7 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "21WEL23",
+   "name": "BACISMART ORAL SUSPENSION",
+   "pack": "15 ml",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "UMK072",
+   "name": "BETAMINE FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK073",
+   "name": "BETAMINE-TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK034",
+   "name": "CALMPAX -ES TAB",
+   "pack": "10",
+   "mrp": 95.91,
+   "composition": ""
+  },
+  {
+   "code": "UMK055",
+   "name": "CALMPAX PM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK058",
+   "name": "CALMPEX-P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK",
+   "name": "CLIN -3 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "UMK094",
+   "name": "CLIN-3 FACE WASH",
+   "pack": "1 × 100 ml",
+   "mrp": 495,
+   "composition": ""
+  },
+  {
+   "code": "UMK005",
+   "name": "CLIN-3 MEDI C BAR",
+   "pack": "g",
+   "mrp": 129,
+   "composition": ""
+  },
+  {
+   "code": "UMK013",
+   "name": "COZYMIN DROP",
+   "pack": "ml",
+   "mrp": 81,
+   "composition": ""
+  },
+  {
+   "code": "UMK088",
+   "name": "COZYMIN DX JUNIORS",
+   "pack": "60 ml",
+   "mrp": 94,
+   "composition": ""
+  },
+  {
+   "code": "UMK066",
+   "name": "COZYMIN FORTE SUS",
+   "pack": "60 ml",
+   "mrp": 103.12,
+   "composition": ""
+  },
+  {
+   "code": "UMK048",
+   "name": "COZYMIN NASAL SPRAY",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK015",
+   "name": "COZYMIN SYP",
+   "pack": "ml",
+   "mrp": 79,
+   "composition": ""
+  },
+  {
+   "code": "UMK050",
+   "name": "COZYMIN VAPOCAPS",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK086",
+   "name": "COZYMIN-AF DROPS",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK085",
+   "name": "COZYMIN-AF SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK014",
+   "name": "COZYMIN-DX SYP",
+   "pack": "ml",
+   "mrp": 109,
+   "composition": ""
+  },
+  {
+   "code": "UNIM262",
+   "name": "COZYMIN-L SUSP",
+   "pack": "1 × 100 ml",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "UMK042",
+   "name": "COZYMIN-S SPRAY",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK002",
+   "name": "COZYMIN+TAB",
+   "pack": "",
+   "mrp": 60.94,
+   "composition": ""
+  },
+  {
+   "code": "UMK027",
+   "name": "CROTEC-EC CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK081",
+   "name": "CROTEC-EC SOFGEL",
+   "pack": "15",
+   "mrp": 205.55,
+   "composition": ""
+  },
+  {
+   "code": "UMK079",
+   "name": "CROTEC-EC SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3UMK",
+   "name": "CROTEC-EC SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK067",
+   "name": "EMISAPAN PLUS SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK074",
+   "name": "EMISPAN-HSYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK093",
+   "name": "ETIMARK -MD 0.50 TAB",
+   "pack": "1 × 10",
+   "mrp": 62.81,
+   "composition": ""
+  },
+  {
+   "code": "UMK064",
+   "name": "ETIMARK 0.25 MG TAB",
+   "pack": "10",
+   "mrp": 47.9,
+   "composition": ""
+  },
+  {
+   "code": "UMK065",
+   "name": "ETIMARK 0.50 MG TAB",
+   "pack": "10",
+   "mrp": 72,
+   "composition": ""
+  },
+  {
+   "code": "UMK092",
+   "name": "ETIMARK-MD 0.25 TAB",
+   "pack": "1 × 10",
+   "mrp": 37.03,
+   "composition": ""
+  },
+  {
+   "code": "UMK076",
+   "name": "FOLCIN-1 INJ",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK029",
+   "name": "FOLCIN-12 INJ",
+   "pack": "combi",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK077",
+   "name": "FOLCIN-2 INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK032",
+   "name": "INSONIA TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "ZOLPIDEM"
+  },
+  {
+   "code": "UMK047",
+   "name": "ISO-CLIN CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK098",
+   "name": "ITRASMART -100MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK099",
+   "name": "ITRASMART -200MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK096",
+   "name": "JUDIORA PASTE",
+   "pack": "1 × 5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK039",
+   "name": "KALZIN 3ML INJ",
+   "pack": "amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK040",
+   "name": "KALZIN 6ML INJ",
+   "pack": "amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK041",
+   "name": "KALZIN DROP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK090",
+   "name": "KALZIN NANO",
+   "pack": "5 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "UMK043",
+   "name": "KALZIN TAB",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK080",
+   "name": "KALZIN-M SOFT.CAP",
+   "pack": "15 cap",
+   "mrp": 274,
+   "composition": ""
+  },
+  {
+   "code": "UMK046",
+   "name": "KALZINE 60K",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK016",
+   "name": "KLORYL-G OINT",
+   "pack": "g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK030",
+   "name": "KLORYL-M CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK023",
+   "name": "KLORYL-M OINT",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK009",
+   "name": "KLORYL-S OINT",
+   "pack": "g",
+   "mrp": 78.66,
+   "composition": ""
+  },
+  {
+   "code": "UNM01",
+   "name": "LULIYES CREAM 10GM",
+   "pack": "1",
+   "mrp": 96.56,
+   "composition": ""
+  },
+  {
+   "code": "UMK097",
+   "name": "LULIYES CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 242.81,
+   "composition": ""
+  },
+  {
+   "code": "UMKLMC",
+   "name": "MARKCEE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK4243",
+   "name": "MELANORM 500-SR",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "UMK063",
+   "name": "MELANORM LITE",
+   "pack": "15 g",
+   "mrp": 490,
+   "composition": ""
+  },
+  {
+   "code": "UMK078",
+   "name": "MELANORM-F",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK035",
+   "name": "MELANORM-HC OINT",
+   "pack": "15 g",
+   "mrp": 128.44,
+   "composition": ""
+  },
+  {
+   "code": "UMK028",
+   "name": "MELANORM-MS",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MLTX",
+   "name": "MELANORM-TX CREAM",
+   "pack": "1",
+   "mrp": 370,
+   "composition": ""
+  },
+  {
+   "code": "UMK10",
+   "name": "MERIDOL-SP TAB.",
+   "pack": "10 × 10",
+   "mrp": 98.91,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "UMK2321",
+   "name": "MERISPAS DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 69,
+   "composition": ""
+  },
+  {
+   "code": "UMK008",
+   "name": "MERISPAS TAB",
+   "pack": "",
+   "mrp": 53.5,
+   "composition": ""
+  },
+  {
+   "code": "UMK071",
+   "name": "MERISPAS-2ML INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK018",
+   "name": "NERVIC CAP",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK095",
+   "name": "NERVIC GOLD INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK004",
+   "name": "NERVIC INJ",
+   "pack": "ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK95",
+   "name": "NERVIC P  CAP",
+   "pack": "1 × 15",
+   "mrp": 309,
+   "composition": ""
+  },
+  {
+   "code": "UMK020",
+   "name": "NERVIC P CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK024",
+   "name": "NERVIC-1500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK017",
+   "name": "NERVIC-G TAB",
+   "pack": "",
+   "mrp": 223,
+   "composition": ""
+  },
+  {
+   "code": "UMK089",
+   "name": "NERVIC-NT TAB",
+   "pack": "10",
+   "mrp": 223,
+   "composition": ""
+  },
+  {
+   "code": "UMK044",
+   "name": "NERVIC-OD CAP",
+   "pack": "10",
+   "mrp": 179,
+   "composition": ""
+  },
+  {
+   "code": "UMK12",
+   "name": "NERVIC-PEA TAB",
+   "pack": "1 × 15",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
+   "code": "UMK026",
+   "name": "NERVIC-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNM02",
+   "name": "NERVIC-PN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK019",
+   "name": "OXYMARK  CD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK036",
+   "name": "PROTOMARK INJ 25",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK037",
+   "name": "PROTOMARK INJ 50",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK068",
+   "name": "PROTOPHEN INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNI1",
+   "name": "PYOGIN  GUM PAINT",
+   "pack": "1 × 18 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK057",
+   "name": "PYOGIN -K GEL",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK97",
+   "name": "PYOGIN-KF GEL 75GM",
+   "pack": "75 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK087",
+   "name": "SALIWASH GEL",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK012",
+   "name": "SERECON TAB",
+   "pack": "10",
+   "mrp": 26,
+   "composition": ""
+  },
+  {
+   "code": "UMK011",
+   "name": "SERECON-D TAB",
+   "pack": "10",
+   "mrp": 27.45,
+   "composition": ""
+  },
+  {
+   "code": "UNM326",
+   "name": "SERECON-M TAB",
+   "pack": "1 × 10",
+   "mrp": 245,
+   "composition": ""
+  },
+  {
+   "code": "UMK059",
+   "name": "SEREPOSE TAB",
+   "pack": "10",
+   "mrp": 39.14,
+   "composition": ""
+  },
+  {
+   "code": "UNIMARKTIN",
+   "name": "TINT BLOK TAB",
+   "pack": "1 × 15",
+   "mrp": 525,
+   "composition": ""
+  },
+  {
+   "code": "UMKTOFA11",
+   "name": "TOFASMART-11",
+   "pack": "1 × 10",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "UMN2343",
+   "name": "TOFASMART-5 TAB",
+   "pack": "1 × 10",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "UMK075",
+   "name": "TRIORA OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UUMR3",
+   "name": "UNIDIC SPRAY",
+   "pack": "1 × 55 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK083",
+   "name": "UNITHROMB OINT",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK091",
+   "name": "VENTIREX -LS SYP",
+   "pack": "100 ml",
+   "mrp": 131,
+   "composition": ""
+  },
+  {
+   "code": "UMK084",
+   "name": "VENTIREX-A  TABS",
+   "pack": "10",
+   "mrp": 119,
+   "composition": ""
+  },
+  {
+   "code": "UMK124",
+   "name": "VENTIREX-AB TABS",
+   "pack": "1 × 10",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "UMK070",
+   "name": "VENTIREX-BR SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK060",
+   "name": "VENTIREX-C SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK123",
+   "name": "VENTIREX-EVT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "VXLSJR",
+   "name": "VENTIREX-LS JR. SYP",
+   "pack": "1",
+   "mrp": 89.5,
+   "composition": ""
+  },
+  {
+   "code": "UMK056",
+   "name": "VENTIREX-PD DROP",
+   "pack": "15 ml",
+   "mrp": 69.8,
+   "composition": ""
+  },
+  {
+   "code": "UMK069",
+   "name": "VICTODERM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WI00001",
+   "name": "WINWAX EAR DROP",
+   "pack": "",
+   "mrp": 137,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,114 @@
+{
+ "slug": "willcare-life-sciences-price-list",
+ "name": "Willcare Life Sciences",
+ "sheetName": "Willcare Life Sciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "WILCR011",
+   "name": "BIFRAX TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR006",
+   "name": "CEFQUIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR008",
+   "name": "CHYMERA 4X GEL",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR009",
+   "name": "CHYMERA BR TAB",
+   "pack": "0 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR003",
+   "name": "CHYMERA GEL-30GM",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR001",
+   "name": "CHYMERA TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR002",
+   "name": "CHYMERA XL INJ",
+   "pack": "1 × 5",
+   "mrp": 64.69,
+   "composition": ""
+  },
+  {
+   "code": "WILCR013",
+   "name": "CLAVEXIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR015",
+   "name": "FEBEXURE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR010",
+   "name": "FLEXOR C TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR007",
+   "name": "LIVOWILL SUSP",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR005",
+   "name": "NEUROBID CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR004",
+   "name": "NEUROBID INJ",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR014",
+   "name": "NEUROBID-D",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WILCR012",
+   "name": "TENDOPLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

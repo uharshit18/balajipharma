@@ -1,0 +1,38 @@
+{
+ "slug": "win-medicare-price-list",
+ "name": "Win Medicare",
+ "sheetName": "WIN-MEDICARE",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "BETADINE GARGALE 100 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BETADINE GARGALE 50m 1X",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM61       ",
+   "name": "BETADINE OINT 1X",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BETADINE SOLUTION 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "cytus-healthcare-price-list",
+ "name": "Cytus Healthcare",
+ "sheetName": "Cytus Healthcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CYTS088013",
+   "name": "CHYMOCYT-AP TAB",
+   "pack": "101",
+   "mrp": 149.06,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088008",
+   "name": "KELDIMAT-PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088005",
+   "name": "LIGAMET - PLUS",
+   "pack": "1 × 10 tab",
+   "mrp": 355.03,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088009",
+   "name": "LIPONIA-HB",
+   "pack": "1 × 10",
+   "mrp": 142,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088001",
+   "name": "PALMISET TAB",
+   "pack": "1",
+   "mrp": 293.63,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088015",
+   "name": "PALMISET-XL",
+   "pack": "1",
+   "mrp": 370,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088002",
+   "name": "POLABRIX TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088010",
+   "name": "RG-PRO SACHET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088011",
+   "name": "TENDOCET-PLUS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088014",
+   "name": "TOC3-MG TAB",
+   "pack": "1 × 10",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088012",
+   "name": "TOC3-PLUS",
+   "pack": "1 × 10",
+   "mrp": 230,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

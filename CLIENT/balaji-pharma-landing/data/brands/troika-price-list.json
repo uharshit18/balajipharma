@@ -1,0 +1,58 @@
+{
+ "slug": "troika-price-list",
+ "name": "Troika Pharma",
+ "sheetName": "Troika",
+ "aliases": [],
+ "products": [
+  {
+   "code": "TRI001",
+   "name": "DYNAPAR AQ INJ",
+   "pack": "1 ml",
+   "mrp": 40.83,
+   "composition": ""
+  },
+  {
+   "code": "TRI003",
+   "name": "DYNAPAR QPS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TRI004",
+   "name": "DYNAPAR TAB",
+   "pack": "10",
+   "mrp": 130.45,
+   "composition": ""
+  },
+  {
+   "code": "TRI006",
+   "name": "DYNAPAR-GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TRI007",
+   "name": "DYNAPARL-LD CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TRI005",
+   "name": "MYONIT SR 2.6",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TRI002",
+   "name": "NUROTROY SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

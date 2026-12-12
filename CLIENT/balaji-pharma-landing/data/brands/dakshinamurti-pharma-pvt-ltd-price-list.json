@@ -1,0 +1,513 @@
+{
+ "slug": "dakshinamurti-pharma-pvt-ltd-price-list",
+ "name": "Dakshinamurti Pharma Pvt Ltd",
+ "sheetName": "Dakshinamurti Pharma Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "DPL052",
+   "name": "CANXI-D TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL001",
+   "name": "CINEOR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL045",
+   "name": "CLOMIEN PLUS TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL048",
+   "name": "CLOMIEN Q 10TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL002",
+   "name": "CLOMIEN-100TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL003",
+   "name": "CLOMIEN-50TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL051",
+   "name": "CLOMIEN-PLUS TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL020",
+   "name": "DAKSCOLD TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL019",
+   "name": "DAKSDRO-MF TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL004",
+   "name": "DAKSMIN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL061",
+   "name": "DAXICAL -C TAB",
+   "pack": "1 × 15",
+   "mrp": 123,
+   "composition": ""
+  },
+  {
+   "code": "DPL039",
+   "name": "DAXICAL D3 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL025",
+   "name": "DAXICAL-1000 TAB",
+   "pack": "15",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "DPL005",
+   "name": "DIGEICE SUSP",
+   "pack": "1 × 70 ml",
+   "mrp": 97.5,
+   "composition": ""
+  },
+  {
+   "code": "DPL024",
+   "name": "EFICIN 200DT",
+   "pack": "10",
+   "mrp": 105.1,
+   "composition": ""
+  },
+  {
+   "code": "DPL021",
+   "name": "EFICIN-AZ  LB TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL026",
+   "name": "EFICIN-O TAB",
+   "pack": "10",
+   "mrp": 133.86,
+   "composition": ""
+  },
+  {
+   "code": "DPL054",
+   "name": "ESSTRIA CREAM",
+   "pack": "50 g",
+   "mrp": 279,
+   "composition": ""
+  },
+  {
+   "code": "DPL033",
+   "name": "FATCLEAN 60TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL034",
+   "name": "FATCLEAN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL014",
+   "name": "FERRIGUARD TAB",
+   "pack": "10",
+   "mrp": 122,
+   "composition": ""
+  },
+  {
+   "code": "DPL042",
+   "name": "FERRIGURD SUSP",
+   "pack": "-150",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL073",
+   "name": "GESTODYNA -20MG TAB",
+   "pack": "1 × 10",
+   "mrp": 699,
+   "composition": ""
+  },
+  {
+   "code": "DPL070",
+   "name": "GESTODYNA 10MG",
+   "pack": "1 × 10",
+   "mrp": 561.56,
+   "composition": ""
+  },
+  {
+   "code": "DPL043",
+   "name": "GESTOFOL PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL013",
+   "name": "GESTOFOL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL060",
+   "name": "GESTOFOL-MD TAB",
+   "pack": "1 × 10",
+   "mrp": 136,
+   "composition": ""
+  },
+  {
+   "code": "DPL064",
+   "name": "GESTOFOL-XT TAB",
+   "pack": "1 × 101",
+   "mrp": 192.5,
+   "composition": ""
+  },
+  {
+   "code": "DPL065",
+   "name": "GESTOPURE 400 SG CAP",
+   "pack": "1 × 10",
+   "mrp": 606,
+   "composition": ""
+  },
+  {
+   "code": "DPL040",
+   "name": "GESTOPURE SR 200TAB",
+   "pack": "1 × 10",
+   "mrp": 336.56,
+   "composition": ""
+  },
+  {
+   "code": "DPL044",
+   "name": "GESTOPURE SR 300 TAB",
+   "pack": "10",
+   "mrp": 473.34,
+   "composition": ""
+  },
+  {
+   "code": "DPL067",
+   "name": "GESTOPURE-200 SG CAP .",
+   "pack": "1 × 10 cap",
+   "mrp": 309.38,
+   "composition": ""
+  },
+  {
+   "code": "DPL006",
+   "name": "HEMOTRAP TAB",
+   "pack": "10",
+   "mrp": 197.8,
+   "composition": ""
+  },
+  {
+   "code": "DPL066",
+   "name": "LACTURGE GRANUNES",
+   "pack": "1 × 200 g",
+   "mrp": 328,
+   "composition": ""
+  },
+  {
+   "code": "DPL062",
+   "name": "LC-ARA COLD TAB",
+   "pack": "10 × 1",
+   "mrp": 45.17,
+   "composition": ""
+  },
+  {
+   "code": "DPL063",
+   "name": "LC-ARA FX TAB",
+   "pack": "10 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL068",
+   "name": "LC-ARA KID SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 103.13,
+   "composition": ""
+  },
+  {
+   "code": "DPL049",
+   "name": "LC-ARA TAB",
+   "pack": "10",
+   "mrp": 54.55,
+   "composition": ""
+  },
+  {
+   "code": "DPL056",
+   "name": "LET HOPE 5.0 TAB",
+   "pack": "1 × 5",
+   "mrp": 237,
+   "composition": ""
+  },
+  {
+   "code": "DPL053",
+   "name": "LET-HOPE 2.5 MG TAB",
+   "pack": "",
+   "mrp": 151,
+   "composition": ""
+  },
+  {
+   "code": "DPL027",
+   "name": "LEVODAKS-500TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL030",
+   "name": "MOXYDAKS -625 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL007",
+   "name": "MOXYDAKS-200DRY",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL046",
+   "name": "MOXYDAKS-400 DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL055",
+   "name": "MOXYDAX 625 TAB",
+   "pack": "1 × 10",
+   "mrp": 192.05,
+   "composition": ""
+  },
+  {
+   "code": "DPL032",
+   "name": "MYONOL-D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL036",
+   "name": "NEURODAKS -MV TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL037",
+   "name": "NEURODAKS 100ML SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL018",
+   "name": "NEURODAKS-FOTRE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL038",
+   "name": "NEURODAKS-P CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL029",
+   "name": "NEURODAKS-SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL031",
+   "name": "PANTODAKS-40TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL071",
+   "name": "PNMDAKS 200TAB",
+   "pack": "1",
+   "mrp": 585.94,
+   "composition": ""
+  },
+  {
+   "code": "DPL072",
+   "name": "PNMDAKS-ER 300",
+   "pack": "1 × 10",
+   "mrp": 799,
+   "composition": ""
+  },
+  {
+   "code": "DPL028",
+   "name": "RABIDAKS -LSR CAP",
+   "pack": "10",
+   "mrp": 134,
+   "composition": ""
+  },
+  {
+   "code": "DPL008",
+   "name": "RABIDAKS-DSR CAP",
+   "pack": "30 ml",
+   "mrp": 90.75,
+   "composition": ""
+  },
+  {
+   "code": "DPL041",
+   "name": "SAFPODAKS 200TAB",
+   "pack": "10",
+   "mrp": 174.28,
+   "composition": ""
+  },
+  {
+   "code": "DPL015",
+   "name": "SAFPODAKS-100DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL022",
+   "name": "SAFPODAKS-CV 100TAB",
+   "pack": "10",
+   "mrp": 106,
+   "composition": ""
+  },
+  {
+   "code": "DPL016",
+   "name": "SAFPODAKS-CV200TAB",
+   "pack": "6",
+   "mrp": 186.66,
+   "composition": ""
+  },
+  {
+   "code": "DPL009",
+   "name": "SAFPODAKS-DRY SYP",
+   "pack": "30 ml",
+   "mrp": 66.56,
+   "composition": ""
+  },
+  {
+   "code": "DPL069",
+   "name": "SUPERISO-SR 40 TAB",
+   "pack": "1 × 10",
+   "mrp": 102.09,
+   "composition": ""
+  },
+  {
+   "code": "DPL023",
+   "name": "TRAUMAP TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL050",
+   "name": "VOMIPOS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL011",
+   "name": "X-ITCOF-ATSYP",
+   "pack": "100 ml",
+   "mrp": 68.06,
+   "composition": ""
+  },
+  {
+   "code": "DPL012",
+   "name": "X-ITCOF-D SYP",
+   "pack": "100 ml",
+   "mrp": 81.47,
+   "composition": ""
+  },
+  {
+   "code": "DPL017",
+   "name": "XCECLO-GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL035",
+   "name": "XCECLO-P TAB",
+   "pack": "10",
+   "mrp": 37.41,
+   "composition": ""
+  },
+  {
+   "code": "DPL010",
+   "name": "XCECLO-SP TAB",
+   "pack": "10",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "DPL057",
+   "name": "XYMOTRIP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DPL058",
+   "name": "XYMOTRIP-BMR  TAB",
+   "pack": "1 × 10",
+   "mrp": 164.06,
+   "composition": ""
+  },
+  {
+   "code": "DPL059",
+   "name": "XYMOTRIP-D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "bennet-pharmaceutical-pvt-ltd-price-list",
+ "name": "Bennet Pharmaceutical Pvt Ltd",
+ "sheetName": "Bennet Pharmaceutical Pvt.Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "BPL004",
+   "name": "ANSET INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL21",
+   "name": "ANSET SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL22",
+   "name": "ANSET TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL003",
+   "name": "ANSET VIAL",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL17",
+   "name": "ANSET-R INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL013",
+   "name": "BENCOLIC TABS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL014",
+   "name": "CIDO TABS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL19",
+   "name": "CLID 150 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL002",
+   "name": "CLID 300 CAPS.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL23",
+   "name": "CLID GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL001",
+   "name": "CLID INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL012",
+   "name": "CLID-VL TABS",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL28",
+   "name": "CLINOPACK 300CAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL27",
+   "name": "CLINOPACK INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL15",
+   "name": "DINIT SOFT CAP",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL005",
+   "name": "DUPOX INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL13",
+   "name": "DUPOX-DT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL14",
+   "name": "MINTUS PLUS SOFT CAP",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL25",
+   "name": "MOSIBA GEL",
+   "pack": "g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL24",
+   "name": "MOSIBA TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL18",
+   "name": "NEUBA- DP CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL12",
+   "name": "NICET TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL10",
+   "name": "RIO-Z POWDER",
+   "pack": "35 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL26",
+   "name": "SELENO GEL",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL20",
+   "name": "SELENO TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL015",
+   "name": "SYL INJ",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL11",
+   "name": "SYL-250 TABS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL006",
+   "name": "SYL-PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL16",
+   "name": "TIXY SOFT CAP",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL09",
+   "name": "TOX EXPECTORANT",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BPL007",
+   "name": "TOX TABS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

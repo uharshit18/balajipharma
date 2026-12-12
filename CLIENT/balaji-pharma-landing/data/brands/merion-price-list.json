@@ -1,0 +1,765 @@
+{
+ "slug": "merion-price-list",
+ "name": "Merion Pharma",
+ "sheetName": "Merion",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MERI077",
+   "name": "ALCID SYP",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI040",
+   "name": "AMBTOL-G CAP",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI025",
+   "name": "AMBTOL-G SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI071",
+   "name": "AMBTOL-G SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI044",
+   "name": "AMBTOL-PSYP",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI054",
+   "name": "ANTIHIST TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AN00002",
+   "name": "ANTIS DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI062",
+   "name": "BACME-CL SUS.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI070",
+   "name": "CALPHI M SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI058",
+   "name": "CALPHI-K2 7 CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI060",
+   "name": "CALPHIROL-D3 SHOT",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI057",
+   "name": "CALPHITROL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CA00002",
+   "name": "CARBIFOL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI017",
+   "name": "CARBIFOL SYP",
+   "pack": "1 × 200",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI034",
+   "name": "CLOBI GEM KT CREM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI014",
+   "name": "CYPODIN SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI002",
+   "name": "DANO LOTION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI049",
+   "name": "DANO SOAP",
+   "pack": "1 × 75",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI022",
+   "name": "DECOLONE-50  INJ",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DE00001",
+   "name": "DEFLAMERI - TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DI00002",
+   "name": "DI-AMOCLOX CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DI00001",
+   "name": "DICLOMERI INJ",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI023",
+   "name": "DICLOMERI-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI008",
+   "name": "DOLMERI-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI043",
+   "name": "DROTAMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI011",
+   "name": "ECOCEFI TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI020",
+   "name": "ECOFLOX-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI056",
+   "name": "ECOFLOX-M SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EC00001",
+   "name": "ECOFLOX-OZ SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EC00002",
+   "name": "ECOFLOX-OZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI003",
+   "name": "ECOWAX E DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI038",
+   "name": "ETOMER TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI064",
+   "name": "ETOR MR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI032",
+   "name": "FEBUMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI066",
+   "name": "FECOBATE-XT SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FO00001",
+   "name": "FOCXI-500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI051",
+   "name": "FUZOLE-150 TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI052",
+   "name": "GLOW FRESH MOUSIRING",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI021",
+   "name": "INFLACARE OINT MENT",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IN00001",
+   "name": "INFLAMERI -TH TAB",
+   "pack": "0 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI028",
+   "name": "INFLAMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI047",
+   "name": "INFLAMERI-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI031",
+   "name": "INFLAMERI-SP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI059",
+   "name": "INFLAMERI-XL TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI076",
+   "name": "ISOMERI-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI012",
+   "name": "ITROMERI-200CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI048",
+   "name": "LAXONAC SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI001",
+   "name": "LEVOMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LI00001",
+   "name": "LIZOMER TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI061",
+   "name": "LIZONA CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LY00001",
+   "name": "LYCOFIT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI030",
+   "name": "LYCOFIT SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI067",
+   "name": "MECOXIB -TH TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00001",
+   "name": "MECOXIB-60TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI036",
+   "name": "MEDOLITE drop",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI065",
+   "name": "MEDOLITE SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI055",
+   "name": "MEKAST-FX TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI063",
+   "name": "MEPA SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI027",
+   "name": "MEPARA 650 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI026",
+   "name": "MEPARA SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI004",
+   "name": "MERICIP-500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00003",
+   "name": "MERICLAV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI033",
+   "name": "MERICLAV BID SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI019",
+   "name": "MERICOBAL -PG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI037",
+   "name": "MERICOBAL ALA CAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI005",
+   "name": "MERICOBAL G TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00008",
+   "name": "MERICOBAL INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00002",
+   "name": "MERIDENT TOOTH PASTE",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI050",
+   "name": "MERIDIL-UR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00004",
+   "name": "MERIFLAM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI016",
+   "name": "MERIFLOX DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI006",
+   "name": "MERIFLOX-100TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00005",
+   "name": "MERIFLOX-200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI035",
+   "name": "MERIFLOX-CV 50SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00009",
+   "name": "MERIHIST SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00010",
+   "name": "MERIHIST TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00011",
+   "name": "MERILIV SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI074",
+   "name": "MERIPLEX-DHA POW",
+   "pack": "1 × 200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI007",
+   "name": "MERISATONE TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MME0001",
+   "name": "MERISLONE-4TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00012",
+   "name": "MERISTONE SUSP",
+   "pack": "1 × 200",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI013",
+   "name": "MERISTONE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI010",
+   "name": "MERISULIDE -MD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI075",
+   "name": "MERIVIT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI069",
+   "name": "MERIVIT-Q10 SOF GEL",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00006",
+   "name": "MERIZITHRO -500TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MME0002",
+   "name": "MERIZITHRO-250TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI029",
+   "name": "MEROSE- E SOFT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ME00007",
+   "name": "MESPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI042",
+   "name": "MEZOLE CREAME",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MO00001",
+   "name": "MONTEMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI053",
+   "name": "MONTMERI SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI079",
+   "name": "MONTMERI SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI078",
+   "name": "MONTMERI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI015",
+   "name": "NACSER GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI018",
+   "name": "NEROBIOTIK E D",
+   "pack": "1 × 5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI046",
+   "name": "PRAL DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI045",
+   "name": "PRAL-40 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI039",
+   "name": "PRAL-40INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RP00001",
+   "name": "R P ZOLE DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI009",
+   "name": "SERIDASE- DP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TR00001",
+   "name": "TRIBACT DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TR00002",
+   "name": "TRIBACT SHAMPOO",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI073",
+   "name": "TRIBACT-PX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI072",
+   "name": "URIMOL SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI024",
+   "name": "UTROMERI SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZY00001",
+   "name": "ZYMERI DROPS",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MERI041",
+   "name": "ZYMERI SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

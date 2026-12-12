@@ -1,0 +1,3285 @@
+{
+ "slug": "coman-price-list",
+ "name": "Coman Pharma",
+ "sheetName": "Coman",
+ "aliases": [],
+ "products": [
+  {
+   "code": "HEAL PH608",
+   "name": "1",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH711",
+   "name": "2",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "31",
+   "name": "AASAN2BX",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ACEPROXY",
+   "name": "ACE-PROXYVON-CR TAB",
+   "pack": "1 × 10",
+   "mrp": 196.44,
+   "composition": ""
+  },
+  {
+   "code": "CNM369",
+   "name": "ACITROM -3 TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM370",
+   "name": "ACITROM -4TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "S2SQW",
+   "name": "ACOGUT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML2369",
+   "name": "AEROCORT R C 60CAP",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5699",
+   "name": "AF KIT",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2S2",
+   "name": "AIRPODS BOAT",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2365",
+   "name": "AKT-4 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "XD2SAX",
+   "name": "ALBUREL-INJ",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM14",
+   "name": "ALERID -D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM15",
+   "name": "ALERID TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ045",
+   "name": "ALERNYL SYP",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML2365",
+   "name": "ALPHACEPT 8 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM113",
+   "name": "ALTHROCIN -500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM012",
+   "name": "ALTHROCIN 250 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM101",
+   "name": "ALTHROCIN SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM693",
+   "name": "ALTRAZ TAB",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "S1XS",
+   "name": "AMICIN 100 INJ",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23678",
+   "name": "AMICIN 250INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMNKL",
+   "name": "AMICIN 500INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SSSSS",
+   "name": "AMIJECT-250 INJ",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM231",
+   "name": "AMLOPRESS L TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "26666.",
+   "name": "AMLOVAS 5MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG099",
+   "name": "AMNI SENSE KIT",
+   "pack": "kit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "31AIMN",
+   "name": "AMPILOX -1GM INJ.",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "211DW",
+   "name": "AMPILOX C 500INJ",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL36",
+   "name": "ARCHITOL INJ  6 LC",
+   "pack": "1 × 6 i",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SCIPLLA",
+   "name": "ASTHALIN -4MG TAB",
+   "pack": "1 × 45",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM33",
+   "name": "ASTHALIN EXP.SYP",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM26",
+   "name": "ASTHALIN SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM159",
+   "name": "ATORVA 10MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM123",
+   "name": "AUGMENTIN DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AUG",
+   "name": "AUGMENTIN-DDS SUSP.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5649",
+   "name": "AVAS 40 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MAS020",
+   "name": "AYUCOF SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM112",
+   "name": "AZITHRAL -250 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM36",
+   "name": "AZITHRAL -EYE OINT",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM036",
+   "name": "AZITHRAL -JR TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM124",
+   "name": "AZITRAL -500TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM46",
+   "name": "B-CIN",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CML5689",
+   "name": "BADY  SUSP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2S1",
+   "name": "BANDY SUSP.10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SNKLP",
+   "name": "BATH TOWEL.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "0021",
+   "name": "BED SHEET",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SCAB",
+   "name": "BETA STIL 8MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM59",
+   "name": "BETADINE -SOLUTIOIN",
+   "pack": "100 ml",
+   "mrp": 103.95,
+   "composition": ""
+  },
+  {
+   "code": "BETADINE2",
+   "name": "BETADINE GARGALE 100ML",
+   "pack": "1 × 100",
+   "mrp": 329,
+   "composition": ""
+  },
+  {
+   "code": "COM60",
+   "name": "BETADINE SCRUB",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM61",
+   "name": "BETADINE-OINT 10",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM28",
+   "name": "BETAMIL GM OINT",
+   "pack": "-20GM",
+   "mrp": 54.1,
+   "composition": ""
+  },
+  {
+   "code": "COM66",
+   "name": "BETHADOXIN -12 SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM34",
+   "name": "BEXITRIN TOTAL",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM64",
+   "name": "BGR-34 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM05",
+   "name": "BIOGARACIN 80 INJ.",
+   "pack": "1 vail",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM04",
+   "name": "BIOTAX -1GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "COM02",
+   "name": "BIOTAX 250MG. VAIL",
+   "pack": "1 vail",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "COM03",
+   "name": "BIOTAX 500MG. VAIL",
+   "pack": "1 vail",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "25",
+   "name": "BLANKET",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC059",
+   "name": "BLUDROX-LB 125MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC060",
+   "name": "BLUDROX-LB 250MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC061",
+   "name": "BLUDROX-LB 500MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC036",
+   "name": "BLUDROX-P-125-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP018",
+   "name": "BLUDRYL COUGH SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP034",
+   "name": "BLUE HIST SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP033",
+   "name": "BLUEFER XT SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP030",
+   "name": "BLUEFER XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP0554",
+   "name": "BLUEMOL 250",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP029",
+   "name": "BLUENAC GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP028",
+   "name": "BLUENAC TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC076",
+   "name": "BLUMOX CA KID TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC064",
+   "name": "BLUMOX D XL CAPS",
+   "pack": "1 × 6 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC003",
+   "name": "BLUMOX-LB-500 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC045",
+   "name": "BLUMOX-XL CAP.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WQDD",
+   "name": "BONEDIET PLUS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "XDWQ",
+   "name": "BP DIGITAL",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM237",
+   "name": "BP MERCURY  DAIMOND",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DRREDD1",
+   "name": "BROZEDEX SF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 206.44,
+   "composition": ""
+  },
+  {
+   "code": "DR L1",
+   "name": "BROZEDEX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 195.16,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL25",
+   "name": "BUDAMATE 200TRANCAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM89798",
+   "name": "BUDATE 0.5",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "354444",
+   "name": "BUSCOGEST INJ.",
+   "pack": "1 × 2 ml",
+   "mrp": 12,
+   "composition": ""
+  },
+  {
+   "code": "3WQDQWD",
+   "name": "C-TAX 1GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 41.95,
+   "composition": ""
+  },
+  {
+   "code": "CCT15",
+   "name": "CACHTAX -TZ  INJ 1GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML23",
+   "name": "CADIDOX 200 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMN235",
+   "name": "CADIZ DOAX -100TAB",
+   "pack": "1 × 8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23695",
+   "name": "CALADRYL LOT",
+   "pack": "1 × 65 nl",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ012",
+   "name": "CALCIUM PANTHOTHETE",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11JB",
+   "name": "CALPOL 650 TAB",
+   "pack": "1 × 10",
+   "mrp": 32.24,
+   "composition": ""
+  },
+  {
+   "code": "CANE2",
+   "name": "CANESTEN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "345JJ",
+   "name": "CANFIX",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SSS",
+   "name": "CANVAS BAG",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM8976",
+   "name": "CARBOPROST 250INJ",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "455332NN",
+   "name": "CATHY I V CANN 22G",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL031",
+   "name": "CAVIT SYP",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL102",
+   "name": "CAZITHRO 100 MG SYP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL106",
+   "name": "CAZITHRO 200MG SUSP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL103",
+   "name": "CAZITHRO 250 MG TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL104",
+   "name": "CAZITHRO 500MG",
+   "pack": "3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON186",
+   "name": "cc",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC012",
+   "name": "CEBRAN- EYE DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC027",
+   "name": "CEBRAN-TN-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM56453",
+   "name": "CEFTATE 200DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET021",
+   "name": "CELLUFLAM -P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET002",
+   "name": "CELLUFLAM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP031",
+   "name": "CETBLUE-L",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM231A",
+   "name": "CFODLIKE-200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "0145",
+   "name": "CHARGING CABLE TRI PIN",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM3693",
+   "name": "CHILDRYL SYP NEO",
+   "pack": "1 × 60 ml",
+   "mrp": 101.5,
+   "composition": ""
+  },
+  {
+   "code": "GIGT",
+   "name": "CHOPPER ELECTRIC",
+   "pack": "1 × 1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2356",
+   "name": "CILAMET-XL 25 TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM74",
+   "name": "CINAREST PLUS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM73",
+   "name": "CINAREST SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "155",
+   "name": "CIPLOX 500MG TAB",
+   "pack": "1 × 10",
+   "mrp": 45.36,
+   "composition": ""
+  },
+  {
+   "code": "COM20",
+   "name": "CIPLOX EYE OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM42",
+   "name": "CIPLOX-TZ",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AAA1A3.A",
+   "name": "CIR ADULT DIAP.PANTS-M 10",
+   "pack": "1 × 1",
+   "mrp": 467.81,
+   "composition": ""
+  },
+  {
+   "code": "CLASP",
+   "name": "CLARIBID 250MG TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET019",
+   "name": "CLAVITEK DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET007",
+   "name": "CLAVITEK KID TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "004WSS",
+   "name": "CLIZA INJ 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM52",
+   "name": "CLOBETAMIL-G CREAM",
+   "pack": "20 g",
+   "mrp": 50.77,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL",
+   "name": "CLONAFIT BETA 10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "32563",
+   "name": "CLONOFIT-0.25 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM09",
+   "name": "CLOPITAB A150",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM56456",
+   "name": "CLOPITAB CV GOLD 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GDDBB",
+   "name": "COLGATE 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 76,
+   "composition": ""
+  },
+  {
+   "code": "COM48",
+   "name": "COLGATE 50GM",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SQWS",
+   "name": "COLION-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CO00001",
+   "name": "COMBIGAN DROPS",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL073",
+   "name": "COMBILOX CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL008",
+   "name": "COMBILOX INJ 1GM",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL010",
+   "name": "COMBILOX INJ 250",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL009",
+   "name": "COMBILOX INJ 500",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL012",
+   "name": "COMBILOX KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL011",
+   "name": "COMBILOX LB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM68",
+   "name": "COMBUTOL 600 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM39",
+   "name": "CONCOR 5MG  TAB",
+   "pack": "10",
+   "mrp": 132.19,
+   "composition": ""
+  },
+  {
+   "code": "COM2132",
+   "name": "CONCOR AM 2.5 TAB",
+   "pack": "1 × 10",
+   "mrp": 100.63,
+   "composition": ""
+  },
+  {
+   "code": "COP099",
+   "name": "CONCOR AM 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM212",
+   "name": "CONCOR COR 2.5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM8978",
+   "name": "CONCOR T 2.5MG",
+   "pack": "1 × 10",
+   "mrp": 138.7,
+   "composition": ""
+  },
+  {
+   "code": "WDGIDT",
+   "name": "CONTAINER SET OF 5",
+   "pack": "15 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RNB120",
+   "name": "CONTIFLO-OD CAP.1 30",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SGL020",
+   "name": "CONTRAMAL-100Mg-INJ.",
+   "pack": "52 ml",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "SGL015",
+   "name": "CONTRAMAL-50 INJ.",
+   "pack": "51 ml",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "SGL021",
+   "name": "CONTRAMAL-50Mg CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "SGL025",
+   "name": "CONTRAMOL-DT-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT HEALING",
+   "name": "COOKER 5LTR",
+   "pack": "1 gift",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "5WW",
+   "name": "COPPER BOTTLE",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM12",
+   "name": "COSCOPIN PAED",
+   "pack": "50 ml",
+   "mrp": 115.37,
+   "composition": ""
+  },
+  {
+   "code": "CNM2376",
+   "name": "COSCOPIN PLUS NEW",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "REX035",
+   "name": "CRIXAN-250-TAB.",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "REX027",
+   "name": "CRIXAN-OD-TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CROCINLOZ",
+   "name": "CROCIN COF   THROAT LOZ.",
+   "pack": "1 × 10",
+   "mrp": 36,
+   "composition": ""
+  },
+  {
+   "code": "CROCIN650",
+   "name": "CROCIN-650MG TAB",
+   "pack": "1 × 15",
+   "mrp": 32.28,
+   "composition": ""
+  },
+  {
+   "code": "CNML23698",
+   "name": "CYRA TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT1",
+   "name": "DAMRU STOOL",
+   "pack": "1 × 1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM6",
+   "name": "DETOLL",
+   "pack": "1 × 75",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMPL",
+   "name": "DETTOL ANTSEPTIC",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ052",
+   "name": "DIBACT 250MG INJ",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC033",
+   "name": "DICLOTAL  VIAL",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC068",
+   "name": "DICLOTAL DT TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC088",
+   "name": "DICLOTAL-XP TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM011",
+   "name": "DIGENE ORANGE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "5332",
+   "name": "DINNER SET",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM49",
+   "name": "DIPSALIC F CREAM",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "565",
+   "name": "DISPO 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BNK6",
+   "name": "DOLOFORCE INJ 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM71",
+   "name": "DOLOGEL CT CREAM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP51",
+   "name": "DOLOGEL GEL",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC079",
+   "name": "DOMIPREN CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23",
+   "name": "DOUBLE BED SHEET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM129",
+   "name": "DUOLIN RESP",
+   "pack": "1 × 5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM13",
+   "name": "DV-2K",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM48796",
+   "name": "DVN-40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM683",
+   "name": "DVN-80 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN01",
+   "name": "DYTOR 10 TAB",
+   "pack": "1 × 15",
+   "mrp": 209.15,
+   "composition": ""
+  },
+  {
+   "code": "CMN02",
+   "name": "DYTOR PLUS 20 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM372",
+   "name": "E-MAL-75ML",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM50",
+   "name": "ECONORM SACH",
+   "pack": "10 sa",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "321JS",
+   "name": "ECOSPRIN 75 MG TAB",
+   "pack": "1 × 14 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM562",
+   "name": "ECOSPRIN AV 150 CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "325WW",
+   "name": "ECOSPRIN AV 75",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM660",
+   "name": "ECOSPRIN AV75 20",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM968",
+   "name": "ECOSPRIN GOLD 20 CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMM12",
+   "name": "ECOSPRIN GOLD 20 TAB",
+   "pack": "1 × 15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM53",
+   "name": "ELDOPER CAP",
+   "pack": "10",
+   "mrp": 59.6,
+   "composition": ""
+  },
+  {
+   "code": "ILL",
+   "name": "ELECTRAL 21.8 GM",
+   "pack": "1 × 1",
+   "mrp": 23.2,
+   "composition": ""
+  },
+  {
+   "code": "SVIG104",
+   "name": "ELFERRI S 100 INJ",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM30",
+   "name": "ENCEF PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM03",
+   "name": "ENTALIV-.05 TAB",
+   "pack": "1 × 030",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM58",
+   "name": "ESIFLO 250MG",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLP024",
+   "name": "ESODBLUE CAPS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "00",
+   "name": "ETOCO TH",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM10",
+   "name": "ETOVA ER600TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM70",
+   "name": "EVION   LC TAB",
+   "pack": "1",
+   "mrp": 64.54,
+   "composition": ""
+  },
+  {
+   "code": "COM41",
+   "name": "EVION  200 CAP",
+   "pack": "10",
+   "mrp": 23.1,
+   "composition": ""
+  },
+  {
+   "code": "COM21",
+   "name": "EVION -400CAP",
+   "pack": "1 × 20 cap",
+   "mrp": 98.52,
+   "composition": ""
+  },
+  {
+   "code": "COM40",
+   "name": "EVION PED DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC087",
+   "name": "EXTACEF LB SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC030",
+   "name": "EXTACEF-200-TAB.",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC025",
+   "name": "EXTACEF-250MG-INJ.",
+   "pack": "1 vail",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC040",
+   "name": "EXTACEF-500MG-INJ.",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC122",
+   "name": "EXTACEF-P DROPS",
+   "pack": "10ML.",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "FALN  S",
+   "name": "FALCINIL INJ",
+   "pack": "1 × 1 vaial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2369",
+   "name": "FAVIJACK -400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM35",
+   "name": "FEBREX-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 111,
+   "composition": ""
+  },
+  {
+   "code": "CNM2368",
+   "name": "FERAVIR 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL028",
+   "name": "FERIPRO SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL098",
+   "name": "FERIPRO Z CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM69869",
+   "name": "FIBROCEDE 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM67",
+   "name": "FIGHTON TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT",
+   "name": "FLASK SET",
+   "pack": "15 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2362",
+   "name": "FLAVEDON MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "132",
+   "name": "FORACORT 200 INHAL",
+   "pack": "1 × 1",
+   "mrp": 184.57,
+   "composition": ""
+  },
+  {
+   "code": "CJKL",
+   "name": "FORACORT 400RC",
+   "pack": "1 × 30",
+   "mrp": 224.27,
+   "composition": ""
+  },
+  {
+   "code": "COM11",
+   "name": "FRUCILAC DS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN23698",
+   "name": "FRUTOLYTE LEMON",
+   "pack": "1 × 104",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML236",
+   "name": "FRUTOLYTE ORANGE",
+   "pack": "1 × 104",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WDW2DQW",
+   "name": "GARAM MASALA 1PKT",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM269",
+   "name": "GELUSIL MPS",
+   "pack": "1 × 8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WFWFWF",
+   "name": "GEMER-1",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM87989",
+   "name": "GESTROL GEL 1.125GM",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "212",
+   "name": "gift HEATER",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "211LACK",
+   "name": "GIFT PENDING HEALING",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ139",
+   "name": "GLORIFLEX 4TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ135",
+   "name": "GLORIFLEX 8MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNN98979",
+   "name": "GLUCONORM SR 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FGV1",
+   "name": "GLUCUNORM G-2 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GNP1",
+   "name": "GLUCUNORM G1",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM3569",
+   "name": "GLUMARK TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL029",
+   "name": "GYNECEF 200TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL026",
+   "name": "GYNECEF 50MG SYP",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG106",
+   "name": "GYNOTOCIN INJ  5IU",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "343HH",
+   "name": "HAND SANATIZER 5LTR",
+   "pack": "1 × 5 L",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IUHU21",
+   "name": "HAND TOWEL",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HGC500",
+   "name": "HEALING GIFT",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC063",
+   "name": "HIBESOR-50MG.TAB.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM98695",
+   "name": "HYCORT 100MG INJ",
+   "pack": "1 × 100 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SGL106",
+   "name": "HYDENT PRO PAST",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "VNM236",
+   "name": "HYDROHEAL -AM CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WWWCC",
+   "name": "I R L 500",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2D2",
+   "name": "I V SET",
+   "pack": "1 × 50",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM043",
+   "name": "IBUGESIC PLUS TAB",
+   "pack": "1 × 100 ml",
+   "mrp": 34.3,
+   "composition": ""
+  },
+  {
+   "code": "CNM969639",
+   "name": "IBUGESIC-PLUS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 49.19,
+   "composition": ""
+  },
+  {
+   "code": "INV01",
+   "name": "INVOLYM CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM56",
+   "name": "IODEX 8GM",
+   "pack": "8 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM78788",
+   "name": "IPRAZEST RESP",
+   "pack": "1 via",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "551",
+   "name": "IRON JAIPAN",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5691",
+   "name": "ISONORM 300SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SSS",
+   "name": "JAKET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM194",
+   "name": "JUBI-R  INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "00S2XS",
+   "name": "JUICER",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMKLP",
+   "name": "K-BIND POWD",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DD1W",
+   "name": "KARLOP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM47",
+   "name": "KETOROL-DT TAB",
+   "pack": "15",
+   "mrp": 201.05,
+   "composition": ""
+  },
+  {
+   "code": "DQDQDQD",
+   "name": "KETOSAFE-DS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1234",
+   "name": "LEATHER BELT",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM36",
+   "name": "LEON 500MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "COM37",
+   "name": "LEON-OZ  TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "COM27",
+   "name": "LEVOLIN SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2367",
+   "name": "LIBOTRYP 12.5MG TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088006",
+   "name": "LIPOFOL-HB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SAS",
+   "name": "LITTLE COMF PANTS NB 11",
+   "pack": "1 × 11",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "COM2535",
+   "name": "LIVOGEN GUMMIES",
+   "pack": "1 × 30",
+   "mrp": 599,
+   "composition": ""
+  },
+  {
+   "code": "CNMKPLOI",
+   "name": "LOBAZAM MD TAB 5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN55",
+   "name": "LONAZEP 0.5 TAB 15",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL101",
+   "name": "LOOBID 100ML I.V.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SUN DYO004",
+   "name": "LOROX-OD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 179.06,
+   "composition": ""
+  },
+  {
+   "code": "CNMLP36",
+   "name": "LOX VISCOUS 2 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML3636",
+   "name": "LOX10 SPRAY",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT 1",
+   "name": "LUNCH BOX",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML36",
+   "name": "LUPENOX 60MG  .06ML",
+   "pack": "1 × 1 inj",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM12",
+   "name": "LUPINOX 40MG .0.4ML",
+   "pack": "1 × 1 inj",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET006",
+   "name": "LYMOCAP SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL089",
+   "name": "MALIZET INJ",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM267",
+   "name": "MARTIFUR -MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MAS018",
+   "name": "MAS PROTOMA",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET017",
+   "name": "MEFITEK-P SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2397",
+   "name": "MENOCTYL  40TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMK256",
+   "name": "METWON-R 2.5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMNDA12",
+   "name": "MOMYLAC 400GM",
+   "pack": "1 × 400 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM130",
+   "name": "MONTAIR LC KID SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD123",
+   "name": "MONTIAR LC KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMNMNN",
+   "name": "MONUROL SACHET 8GM",
+   "pack": "1 × 8 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM62",
+   "name": "MOXIFLO",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM18",
+   "name": "MUCIANE GEL MINT",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "N95",
+   "name": "N-95 MASK",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM564",
+   "name": "NATUROLAX A 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23691",
+   "name": "NATUROLEX  A 300GM",
+   "pack": "1 × 300 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2316",
+   "name": "NAYASA CANE 5L",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM22",
+   "name": "NEUROBION FORT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM23",
+   "name": "NEUROBION FORTE RF INJ",
+   "pack": "2 ml",
+   "mrp": 20.42,
+   "composition": ""
+  },
+  {
+   "code": "EGEGET",
+   "name": "NEW OKACET",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM9869",
+   "name": "NEWTEL AM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM06",
+   "name": "NEXPRO RD 40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM43",
+   "name": "NORFLOX-TZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM65",
+   "name": "NORMAXIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WDQW3",
+   "name": "NOVOMIX 30 PENFILL",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM33334",
+   "name": "NYCIL COOL HERBAL",
+   "pack": "1 × 150 g",
+   "mrp": 50,
+   "composition": ""
+  },
+  {
+   "code": "BLC065",
+   "name": "O-CEBRAN 200MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC202",
+   "name": "O-CEBRAN 200MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC78",
+   "name": "O-CEBRAN TN",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC074",
+   "name": "O-CEBRAN-M SUSP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL033",
+   "name": "O-NE CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM8693",
+   "name": "ODOXIL 500TAB",
+   "pack": "1",
+   "mrp": 71.65,
+   "composition": ""
+  },
+  {
+   "code": "ODOXIL250",
+   "name": "ODOXIL-250MG TAB",
+   "pack": "1 × 10",
+   "mrp": 62.4,
+   "composition": ""
+  },
+  {
+   "code": "DQDQQ",
+   "name": "OKACET TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM16",
+   "name": "OMEZ  40 inj",
+   "pack": "40 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM31",
+   "name": "OMEZ INSTA",
+   "pack": "5.9G SACH",
+   "mrp": 16.17,
+   "composition": ""
+  },
+  {
+   "code": "DR22",
+   "name": "OMEZ-O SUSP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM12123",
+   "name": "OMNACORTIL 20 TAB",
+   "pack": "1 × 10",
+   "mrp": 25.77,
+   "composition": ""
+  },
+  {
+   "code": "COM1234",
+   "name": "OMNACORTIL 5 TAB",
+   "pack": "1 × 10",
+   "mrp": 7.23,
+   "composition": ""
+  },
+  {
+   "code": "COM",
+   "name": "OMNACORTIL-10MG",
+   "pack": "1 × 10",
+   "mrp": 12.8,
+   "composition": ""
+  },
+  {
+   "code": "BLP014",
+   "name": "ORNI OZ IV",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3T",
+   "name": "PACKING CLIP",
+   "pack": "1 × 1",
+   "mrp": 131.69,
+   "composition": ""
+  },
+  {
+   "code": "CIL035",
+   "name": "PAMAGIN C SYP.",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL036",
+   "name": "PAMAGIN C TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL034",
+   "name": "PAMAGIN PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "32S2S",
+   "name": "PANTOCAB-40",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "214",
+   "name": "PARI-CR PLUS TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "52PPR",
+   "name": "PATI ROLL 5KG",
+   "pack": "15 kg",
+   "mrp": 249.14,
+   "composition": ""
+  },
+  {
+   "code": "COM51",
+   "name": "PEDICLORYL  SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CVKL",
+   "name": "PEN SET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2SS",
+   "name": "PENTIDS 400",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "639",
+   "name": "PERFUME 50ML",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "15415",
+   "name": "PHENYLE 5 LTR",
+   "pack": "15 L",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2396",
+   "name": "PICLIN SYP 150ML",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DQDQD",
+   "name": "PLACIDA PLUS",
+   "pack": "1 × 10",
+   "mrp": 144.27,
+   "composition": ""
+  },
+  {
+   "code": "1236",
+   "name": "PLANEP -T 10 KIT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL006",
+   "name": "PNZ FAST 40 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN4",
+   "name": "POLARAMINE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM44",
+   "name": "POLIBION LC SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC25",
+   "name": "POLYBIAN-A INJ.",
+   "pack": "2 ml",
+   "mrp": 25.78,
+   "composition": ""
+  },
+  {
+   "code": "COM29",
+   "name": "POLYBION SF SYP",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2300",
+   "name": "POWERCEF S 1.5GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CNM299",
+   "name": "PRAX A 75",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM234",
+   "name": "PREGADOC-NT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1",
+   "name": "PREXA A 75 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLL024",
+   "name": "PRICLAV 375MG TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NMK01",
+   "name": "PRIMOCORT 100INJ",
+   "pack": "1 vial",
+   "mrp": 47.83,
+   "composition": ""
+  },
+  {
+   "code": "CNM23657",
+   "name": "PROLOMET XL 25 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG105",
+   "name": "PROVIGIL 2000IU",
+   "pack": "amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMKLPO",
+   "name": "PUBERGEN HP NU 500IU",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11IS",
+   "name": "PULSE OXIMETER",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM72",
+   "name": "PYZINA -750MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "PYRAZINAMIDE"
+  },
+  {
+   "code": "CNM243",
+   "name": "R-CINEX   E TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM244",
+   "name": "R-CINEX KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM69",
+   "name": "R-CINEX-600MG TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT21",
+   "name": "RAINSUIT FOCUS.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RZMD2",
+   "name": "RAMCET -D TAB",
+   "pack": "1 × 10",
+   "mrp": 128.44,
+   "composition": ""
+  },
+  {
+   "code": "RMCETD",
+   "name": "RAMCET-D JR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM07",
+   "name": "RAMISTAR 2.5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM63",
+   "name": "RAMITORVA CAP",
+   "pack": "10",
+   "mrp": 53.11,
+   "composition": ""
+  },
+  {
+   "code": "CIL040",
+   "name": "RE-CART CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM326",
+   "name": "REALME C25S",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "VNM193",
+   "name": "REDYX 100 MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RMS",
+   "name": "REEM ALL70GSM",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SUN DYO001",
+   "name": "REFLORA-R SACHET",
+   "pack": "1 sac",
+   "mrp": 41.29,
+   "composition": ""
+  },
+  {
+   "code": "CNM2361",
+   "name": "RELENT  TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM232",
+   "name": "REMIWIN INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SUN DYO002",
+   "name": "REMUNE-AL SACHET",
+   "pack": "1 × 1",
+   "mrp": 33.81,
+   "composition": ""
+  },
+  {
+   "code": "CNM122.",
+   "name": "RESODIM 15 TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23656",
+   "name": "RESWAS SYP",
+   "pack": "1 × 120 ml",
+   "mrp": 163.44,
+   "composition": ""
+  },
+  {
+   "code": "DR23",
+   "name": "RESWAS-LS SYP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 135.23,
+   "composition": ""
+  },
+  {
+   "code": "COM55",
+   "name": "REVIRO 300MG TAB",
+   "pack": "-30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN21",
+   "name": "RIDOL TAB",
+   "pack": "1 × 10",
+   "mrp": 21.68,
+   "composition": ""
+  },
+  {
+   "code": "0SWE",
+   "name": "ROMOSANS 5ML",
+   "pack": "15 cc",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM7859",
+   "name": "ROMSNOS 3ML SYRINGE",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML23659",
+   "name": "ROSAVE 20MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM659",
+   "name": "ROSEDAY GOLD 20 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "30049099FW",
+   "name": "ROSUWON GOLD 20  CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2DWD",
+   "name": "ROZUCOR ASP",
+   "pack": "1 × 10",
+   "mrp": 101.53,
+   "composition": ""
+  },
+  {
+   "code": "BLP008",
+   "name": "SABACEF INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "24",
+   "name": "SANDWICH TOASTER",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL115",
+   "name": "SARGING CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL116",
+   "name": "SARGING POWDER",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM001",
+   "name": "SARIDON TAB",
+   "pack": "1 × 10",
+   "mrp": 51.55,
+   "composition": ""
+  },
+  {
+   "code": "CNK12",
+   "name": "SCALP VEIN SET22",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP09",
+   "name": "SENQUEL 100 GM PASTE",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM133",
+   "name": "SENQUEL PASTE",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM213",
+   "name": "SENSODENT KF 125GM",
+   "pack": "1 × 100 g",
+   "mrp": 148.13,
+   "composition": ""
+  },
+  {
+   "code": "CNML0523",
+   "name": "SEROFLO 250 INHEALER",
+   "pack": "1 × 120 md",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "212S2",
+   "name": "SEROFLO-50 INH 130MD",
+   "pack": "1 × 120",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "21",
+   "name": "SHOLAPURI CHORSA",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SH00001",
+   "name": "SHOWER PICKLEY",
+   "pack": "1 default",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ144",
+   "name": "SI-FIXIM AZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ121",
+   "name": "SI-FIXIM XL100TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ126",
+   "name": "SIFOTAXIM 1GM INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "ASA2S",
+   "name": "SILDO 8 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CPS",
+   "name": "SINAREST NASAL SPRAY",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEALING GIFT",
+   "name": "SMART WATCH",
+   "pack": "1 × 1 unit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM656",
+   "name": "SOFT DROPS 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23",
+   "name": "SOFTOVAC  POW 10GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DDDDDEQWF",
+   "name": "SOMPRAZ-HP KIT",
+   "pack": "1 × 6",
+   "mrp": 232.5,
+   "composition": ""
+  },
+  {
+   "code": "CNS236",
+   "name": "SPARAX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM333",
+   "name": "SPORLAC -DS TAB",
+   "pack": "1 × 20",
+   "mrp": 203.88,
+   "composition": ""
+  },
+  {
+   "code": "CNM3263",
+   "name": "SPORLAC TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPORLPW",
+   "name": "SPORLAC-POWDER",
+   "pack": "1 × 7 g",
+   "mrp": 49.77,
+   "composition": ""
+  },
+  {
+   "code": "CNM236",
+   "name": "STALOPAM PLUS",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "4231",
+   "name": "stayfree secure",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "351",
+   "name": "STRING CHOPPER",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "001",
+   "name": "STRIP PAKING",
+   "pack": "1 × 1",
+   "mrp": 0.89,
+   "composition": ""
+  },
+  {
+   "code": "CNM126",
+   "name": "SUPRA PLUS TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM95636",
+   "name": "SUPRADYN IMUNITY TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "D2XCWD",
+   "name": "SWICH DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL025",
+   "name": "SYNOVACE 100MG TGAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL024",
+   "name": "SYNOVACE P TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "004",
+   "name": "T-BULB",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TP",
+   "name": "TAPROLE 1",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DDWF",
+   "name": "TAXIMAX 375 INJ",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TSM23",
+   "name": "TAXIMAX-1500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1520",
+   "name": "TEA",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "000D",
+   "name": "TEA HEALING DUO",
+   "pack": "1 × 1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5646",
+   "name": "TELDIX -A TAB",
+   "pack": "1 × 10",
+   "mrp": 112.5,
+   "composition": ""
+  },
+  {
+   "code": "COM17",
+   "name": "TELEKAST-L TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "YHGHGF",
+   "name": "TELIMIKIND-40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM031",
+   "name": "TELISTA 40",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11GG",
+   "name": "TELMIKAA 40MG TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TELX",
+   "name": "TELSAR- H",
+   "pack": "1 × 10",
+   "mrp": 366.89,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088003",
+   "name": "TENDOCET - C2",
+   "pack": "101",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM78654",
+   "name": "TEROL LA  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM321",
+   "name": "TETMOSOL 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 105.7,
+   "composition": ""
+  },
+  {
+   "code": "S2S",
+   "name": "THEO ASTHALIN TAB",
+   "pack": "1 × 30",
+   "mrp": 19.55,
+   "composition": ""
+  },
+  {
+   "code": "231JH",
+   "name": "THERMOMETER DIGITAL",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23698",
+   "name": "THYROX25 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM25",
+   "name": "TINIBA 500 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM01",
+   "name": "TIXYLIX P SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088007",
+   "name": "TOC3-DC TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CYTS088004",
+   "name": "TOC3-LC",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM08",
+   "name": "TONACT 20TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM6956",
+   "name": "TORIB -120 TAB",
+   "pack": "1 × 10",
+   "mrp": 197.81,
+   "composition": ""
+  },
+  {
+   "code": "CIL045",
+   "name": "TOTARYL 10MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UYKJJ",
+   "name": "TRANTAS INJ.",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL003",
+   "name": "TRAXOL-T 500OINJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CNM5623",
+   "name": "TRYPTOMER 10MG TAB",
+   "pack": "1 × 30",
+   "mrp": 76.39,
+   "composition": ""
+  },
+  {
+   "code": "CNM5698",
+   "name": "TRYTEN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC021",
+   "name": "TUSQ TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5693",
+   "name": "ULTRANISE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GIFT2",
+   "name": "UMBRELLA FOCUS",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG107",
+   "name": "UTERGIN INJ2ML",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DDDQRRRR",
+   "name": "VANTEJ PASTE 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 387,
+   "composition": ""
+  },
+  {
+   "code": "COM54",
+   "name": "VANTEJ TOOTHPASTE",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "VELOZ1",
+   "name": "VELOZ D CAP",
+   "pack": "1 × 10",
+   "mrp": 226.4,
+   "composition": ""
+  },
+  {
+   "code": "DWCD",
+   "name": "VESTAT 2ML INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM45",
+   "name": "VIBACT-DS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM12333",
+   "name": "VICKS ACTION 500 T",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "V236",
+   "name": "VICKS VAPORAB",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM134",
+   "name": "VOVERAN SR -100 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM239",
+   "name": "VYMADA 49 51 MG 100",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "532",
+   "name": "WALLET",
+   "pack": "1 card",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM8979",
+   "name": "WIKORYL  10 TAB",
+   "pack": "1 × 15",
+   "mrp": 95,
+   "composition": ""
+  },
+  {
+   "code": "WCK12",
+   "name": "WIKORYL -325 DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM037",
+   "name": "WIKORYL -DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 130.2,
+   "composition": ""
+  },
+  {
+   "code": "CNM038",
+   "name": "WIKORYL SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": 128.95,
+   "composition": ""
+  },
+  {
+   "code": "ALWIK",
+   "name": "WIKORYL-DS SUSPEN.",
+   "pack": "60 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML",
+   "name": "WOWRAB DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SGL058",
+   "name": "X",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK001",
+   "name": "x2",
+   "pack": "ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "XYZALC",
+   "name": "XYZAL-UC CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 376,
+   "composition": ""
+  },
+  {
+   "code": "2SSXSX",
+   "name": "ZEPTOL- CR 300",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ120",
+   "name": "ZETORIN 250MG TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ118",
+   "name": "ZETORIN LIQ 100MG",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ119",
+   "name": "ZETORIN LIQ 200MG",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "APEX ZINCOVI",
+   "name": "ZINCOVIT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,21 @@
+# Fallback full rebuild of the website once a day (03:00 IST), in case a data commit's deploy failed.
+# Normal updates deploy on their own: the office sync agent commits changed brand files, and Vercel
+# redeploys on every push. Setup: create a Vercel Deploy Hook for the production branch and save its
+# URL as the repository secret VERCEL_DEPLOY_HOOK_URL (see CLIENT/balaji-pharma-landing/scripts/crm/README.md).
+name: Scheduled full rebuild
+
+on:
+  schedule:
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        env:
+          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "Secret VERCEL_DEPLOY_HOOK_URL is not set"; exit 1; fi
+          curl -fsS -X POST "$HOOK"

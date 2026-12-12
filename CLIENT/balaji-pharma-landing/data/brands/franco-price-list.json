@@ -1,0 +1,387 @@
+{
+ "slug": "franco-price-list",
+ "name": "Franco Pharma",
+ "sheetName": "Franco",
+ "aliases": [],
+ "products": [
+  {
+   "code": "FR2",
+   "name": "AMICLINE PLUS TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FR1",
+   "name": "AMICLINE TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL38",
+   "name": "AMILINE PLUS TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL47",
+   "name": "BENALGIS 75 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL09",
+   "name": "BRAKKE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL07",
+   "name": "DEXORANGE CAPSULE",
+   "pack": "30 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL19",
+   "name": "DEXORANGE PAED. SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL61",
+   "name": "DEXORANGE SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL10",
+   "name": "DIAVIT CAPSULE",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL11",
+   "name": "ECAROTIN-NT CAP.",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL01",
+   "name": "EXORANGE SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL33",
+   "name": "FINATE CAP.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL26",
+   "name": "GLIDE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL21",
+   "name": "GLIMET DS TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL28",
+   "name": "GLIMET TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL05",
+   "name": "GLYCIPHAGE -VG2 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL24",
+   "name": "GLYCIPHAGE 500 TAB",
+   "pack": "20 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL42",
+   "name": "GLYCIPHAGE G 1",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FR0134",
+   "name": "GLYCIPHAGE G 2",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL29",
+   "name": "GLYCIPHAGE SR 1 GM",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL41",
+   "name": "GLYCIPHAGE SR 500",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL39",
+   "name": "GLYCIPHAGE-P15",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL40",
+   "name": "GLYCIPHAGE-P30",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL37",
+   "name": "GR8 OD CAP.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL08",
+   "name": "GRILINCTUS  PAED SYP",
+   "pack": "60 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL03",
+   "name": "GRILINCTUS BM SYRUP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL25",
+   "name": "GRILINCTUS BM TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL17",
+   "name": "GRILINCTUS- L SYRUP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL36",
+   "name": "HEPASULFOL AA TAB.",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL35",
+   "name": "HEPASULFOL TAB.",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL12",
+   "name": "MELANOCYL OINT",
+   "pack": "25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL34",
+   "name": "MELANOCYL SOLUTION",
+   "pack": "25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL13",
+   "name": "MELANOCYL TAB",
+   "pack": "40 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL14",
+   "name": "MIX CAROTIN CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL20",
+   "name": "NATVIE 200 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL18",
+   "name": "NATVIE 400 CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL15",
+   "name": "PARAMINOL OINTMENT",
+   "pack": "25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL27",
+   "name": "RELAXYL GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL06",
+   "name": "RELAXYL OINT",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL16",
+   "name": "RELAXYL PLUS TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL32",
+   "name": "RELAXYL S TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL52",
+   "name": "RELAXYL SPRAY",
+   "pack": "100ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL85",
+   "name": "RELAXYL SPRAY 35GM.",
+   "pack": "35GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL22",
+   "name": "RELAXYL SR TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL30",
+   "name": "RELAXYL TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL001",
+   "name": "RELAXYL-T TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FR83",
+   "name": "SIXAPP SYP.",
+   "pack": "200ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL04",
+   "name": "SORBILINE  SYRUP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL02",
+   "name": "SORBILINE SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL44",
+   "name": "SURFAZ CREAM 15GM.",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL45",
+   "name": "SURFAZ POWDER 30 GM.",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL23",
+   "name": "SURFAZ SN CREAM",
+   "pack": "7 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL49",
+   "name": "TOPIFORT CREAM 10 GM.",
+   "pack": "10GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL31",
+   "name": "TUXYNE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

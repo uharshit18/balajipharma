@@ -1,0 +1,296 @@
+{
+ "slug": "univentis-medicare-price-list",
+ "name": "Univentis Medicare",
+ "sheetName": "Univentis Medicare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "UN2",
+   "name": "BACTOFIX-200 DT",
+   "pack": "1 × 10",
+   "mrp": 102.68,
+   "composition": ""
+  },
+  {
+   "code": "UNN5",
+   "name": "BACTOFIX-DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNN2",
+   "name": "BACTOFIX-O SYP.",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN1",
+   "name": "BACTOFIX-O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN4",
+   "name": "BACTOFIX-XL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UV5",
+   "name": "CEFPOVENT-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNN1",
+   "name": "DERMOVENT-FP TAB",
+   "pack": "1 × 10",
+   "mrp": 88.69,
+   "composition": ""
+  },
+  {
+   "code": "UV6",
+   "name": "DOLORIDE-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNN3",
+   "name": "DOLORIDE-SP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN7",
+   "name": "DOLOSAID-MP 60ML",
+   "pack": "1 × 10",
+   "mrp": 59.89,
+   "composition": ""
+  },
+  {
+   "code": "UN8",
+   "name": "DOLOSAID-MP DS 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEDWW",
+   "name": "DOLOSAID-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNIV21",
+   "name": "DUFFLE BAG PU LETHER",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNN4",
+   "name": "FEPADOL DROPS 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UBB1",
+   "name": "MIKAROL-500 INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN9",
+   "name": "NECADEC-50 INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNIVENTIS1",
+   "name": "NIMUVENT-P TAB GOLD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNIVENTIS 2",
+   "name": "NODIGYL-400 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN10",
+   "name": "OFTIROL-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 112.5,
+   "composition": ""
+  },
+  {
+   "code": "UN11",
+   "name": "OFTIROL-M SUSP.30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 68.06,
+   "composition": ""
+  },
+  {
+   "code": "UN12",
+   "name": "PANTORAZ-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 128.91,
+   "composition": ""
+  },
+  {
+   "code": "UN13",
+   "name": "PANTOVENT INJ.",
+   "pack": "1 × 1",
+   "mrp": 53.89,
+   "composition": ""
+  },
+  {
+   "code": "UNIVENTIS 3",
+   "name": "PIPTAVENT-4.5 INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 419.34,
+   "composition": ""
+  },
+  {
+   "code": "UN14",
+   "name": "RABIUP-DSR CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNIN123",
+   "name": "RANILUM-150 TAB",
+   "pack": "1 × 30",
+   "mrp": 77.34,
+   "composition": ""
+  },
+  {
+   "code": "UNIV123",
+   "name": "RANILUM-300 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN15",
+   "name": "SPASMOVENT DROPS 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "2223",
+   "name": "SPASMOVENT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN16",
+   "name": "TUSSTON-DX SYP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNIVENTIS 4",
+   "name": "UTIQUIN-TZ TAB",
+   "pack": "1 × 10",
+   "mrp": 99.83,
+   "composition": ""
+  },
+  {
+   "code": "UN17",
+   "name": "VENTIMOX PLUS KID TAB",
+   "pack": "1 × 10",
+   "mrp": 47.41,
+   "composition": ""
+  },
+  {
+   "code": "UNIM001",
+   "name": "VENTIMOX-500 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN20",
+   "name": "VENTIMOX-CV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": 192.04,
+   "composition": ""
+  },
+  {
+   "code": "UN18",
+   "name": "VENTIMOX-CV DRY SYP.",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNM9569",
+   "name": "VENTIMOX-CV1.2GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN23",
+   "name": "VENTOCOLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UN21",
+   "name": "VENTOCOLD-DM JUN.SYP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 60.09,
+   "composition": ""
+  },
+  {
+   "code": "UN24",
+   "name": "VENTOCORT INJ.",
+   "pack": "1 × 1",
+   "mrp": 127.88,
+   "composition": ""
+  },
+  {
+   "code": "UNNN4",
+   "name": "VENTOKAST-LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNI ORS",
+   "name": "VENTOLYTE ORS 21.8GM",
+   "pack": "121.8 g",
+   "mrp": 21.67,
+   "composition": ""
+  },
+  {
+   "code": "004912",
+   "name": "VENTORAN-P TAB",
+   "pack": "1 × 10",
+   "mrp": 40.84,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

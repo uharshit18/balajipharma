@@ -1,0 +1,429 @@
+{
+ "slug": "mankind-price-list",
+ "name": "Mankind Pharma",
+ "sheetName": "Mankind",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MKD110",
+   "name": "AMLOKIND-2.5MG.TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD001",
+   "name": "AMLOKIND-5-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD002",
+   "name": "AMLOKIND-AT-TAB.",
+   "pack": "1 × 10",
+   "mrp": 61.18,
+   "composition": ""
+  },
+  {
+   "code": "MKD073",
+   "name": "AMLOKIND-L TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD131",
+   "name": "GUDCEF DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD130",
+   "name": "GUDCEF-DS DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD102",
+   "name": "NOBEL SPAS INJ.",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD020",
+   "name": "NOBEL-100-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD019",
+   "name": "NOBEL-KID-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD024",
+   "name": "NOBEL-MR-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD023",
+   "name": "NOBEL-PLUS-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD022",
+   "name": "NOBEL-SPAS-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD NO1",
+   "name": "NORAGYL O SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD026",
+   "name": "NORAGYL-SUSP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD025",
+   "name": "NORAGYL-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD100",
+   "name": "NUFORCE GM OINT.",
+   "pack": "115GR.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD027",
+   "name": "NUFORCE-150-TAB.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD118",
+   "name": "NUFORCE-200TAB.",
+   "pack": "1TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD028",
+   "name": "NUFORCE-50-TAB.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD029",
+   "name": "NUFORCE-KIT.",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD059",
+   "name": "NUROKIND-500MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NKD123",
+   "name": "NUROKIND-G TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD030",
+   "name": "NUROKIND-INJ.",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD112",
+   "name": "NUROKIND-MORE-TAB",
+   "pack": "10TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD031",
+   "name": "NUROKIND-OD-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD032",
+   "name": "OMIDOM-CAP.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD021",
+   "name": "OTOCIN-O-DROP.",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MND0001",
+   "name": "PENTAKIND TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD128",
+   "name": "PREGA NEWS",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD124",
+   "name": "PRESTAKIND TABLETS",
+   "pack": "14 TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD062",
+   "name": "RABEKIND 20MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD083",
+   "name": "RABEKIND-DM CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD108",
+   "name": "RABEKIND-DSR CAP.",
+   "pack": "10CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD033",
+   "name": "RANIDOM TAB.  NF",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD088",
+   "name": "RANIDOM-SUSP.",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD034",
+   "name": "RANISPAS NF TAB.",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD064",
+   "name": "RANISPAS-PLUS TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD037",
+   "name": "T-98-DROP.",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD119",
+   "name": "UNWANTED TAB.",
+   "pack": "3TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD081",
+   "name": "VERTISTAR-16 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD080",
+   "name": "VERTISTAR-8 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD068",
+   "name": "VOMIKIND 4 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD084",
+   "name": "VOMIKIND PLUS SYRUP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD060",
+   "name": "VOMIKIND SYRUP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD071",
+   "name": "VOMIKIND-INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD082",
+   "name": "VOMIKIND-PLUS TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD089",
+   "name": "VOMIKIND-VAIL.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD101",
+   "name": "ZADY READYMIX.",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD054",
+   "name": "ZADY-100-TAB.",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD067",
+   "name": "ZADY-250 TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD055",
+   "name": "ZADY-500-TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD016",
+   "name": "ZENFLOX DROP.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD040",
+   "name": "ZENFLOX SUSP.",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD041",
+   "name": "ZENFLOX-100-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD042",
+   "name": "ZENFLOX-200-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD043",
+   "name": "ZENFLOX-400-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD015",
+   "name": "ZENFLOX-D-DROP.",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD044",
+   "name": "ZENFLOX-IV.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD046",
+   "name": "ZENFLOX-OZ-SUSP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MKD045",
+   "name": "ZENFLOX-OZ-TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

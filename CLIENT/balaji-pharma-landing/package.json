@@ -5,8 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build-data.cjs && tsc && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/postbuild.mjs",
-    "preview": "vite preview"
+    "build": "node scripts/build-catalog.mjs && tsc && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/postbuild.mjs",
+    "preview": "vite preview",
+    "crm:import": "node scripts/crm/import.mjs",
+    "crm:sync": "node scripts/crm/sync.mjs",
+    "test:crm": "node --test scripts/crm/",
+    "crm:snapshot": "node scripts/crm/snapshot.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

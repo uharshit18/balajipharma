@@ -1,0 +1,1353 @@
+{
+ "slug": "ipca-price-list",
+ "name": "Ipca Laboratories",
+ "sheetName": "Ipca",
+ "aliases": [],
+ "products": [
+  {
+   "code": "IPCA66",
+   "name": "ACERA D CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA099",
+   "name": "AZIBACT 100",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA12",
+   "name": "AZIBACT 250 TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA13",
+   "name": "AZIBACT 500 TAB.",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA91",
+   "name": "AZIBACT LR 100MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA92",
+   "name": "AZIBACT LR 200 SYP",
+   "pack": "100 syp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA066",
+   "name": "AZIBACT SYP 100MG",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA65",
+   "name": "AZIBACT-200 SYP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0101",
+   "name": "AZIFAST 100DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA97",
+   "name": "AZIFAST 100SUSP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "45HJUH",
+   "name": "BACILON LIQ.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3001AA",
+   "name": "BACILON TAB",
+   "pack": "1 × 010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA693",
+   "name": "BULARID-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CLCHK",
+   "name": "CALCHECK-5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KH21",
+   "name": "CALCHEK-T 40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA063",
+   "name": "CINKONA 300MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA98",
+   "name": "CINKONA 600 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA076",
+   "name": "CINKONA INJ 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA075",
+   "name": "CINKONA SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA64",
+   "name": "CLARBACT 250 TAB",
+   "pack": "1 × 4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA082",
+   "name": "CODO-Q COUGH LINC",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA091",
+   "name": "CODO-Q JUNIOR",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA098",
+   "name": "CODQ-Q SYP",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0003",
+   "name": "CTD-12.5 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CTMIL21",
+   "name": "CTD-6.25 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0124",
+   "name": "DOMPERI SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0133",
+   "name": "ELECTROSIP  APPLE",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0132",
+   "name": "ELECTROSIP LEMAN",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0131",
+   "name": "ELECTROSIP ORANGE",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA1",
+   "name": "ELTOCIN TAB.250",
+   "pack": "1 × 10",
+   "mrp": 109,
+   "composition": ""
+  },
+  {
+   "code": "IPCA100",
+   "name": "ELTOCIN-DS TAB",
+   "pack": "15",
+   "mrp": 193.35,
+   "composition": ""
+  },
+  {
+   "code": "IPCA002",
+   "name": "ELTOCIN-DS TAB.",
+   "pack": "10",
+   "mrp": 193.35,
+   "composition": ""
+  },
+  {
+   "code": "IPCA092",
+   "name": "ETOMAX 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA094",
+   "name": "ETOMAX ER 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA095",
+   "name": "ETOMAX ER 600TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA093",
+   "name": "ETOMAX P 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA136",
+   "name": "ETOVA -MR 400 4",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA012",
+   "name": "ETOVA 400MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA133",
+   "name": "ETOVA P 400",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA129",
+   "name": "ETOVA-ER 400 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA058",
+   "name": "FASTCLAV 125 DRY",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA086",
+   "name": "FASTCLAV 125 DT",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA081",
+   "name": "FASTCLAV 250TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA080",
+   "name": "FASTCLAV 500TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA94",
+   "name": "FASTGARD 2.25 INJ",
+   "pack": "vail",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA236",
+   "name": "FLUMCY 800MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA2314",
+   "name": "FOLITRAX 15 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA87",
+   "name": "FOLITRAX 7.5 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "301HH",
+   "name": "FOLITRAX-20",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0130",
+   "name": "FOLITREX 10MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA139",
+   "name": "FOLITREX 2.5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA132",
+   "name": "FOLITREX 5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA179",
+   "name": "FOLITREX-15MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA151",
+   "name": "FOLOUP 100DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "IPCA194",
+   "name": "FOLOUP 50DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CNML897",
+   "name": "FOLOUP CV 50SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA195",
+   "name": "FOLOUP TAB 100DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "NGIJOK02",
+   "name": "FOLOUP-200MG TAB",
+   "pack": "1 × 10",
+   "mrp": 177.75,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "IPCA199",
+   "name": "FOLOUP-CV 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": 369.95,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "2106",
+   "name": "GLUCON D",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA123",
+   "name": "HALOTOP LOTION",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA121",
+   "name": "HALOTOP-S OINT",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA 61",
+   "name": "HCQS 200 TAB",
+   "pack": "1 × 10",
+   "mrp": 102.53,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0119",
+   "name": "HCQS 400 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0356",
+   "name": "HCQS300 TAB",
+   "pack": "1 × 10",
+   "mrp": 345.75,
+   "composition": ""
+  },
+  {
+   "code": "52",
+   "name": "HYQ 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA291",
+   "name": "ICA-100TAB",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA293",
+   "name": "ICA-200 CAP",
+   "pack": "1 × 7",
+   "mrp": 166.48,
+   "composition": ""
+  },
+  {
+   "code": "IPCA323",
+   "name": "IGURATI 25 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA41",
+   "name": "IMOX-CLO LB CAP.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA72",
+   "name": "ISORDIL 10MG.TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA71",
+   "name": "ISORDIL 5MG. TAB.",
+   "pack": "1 × 10",
+   "mrp": 8.82,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0186",
+   "name": "LACTAGARD-1500",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0129",
+   "name": "LARI 500 TAB",
+   "pack": "3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA42",
+   "name": "LARIAGO 2ML INJ.",
+   "pack": "2ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "0013",
+   "name": "LARIAGO DS. TAB.",
+   "pack": "1 × 5",
+   "mrp": 20.65,
+   "composition": ""
+  },
+  {
+   "code": "IPC011",
+   "name": "LARIAGO INJ. 5ML.",
+   "pack": "25 × 5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "0015",
+   "name": "LARIAGO SYP.",
+   "pack": "120ML.",
+   "mrp": 44.1,
+   "composition": ""
+  },
+  {
+   "code": "0012",
+   "name": "LARIAGO TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP352",
+   "name": "LARIAGO VIAL.",
+   "pack": "30ML.",
+   "mrp": 63.45,
+   "composition": ""
+  },
+  {
+   "code": "IPCA37",
+   "name": "LARIDOX FORTE TAB.",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA39",
+   "name": "LARIDOX SUSP.",
+   "pack": "10ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA36",
+   "name": "LARIDOX TAB.",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0155",
+   "name": "LARIMEF TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0102",
+   "name": "LARINATE -200 KIT",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA062",
+   "name": "LARINATE INJ.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0113",
+   "name": "LARINATE-120",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA93",
+   "name": "LEFNO-10 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA77",
+   "name": "LISORIL 2.5 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA 37",
+   "name": "LISORIL 5 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA298",
+   "name": "LOSANORM 50H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA295",
+   "name": "LOSANORM 50TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA326",
+   "name": "LOSANORM H 25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0105",
+   "name": "LUMERAX 20",
+   "pack": "1 × 6",
+   "mrp": 81.07,
+   "composition": ""
+  },
+  {
+   "code": "IPCA052",
+   "name": "LUMERAX 40 TAB",
+   "pack": "1 × 6 tab",
+   "mrp": 115.6,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0135",
+   "name": "LUMERAX 60MG",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA053",
+   "name": "LUMERAX 80 TAB",
+   "pack": "1 × 6 tab",
+   "mrp": 164.56,
+   "composition": ""
+  },
+  {
+   "code": "IPCA118",
+   "name": "LUMERAX DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA23112",
+   "name": "LUMERAX DRY SYP..",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA135",
+   "name": "M-SOLVIN SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0138",
+   "name": "MALIRID 2.5DT TAB",
+   "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA05",
+   "name": "MALIRID DS.TAB.",
+   "pack": "1 × 7",
+   "mrp": 38.44,
+   "composition": ""
+  },
+  {
+   "code": "IPCA06",
+   "name": "MALIRID TAB.7.5MG",
+   "pack": "107",
+   "mrp": 17.49,
+   "composition": ""
+  },
+  {
+   "code": "IPCA096",
+   "name": "MALIRID-45 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA63",
+   "name": "MOVON CR TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA62",
+   "name": "MOVON P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA96",
+   "name": "MUCOSOLVIN EXP SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA03",
+   "name": "NIMICA 100 DT.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA04",
+   "name": "NIMICA 50DT. TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA01",
+   "name": "NIMICA PLUS TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA02",
+   "name": "NIMICA SUSP.",
+   "pack": "30ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IP0012",
+   "name": "NORMAX E E DROPS",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "31J",
+   "name": "OLFICEF TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA039",
+   "name": "PACIMOL 650MG TAB",
+   "pack": "1 × 10",
+   "mrp": 32.29,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0136",
+   "name": "PACIMOL ACTIVE",
+   "pack": "10",
+   "mrp": 71.8,
+   "composition": ""
+  },
+  {
+   "code": "IPCA088",
+   "name": "PACIMOL DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 36.25,
+   "composition": ""
+  },
+  {
+   "code": "IPCA083",
+   "name": "PACIMOL DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 42.84,
+   "composition": ""
+  },
+  {
+   "code": "IPCA007",
+   "name": "PACIMOL MF SYP 250",
+   "pack": "60",
+   "mrp": 77.39,
+   "composition": ""
+  },
+  {
+   "code": "IPCA69",
+   "name": "PACIMOL MF.TAB.",
+   "pack": "1 × 10",
+   "mrp": 50.3,
+   "composition": ""
+  },
+  {
+   "code": "IPCA50",
+   "name": "PACIMOL PLUS TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA86",
+   "name": "PACIMOL SYP. 60ML.",
+   "pack": "60ML.",
+   "mrp": 39.06,
+   "composition": ""
+  },
+  {
+   "code": "IPCA57",
+   "name": "PACIMOL TAB.",
+   "pack": "1 × 15",
+   "mrp": 14.65,
+   "composition": ""
+  },
+  {
+   "code": "IPCA059",
+   "name": "PACIMOL XP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA198",
+   "name": "PACIMOL-MF 125SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 56.4,
+   "composition": ""
+  },
+  {
+   "code": "IPCA08",
+   "name": "PERINORM AMP.",
+   "pack": "1X2ML.",
+   "mrp": 5.75,
+   "composition": ""
+  },
+  {
+   "code": "IPCA008",
+   "name": "PERINORM CD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA67",
+   "name": "PERINORM SYP.",
+   "pack": "30ML.",
+   "mrp": 32.12,
+   "composition": ""
+  },
+  {
+   "code": "IPCA09",
+   "name": "PERINORM TAB.",
+   "pack": "1 × 10",
+   "mrp": 14.38,
+   "composition": ""
+  },
+  {
+   "code": "IPCA040",
+   "name": "PERINORM VIAL",
+   "pack": "1 × 20 ml",
+   "mrp": 35.07,
+   "composition": ""
+  },
+  {
+   "code": "IPCA70",
+   "name": "PERISET INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 12.81,
+   "composition": ""
+  },
+  {
+   "code": "IPCA110",
+   "name": "PERISET MD",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0123",
+   "name": "PERISET SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA5461",
+   "name": "PLATIGAIN  SYP",
+   "pack": "1 × 150",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0143",
+   "name": "PROTOCHEK DSR",
+   "pack": "10",
+   "mrp": 217.4,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0144",
+   "name": "PROTOCHEK INJ",
+   "pack": "40 iv",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0142",
+   "name": "RAMCOR H 5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA1296",
+   "name": "RAPICLAV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RCLDS",
+   "name": "RAPICLAV DRY SYP",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA141",
+   "name": "RAPILIF 8 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA065",
+   "name": "RAPITHER AB AMP",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA089",
+   "name": "RAPITHER AB AMP1",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA232",
+   "name": "RELEDOL GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "IPCA079",
+   "name": "REVOLOL XL 50MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA68",
+   "name": "ROXEPTIN KID TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA11",
+   "name": "ROXEPTIN SUSP.",
+   "pack": "30ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA10",
+   "name": "ROXEPTIN TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA119",
+   "name": "RX PLUS CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA8",
+   "name": "RX-PLUS SUP",
+   "pack": "200",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0121",
+   "name": "RXPLUS DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA89",
+   "name": "SAAZ  DS TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA321",
+   "name": "SOLVIN -OD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0111",
+   "name": "SOLVIN COLD  AF SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA114",
+   "name": "SOLVIN COLD AF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA068",
+   "name": "SOLVIN COLD DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 80.48,
+   "composition": ""
+  },
+  {
+   "code": "IPCA95",
+   "name": "SOLVIN COLD DS SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA73",
+   "name": "SOLVIN COLD SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 88,
+   "composition": ""
+  },
+  {
+   "code": "IPCA103",
+   "name": "SOLVIN COUGH SUSP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0125",
+   "name": "SOLVIN COUGH SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA070",
+   "name": "SOLVIN DECON. TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA131",
+   "name": "SOLVIN DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA239",
+   "name": "SOLVIN EX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA99",
+   "name": "SOLVIN N SPRAY",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA112",
+   "name": "SOLVIN VAPOCAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA16",
+   "name": "SOLVIN-COLD TAB",
+   "pack": "1 × 10",
+   "mrp": 56.83,
+   "composition": ""
+  },
+  {
+   "code": "IPCA231",
+   "name": "SORLIV SYP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA31",
+   "name": "SULTAX 1.5 G INJ.",
+   "pack": "1 vail",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA14",
+   "name": "SULTAX.375 INJ.",
+   "pack": "vail",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA15",
+   "name": "SULTAX.750INJ.",
+   "pack": "vail",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA189",
+   "name": "TAZOFAST INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0106",
+   "name": "TENOCHEK",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA051",
+   "name": "TENOLOL 12.5 TAB",
+   "pack": "1 × 14 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA56",
+   "name": "TENOLOL 25MG.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA38",
+   "name": "TENOLOL 50MG.TAB",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA299",
+   "name": "TENOLOL-AM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA060",
+   "name": "TENORIC 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA88",
+   "name": "TENORIC 50 TAB",
+   "pack": "10 tyab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0141",
+   "name": "VINICOR-AM50 5",
+   "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0152",
+   "name": "VOMIHALT 10ML",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0156",
+   "name": "VOMIHALT 2ML AMP",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0153",
+   "name": "VOMIHALT MD 4MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0163",
+   "name": "VOMIHALT SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA1236",
+   "name": "ZERODOL -TH 4 TAB",
+   "pack": "1 × 10",
+   "mrp": 275,
+   "composition": ""
+  },
+  {
+   "code": "IPCA45",
+   "name": "ZERODOL 100 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA069",
+   "name": "ZERODOL MR TAB",
+   "pack": "1 × 10",
+   "mrp": 128,
+   "composition": ""
+  },
+  {
+   "code": "IPCA47",
+   "name": "ZERODOL SP TAB.",
+   "pack": "1 × 10",
+   "mrp": 150.85,
+   "composition": ""
+  },
+  {
+   "code": "2D1DW",
+   "name": "ZERODOL TC",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA61",
+   "name": "ZERODOL-CR TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA07",
+   "name": "ZERODOL-P TAB.",
+   "pack": "1 × 10",
+   "mrp": 75.94,
+   "composition": ""
+  },
+  {
+   "code": "IPCA1391",
+   "name": "ZERODOL-PG 200  75",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IPCA0189",
+   "name": "ZERODOL-PT TAB",
+   "pack": "10",
+   "mrp": 184.31,
+   "composition": ""
+  },
+  {
+   "code": "IPCA90",
+   "name": "ZERODOL-SPAS TAB",
+   "pack": "10",
+   "mrp": 164.02,
+   "composition": ""
+  },
+  {
+   "code": "IPCA3267",
+   "name": "ZERODOL-TH08 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

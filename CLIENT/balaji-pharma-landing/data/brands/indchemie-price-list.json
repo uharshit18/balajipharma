@@ -1,0 +1,793 @@
+{
+ "slug": "indchemie-price-list",
+ "name": "Indchemie",
+ "sheetName": "Indchemie",
+ "aliases": [],
+ "products": [
+  {
+   "code": "INDCMA67",
+   "name": "3NITE",
+   "pack": "3 c",
+   "mrp": 186.56,
+   "composition": ""
+  },
+  {
+   "code": "INDCM0101",
+   "name": "AFINEDAY",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM001",
+   "name": "ALZERO TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM002",
+   "name": "BONESTAT CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM094",
+   "name": "BONESTAT-K2",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM006",
+   "name": "CHERI CAPS.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22009",
+   "name": "CHERI FOL CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22001",
+   "name": "CHERI FOL PLUS",
+   "pack": "1 × 10",
+   "mrp": 199.69,
+   "composition": ""
+  },
+  {
+   "code": "CHKID01",
+   "name": "CHERI KID SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "INDCM007",
+   "name": "CHERI SYP.",
+   "pack": "200ML.",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "INDCM092",
+   "name": "CHERI XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCMA71",
+   "name": "CHERI-FOL CAP",
+   "pack": "1 × 15 c",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM008",
+   "name": "CODESFT CAP",
+   "pack": "1 × 10",
+   "mrp": 266.06,
+   "composition": ""
+  },
+  {
+   "code": "311S",
+   "name": "CODESOFT CLEAR CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 570,
+   "composition": ""
+  },
+  {
+   "code": "INDCM056",
+   "name": "CODESOFT EPO",
+   "pack": "1 × 15",
+   "mrp": 396.85,
+   "composition": ""
+  },
+  {
+   "code": "31QQ",
+   "name": "CODESOFT HC TAB",
+   "pack": "1 × 10",
+   "mrp": 314.06,
+   "composition": ""
+  },
+  {
+   "code": "OR051",
+   "name": "CODESOFT-XT CAP",
+   "pack": "1 × 10",
+   "mrp": 352,
+   "composition": ""
+  },
+  {
+   "code": "2DQCXD",
+   "name": "CODESOFT+ CAP",
+   "pack": "1 × 10",
+   "mrp": 299,
+   "composition": ""
+  },
+  {
+   "code": "INDCM089",
+   "name": "COMPLEVIT CAP",
+   "pack": "1 × 15 c",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM077",
+   "name": "COMPLEVIT GOLD",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "222SS",
+   "name": "COMPLIBAC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM009",
+   "name": "DISPEL TAB.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM074",
+   "name": "DV 60K CAP",
+   "pack": "4 c",
+   "mrp": 393.75,
+   "composition": ""
+  },
+  {
+   "code": "OR005",
+   "name": "DV 60SYP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22002",
+   "name": "DV K PLUS",
+   "pack": "1 × 10 cap",
+   "mrp": 319,
+   "composition": ""
+  },
+  {
+   "code": "INDCM060",
+   "name": "DV400",
+   "pack": "1 × 30 ml",
+   "mrp": 83.63,
+   "composition": ""
+  },
+  {
+   "code": "INDCM058",
+   "name": "ECOCEF O TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "311QQ",
+   "name": "EVICTAL 200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 254.06,
+   "composition": ""
+  },
+  {
+   "code": "INDCM62",
+   "name": "FLUCOMB TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INCM693",
+   "name": "GASVENZ TAB",
+   "pack": "1 × 10",
+   "mrp": 266,
+   "composition": ""
+  },
+  {
+   "code": "INDCM018",
+   "name": "INDCLAV 1.2 G VIAL",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM015",
+   "name": "INDCLAV 375 TAB.",
+   "pack": "1 × 10",
+   "mrp": 204.84,
+   "composition": ""
+  },
+  {
+   "code": "INDCM016",
+   "name": "INDCLAV 625 TAB.",
+   "pack": "1 × 10",
+   "mrp": 196.72,
+   "composition": ""
+  },
+  {
+   "code": "INDCM017",
+   "name": "INDCLAV BID SYP",
+   "pack": "30 ml",
+   "mrp": 65.1,
+   "composition": ""
+  },
+  {
+   "code": "INDCM073",
+   "name": "INDCLAV DS SYP",
+   "pack": "30 ml",
+   "mrp": 177,
+   "composition": ""
+  },
+  {
+   "code": "INDCM014",
+   "name": "INDCLAV DT TAB.",
+   "pack": "1 × 10",
+   "mrp": 150.94,
+   "composition": ""
+  },
+  {
+   "code": "INDCM048",
+   "name": "INDCLAV LB 1000 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCMA59",
+   "name": "INDLEVO 250",
+   "pack": "15 t",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "INDCMA66",
+   "name": "INDLEVO 500 TAB",
+   "pack": "15 t",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "INDCMA68",
+   "name": "INDLEVO 750 TAB",
+   "pack": "15 t",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "INDCM080",
+   "name": "INDLEVO-OZ TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "INDC065",
+   "name": "INDLOX P FORTE",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM80",
+   "name": "INDLOX-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM64",
+   "name": "KEFMAX 200 TAB.",
+   "pack": "10 t",
+   "mrp": 260,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCM059",
+   "name": "KEFMAX CV 100DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCM 81",
+   "name": "KEFMAX CV-200",
+   "pack": "1 × 10",
+   "mrp": 480,
+   "composition": ""
+  },
+  {
+   "code": "INDC044",
+   "name": "KEFMAX CV50 SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 155.63,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCM63",
+   "name": "KEFMAX DRY SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCM2369",
+   "name": "KEFMAX O TAB",
+   "pack": "1 × 10",
+   "mrp": 289.69,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "IND 22013",
+   "name": "LIPILES-10MG TAB",
+   "pack": "1 × 15",
+   "mrp": 193,
+   "composition": ""
+  },
+  {
+   "code": "IND 22014",
+   "name": "LIPILES-20 TAB",
+   "pack": "1 × 15",
+   "mrp": 392.81,
+   "composition": ""
+  },
+  {
+   "code": "IND 22015",
+   "name": "LIPILES-F TAB",
+   "pack": "1 × 10",
+   "mrp": 306,
+   "composition": ""
+  },
+  {
+   "code": "IND 22006",
+   "name": "LUKOTRAP-LC KID SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 125.63,
+   "composition": ""
+  },
+  {
+   "code": "IND75",
+   "name": "LUKOTRAP-LC TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM65",
+   "name": "MEGAMAC 250MG TAB.",
+   "pack": "6 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM66",
+   "name": "MEGAMAC 500MG. TAB.",
+   "pack": "3 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM67",
+   "name": "MEGAMAC SUS.",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SLD013",
+   "name": "MUPICON OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22005",
+   "name": "MUPRICON OINT.10GM",
+   "pack": "1 × 10 g",
+   "mrp": 218.08,
+   "composition": ""
+  },
+  {
+   "code": "INDCM023",
+   "name": "MUSCODAC GEL",
+   "pack": "30 g",
+   "mrp": 139.69,
+   "composition": ""
+  },
+  {
+   "code": "INDCM025",
+   "name": "MUSCODAC MR TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM024",
+   "name": "MUSCODAC TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM026",
+   "name": "NERVERICH CAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INSIF01",
+   "name": "NEW CHERI  CAP",
+   "pack": "1 × 15",
+   "mrp": 221,
+   "composition": ""
+  },
+  {
+   "code": "OR001",
+   "name": "NEW ZECAL 500TAB",
+   "pack": "15",
+   "mrp": 172.5,
+   "composition": ""
+  },
+  {
+   "code": "INDCM72",
+   "name": "NEW ZECAL GOLD TAB",
+   "pack": "30",
+   "mrp": 445.31,
+   "composition": ""
+  },
+  {
+   "code": "INDC099",
+   "name": "NORVENT D SF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 141.56,
+   "composition": ""
+  },
+  {
+   "code": "INDCM030",
+   "name": "NORVENT D SYP.",
+   "pack": "",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "INDCM098",
+   "name": "NORVENT LS SYP",
+   "pack": "0 × 100 ml",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "INDCM099",
+   "name": "NORVENT SF EXP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM029",
+   "name": "NORVENT SYP.",
+   "pack": "",
+   "mrp": 140.63,
+   "composition": ""
+  },
+  {
+   "code": "IND 22010",
+   "name": "NORVENT-ACE TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM73",
+   "name": "OA SOFT CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM034",
+   "name": "ODANSE 2ML.INJ.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM032",
+   "name": "ODANSE 4MG. TAB.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM035",
+   "name": "ODANSE 4ML.INJ.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM033",
+   "name": "ODANSE SYP.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "21Q",
+   "name": "ODEPRAZ 40MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3004200Z",
+   "name": "ODEPRAZ-D CAP",
+   "pack": "1 × 10 cap",
+   "mrp": 148,
+   "composition": ""
+  },
+  {
+   "code": "INDC050",
+   "name": "ODNASE SUSP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM108",
+   "name": "ORKID 4 + OINTMENT",
+   "pack": "1 × 15 g",
+   "mrp": 132,
+   "composition": ""
+  },
+  {
+   "code": "INDCM079",
+   "name": "ORKID L OINT",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM031",
+   "name": "ORKID S",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM062",
+   "name": "ORKID-4 CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM036",
+   "name": "PEPTARD 20 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM037",
+   "name": "PEPTARD D CAP.",
+   "pack": "1 × 10",
+   "mrp": 222.19,
+   "composition": ""
+  },
+  {
+   "code": "OR004",
+   "name": "PEPTARD L CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM071",
+   "name": "PEPTARD-FAST TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "322Q",
+   "name": "REPLIV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22004",
+   "name": "S24-DM",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22011",
+   "name": "S24DM-1000",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM039",
+   "name": "SOFIA 100 CAP.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM040",
+   "name": "SOFIA 200 CAP.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OR003",
+   "name": "SOFIA TM CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM56",
+   "name": "SOFZID IMMUNE TAB",
+   "pack": "1 × 16 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM043",
+   "name": "SOFZID NS SYP",
+   "pack": "1 × 80 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM68",
+   "name": "SOFZID NS SYP.",
+   "pack": "100 ml",
+   "mrp": 144.15,
+   "composition": ""
+  },
+  {
+   "code": "INDCM061",
+   "name": "STRONG KIT",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM044",
+   "name": "TOPQUIN 200 TAB.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM44",
+   "name": "TOPQUIN 400 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM045",
+   "name": "TOPQUIN OZ TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM065",
+   "name": "UDCHAMP 150 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22007",
+   "name": "VONCHAMP 10MG",
+   "pack": "1 × 10",
+   "mrp": 70.31,
+   "composition": ""
+  },
+  {
+   "code": "IND 22008",
+   "name": "VONCHAMP 20MG",
+   "pack": "1 × 10",
+   "mrp": 140.63,
+   "composition": ""
+  },
+  {
+   "code": "INDCM046",
+   "name": "ZECAL 500 TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM047",
+   "name": "ZECAL SYP",
+   "pack": "100ml.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22003",
+   "name": "ZECAL XT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IND 22016",
+   "name": "ZECAL-MG TAB",
+   "pack": "1 × 15",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "IND 22012",
+   "name": "ZECAL40+ TAB",
+   "pack": "1 × 15",
+   "mrp": 500,
+   "composition": ""
+  },
+  {
+   "code": "INDCM068",
+   "name": "ZENOXIM 250MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OR002",
+   "name": "ZENOXIM 500MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM057",
+   "name": "ZY 10-FORTE",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

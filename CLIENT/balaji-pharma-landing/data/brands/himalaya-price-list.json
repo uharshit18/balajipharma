@@ -1,0 +1,394 @@
+{
+ "slug": "himalaya-price-list",
+ "name": "Himalaya",
+ "sheetName": "Himalaya",
+ "aliases": [],
+ "products": [
+  {
+   "code": "HML141",
+   "name": "BONISPAZ DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML005",
+   "name": "BONNISAN-DROPS",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML004",
+   "name": "BONNISAN-SYP.",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML036",
+   "name": "CLARINA-OINT.",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML016",
+   "name": "CONFIDO-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML073",
+   "name": "CYSTONE SYP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML020",
+   "name": "CYSTONE-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML018",
+   "name": "DIABECON-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML013",
+   "name": "DIAKOF-SYP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML051",
+   "name": "DIAREX TAB.",
+   "pack": "30TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML046",
+   "name": "EVECARE-CAP.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML007",
+   "name": "EVECARE-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML12",
+   "name": "GASEX 200ML. SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML026",
+   "name": "GASEX-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML010",
+   "name": "GERIFORTE-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML039",
+   "name": "GERIFORTE-TAB.",
+   "pack": "100TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML048",
+   "name": "HERBOLAX-CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML021",
+   "name": "HERBOLAX-TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML006",
+   "name": "HIMCOCID-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML049",
+   "name": "HIMCOLIN-CREAM.",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML029",
+   "name": "HIMCOSPAZ-CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML050",
+   "name": "HIMPLASIA TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML043",
+   "name": "KOFLET LOZ.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML003",
+   "name": "KOFLET-JAR-TAB.",
+   "pack": "1 × 250",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML041",
+   "name": "KOFLET-SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML059",
+   "name": "LIV 52 DS SYP 200ML",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML142",
+   "name": "LIV 52 SYP 100ML",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML052",
+   "name": "LIV-52 DS SYP100ML.",
+   "pack": "100ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML002",
+   "name": "LIV-52 SYP.200ML",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML012",
+   "name": "LIV-52-DROPS.120ML",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML011",
+   "name": "LIV-52-DROPS.60ML",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML034",
+   "name": "LIV-52-DS TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML032",
+   "name": "LIV-52-TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML019",
+   "name": "LUKOL-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML044",
+   "name": "MENOSAN TAB.",
+   "pack": "30TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML009",
+   "name": "MENTAT-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML024",
+   "name": "MENTAT-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HM31",
+   "name": "NEERI SYP.200ML",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML038",
+   "name": "OPTHACARE-DROPS.",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML035",
+   "name": "PILEX-OINT .",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML023",
+   "name": "PILEX-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML033",
+   "name": "PURE-HANDS",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML015",
+   "name": "PURIM-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML001",
+   "name": "RENALKA-SYP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML047",
+   "name": "REOSTO-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML028",
+   "name": "RUMALAYA-FORTE-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML017",
+   "name": "RUMALAYA-GEL.",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML045",
+   "name": "RUMALAYA-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML042",
+   "name": "SEPTILIN-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML040",
+   "name": "SEPTILIN-TAB.",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML025",
+   "name": "SPEMAN-TAB..",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML022",
+   "name": "STYPLON-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML027",
+   "name": "TENTAX-FORTE-TAB.",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "HML030",
+   "name": "TENTAX-ROYAL-CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HML037",
+   "name": "V-GEL.OINT.",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

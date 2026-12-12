@@ -1,0 +1,338 @@
+{
+ "slug": "nicholas-price-list",
+ "name": "Nicholas Pharma",
+ "sheetName": "Nicholas",
+ "aliases": [],
+ "products": [
+  {
+   "code": "NP0016",
+   "name": "ALBUCID 10  EYE DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX004",
+   "name": "AO-7 CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX098",
+   "name": "AO-7 CAPS.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP028",
+   "name": "ASCAPIL 12 A TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP029",
+   "name": "ASCAPIL A TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP413",
+   "name": "BASITON FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP73",
+   "name": "BECOZYME C FORTE TAB.",
+   "pack": "15",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "NP338",
+   "name": "CALAPTIN 40MG. TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP385",
+   "name": "CALAPTIN-80TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP387",
+   "name": "CALAPTIN-SR 240 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX074",
+   "name": "CYTOGARD OD CAP.60MG.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP0018",
+   "name": "DELETUS P LIQUID",
+   "pack": "100ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NCD001",
+   "name": "EBILITY 10MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SGL029",
+   "name": "ESGIPYRIN-TAB.",
+   "pack": "1 × 10",
+   "mrp": 160.75,
+   "composition": ""
+  },
+  {
+   "code": "NP351",
+   "name": "GATRI 400 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX042",
+   "name": "GATRIM-400-TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP457",
+   "name": "GENTICYN B E E DROPS",
+   "pack": "5ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP339",
+   "name": "GENTICYN E E DROPS",
+   "pack": "5ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX018",
+   "name": "ISMO-10MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX020",
+   "name": "ISMO-RTD-40Mg TAB.",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NSP019",
+   "name": "KENACORT 0.1OROMUCOSAL PASTE",
+   "pack": "5 g",
+   "mrp": 187.37,
+   "composition": ""
+  },
+  {
+   "code": "NSP02",
+   "name": "KENACORT 10INJ",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NSP01",
+   "name": "KENACORT INL.40",
+   "pack": "1ML.",
+   "mrp": 233.26,
+   "composition": ""
+  },
+  {
+   "code": "NSP016",
+   "name": "KENACOT-4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP042",
+   "name": "KIDPRED SYRUP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX075",
+   "name": "LERKA TAB.20MG.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX068",
+   "name": "LERKA-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NMS004",
+   "name": "LIMCEE + TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NMS003",
+   "name": "LOBATE GM CREAM",
+   "pack": "1 × 25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP37",
+   "name": "LYSUPRA SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP26",
+   "name": "MALIDENS 650 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NVD002",
+   "name": "MALIDENS-DS SYP",
+   "pack": "60 ml",
+   "mrp": 21.14,
+   "composition": ""
+  },
+  {
+   "code": "NP36",
+   "name": "MALIDENSE SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP340",
+   "name": "MONOSORBITRATE 20MG.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NVD001",
+   "name": "NEW STEMETIL MD",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP71",
+   "name": "PARAXIN 250 MG CAP.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NMS001",
+   "name": "PHENARGAN PLUS SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP0015",
+   "name": "PHENSEDYL DX 100ML.",
+   "pack": "100 ml",
+   "mrp": 140.11,
+   "composition": ""
+  },
+  {
+   "code": "NP0019",
+   "name": "PHENSEDYL DX 60 ML",
+   "pack": "50ML.",
+   "mrp": 76.41,
+   "composition": ""
+  },
+  {
+   "code": "NMS002",
+   "name": "STEMTIL MD",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX093",
+   "name": "TELPRES 40MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX092",
+   "name": "TELPRES-20MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX097",
+   "name": "TELPRES-H 40MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX073",
+   "name": "TENORMIN 100MG TAB.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPL031",
+   "name": "TENORMIN 50 TAB.",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP38",
+   "name": "TYSURE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NP74",
+   "name": "VITAMIN A CHEW. TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

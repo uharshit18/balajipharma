@@ -1,0 +1,1087 @@
+{
+ "slug": "meksun-biotec-pvt-price-list",
+ "name": "Meksun Biotec Pvt",
+ "sheetName": "Meksun Biotec Pvt",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MEK102",
+   "name": "ACEZOL-P",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK103",
+   "name": "ACEZOL-SP",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK080",
+   "name": "ALLFEB-40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK041",
+   "name": "ALLWEL CV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK085",
+   "name": "ALTRACOLD -A SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK087",
+   "name": "ALTRACOLD DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK004",
+   "name": "ALTRACOLD TAB",
+   "pack": "10 × 1",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "MEK139",
+   "name": "AMBCHIP-A TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK069",
+   "name": "AZIMAK -500 TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK032",
+   "name": "BEAT CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 101.9,
+   "composition": ""
+  },
+  {
+   "code": "MEK045",
+   "name": "BROBEAT 200SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK081",
+   "name": "BROBEAT-100CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK046",
+   "name": "CALWIL -M CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK003",
+   "name": "CALWIL GOLD CAP",
+   "pack": "10",
+   "mrp": 210.94,
+   "composition": ""
+  },
+  {
+   "code": "MEK017",
+   "name": "CALWIL-60 K",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK014",
+   "name": "CALWIL-60K SACH",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK052",
+   "name": "CALWIL-CT CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK117",
+   "name": "CAWIND-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK147",
+   "name": "CAWIND-T TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK028",
+   "name": "CEFIMAK -200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK036",
+   "name": "CEFIMAK-OF TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK042",
+   "name": "CHINVAS GOLD 10CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK093",
+   "name": "CHINVAS-10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK094",
+   "name": "CHINVAS-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK097",
+   "name": "CHINVAS-GOLD 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK055",
+   "name": "CLIPKEN -75 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK053",
+   "name": "CLIPKEN-ASP 75 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK107",
+   "name": "COBVIT 1500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK073",
+   "name": "COBVIT-G TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK048",
+   "name": "COBVIT-P CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK091",
+   "name": "COBVIT-PLUS INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK015",
+   "name": "CRIZOL-P TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK012",
+   "name": "CRIZOL-SP TAB",
+   "pack": "1 × 1.0",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "MEK132",
+   "name": "DEFLOX-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK133",
+   "name": "DEFLOX-OZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK106",
+   "name": "DEPAPOD-200",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK112",
+   "name": "DFLOX-200",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK070",
+   "name": "DFLOX-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK071",
+   "name": "DFLOX-OZ TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK029",
+   "name": "DIFIMOL -SP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK054",
+   "name": "DUGPAN-LSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK010",
+   "name": "ETORIROZ -T TAB",
+   "pack": "1 × 010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK033",
+   "name": "ETORIROZ- T TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK095",
+   "name": "ETORIROZ-90",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK026",
+   "name": "FAROYARD -200TAB",
+   "pack": "1 × 6",
+   "mrp": 534.38,
+   "composition": ""
+  },
+  {
+   "code": "MEK083",
+   "name": "FAVIMARK-400",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK074",
+   "name": "FEROCAN-SYP.",
+   "pack": "0150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK025",
+   "name": "FEVIMARK 400TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK008",
+   "name": "FUROZ -500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK116",
+   "name": "FUROZ CV TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK151",
+   "name": "FUROZ-250 TAB",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK150",
+   "name": "G-BENZ GARGLE 150ML",
+   "pack": "1-150ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK153",
+   "name": "GEE-D3 NANO SHOTS",
+   "pack": "15 ml",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "MEK114",
+   "name": "GENSICOLD -DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK113",
+   "name": "GENSICOLD TAB",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "MEK125",
+   "name": "GENSICOLD-DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "MEK142",
+   "name": "GENSICOLD-DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK104",
+   "name": "GENSIPOD-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK066",
+   "name": "GENSIPOD-50 SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "MEK027",
+   "name": "GENSIPRO PLUS POW",
+   "pack": "1 × 200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK037",
+   "name": "GENSIPRO PLUS POWDER",
+   "pack": "1 × 200 g",
+   "mrp": 350,
+   "composition": ""
+  },
+  {
+   "code": "MEK124",
+   "name": "GENSIRAB-DSR CAP",
+   "pack": "1 × 10 tab",
+   "mrp": 98.44,
+   "composition": ""
+  },
+  {
+   "code": "MEK105",
+   "name": "GENUS MPS SYP",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK140",
+   "name": "GERFOL DROP",
+   "pack": "1 × 15",
+   "mrp": 65,
+   "composition": ""
+  },
+  {
+   "code": "MEK149",
+   "name": "GERFOL TAB",
+   "pack": "1 × 10",
+   "mrp": 70,
+   "composition": ""
+  },
+  {
+   "code": "MEK044",
+   "name": "GLUCOB -GM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK006",
+   "name": "GLUMATE -M1 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK067",
+   "name": "GLUMATE MV2  0.2 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK007",
+   "name": "GLUMATE-M2 TAB",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK148",
+   "name": "GLUMATE-MV 2 0.3 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK009",
+   "name": "GLUMATE-P2 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK031",
+   "name": "GNX-CV 625MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 195.51,
+   "composition": ""
+  },
+  {
+   "code": "MEK096",
+   "name": "GNX-CV DRY",
+   "pack": "1 × 30 ml",
+   "mrp": 65.2,
+   "composition": ""
+  },
+  {
+   "code": "MEK022",
+   "name": "HOXAPRED -M16 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK063",
+   "name": "ITOFIL-200",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK131",
+   "name": "ITOSANT-H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK019",
+   "name": "IVERMAK -12 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK145",
+   "name": "KETOBLUE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK088",
+   "name": "LAMVER 800 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK098",
+   "name": "LEVOROZ-500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK130",
+   "name": "LINOHOST-600 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK136",
+   "name": "LINOHOST-600TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK156",
+   "name": "LIZOFOL-SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "MEK082",
+   "name": "LOOPTER-10TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK056",
+   "name": "LOOPTOR-SP 10 50",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK047",
+   "name": "LYCOBST GOLD CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK068",
+   "name": "LYCOBST-Q10CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK038",
+   "name": "MAK-PLATE SYP",
+   "pack": "10 tb",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK057",
+   "name": "MAKCET-3D",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK154",
+   "name": "MAKCET-A TAB",
+   "pack": "1 × 10",
+   "mrp": 77,
+   "composition": ""
+  },
+  {
+   "code": "MEK013",
+   "name": "MAKCET-M KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK050",
+   "name": "MAKCET-M TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK159",
+   "name": "MAKFRESH  MOUTH WASH",
+   "pack": "1 × 100 ml",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "MEK030",
+   "name": "MAKRAB-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK065",
+   "name": "MAKRAB-LSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK143",
+   "name": "MAKTIK CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK092",
+   "name": "MANODEF-6",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK076",
+   "name": "MISRIB -50ER TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK099",
+   "name": "MISRIB-A",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK146",
+   "name": "MOROX DROPS 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK126",
+   "name": "NASOROCK -P N.S",
+   "pack": "1 × 10 ml",
+   "mrp": 43.99,
+   "composition": ""
+  },
+  {
+   "code": "MEK129",
+   "name": "NASOROCK N.S ADULT",
+   "pack": "1 × 10 ml",
+   "mrp": 48,
+   "composition": ""
+  },
+  {
+   "code": "MEK137",
+   "name": "NOREKNOW-10CR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK005",
+   "name": "NORMCHEK DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK034",
+   "name": "NUROZINK PLUS INJ.",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK016",
+   "name": "NUROZINK TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 79.5,
+   "composition": ""
+  },
+  {
+   "code": "MEK084",
+   "name": "OFGIN -M SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 65.63,
+   "composition": ""
+  },
+  {
+   "code": "MEK118",
+   "name": "OLMEYET-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK075",
+   "name": "OLMEYET-40H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK058",
+   "name": "OLMEYET-AH TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK018",
+   "name": "ONDAMAK-MD 4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK035",
+   "name": "ORAFOL PLUS TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK127",
+   "name": "PANTOB-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 100,
+   "composition": ""
+  },
+  {
+   "code": "MEK049",
+   "name": "PANTOROL- DSR CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK123",
+   "name": "PANTOROL-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK023",
+   "name": "PRESTIROD  M 8 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK001",
+   "name": "PROTOMAK-4G CAP",
+   "pack": "1 × 10",
+   "mrp": 234.73,
+   "composition": ""
+  },
+  {
+   "code": "MEK138",
+   "name": "PRUVET-2T TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK059",
+   "name": "RANOACE-500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK011",
+   "name": "REDHOST -S INJ",
+   "pack": "1 × 5 ml",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "MEK089",
+   "name": "RENOHEED TAB",
+   "pack": "1 × 10",
+   "mrp": 389,
+   "composition": ""
+  },
+  {
+   "code": "MEK141",
+   "name": "RG-PRO FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK060",
+   "name": "RIFAXIPAN-200MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK061",
+   "name": "RIFLOOSE-200 SUSP.",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK109",
+   "name": "ROSFATIN GOLD 10",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK135",
+   "name": "ROSFATIN-10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK122",
+   "name": "ROSFATIN-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK155",
+   "name": "RUTOMAK-D TAB",
+   "pack": "1 × 10",
+   "mrp": 187.5,
+   "composition": ""
+  },
+  {
+   "code": "MEK119",
+   "name": "SITAHEER-M 50 500",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK043",
+   "name": "SULOTAM D TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK077",
+   "name": "SULOTAM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK144",
+   "name": "SUNCORT-12 TAB",
+   "pack": "1 × 10",
+   "mrp": 247,
+   "composition": ""
+  },
+  {
+   "code": "MEK134",
+   "name": "SUNCORT-6",
+   "pack": "1 × 10",
+   "mrp": 131.25,
+   "composition": ""
+  },
+  {
+   "code": "MEK128",
+   "name": "SUNCORT-6 SUS",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK110",
+   "name": "TATCOB GN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK111",
+   "name": "TATCOB-LC",
+   "pack": "1 × 10",
+   "mrp": 226,
+   "composition": ""
+  },
+  {
+   "code": "MEK002",
+   "name": "TATCOB-N PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK100",
+   "name": "TELTRIL-40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK090",
+   "name": "TELTRIL-80H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK078",
+   "name": "TELTRIL-80TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK064",
+   "name": "TELTRIL-A",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK079",
+   "name": "TELTRIL-AH TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK101",
+   "name": "TELTRIL-H",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK108",
+   "name": "TRANHIT INJ",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK086",
+   "name": "TREAT ORAL PAST",
+   "pack": "1 × 10 g",
+   "mrp": 85,
+   "composition": ""
+  },
+  {
+   "code": "MEK120",
+   "name": "VAGBOD-0.3",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK072",
+   "name": "VEXOHIST-16 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK040",
+   "name": "VILDAEASY- M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK062",
+   "name": "VILDAEASY-50MG",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK021",
+   "name": "WERCORT -16",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK024",
+   "name": "WERCORT 4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK020",
+   "name": "WERCORT 8 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK115",
+   "name": "ZYROTRIZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK121",
+   "name": "ZYROTRIZ-M TAB",
+   "pack": "1 × 10",
+   "mrp": 100,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

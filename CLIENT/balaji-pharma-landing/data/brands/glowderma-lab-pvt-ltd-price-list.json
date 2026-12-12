@@ -1,0 +1,513 @@
+{
+ "slug": "glowderma-lab-pvt-ltd-price-list",
+ "name": "Glowderma Lab Pvt Ltd",
+ "sheetName": "Glowderma Lab Pvt.Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "GLD040",
+   "name": "AZRADE 250MG",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD022",
+   "name": "AZRADE 500TAB",
+   "pack": "3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD054",
+   "name": "BEPOZAL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD041",
+   "name": "COVEL 10MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD012",
+   "name": "COVEL 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD068",
+   "name": "COVEL-M TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "GLD083",
+   "name": "CRISBOTOP OINT 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD042",
+   "name": "CUTILITE CREAM",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD070",
+   "name": "D-TAMIN TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD023",
+   "name": "EMUYCOT 200MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD078",
+   "name": "FACITINIB-5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD082",
+   "name": "FACTINIB XR TAB",
+   "pack": "1 × 10",
+   "mrp": 328.13,
+   "composition": ""
+  },
+  {
+   "code": "GLD018",
+   "name": "FUNE  1TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD001",
+   "name": "GLOCAN CREAM 30GM",
+   "pack": "tube",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD002",
+   "name": "GLOCIN GEL 30GM TUBE",
+   "pack": "tube",
+   "mrp": 202,
+   "composition": ""
+  },
+  {
+   "code": "GLD046",
+   "name": "GLOSPOR 100MG",
+   "pack": "4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD047",
+   "name": "GLOSPOR-DS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD073",
+   "name": "GLOSPOR-SB 130MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD049",
+   "name": "GLOSPOR-SB 65",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD058",
+   "name": "GLOTRET 10MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD056",
+   "name": "GLOTRET 20MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD057",
+   "name": "GLOTRET 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD014",
+   "name": "ISOPIL 10MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD013",
+   "name": "ISOPIL 20MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD028",
+   "name": "ISOPIL 20MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD030",
+   "name": "ISOPIL 30MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD084",
+   "name": "KERABOOST 360 FE",
+   "pack": "1 × 230 tab",
+   "mrp": 1950,
+   "composition": ""
+  },
+  {
+   "code": "GLD044",
+   "name": "KERABOOST TAB",
+   "pack": "10",
+   "mrp": 214.68,
+   "composition": ""
+  },
+  {
+   "code": "GLD019",
+   "name": "KEVON 75ML LOTION",
+   "pack": "60 ml",
+   "mrp": 320.63,
+   "composition": ""
+  },
+  {
+   "code": "GLD077",
+   "name": "KEVON CREAM",
+   "pack": "1 × 30 g",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "GLD071",
+   "name": "KEVON SOAP 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD079",
+   "name": "KEVON TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD045",
+   "name": "KEVON ZIP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD048",
+   "name": "LUMYCAN 10GM",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD051",
+   "name": "LUMYCAN 30GM",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD061",
+   "name": "MINOBOOST -F LOTION",
+   "pack": "1 × 60 ml",
+   "mrp": 1125,
+   "composition": ""
+  },
+  {
+   "code": "GLD076",
+   "name": "MINOBOOST LOTION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD039",
+   "name": "MOIZ CLEANSING LOTION",
+   "pack": "1 × 200 ml",
+   "mrp": 499,
+   "composition": ""
+  },
+  {
+   "code": "GLD017",
+   "name": "MOIZ CREAM 50GM",
+   "pack": "tube",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "GLD052",
+   "name": "MOIZ LMF-48 LOTIOIN",
+   "pack": "1 × 75 ml",
+   "mrp": 399,
+   "composition": ""
+  },
+  {
+   "code": "GLD021",
+   "name": "MOIZ MM150GM",
+   "pack": "jar",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD053",
+   "name": "MOIZ MOISTURIZING SYNDET BAR",
+   "pack": "1 × 1",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "GLD085",
+   "name": "MOIZ-LMF 40 LOTOIN 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 480,
+   "composition": ""
+  },
+  {
+   "code": "GLD060",
+   "name": "MOIZ-XL 200GM",
+   "pack": "1 × 200 g",
+   "mrp": 575,
+   "composition": ""
+  },
+  {
+   "code": "GLD055",
+   "name": "MOIZ-XL 500GM",
+   "pack": "1 × 500 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD016",
+   "name": "MONE CREAM 30GM",
+   "pack": "tube",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD015",
+   "name": "MONE CREAM10GM",
+   "pack": "1 tube",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD043",
+   "name": "NICOGLOW TAB",
+   "pack": "10",
+   "mrp": 93.75,
+   "composition": ""
+  },
+  {
+   "code": "GLD003",
+   "name": "NICOVIT 250MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD059",
+   "name": "OZX CREAM 5GM",
+   "pack": "1 × 5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD069",
+   "name": "OZX LOTION 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD020",
+   "name": "PLITE CREAM",
+   "pack": "30 g",
+   "mrp": 49.95,
+   "composition": ""
+  },
+  {
+   "code": "GLD065",
+   "name": "PLITE SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": 126.35,
+   "composition": ""
+  },
+  {
+   "code": "GLD025",
+   "name": "PRELID 16MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD026",
+   "name": "PRELID 4MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD024",
+   "name": "PRELID 8MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD038",
+   "name": "RUDOX TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD062",
+   "name": "SANOSAN BABY BATH AND SHAMPOO",
+   "pack": "1 × 200 ml",
+   "mrp": 650,
+   "composition": ""
+  },
+  {
+   "code": "GLD075",
+   "name": "SANOSAN BABY CARE OIL 100ML",
+   "pack": "1",
+   "mrp": 436,
+   "composition": ""
+  },
+  {
+   "code": "GLD004",
+   "name": "SEBONAC 30GM",
+   "pack": "tube",
+   "mrp": 337.5,
+   "composition": ""
+  },
+  {
+   "code": "GLD072",
+   "name": "SEBONAC FACE WASH",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD066",
+   "name": "SEBONAC SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD027",
+   "name": "SEBONEC 15GM",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD006",
+   "name": "TERGOCIL CREAM 20GM",
+   "pack": "tube",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD005",
+   "name": "TERGOSIL 250MG TAB",
+   "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD050",
+   "name": "TEZCORT 3S OINT",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD007",
+   "name": "TEZCORT 6S OINT",
+   "pack": "15 g",
+   "mrp": 48.53,
+   "composition": ""
+  },
+  {
+   "code": "GLD008",
+   "name": "TEZCORT CREAM",
+   "pack": "",
+   "mrp": 132.78,
+   "composition": ""
+  },
+  {
+   "code": "GLD011",
+   "name": "TEZCORT GM 15GM CREAM",
+   "pack": "15",
+   "mrp": 52.37,
+   "composition": ""
+  },
+  {
+   "code": "GLD029",
+   "name": "TOSTI GEL 5GM",
+   "pack": "-5GM",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD009",
+   "name": "VITILEX 150MG",
+   "pack": "4",
+   "mrp": 119.06,
+   "composition": ""
+  },
+  {
+   "code": "GLD010",
+   "name": "VITILEX 50MG",
+   "pack": "4",
+   "mrp": 59.06,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

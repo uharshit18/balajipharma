@@ -1,0 +1,102 @@
+{
+ "slug": "demorbus-india-pvt-ltd-price-list",
+ "name": "Demorbus India Pvt Ltd",
+ "sheetName": "Demorbus(India)Pvt.Ltd.",
+ "aliases": [
+  "demorbus-india-pvt-ltd--price-list"
+ ],
+ "products": [
+  {
+   "code": "DIPL21006",
+   "name": "ALFUCARE-10",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21005",
+   "name": "BETHCOL",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21008",
+   "name": "DROBUS-A",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21009",
+   "name": "DUTROS 0.5",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21011",
+   "name": "L-FIXIN 500",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21010",
+   "name": "LYCAMAX",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21003",
+   "name": "PANBUS-DSR CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21012",
+   "name": "RABIBUS-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21007",
+   "name": "SILOCARE-8",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21013",
+   "name": "SILOCARE-D8",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21004",
+   "name": "SOLFIN-5",
+   "pack": "1 -10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21001",
+   "name": "TAMACE-0.4",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DIPL21002",
+   "name": "TAMACE-D",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

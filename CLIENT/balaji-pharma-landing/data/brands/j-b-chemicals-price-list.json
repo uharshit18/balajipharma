@@ -1,0 +1,52 @@
+{
+ "slug": "j-b-chemicals-price-list",
+ "name": "J B Chemicals",
+ "sheetName": "J.B CHEMICALS",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "METROGYL-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "METROGYL-400 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NICARDIA RET.-10MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "RANTAC-150MG TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "RANTAC-300",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UNQ84       ",
+   "name": "RANTAC-DOM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

@@ -1,0 +1,184 @@
+{
+ "slug": "erie-pharmaceuticals-price-list",
+ "name": "Erie Pharmaceuticals",
+ "sheetName": "Erie Pharmaceuticals",
+ "aliases": [],
+ "products": [
+  {
+   "code": "EREAK",
+   "name": "AKNOTEN GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "WEL23002",
+   "name": "BLOSHINE HAIR SERUM",
+   "pack": "1 × 50 ml",
+   "mrp": 550,
+   "composition": ""
+  },
+  {
+   "code": "ERIEBLOS",
+   "name": "BLOSHINE PRO HAIR SERUM 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": 1300,
+   "composition": ""
+  },
+  {
+   "code": "ERECLOR",
+   "name": "CLORISOL  CREAM 30 GM",
+   "pack": "1 × 30 g",
+   "mrp": 144,
+   "composition": ""
+  },
+  {
+   "code": "WEL23003",
+   "name": "DONAWASH SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 340,
+   "composition": ""
+  },
+  {
+   "code": "WEL23004",
+   "name": "EXAMORE TAB",
+   "pack": "1 × 10",
+   "mrp": 226,
+   "composition": ""
+  },
+  {
+   "code": "EERE",
+   "name": "FACEYA GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
+   "code": "WEL23005",
+   "name": "FINTAB TABLET",
+   "pack": "1 × 10",
+   "mrp": 355,
+   "composition": ""
+  },
+  {
+   "code": "EREFOL",
+   "name": "FOLLIAID SHAMPOO 120ML",
+   "pack": "1 × 120 ml",
+   "mrp": 540,
+   "composition": ""
+  },
+  {
+   "code": "EREFOOT",
+   "name": "HYDRUZA 20   UREA FOOT ROLLON",
+   "pack": "1 × 50 ml",
+   "mrp": 400,
+   "composition": ""
+  },
+  {
+   "code": "ERIEPHY",
+   "name": "HYDRUZA 30  UREA FOOT ROLL.",
+   "pack": "1 × 50 ml",
+   "mrp": 550,
+   "composition": ""
+  },
+  {
+   "code": "EREX",
+   "name": "HYDRUZA AD CREAM 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 500,
+   "composition": ""
+  },
+  {
+   "code": "ERIE12",
+   "name": "HYDRUZA MAX LOTION",
+   "pack": "1 × 250 ml",
+   "mrp": 700,
+   "composition": ""
+  },
+  {
+   "code": "WEL23006",
+   "name": "ISOZEST 10MG  CAP",
+   "pack": "1 × 10",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "WEL23007",
+   "name": "ISOZEST 20MG",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "ERIEKEPX",
+   "name": "KOPEXIL-1.25MG TAB",
+   "pack": "1 × 30 n",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "WEL23008",
+   "name": "KOPEXIL-2.5MG TAB",
+   "pack": "1 × 10",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
+   "code": "WEL23009",
+   "name": "MERISONE CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ERIEMINO",
+   "name": "MINOLOCK 5   SOLU.",
+   "pack": "1 × 60 ml",
+   "mrp": 890,
+   "composition": ""
+  },
+  {
+   "code": "WEL23010",
+   "name": "NAVGLO FACE WASH GEL 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "WEL23011",
+   "name": "NAVGLO-S FACE WASH 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 390,
+   "composition": ""
+  },
+  {
+   "code": "WEL23012",
+   "name": "SEBILOCK SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 300,
+   "composition": ""
+  },
+  {
+   "code": "WEL23013",
+   "name": "TRILAZE CAP",
+   "pack": "1 × 10",
+   "mrp": 700,
+   "composition": ""
+  },
+  {
+   "code": "EREG",
+   "name": "TRILAZE CAP 30N",
+   "pack": "1 × 30 n",
+   "mrp": 700,
+   "composition": ""
+  },
+  {
+   "code": "WEL23014",
+   "name": "VALAZIG-1000 TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

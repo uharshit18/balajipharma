@@ -11,6 +11,10 @@ export interface BrandView {
     seoKeywords: string;
     /** Set when the brand exists but has no products yet */
     error?: string;
+    /** When this brand's catalogue data last changed (ISO) */
+    updatedAt?: string;
+    /** Brand no longer in the CRM: last-known product names, no prices */
+    legacy?: boolean;
 }
 
 export interface BrandLookup {
@@ -60,10 +64,13 @@ const seoFor = (name: string, products: SearchProduct[]) => {
 
 /** Exact slug match first, then a loose company-name match. Returns null when no brand matches. */
 export function resolveBrandPage(slug: string, lookup: BrandLookup): BrandView | null {
-    const brandProducts = lookup.bySlug(slug);
+    // Alias slugs ("...-ltd--price-list") resolve to their brand's main slug.
+    const brand = lookup.brands.find((b) => b.slug === slug || (b.aliases || []).includes(slug));
+    const meta = brand ? { updatedAt: brand.updatedAt, ...(brand.legacy ? { legacy: true } : {}) } : {};
+    const brandProducts = lookup.bySlug(brand?.slug || slug);
     if (brandProducts.length > 0) {
         const brandName = formatPretty(brandProducts[0].division || titleCase(slug.replace('-price-list', '')));
-        return { brandName, products: brandProducts, ...seoFor(brandName, brandProducts) };
+        return { brandName, products: brandProducts, ...seoFor(brandName, brandProducts), ...meta };
     }
 
     const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -76,7 +83,7 @@ export function resolveBrandPage(slug: string, lookup: BrandLookup): BrandView |
 
     const fallbackProducts = lookup.byCompany(matchingBrand.companyName);
     if (fallbackProducts.length > 0) {
-        return { brandName: matchingBrand.companyName, products: fallbackProducts, ...seoFor(matchingBrand.companyName, fallbackProducts) };
+        return { brandName: matchingBrand.companyName, products: fallbackProducts, ...seoFor(matchingBrand.companyName, fallbackProducts), ...meta };
     }
     return {
         brandName: matchingBrand.companyName,
@@ -84,5 +91,6 @@ export function resolveBrandPage(slug: string, lookup: BrandLookup): BrandView |
         seoDescription: '',
         seoKeywords: '',
         error: 'Catalog is currently being updated. Please check back shortly.',
+        ...meta,
     };
 }

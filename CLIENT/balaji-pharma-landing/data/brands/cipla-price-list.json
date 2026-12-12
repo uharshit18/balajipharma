@@ -1,0 +1,423 @@
+{
+ "slug": "cipla-price-list",
+ "name": "Cipla",
+ "sheetName": "CIPLA",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "AEROCORT R/C",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AEROCORT-FORTE R/C",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMLOPRES 5 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMLOPRESS 2.5TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMLOPRSS-AT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASTHALIN EXP SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASTHALIN-2 MG TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASTHALIN-4 MG TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ATORLIP 10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AZEE 100MG SYP 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AZEE-250MG TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AZEE-500MG TAB 1X",
+   "pack": "3 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BUDECORT 0.5MG RESPU 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CIPLOX E/DROP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CIPLOX-D E/DROP 1X",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLOPIVAS AP 150",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLOPIVAS AP 75",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLOPIVAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DUOLIN FORT RC 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DUOLIN INHALER",
+   "pack": "1 × 200",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DUOLIN RESPULES 1X2.",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DYTOR 40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN02       ",
+   "name": "DYTOR PLUS 10 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMN02       ",
+   "name": "DYTOR PLUS 5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DYTOR PLUS-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DYTOR-10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DYTOR-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DYTOR-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT 100 R/C",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT 400 INHA 1",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT-100 INHELAR PICS",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT-200 INH. 1",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT-200 R/C",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FORACORT-400 R/C",
+   "pack": "30 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "IBUGESIC PLUS 100ML 1*",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "IBUGESIC PLUS 60ML 1X",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM043      ",
+   "name": "IBUGESIC PLUS TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "JUNIOR LANZOL 15 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "JUNIOR LANZOL 30",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LEVOLIN PLUS SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MAXIFLO 100 RC",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MAXIFLO 250 R/C 1PC",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONTAIR FX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM130      ",
+   "name": "MONTAIR LC KID SYP 6 1 *",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD123      ",
+   "name": "MONTAIR LC KID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONTAIR-LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUCINAC 600 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUCINAC AB TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM43       ",
+   "name": "NORFLOX-TZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OFLOX 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "REVOLIZER 1PC",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ROTOHALER 1 PC",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SEROFLO 100 ROTOCAP",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SEROFLO 250 INH.",
+   "pack": "1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SEROFLO-250 ROTOCAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SILOFAST D8 big pack",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TIOVA R/C",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "URIMAX-0.4",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "URIMAX-F",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

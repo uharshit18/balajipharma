@@ -1,0 +1,163 @@
+{
+ "slug": "jagsonpal-price-list",
+ "name": "Jagsonpal",
+ "sheetName": "Jagsonpal",
+ "aliases": [],
+ "products": [
+  {
+   "code": "JP005",
+   "name": "AMPLUS-CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP006",
+   "name": "AMPLUS-KID-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LM01",
+   "name": "DOM DT TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP007",
+   "name": "DOXYPAL-D.R. CAP.",
+   "pack": "1 × 8 cap",
+   "mrp": 121.82,
+   "composition": ""
+  },
+  {
+   "code": "JP011",
+   "name": "EQUILIBRIUM-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CHLORDIAZEPOXIDE"
+  },
+  {
+   "code": "JP020",
+   "name": "EQUIREX-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": 130.88,
+   "composition": ""
+  },
+  {
+   "code": "JP002",
+   "name": "INDOCAP CAP.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP001",
+   "name": "INDOCAP S.R. CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP009",
+   "name": "J.P.TONE SYP.",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP010",
+   "name": "J.P.TONE-TR CAP.",
+   "pack": "1 × 15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP018",
+   "name": "LYCAZID-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP021",
+   "name": "LYCORED SOFTCAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP004",
+   "name": "MAINTANE-250MG INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP003",
+   "name": "MAINTANE-500MG INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP008",
+   "name": "MAINTANE-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP017",
+   "name": "METABOL-25Mg INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP015",
+   "name": "METADEC-25MG INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": 293,
+   "composition": ""
+  },
+  {
+   "code": "JP016",
+   "name": "METADEC-50Mg INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": 451.73,
+   "composition": ""
+  },
+  {
+   "code": "JP014",
+   "name": "PARVON-CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP013",
+   "name": "PARVON-FORTE-CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP012",
+   "name": "PARVON-SPAS-CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JP019",
+   "name": "VECREDIL-100ML INJ.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,226 @@
+{
+ "slug": "sertec-pharmaceuticals-price-list",
+ "name": "Sertec Pharmaceuticals",
+ "sheetName": "Sertec Pharmaceuticals",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SET032",
+   "name": "APIDOXIM -200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET031",
+   "name": "APIDOXIM DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET025",
+   "name": "APIMOX-CV SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET039",
+   "name": "APLOMOX-CV 625 LB TAB",
+   "pack": "1 × 10",
+   "mrp": 253,
+   "composition": ""
+  },
+  {
+   "code": "SET026",
+   "name": "APLOVIT-JR DROP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "APL2",
+   "name": "APLOXIM -200TAB",
+   "pack": "1 × 10",
+   "mrp": 105.1,
+   "composition": ""
+  },
+  {
+   "code": "SET033",
+   "name": "APLOXIM-100 DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 76.5,
+   "composition": ""
+  },
+  {
+   "code": "SET034",
+   "name": "APLOXIM-50",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET029",
+   "name": "AVOKAST COLD DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET036",
+   "name": "AZOLIP-500",
+   "pack": "1 × 10",
+   "mrp": 76.04,
+   "composition": ""
+  },
+  {
+   "code": "SET028",
+   "name": "AZOLIP-XL 200",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET001",
+   "name": "BERITEK DSR",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET020",
+   "name": "CEFOTEC-100DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET018",
+   "name": "CEFOTEK 50 DRY SYP",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET035",
+   "name": "CHYMOFUL-FORTE",
+   "pack": "1 × 10",
+   "mrp": 280.31,
+   "composition": ""
+  },
+  {
+   "code": "SET027",
+   "name": "COLCAM D3 DROP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET037",
+   "name": "DIPLACE-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "SET030",
+   "name": "GASSOFREE-KID DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET022",
+   "name": "GEFEX-LM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET014",
+   "name": "LYMOCAP GOLD CAP",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET040",
+   "name": "PEPMIN-DS SYP",
+   "pack": "1",
+   "mrp": 170,
+   "composition": ""
+  },
+  {
+   "code": "SET008",
+   "name": "SERICOLD -DS SUS.",
+   "pack": "10",
+   "mrp": 104.04,
+   "composition": ""
+  },
+  {
+   "code": "SET009",
+   "name": "SERICOLD -DX SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET015",
+   "name": "SERICOLD DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET004",
+   "name": "SERICOLD P SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET012",
+   "name": "SERICOLD SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET010",
+   "name": "SERICOLD-AX SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET013",
+   "name": "SERICOLD-H SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET016",
+   "name": "SERICOLD-P DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET011",
+   "name": "SERICOLD-P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET003",
+   "name": "ZERIFER XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

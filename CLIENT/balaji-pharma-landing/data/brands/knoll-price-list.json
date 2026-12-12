@@ -1,0 +1,142 @@
+{
+ "slug": "knoll-price-list",
+ "name": "Knoll Pharmaceuticals",
+ "sheetName": "Knoll",
+ "aliases": [],
+ "products": [
+  {
+   "code": "KN031",
+   "name": "ARINACH -AH TAB",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN073",
+   "name": "BRUFEN 400MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN001",
+   "name": "BRUFEN 600MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN072",
+   "name": "BRUFEN P TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN003",
+   "name": "BRUFEN RAPID 200",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN070",
+   "name": "NOVOFINE NEEDLE",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN060",
+   "name": "NOVONORM 0.5MG TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN030",
+   "name": "NOVONORM.1MG.TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN029",
+   "name": "NOVONORM.2MG.TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN032",
+   "name": "OBIMET TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN016",
+   "name": "PROTHIADEN 25 MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN012",
+   "name": "PROTHIADEN-75Mg-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN025",
+   "name": "PROTUSSA SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN069",
+   "name": "SURBEX T TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN050",
+   "name": "THYRONORM.100MG.TAB.",
+   "pack": "1 × 100 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN051",
+   "name": "THYRONORM.25MG.TAB",
+   "pack": "1 × 100 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN049",
+   "name": "THYRONORM.50MG.TAB.",
+   "pack": "1 × 100 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KN065",
+   "name": "ZOLFRESH 5MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "ZOLPIDEM"
+  },
+  {
+   "code": "KN041",
+   "name": "ZOLFRESH.TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

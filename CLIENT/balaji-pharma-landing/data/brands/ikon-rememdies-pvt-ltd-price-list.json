@@ -1,0 +1,149 @@
+{
+ "slug": "ikon-rememdies-pvt-ltd-price-list",
+ "name": "Ikon Rememdies Pvt Ltd",
+ "sheetName": "Ikon Rememdies Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "IKON013",
+   "name": "ACLOZEST MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON014",
+   "name": "AMIBET-SR 100MG AB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON015",
+   "name": "AMITIDE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON020",
+   "name": "CYPROZIDE SYP.200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON007",
+   "name": "DOXYZONE -LB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON005",
+   "name": "ENOXIDON 40MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON006",
+   "name": "ENOXIDON 60MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON016",
+   "name": "ETIWIN 0.5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON008",
+   "name": "ITRADEC-200MG CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON001",
+   "name": "IVERZIDE 12 MG TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON009",
+   "name": "MEGAGEST-200 SOFGEL",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON010",
+   "name": "ORTHOMOL GEL",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON021",
+   "name": "PANTIAC-L CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON004",
+   "name": "PREDZEN 8 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON017",
+   "name": "PREGARICH-M 150 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON002",
+   "name": "TAVERA 4.5 GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON012",
+   "name": "TRAMAZIDE 50DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON018",
+   "name": "VERTAG 16MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON019",
+   "name": "VERTAG-CR 24MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "IKON003",
+   "name": "ZINCOMAX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

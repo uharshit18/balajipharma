@@ -1,0 +1,450 @@
+{
+ "slug": "abbott-price-list",
+ "name": "Abbott Pharma",
+ "sheetName": "Abbott",
+ "aliases": [],
+ "products": [
+  {
+   "code": "JYABBO1042",
+   "name": "ACIGON NEW SUSPENSION 170ML",
+   "pack": "1 × 170 ml",
+   "mrp": 137.5,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1026",
+   "name": "ALINFEC 100INJ",
+   "pack": "1 × 1 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1018",
+   "name": "ALINFEC 250INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1017",
+   "name": "ALINFEC 500MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1050",
+   "name": "AMOXYCLAV 1.2GM INJ.",
+   "pack": "1 × 1 vial",
+   "mrp": 150.23,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1004",
+   "name": "ANAFORTAN -MF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1015",
+   "name": "ANAFORTAN DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1005",
+   "name": "ANAFORTAN INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1006",
+   "name": "ANAFORTAN SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1041",
+   "name": "ANAFORTAN SYP .",
+   "pack": "1 × 100 ml",
+   "mrp": 211.56,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1014",
+   "name": "ANAFORTAN TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1008",
+   "name": "ANAFORTAN VIAL",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1025",
+   "name": "ANAFORTAN-N TAB.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1003",
+   "name": "ANASPAS INJ.",
+   "pack": "1 × 1 inj",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1030",
+   "name": "ANASPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1039",
+   "name": "AQAUZIDE 12.5 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1035",
+   "name": "AQUAVIRON CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPL16",
+   "name": "AVOMINE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1020",
+   "name": "AZRO 100ORALL SUSIP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1021",
+   "name": "AZRO 200SUSP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPL14",
+   "name": "BACTRIM DS TAB",
+   "pack": "1 × 10",
+   "mrp": 24.56,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1009",
+   "name": "CEFI 200 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1012",
+   "name": "CEFI 50 DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1023",
+   "name": "CEFI DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1022",
+   "name": "CEFI O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1031",
+   "name": "CEFI XL 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1037",
+   "name": "CEFI XL PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "JYABBO1051",
+   "name": "DICLOFAM SPRAY",
+   "pack": "1 × 35 g",
+   "mrp": 119.6,
+   "composition": ""
+  },
+  {
+   "code": "SGL030",
+   "name": "ESGIPYRIN -SP",
+   "pack": "010",
+   "mrp": 177.69,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1046",
+   "name": "ESGIPYRIN INSTA GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 153.53,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1036",
+   "name": "ESOKEM IT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1001",
+   "name": "ESOKEM-D CAP.",
+   "pack": "1 × 15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1024",
+   "name": "ESOKEM-L CAP.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1007",
+   "name": "FIGHTOX -625 TTAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1034",
+   "name": "FIGHTOX DRY SYP",
+   "pack": "1-30ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1027",
+   "name": "FINCEF 1.5GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "JYABBO1019",
+   "name": "FINCEF 1GM INJ",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "JYABBO1011",
+   "name": "FINECEF 50 DRY SYP.",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "JYABBO1010",
+   "name": "FINECEF-200DT",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "RPL42",
+   "name": "GENTICIN 80MG INJ",
+   "pack": "2 ml",
+   "mrp": 10.41,
+   "composition": ""
+  },
+  {
+   "code": "N01",
+   "name": "LIMCEE 500MG.",
+   "pack": "10",
+   "mrp": 24.84,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1040",
+   "name": "LMWX-60 INJ",
+   "pack": "10.6 m",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPL61",
+   "name": "LOBAT-GM CREAM  20gm",
+   "pack": "15 g",
+   "mrp": 174.23,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1049",
+   "name": "LOBATE DUSTING POWDER 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 102.09,
+   "composition": ""
+  },
+  {
+   "code": "NP24",
+   "name": "MALIDENS TAB.",
+   "pack": "10",
+   "mrp": 9.41,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1032",
+   "name": "OZEWID 5GM",
+   "pack": "1 × 5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1013",
+   "name": "PANDIFF CAP.",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1002",
+   "name": "PANDIFF-40 I.V.",
+   "pack": "0 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1048",
+   "name": "PANTOPRYM 40MG INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 53.89,
+   "composition": ""
+  },
+  {
+   "code": "RPL02",
+   "name": "PHENERGAN INJECTION",
+   "pack": "2 ml",
+   "mrp": 16.72,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1029",
+   "name": "PROTUSSA 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1028",
+   "name": "REZFURAN 100MG  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1043",
+   "name": "SAFEDICLO CAP",
+   "pack": "1 × 10",
+   "mrp": 169.39,
+   "composition": ""
+  },
+  {
+   "code": "RPL96",
+   "name": "SEVEN SEAS CAP",
+   "pack": "1 × 100",
+   "mrp": 398.16,
+   "composition": ""
+  },
+  {
+   "code": "RPL26",
+   "name": "STEMETIL 1ML INJ",
+   "pack": "1 × 12",
+   "mrp": 30.91,
+   "composition": ""
+  },
+  {
+   "code": "RPL25",
+   "name": "STEMETIL MD TAB",
+   "pack": "1 × 21",
+   "mrp": 195.91,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1038",
+   "name": "SULPITAC 100 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1044",
+   "name": "SUPRACTIV CAP NEW",
+   "pack": "1 × 15",
+   "mrp": 317.14,
+   "composition": ""
+  },
+  {
+   "code": "RPL20",
+   "name": "SUPRADYN TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "NP411",
+   "name": "TOSSEX XP 100ML",
+   "pack": "100ML.",
+   "mrp": 100.39,
+   "composition": ""
+  },
+  {
+   "code": "WY034",
+   "name": "WYMOX 500MG CAP",
+   "pack": "1 × 15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1016",
+   "name": "WYMOX SUSP 60ML",
+   "pack": "1 × 060 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JYABBO1052",
+   "name": "ZITHROLET-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 75.52,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

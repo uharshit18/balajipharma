@@ -27,26 +27,24 @@ export const SEGMENT_PAGES = ['pharmaceutical-wholesale-retailers', 'hospital-ph
 export const brandSlug = (name) =>
     `${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}-price-list`;
 
+const loadCatalogBrands = () =>
+    JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8')).brands;
+
+/** Brand pages from data/brands (via the built catalogue); lastmod = when that brand's data last changed. */
 export function loadBrandPages() {
-    const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8'));
-    const lastmod = data.lastUpdated ? new Date(data.lastUpdated).toISOString().slice(0, 10) : undefined;
-    return data.brands.map((b) => ({
-        path: `/wholesale-medicines/pharmaceutical-brands/${brandSlug(b.companyName)}`,
-        lastmod,
+    return loadCatalogBrands().map((b) => ({
+        path: `/wholesale-medicines/pharmaceutical-brands/${b.slug || brandSlug(b.companyName)}`,
+        lastmod: b.updatedAt ? b.updatedAt.slice(0, 10) : undefined,
     }));
 }
 
 /**
- * The 12 brands whose sheet name ends in punctuation also answer at a double-hyphen slug
- * ("...-ltd--price-list"), which the app links to. They get a static page too; its canonical
- * points at the sitemap version.
+ * Brands whose sheet name ends in punctuation also answer at a double-hyphen slug
+ * ("...-ltd--price-list"). They get a static page too; its canonical points at the main slug.
+ * The aliases are listed per brand in crm.config.json.
  */
 export function brandAliasPages() {
-    const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'master-data.json'), 'utf8'));
-    return data.brands
-        .map((b) => ({ alias: `${b.companyName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-price-list`, clean: brandSlug(b.companyName) }))
-        .filter(({ alias, clean }) => alias !== clean)
-        .map(({ alias }) => `/wholesale-medicines/pharmaceutical-brands/${alias}`);
+    return loadCatalogBrands().flatMap((b) => (b.aliases || []).map((alias) => `/wholesale-medicines/pharmaceutical-brands/${alias}`));
 }
 
 /** Every indexable page as { path, lastmod? }. */

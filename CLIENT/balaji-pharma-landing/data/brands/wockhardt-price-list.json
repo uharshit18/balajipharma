@@ -1,0 +1,86 @@
+{
+ "slug": "wockhardt-price-list",
+ "name": "Wockhardt",
+ "sheetName": "Wockhardt",
+ "aliases": [],
+ "products": [
+  {
+   "code": "WOCK25006",
+   "name": "DECDAN  B INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": 5.06,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25002",
+   "name": "DECDAN 0.5MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25004",
+   "name": "DECDAN 2ML INJ.",
+   "pack": "1 × 2 ml",
+   "mrp": 10.87,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25005",
+   "name": "DECDAN B TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25007",
+   "name": "DECDAN LITE CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 177.38,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25009",
+   "name": "DIPATRAM PLUS CAP.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25011",
+   "name": "SPASMO PROXYVON  FORTE INJ.",
+   "pack": "1 × 2 ml",
+   "mrp": 29.63,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25010",
+   "name": "SPASMO PROXYVON PLUS CAP",
+   "pack": "1 × 8 cap",
+   "mrp": 91.5,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25003",
+   "name": "SPASMOFIRST TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 106.9,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25008",
+   "name": "WOKDERM+ CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 110.53,
+   "composition": ""
+  },
+  {
+   "code": "WOCK25001",
+   "name": "WOKTYON TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 31.88,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,940 @@
+{
+ "slug": "comed-price-list",
+ "name": "Comed Pharmaceuticals",
+ "sheetName": "Comed",
+ "aliases": [],
+ "products": [
+  {
+   "code": "COM139",
+   "name": "A 24  500 TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM140",
+   "name": "A-24 250TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD044",
+   "name": "ACUTAP-100 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD034",
+   "name": "ACUTAP-P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD041",
+   "name": "BELAR FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD045",
+   "name": "BELAR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA013",
+   "name": "BOD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA021",
+   "name": "BODCAL TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMED A",
+   "name": "BROFRE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMARIS",
+   "name": "BROFREE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD001",
+   "name": "CALDOB CAP",
+   "pack": "1 × 15",
+   "mrp": 300.33,
+   "composition": ""
+  },
+  {
+   "code": "CMD007",
+   "name": "CALDOB CREAM",
+   "pack": "10",
+   "mrp": 107.77,
+   "composition": ""
+  },
+  {
+   "code": "CMD070",
+   "name": "CALDOB L SOLUTO",
+   "pack": "1 × 185 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD79",
+   "name": "CANDICOM  100MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CA00001",
+   "name": "CARICOM TAB",
+   "pack": "1 default",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMGD1",
+   "name": "COBIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMG2",
+   "name": "COBIL-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD002",
+   "name": "CODOX CAP",
+   "pack": "10",
+   "mrp": 32.86,
+   "composition": ""
+  },
+  {
+   "code": "CMD029",
+   "name": "CODOX-L CAP",
+   "pack": "10",
+   "mrp": 106.73,
+   "composition": ""
+  },
+  {
+   "code": "CMD003",
+   "name": "CODROXYL 250 KID",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD004",
+   "name": "CODROXYL 500TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD073",
+   "name": "COFLORA  CAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD077",
+   "name": "COFLORA PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": 176.99,
+   "composition": ""
+  },
+  {
+   "code": "COM123",
+   "name": "COM -CZ TAB",
+   "pack": "1 × 15",
+   "mrp": 76.55,
+   "composition": ""
+  },
+  {
+   "code": "CMD121",
+   "name": "COM -D3 N PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD052",
+   "name": "COM-D3 DROP 800",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD051",
+   "name": "COM-D3 DROP400",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMDS03",
+   "name": "COM-D3 FEM CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM232",
+   "name": "COM-D3 MD TAB",
+   "pack": "1 × 4 tab",
+   "mrp": 94.45,
+   "composition": ""
+  },
+  {
+   "code": "CMD066",
+   "name": "COM-D3 N TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD054",
+   "name": "COM-D3 NANOSHOT",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD057",
+   "name": "COM-D3 STRONG CAP",
+   "pack": "10",
+   "mrp": 256.78,
+   "composition": ""
+  },
+  {
+   "code": "COMG3",
+   "name": "COM-Z-50MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA005",
+   "name": "COMCID -L CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA019",
+   "name": "COMCID-D VEG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD006",
+   "name": "COMCORT 40 MG INJ",
+   "pack": "1 × 10",
+   "mrp": 118.59,
+   "composition": ""
+  },
+  {
+   "code": "COMGA011",
+   "name": "COMCORT PASTE 5GM",
+   "pack": "1 × 5 g",
+   "mrp": 72.19,
+   "composition": ""
+  },
+  {
+   "code": "CMD075",
+   "name": "COMPOD 100DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD074",
+   "name": "COMPOD 100DT TAB",
+   "pack": "1 × 10",
+   "mrp": 121.41,
+   "composition": ""
+  },
+  {
+   "code": "COMGA015",
+   "name": "COMPOD 50 D S SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD061",
+   "name": "COMPOD CV TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD060",
+   "name": "COMPOD-200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "312",
+   "name": "COMPRED 4MG TAB",
+   "pack": "1 -10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2G 1",
+   "name": "COMPRED 8MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD008",
+   "name": "COMTRIX 1GM INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CMD023",
+   "name": "COMTRIX 200MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CMD024",
+   "name": "COMTRIX CV 200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CMD033",
+   "name": "COMTRIX O 100TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "COMGA017",
+   "name": "COMTRIX OF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CMD048",
+   "name": "COMTRIX S 1.5GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "COMGA004",
+   "name": "COMTRIX-L TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "COMGA016",
+   "name": "COMTRIX-OF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CMD018",
+   "name": "COMTUS LINCTUS SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD047",
+   "name": "COMTUS-DX SYP",
+   "pack": "100",
+   "mrp": 100.22,
+   "composition": ""
+  },
+  {
+   "code": "22",
+   "name": "COMTUS-LC SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "13",
+   "name": "COMTUS-LC SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD04",
+   "name": "COMTUS-LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD040",
+   "name": "COPAR -650TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD020",
+   "name": "CYPEE SYP",
+   "pack": "200 ml",
+   "mrp": 110.34,
+   "composition": ""
+  },
+  {
+   "code": "COM221",
+   "name": "DOLOMED 650MG TAB",
+   "pack": "1 × 10",
+   "mrp": 31.92,
+   "composition": ""
+  },
+  {
+   "code": "CMD035",
+   "name": "DOLOMED MR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD009",
+   "name": "DOLOMED TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD01",
+   "name": "DOLOMED-IBU TAB",
+   "pack": "1 × 10",
+   "mrp": 17.95,
+   "composition": ""
+  },
+  {
+   "code": "CMD098",
+   "name": "ETCOM MR -4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COME23",
+   "name": "ETCOM-90TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM321",
+   "name": "ETCOM-P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD011",
+   "name": "FEGRA 120",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD010",
+   "name": "FEGRA 180",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD067",
+   "name": "FEGRA M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD028",
+   "name": "FEMED SYP",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA003",
+   "name": "FUBRA  40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM072",
+   "name": "HBCOM SACHET",
+   "pack": "1 × 2 g",
+   "mrp": 20.48,
+   "composition": ""
+  },
+  {
+   "code": "2E1D",
+   "name": "HBCOM-JR",
+   "pack": "1 × 2 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD069",
+   "name": "ICHMED CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA007",
+   "name": "ITZCOM-200 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM071",
+   "name": "L-CANDI CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM233",
+   "name": "L-CANDI CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM241",
+   "name": "L-CANDI CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD012",
+   "name": "LACOM CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD125",
+   "name": "LACOM CV DUO DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD013",
+   "name": "LACOM CV625",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3012",
+   "name": "LACOM-CV DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD025",
+   "name": "LIPCY MR GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA006",
+   "name": "LIZOCOM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA010",
+   "name": "LYMED FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD072",
+   "name": "LYMED TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD049",
+   "name": "LYMED-D TAB",
+   "pack": "10",
+   "mrp": 226.88,
+   "composition": ""
+  },
+  {
+   "code": "CMD014",
+   "name": "LYSER D",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM231",
+   "name": "LYSER D SPRAY",
+   "pack": "1 × 55 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD021",
+   "name": "LYSER DP",
+   "pack": "10",
+   "mrp": 139.22,
+   "composition": ""
+  },
+  {
+   "code": "CMD019",
+   "name": "LYSER FORT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD036",
+   "name": "LYSER TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD064",
+   "name": "LYSER-AP TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD062",
+   "name": "LYSER-D AQ INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD056",
+   "name": "LYSER-D NANOTECH GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD055",
+   "name": "LYSER-D TAB",
+   "pack": "15",
+   "mrp": 276.42,
+   "composition": ""
+  },
+  {
+   "code": "CMD015",
+   "name": "LYTO CAP",
+   "pack": "10",
+   "mrp": 127.24,
+   "composition": ""
+  },
+  {
+   "code": "CMD076",
+   "name": "LYTO GOLD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMED 2",
+   "name": "MEDLER -AF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD068",
+   "name": "MEDLER AF SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD063",
+   "name": "MEDLER DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM85",
+   "name": "MEDLER NEW  TAB",
+   "pack": "1 × 10",
+   "mrp": 56.39,
+   "composition": ""
+  },
+  {
+   "code": "CMD027",
+   "name": "MEDLER PLUS SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD016",
+   "name": "MEDLER SYP",
+   "pack": "60 ml",
+   "mrp": 71.25,
+   "composition": ""
+  },
+  {
+   "code": "CMD017",
+   "name": "MEDLER TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD031",
+   "name": "MILCEF 250TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD026",
+   "name": "MILCEF 500MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD043",
+   "name": "MILCEF CV 500 TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD046",
+   "name": "MILCEF-CV250 TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD058",
+   "name": "OFZO TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMG1",
+   "name": "OROCHEK GARGLE 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA012",
+   "name": "OROCHEK TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD022",
+   "name": "PROLOC DSR CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM921",
+   "name": "PROLOC IV",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "22CC",
+   "name": "PROLOC-L  CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD005",
+   "name": "PROLOC-XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD032",
+   "name": "RECARTIX PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA008",
+   "name": "SUDEX DX",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA009",
+   "name": "SUDEX LS 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA014",
+   "name": "SUDEX-AR SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA001",
+   "name": "SUDEX-LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "CMD1",
+   "name": "THYROMED 100 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD053",
+   "name": "THYROMED 50TAB",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "32",
+   "name": "THYROMED-25 TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD042",
+   "name": "TITER SYP",
+   "pack": "200 ml",
+   "mrp": 75.28,
+   "composition": ""
+  },
+  {
+   "code": "COMGA002",
+   "name": "VDCOM-MD TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD038",
+   "name": "ZACY MR 4 TAB",
+   "pack": "10",
+   "mrp": 204.84,
+   "composition": ""
+  },
+  {
+   "code": "CMD039",
+   "name": "ZACY MR 8MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD037",
+   "name": "ZACY P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COMGA018",
+   "name": "ZACY SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CMD050",
+   "name": "ZACY- SP TAB",
+   "pack": "10",
+   "mrp": 97.97,
+   "composition": ""
+  },
+  {
+   "code": "CMD059",
+   "name": "ZACY-SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM235",
+   "name": "ZINCOSHINE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

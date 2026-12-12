@@ -1,0 +1,1011 @@
+{
+  "_readme": "Importer settings for the CRM export folder (Chunk 4). 'columns' maps CRM field names to the site's fields. 'brands' maps each brand page (URL slug) to the CRM company codes whose products it lists; companies not listed here are still searchable but have no brand page. Run `npm run crm:import` to see unassigned companies. Products: a brand page keeps what it already lists and automatically adds products that become active (stock, MRP or rate); companies without a brand page contribute only active products (searchable). excludeCompanies are never shown.",
+  "source": {
+    "dir": "\\\\192.168.29.240\\apiint",
+    "productsFile": "1Products.json",
+    "stockFile": "1Stocks.json"
+  },
+  "columns": {
+    "code": "ProductCode",
+    "name": "ProductName",
+    "pack": "Packing",
+    "mrp": "MRP",
+    "netRate": "PTR",
+    "companyCode": "CompanyCode",
+    "companyName": "CompanyName",
+    "composition": "Contents",
+    "locked": "Locked",
+    "stockCode": "ProductCode",
+    "stockQty": "TotalStock"
+  },
+  "excludeCompanies": [
+    "GIFT",
+    "II7I",
+    "OLDN001",
+    "PILHL"
+  ],
+  "brands": {
+    "abbott-price-list": {
+      "name": "Abbott Pharma",
+      "sheetName": "Abbott",
+      "companies": [
+        "JYABBO1",
+        "RHONE P",
+        "RPL"
+      ]
+    },
+    "adonis-laboratries-pvt-ltd-price-list": {
+      "name": "Adonis Laboratries Pvt Ltd",
+      "sheetName": "Adonis Laboratries Pvt Ltd",
+      "companies": [
+        "ADO"
+      ]
+    },
+    "aimill-pharama-price-list": {
+      "name": "Aimill Pharama",
+      "sheetName": "AIMILL PHARAMA",
+      "companies": []
+    },
+    "ajanta-price-list": {
+      "name": "Ajanta Pharma",
+      "sheetName": "Ajanta",
+      "companies": [
+        "AJAM2"
+      ]
+    },
+    "akumentis-healthcere-price-list": {
+      "name": "Akumentis Healthcere",
+      "sheetName": "Akumentis Healthcere",
+      "companies": [
+        "AKU24"
+      ]
+    },
+    "alembic-price-list": {
+      "name": "Alembic Pharma",
+      "sheetName": "ALEMBIC",
+      "companies": []
+    },
+    "alkem-price-list": {
+      "name": "Alkem Laboratories",
+      "sheetName": "Alkem",
+      "companies": [
+        "ALK"
+      ]
+    },
+    "amagen-india-life-sciences-price-list": {
+      "name": "Amagen India Life Sciences",
+      "sheetName": "Amagen India Life Sciences",
+      "companies": [
+        "AMAZ"
+      ]
+    },
+    "apex-price-list": {
+      "name": "Apex Pharma",
+      "sheetName": "APEX",
+      "companies": []
+    },
+    "arinna-lifesciences-pvt-ltd-price-list": {
+      "name": "Arinna Lifesciences Pvt Ltd",
+      "sheetName": "Arinna Lifesciences Pvt Ltd.",
+      "companies": [
+        "ARINA"
+      ],
+      "aliases": [
+        "arinna-lifesciences-pvt-ltd--price-list"
+      ]
+    },
+    "arissa-life-science-price-list": {
+      "name": "Arissa Life Science",
+      "sheetName": "Arissa Life Science",
+      "companies": [
+        "ALS"
+      ]
+    },
+    "aristo-price-list": {
+      "name": "Aristo Pharma",
+      "sheetName": "Aristo",
+      "companies": [
+        "ARIST"
+      ]
+    },
+    "assurica-life-sciences-pvt-ltd-price-list": {
+      "name": "Assurica Life Sciences Pvt Ltd",
+      "sheetName": "Assurica Life Sciences Pvt Ltd",
+      "companies": [
+        "ASS"
+      ]
+    },
+    "astaris-lifesciences-pvt-ltd-price-list": {
+      "name": "Astaris Lifesciences Pvt Ltd",
+      "sheetName": "Astaris Lifesciences Pvt Ltd",
+      "companies": [
+        "ASTARIS"
+      ]
+    },
+    "aventis-price-list": {
+      "name": "Aventis Pharma",
+      "sheetName": "Aventis",
+      "companies": [
+        "AAD",
+        "ACC",
+        "ACS",
+        "APC"
+      ]
+    },
+    "bennet-pharmaceutical-pvt-ltd-price-list": {
+      "name": "Bennet Pharmaceutical Pvt Ltd",
+      "sheetName": "Bennet Pharmaceutical Pvt.Ltd",
+      "companies": [
+        "BPL"
+      ]
+    },
+    "bestochem-formulations-price-list": {
+      "name": "Bestochem Formulations",
+      "sheetName": "Bestochem Formulations",
+      "companies": [
+        "BCFL",
+        "DMK"
+      ]
+    },
+    "biochem-price-list": {
+      "name": "Biochem Pharma",
+      "sheetName": "BIOCHEM",
+      "companies": []
+    },
+    "blucross-price-list": {
+      "name": "Blucross Pharma",
+      "sheetName": "Blucross",
+      "companies": [
+        "BLC",
+        "BLU",
+        "BLUE",
+        "BLULIF"
+      ]
+    },
+    "boots-knoll-price-list": {
+      "name": "Boots Knoll Pharma",
+      "sheetName": "BOOTS-KNOLL",
+      "companies": []
+    },
+    "cachet-price-list": {
+      "name": "Cachet Pharmaceuticals",
+      "sheetName": "Cachet",
+      "companies": [
+        "CIL",
+        "CPIL",
+        "CRCJ"
+      ]
+    },
+    "cadila-price-list": {
+      "name": "Cadila Pharma",
+      "sheetName": "Cadila",
+      "companies": [
+        "CAD"
+      ]
+    },
+    "canixa-price-list": {
+      "name": "Canixa Pharma",
+      "sheetName": "Canixa",
+      "companies": [
+        "CAN",
+        "CANIXA",
+        "CANIXA3"
+      ]
+    },
+    "cipla-price-list": {
+      "name": "Cipla",
+      "sheetName": "CIPLA",
+      "companies": []
+    },
+    "coman-price-list": {
+      "name": "Coman Pharma",
+      "sheetName": "Coman",
+      "companies": [
+        "COM",
+        "SUN DYO"
+      ]
+    },
+    "comed-price-list": {
+      "name": "Comed Pharmaceuticals",
+      "sheetName": "Comed",
+      "companies": [
+        "CMD",
+        "COMED A",
+        "COMGA"
+      ]
+    },
+    "connote-heathcare-price-list": {
+      "name": "Connote Heathcare",
+      "sheetName": "Connote Heathcare",
+      "companies": [
+        "CONH"
+      ]
+    },
+    "cu-card-skincare-div-price-list": {
+      "name": "Cu Card Skincare Div",
+      "sheetName": "Cu-Card Skincare Div.",
+      "companies": [
+        "CUU"
+      ],
+      "aliases": [
+        "cu-card-skincare-div--price-list"
+      ]
+    },
+    "cyrus-remedies-pvt-ltd-price-list": {
+      "name": "Cyrus Remedies Pvt Ltd",
+      "sheetName": "Cyrus Remedies Pvt Ltd",
+      "companies": [
+        "CYRUS"
+      ]
+    },
+    "cytus-healthcare-price-list": {
+      "name": "Cytus Healthcare",
+      "sheetName": "Cytus Healthcare",
+      "companies": [
+        "CYTS088"
+      ]
+    },
+    "dakshinamurti-pharma-pvt-ltd-price-list": {
+      "name": "Dakshinamurti Pharma Pvt Ltd",
+      "sheetName": "Dakshinamurti Pharma Pvt Ltd",
+      "companies": [
+        "DPL"
+      ]
+    },
+    "demorbus-india-pvt-ltd-price-list": {
+      "name": "Demorbus India Pvt Ltd",
+      "sheetName": "Demorbus(India)Pvt.Ltd.",
+      "companies": [
+        "DIPL21"
+      ],
+      "aliases": [
+        "demorbus-india-pvt-ltd--price-list"
+      ]
+    },
+    "dr-reddy-price-list": {
+      "name": "Dr Reddy",
+      "sheetName": "Dr Reddy",
+      "companies": [
+        "DR L",
+        "UCB"
+      ]
+    },
+    "duphar-price-list": {
+      "name": "Duphar Pharma",
+      "sheetName": "DUPHAR",
+      "companies": []
+    },
+    "e-merck-price-list": {
+      "name": "E Merck",
+      "sheetName": "E-MERCK",
+      "companies": [
+        "MPK"
+      ]
+    },
+    "emcure-gen-div-price-list": {
+      "name": "Emcure Gen Div",
+      "sheetName": "Emcure Gen Div",
+      "companies": [
+        "EMCGEN"
+      ]
+    },
+    "erie-pharmaceuticals-price-list": {
+      "name": "Erie Pharmaceuticals",
+      "sheetName": "Erie Pharmaceuticals",
+      "companies": [
+        "WEL23"
+      ]
+    },
+    "fdc-price-list": {
+      "name": "Fdc Pharma",
+      "sheetName": "Fdc",
+      "companies": [
+        "FD"
+      ]
+    },
+    "fluford-india-price-list": {
+      "name": "Fluford India",
+      "sheetName": "Fluford India",
+      "companies": [
+        "FLR"
+      ]
+    },
+    "franco-price-list": {
+      "name": "Franco Pharma",
+      "sheetName": "Franco",
+      "companies": [
+        "FIL"
+      ]
+    },
+    "galcare-pharmaceutical-pvt-ltd-price-list": {
+      "name": "Galcare Pharmaceutical Pvt Ltd",
+      "sheetName": "Galcare Pharmaceutical Pvt Ltd",
+      "companies": [
+        "GALCARE"
+      ]
+    },
+    "german-price-list": {
+      "name": "German Pharma",
+      "sheetName": "German",
+      "companies": [
+        "GR"
+      ]
+    },
+    "glaxo-price-list": {
+      "name": "Glaxo",
+      "sheetName": "GLAXO",
+      "companies": []
+    },
+    "glaxosmithkline-price-list": {
+      "name": "Glaxosmithkline",
+      "sheetName": "Glaxosmithkline",
+      "companies": [
+        "GSK"
+      ]
+    },
+    "glenmark-price-list": {
+      "name": "Glenmark Pharma",
+      "sheetName": "Glenmark",
+      "companies": [
+        "GLAN001",
+        "GLCLP",
+        "GLEN",
+        "GLEN0",
+        "GLENCRI",
+        "GLENDR",
+        "GLENGRA",
+        "GLENIN",
+        "GLENMAL",
+        "GLENMC",
+        "GLENMZ",
+        "GLENOTC",
+        "GLENRE",
+        "GLEO",
+        "GLHELTH",
+        "GRECE",
+        "GY22",
+        "MILEU",
+        "ZOL C"
+      ]
+    },
+    "glowderma-lab-pvt-ltd-price-list": {
+      "name": "Glowderma Lab Pvt Ltd",
+      "sheetName": "Glowderma Lab Pvt.Ltd",
+      "companies": [
+        "GLD"
+      ]
+    },
+    "grenitta-pharmaceuticals-pvt-l-price-list": {
+      "name": "Grenitta Pharmaceuticals Pvt L",
+      "sheetName": "Grenitta Pharmaceuticals Pvt L",
+      "companies": [
+        "GPH24"
+      ]
+    },
+    "group-pharmaceuticals-limited-price-list": {
+      "name": "Group Pharmaceuticals Limited",
+      "sheetName": "Group Pharmaceuticals Limited.",
+      "companies": [
+        "DR",
+        "GP"
+      ],
+      "aliases": [
+        "group-pharmaceuticals-limited--price-list"
+      ]
+    },
+    "gufic-price-list": {
+      "name": "Gufic",
+      "sheetName": "GUFIC",
+      "companies": []
+    },
+    "hbl-lifesciences-price-list": {
+      "name": "Hbl Lifesciences",
+      "sheetName": "Hbl Lifesciences",
+      "companies": [
+        "HBLL001"
+      ]
+    },
+    "healing-pharma-india-ltd-price-list": {
+      "name": "Healing Pharma India Ltd",
+      "sheetName": "Healing Pharma India Ltd",
+      "companies": [
+        "HEAL PH"
+      ]
+    },
+    "himalaya-price-list": {
+      "name": "Himalaya",
+      "sheetName": "Himalaya",
+      "companies": [
+        "HML"
+      ]
+    },
+    "hll-lifecare-ltd-price-list": {
+      "name": "Hll Lifecare Ltd",
+      "sheetName": "Hll Lifecare Ltd.",
+      "companies": [
+        "HLL"
+      ],
+      "aliases": [
+        "hll-lifecare-ltd--price-list"
+      ]
+    },
+    "houechst-price-list": {
+      "name": "Houechst Pharma",
+      "sheetName": "HOUECHST",
+      "companies": []
+    },
+    "ignited-india-pharmaceutical-p-price-list": {
+      "name": "Ignited India Pharmaceutical P",
+      "sheetName": "Ignited India Pharmaceutical P",
+      "companies": [
+        "IGNITED"
+      ]
+    },
+    "ikon-rememdies-pvt-ltd-price-list": {
+      "name": "Ikon Rememdies Pvt Ltd",
+      "sheetName": "Ikon Rememdies Pvt Ltd",
+      "companies": [
+        "IKON"
+      ]
+    },
+    "ind-price-list": {
+      "name": "Ind Pharma Company",
+      "sheetName": "Ind",
+      "companies": [
+        "INDS0",
+        "INSFT"
+      ]
+    },
+    "indchemie-price-list": {
+      "name": "Indchemie",
+      "sheetName": "Indchemie",
+      "companies": [
+        "IND 22",
+        "OR"
+      ]
+    },
+    "indoco-price-list": {
+      "name": "Indoco Remedies",
+      "sheetName": "Indoco",
+      "companies": [
+        "INDC",
+        "INDCH"
+      ]
+    },
+    "indswift-price-list": {
+      "name": "Indswift Laboratories",
+      "sheetName": "Indswift",
+      "companies": [
+        "INDS",
+        "INDWUFS",
+        "INS CAR",
+        "INS SR"
+      ]
+    },
+    "innovcare-price-list": {
+      "name": "Innovcare Pharma",
+      "sheetName": "Innovcare",
+      "companies": [
+        "INF",
+        "INN SE",
+        "INV"
+      ]
+    },
+    "intas-price-list": {
+      "name": "Intas Pharmaceuticals",
+      "sheetName": "Intas",
+      "companies": [
+        "ITS"
+      ]
+    },
+    "ipca-price-list": {
+      "name": "Ipca Laboratories",
+      "sheetName": "Ipca",
+      "companies": [
+        "IPCA"
+      ]
+    },
+    "j-b-chemicals-price-list": {
+      "name": "J B Chemicals",
+      "sheetName": "J.B CHEMICALS",
+      "companies": []
+    },
+    "j-b-chemicals-pvt-ltd-price-list": {
+      "name": "J B Chemicals Pvt Ltd",
+      "sheetName": "J.B Chemicals Pvt Ltd",
+      "companies": [
+        "UNQ"
+      ]
+    },
+    "jagsonpal-price-list": {
+      "name": "Jagsonpal",
+      "sheetName": "Jagsonpal",
+      "companies": [
+        "JP"
+      ]
+    },
+    "johnson-johnson-price-list": {
+      "name": "Johnson Johnson",
+      "sheetName": "Johnson & Johnson",
+      "companies": [
+        "JJ"
+      ]
+    },
+    "juggat-price-list": {
+      "name": "Juggat Pharma",
+      "sheetName": "Juggat",
+      "companies": [
+        "JGT"
+      ]
+    },
+    "kelgan-pharmaceutical-pvt-ltd-price-list": {
+      "name": "Kelgan Pharmaceutical Pvt Ltd",
+      "sheetName": "Kelgan Pharmaceutical Pvt.Ltd.",
+      "companies": [
+        "KEL23"
+      ],
+      "aliases": [
+        "kelgan-pharmaceutical-pvt-ltd--price-list"
+      ]
+    },
+    "kenmed-pharma-pvt-ltd-price-list": {
+      "name": "Kenmed Pharma Pvt Ltd",
+      "sheetName": "Kenmed Pharma Pvt Ltd",
+      "companies": [
+        "KENM"
+      ]
+    },
+    "kenrox-healthcare-pvt-ltd-price-list": {
+      "name": "Kenrox Healthcare Pvt Ltd",
+      "sheetName": "Kenrox Healthcare Pvt. Ltd",
+      "companies": [
+        "KENROX"
+      ]
+    },
+    "kepler-price-list": {
+      "name": "Kepler Pharma",
+      "sheetName": "Kepler",
+      "companies": [
+        "KEP OPA",
+        "KEP SKI",
+        "KPEL"
+      ]
+    },
+    "khandelwal-laboratories-price-list": {
+      "name": "Khandelwal Laboratories",
+      "sheetName": "Khandelwal Laboratories",
+      "companies": [
+        "23KLAB"
+      ]
+    },
+    "klm-laboratories-price-list": {
+      "name": "Klm Laboratories",
+      "sheetName": "KLM LABORATORIES",
+      "companies": [
+        "KLM"
+      ]
+    },
+    "knoll-price-list": {
+      "name": "Knoll Pharmaceuticals",
+      "sheetName": "Knoll",
+      "companies": [
+        "KN"
+      ]
+    },
+    "laures-pharmacetical-pvt-ltd-price-list": {
+      "name": "Laures Pharmacetical Pvt Ltd",
+      "sheetName": "Laures Pharmacetical Pvt Ltd",
+      "companies": [
+        "LPLP"
+      ]
+    },
+    "lincoln-price-list": {
+      "name": "Lincoln Pharma",
+      "sheetName": "Lincoln",
+      "companies": [
+        "LINCOL2",
+        "LINCON"
+      ]
+    },
+    "lupin-price-list": {
+      "name": "Lupin Pharma",
+      "sheetName": "LUPIN",
+      "companies": [
+        "LUPI GE"
+      ]
+    },
+    "macleods-price-list": {
+      "name": "Macleods Pharma",
+      "sheetName": "MACLEODS",
+      "companies": []
+    },
+    "mankind-price-list": {
+      "name": "Mankind Pharma",
+      "sheetName": "Mankind",
+      "companies": [
+        "MKD"
+      ]
+    },
+    "mapra-pharmaceuticals-price-list": {
+      "name": "Mapra Pharmaceuticals",
+      "sheetName": "Mapra Pharmaceuticals",
+      "companies": [
+        "MAPRA"
+      ]
+    },
+    "martyn-price-list": {
+      "name": "Martyn",
+      "sheetName": "Martyn",
+      "companies": [
+        "MART",
+        "MHLL"
+      ]
+    },
+    "mayer-price-list": {
+      "name": "Mayer Pharma",
+      "sheetName": "MAYER",
+      "companies": []
+    },
+    "mclean-laboratories-price-list": {
+      "name": "Mclean Laboratories",
+      "sheetName": "Mclean Laboratories",
+      "companies": [
+        "MCL"
+      ]
+    },
+    "med-manor-organics-pvt-ltd-price-list": {
+      "name": "Med Manor Organics Pvt Ltd",
+      "sheetName": "Med Manor Organics Pvt Ltd",
+      "companies": [
+        "MED",
+        "MEDG"
+      ]
+    },
+    "medely-price-list": {
+      "name": "MEDELY",
+      "sheetName": "MEDELY",
+      "companies": [
+        "MDL"
+      ]
+    },
+    "meksun-biotec-pvt-price-list": {
+      "name": "Meksun Biotec Pvt",
+      "sheetName": "Meksun Biotec Pvt",
+      "companies": [
+        "MEK"
+      ]
+    },
+    "merion-price-list": {
+      "name": "Merion Pharma",
+      "sheetName": "Merion",
+      "companies": [
+        "MERI"
+      ]
+    },
+    "micro-price-list": {
+      "name": "Micro",
+      "sheetName": "Micro",
+      "companies": [
+        "MIC"
+      ]
+    },
+    "nabarun-life-sciences-price-list": {
+      "name": "Nabarun Life Sciences",
+      "sheetName": "Nabarun Life Sciences",
+      "companies": [
+        "NABA"
+      ]
+    },
+    "neuborn-life-sciences-price-list": {
+      "name": "Neuborn Life Sciences",
+      "sheetName": "Neuborn Life Sciences",
+      "companies": [
+        "NEUBLFS"
+      ]
+    },
+    "nicholas-price-list": {
+      "name": "Nicholas Pharma",
+      "sheetName": "Nicholas",
+      "companies": [
+        "NCD",
+        "NMS",
+        "NVD"
+      ]
+    },
+    "olcare-laboratoies-price-list": {
+      "name": "Olcare Laboratoies",
+      "sheetName": "Olcare  Laboratoies",
+      "companies": [
+        "OL",
+        "OL CA"
+      ]
+    },
+    "otsira-genetica-price-list": {
+      "name": "Otsira Genetica",
+      "sheetName": "OTSIRA GENETICA",
+      "companies": []
+    },
+    "pfizer-price-list": {
+      "name": "Pfizer",
+      "sheetName": "Pfizer",
+      "companies": [
+        "PFZ"
+      ]
+    },
+    "pil-psychotropics-india-ltd-price-list": {
+      "name": "Pil Psychotropics India Ltd",
+      "sheetName": "Pil (Psychotropics India Ltd.)",
+      "companies": [
+        "PIL"
+      ],
+      "aliases": [
+        "pil-psychotropics-india-ltd--price-list"
+      ]
+    },
+    "piramal-price-list": {
+      "name": "Piramal Pharma",
+      "sheetName": "Piramal",
+      "companies": [
+        "NPT"
+      ]
+    },
+    "protec-price-list": {
+      "name": "Protec Pharma",
+      "sheetName": "Protec",
+      "companies": [
+        "PRTC"
+      ]
+    },
+    "psycotropics-price-list": {
+      "name": "PSYCOTROPICS",
+      "sheetName": "PSYCOTROPICS",
+      "companies": []
+    },
+    "radical-div-of-pil-price-list": {
+      "name": "Radical Div Of Pil",
+      "sheetName": "Radical (Div. Of Pil)",
+      "companies": [
+        "PILRC"
+      ],
+      "aliases": [
+        "radical-div-of-pil--price-list"
+      ]
+    },
+    "radico-remedies-bipl-price-list": {
+      "name": "Radico Remedies Bipl",
+      "sheetName": "Radico Remedies Bipl",
+      "companies": [
+        "RDC"
+      ]
+    },
+    "rapross-pharmaceuticals-p-ltd-price-list": {
+      "name": "Rapross Pharmaceuticals P Ltd",
+      "sheetName": "Rapross Pharmaceuticals P.Ltd",
+      "companies": [
+        "RAP"
+      ]
+    },
+    "raptakos-brett-co-ltd-price-list": {
+      "name": "Raptakos Brett Co Ltd",
+      "sheetName": "Raptakos,Brett& Co,Ltd",
+      "companies": [
+        "RPBN"
+      ]
+    },
+    "research-pharma-price-list": {
+      "name": "Research Pharma",
+      "sheetName": "Research Pharma",
+      "companies": [
+        "SER"
+      ]
+    },
+    "rpg-life-price-list": {
+      "name": "RPG LIFE",
+      "sheetName": "RPG LIFE",
+      "companies": []
+    },
+    "rv-lifesciences-ltd-price-list": {
+      "name": "Rv Lifesciences Ltd",
+      "sheetName": "Rv Lifesciences Ltd",
+      "companies": [
+        "001",
+        "RVLI001"
+      ]
+    },
+    "sanofi-india-ltd-price-list": {
+      "name": "Sanofi India Ltd",
+      "sheetName": "SANOFI INDIA LTD",
+      "companies": []
+    },
+    "segull-price-list": {
+      "name": "Segull Pharma",
+      "sheetName": "Segull",
+      "companies": [
+        "SEAGL",
+        "SPL"
+      ]
+    },
+    "sertec-pharmaceuticals-price-list": {
+      "name": "Sertec Pharmaceuticals",
+      "sheetName": "Sertec Pharmaceuticals",
+      "companies": [
+        "SET"
+      ]
+    },
+    "shreya-price-list": {
+      "name": "Shreya Life Sciences",
+      "sheetName": "Shreya",
+      "companies": [
+        "SHREY",
+        "SHREYAP",
+        "SHRY"
+      ]
+    },
+    "sigma-labo-price-list": {
+      "name": "Sigma Labo Pharma",
+      "sheetName": "SIGMA LABO.",
+      "companies": [],
+      "aliases": [
+        "sigma-labo--price-list"
+      ]
+    },
+    "solderma-price-list": {
+      "name": "Solderma Pharma",
+      "sheetName": "Solderma",
+      "companies": [
+        "CCT",
+        "SOL",
+        "SOL C"
+      ]
+    },
+    "sun-pharmaceutical-price-list": {
+      "name": "Sun Pharmaceutical",
+      "sheetName": "SUN PHARMACEUTICAL",
+      "companies": []
+    },
+    "sunwin-healthcare-pvt-ltd-price-list": {
+      "name": "Sunwin Healthcare Pvt Ltd",
+      "sheetName": "Sunwin Healthcare Pvt. Ltd",
+      "companies": [
+        "SWIN"
+      ]
+    },
+    "svizera-price-list": {
+      "name": "Svizera Healthcare",
+      "sheetName": "Svizera",
+      "companies": [
+        "SVIG",
+        "SVIM",
+        "SVIZ"
+      ]
+    },
+    "swiss-medicare-pvt-ltd-price-list": {
+      "name": "Swiss Medicare Pvt Ltd",
+      "sheetName": "Swiss Medicare Pvt.Ltd.",
+      "companies": [
+        "SWISS24"
+      ],
+      "aliases": [
+        "swiss-medicare-pvt-ltd--price-list"
+      ]
+    },
+    "syncom-formulations-i-ltd-price-list": {
+      "name": "Syncom Formulations (I) Ltd.",
+      "sheetName": "Syncom Formulations (I) Ltd.",
+      "companies": [
+        "SYMM25"
+      ],
+      "aliases": [
+        "syncom-formulations-i-ltd--price-list"
+      ]
+    },
+    "t-t-k-pharma-price-list": {
+      "name": "T T K Pharma",
+      "sheetName": "T.T.K. Pharma",
+      "companies": [
+        "TTK"
+      ]
+    },
+    "tablet-india-price-list": {
+      "name": "Tablet India",
+      "sheetName": "TABLET-INDIA",
+      "companies": [
+        "TABLETS"
+      ]
+    },
+    "torrent-pharma-price-list": {
+      "name": "Torrent Pharma",
+      "sheetName": "Torrent Pharma",
+      "companies": [
+        "UNICH"
+      ]
+    },
+    "torrent-price-list": {
+      "name": "Torrent Pharma",
+      "sheetName": "Torrent",
+      "companies": [
+        "TORENT",
+        "TRNT"
+      ]
+    },
+    "troika-price-list": {
+      "name": "Troika Pharma",
+      "sheetName": "Troika",
+      "companies": [
+        "TRI"
+      ]
+    },
+    "unimarck-price-list": {
+      "name": "Unimarck Pharma",
+      "sheetName": "Unimarck",
+      "companies": [
+        "UMK"
+      ]
+    },
+    "unisankyo-price-list": {
+      "name": "Unisankyo Pharma",
+      "sheetName": "UNISANKYO",
+      "companies": []
+    },
+    "univentis-medicare-price-list": {
+      "name": "Univentis Medicare",
+      "sheetName": "Univentis Medicare",
+      "companies": [
+        "UNIM"
+      ]
+    },
+    "universal-pharmaceuticals-pvt-price-list": {
+      "name": "Universal Pharmaceuticals Pvt",
+      "sheetName": "Universal Pharmaceuticals Pvt.",
+      "companies": [
+        "WEL23GP"
+      ],
+      "aliases": [
+        "universal-pharmaceuticals-pvt--price-list"
+      ]
+    },
+    "wallace-price-list": {
+      "name": "Wallace Pharma",
+      "sheetName": "Wallace",
+      "companies": [
+        "EBD",
+        "WP"
+      ]
+    },
+    "westcost-price-list": {
+      "name": "Westcost Pharma",
+      "sheetName": "Westcost",
+      "companies": [
+        "WACA21",
+        "WES DER",
+        "WEST C"
+      ]
+    },
+    "willcare-life-sciences-price-list": {
+      "name": "Willcare Life Sciences",
+      "sheetName": "Willcare Life Sciences",
+      "companies": [
+        "WILCR"
+      ]
+    },
+    "win-medicare-price-list": {
+      "name": "Win Medicare",
+      "sheetName": "WIN-MEDICARE",
+      "companies": []
+    },
+    "wockhardt-price-list": {
+      "name": "Wockhardt",
+      "sheetName": "Wockhardt",
+      "companies": [
+        "WOCK25"
+      ]
+    },
+    "zydus-cadila-healthcare-price-list": {
+      "name": "Zydus Cadila Healthcare",
+      "sheetName": "Zydus Cadila Healthcare",
+      "companies": [
+        "ZDC"
+      ]
+    }
+  }
+}

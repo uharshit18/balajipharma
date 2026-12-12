@@ -1,0 +1,3334 @@
+{
+ "slug": "glenmark-price-list",
+ "name": "Glenmark Pharma",
+ "sheetName": "Glenmark",
+ "aliases": [],
+ "products": [
+  {
+   "code": "GLENRE001",
+   "name": "AIRTEC FB 200 DPI CAP",
+   "pack": "1 × 30",
+   "mrp": 183.33,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE002",
+   "name": "AIRTEC FB400 DPI CAP30",
+   "pack": "1 × 30",
+   "mrp": 222.71,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE006",
+   "name": "AIRTEC SF 250DPI",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLE",
+   "name": "AIRTIO F",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL025",
+   "name": "AIRTIO INSTACAP DPI",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLE136",
+   "name": "AIRZ - 25F",
+   "pack": "1 v",
+   "mrp": 470.62,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE007",
+   "name": "AIRZ 50MCG DPI CAP",
+   "pack": "1 × 30",
+   "mrp": 661.41,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL041",
+   "name": "AIRZ FB DPI",
+   "pack": "1 × 1",
+   "mrp": 614.53,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE25",
+   "name": "AIRZ FB SMARTULE",
+   "pack": "1 × 15",
+   "mrp": 505,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL030",
+   "name": "AIRZ SMARTULES",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL028",
+   "name": "AIRZ-F CAP",
+   "pack": "1",
+   "mrp": 426.09,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE23",
+   "name": "AIRZ-FB MDI",
+   "pack": "1 × 1",
+   "mrp": 920.63,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C026",
+   "name": "AIRZ-FF",
+   "pack": "1 × 30 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL011",
+   "name": "ALEX  SF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 158.43,
+   "composition": ""
+  },
+  {
+   "code": "ALEXBL01",
+   "name": "ALEX -BL SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 144.84,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE008",
+   "name": "ALEX -L  SF SYP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRSP01",
+   "name": "ALEX -LS SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL002",
+   "name": "ALEX + PAED DROS",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE29",
+   "name": "ALEX 10MG SF LOZENGE",
+   "pack": "1 × 10",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
+   "code": "2325HGG",
+   "name": "ALEX COLD DROP",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL032",
+   "name": "ALEX COLD SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL003",
+   "name": "ALEX COUGH LONZES",
+   "pack": "1 × 10",
+   "mrp": 132.18,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL035",
+   "name": "ALEX JUNIOR DS 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL006",
+   "name": "ALEX JUNIOR SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 117.19,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL020",
+   "name": "ALEX KIDZO SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL023",
+   "name": "ALEX L SUSP",
+   "pack": "1 × 100 ml",
+   "mrp": 169.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL012",
+   "name": "ALEX P 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 117.19,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL004",
+   "name": "ALEX P PAED DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL010",
+   "name": "ALEX SF LONGES",
+   "pack": "1 × 10",
+   "mrp": 135.93,
+   "composition": ""
+  },
+  {
+   "code": "GLEN081",
+   "name": "ALEX SYRUP",
+   "pack": "1 × 100 ml",
+   "mrp": 158.43,
+   "composition": ""
+  },
+  {
+   "code": "GLEN019",
+   "name": "ALTACEF 1.5GM INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN012",
+   "name": "ALTACEF 125MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN011",
+   "name": "ALTACEF 250MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN020",
+   "name": "ALTACEF 750 MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN044",
+   "name": "ALTACEF CV 500TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN043",
+   "name": "ALTACEF CV250",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN054",
+   "name": "ALTACEF SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN060",
+   "name": "ALTACEF-500TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE016",
+   "name": "APLET -10TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM5693A",
+   "name": "APREZO 20TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA023",
+   "name": "APREZO 30MG TAB",
+   "pack": "1 × 10",
+   "mrp": 333.75,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL039",
+   "name": "ARTIO F",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN047",
+   "name": "ARTIXOL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH012",
+   "name": "ASAR 40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN004",
+   "name": "ASCORIL C NEW SYP",
+   "pack": "1 × 120 ml",
+   "mrp": 195.47,
+   "composition": ""
+  },
+  {
+   "code": "GLEN031",
+   "name": "ASCORIL C syp",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN010",
+   "name": "ASCORIL C50ML SYP",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN052",
+   "name": "ASCORIL D JUNIOR SYP",
+   "pack": "60 ml",
+   "mrp": 117.19,
+   "composition": ""
+  },
+  {
+   "code": "GLEN074",
+   "name": "ASCORIL D LONGESES",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN005",
+   "name": "ASCORIL D SYP",
+   "pack": "100 ml",
+   "mrp": 158.43,
+   "composition": ""
+  },
+  {
+   "code": "GLEN006",
+   "name": "ASCORIL EXP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN080",
+   "name": "ASCORIL EXP 120ML",
+   "pack": "1 × 120 ml",
+   "mrp": 157.97,
+   "composition": ""
+  },
+  {
+   "code": "GLEN075",
+   "name": "ASCORIL EXP200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN073",
+   "name": "ASCORIL FLU  P SYP",
+   "pack": "60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN065",
+   "name": "ASCORIL FLU DROP",
+   "pack": "15 ml",
+   "mrp": 81.56,
+   "composition": ""
+  },
+  {
+   "code": "GLEN053",
+   "name": "ASCORIL FLU SYP",
+   "pack": "60 ml",
+   "mrp": 107.34,
+   "composition": ""
+  },
+  {
+   "code": "GLEM56897",
+   "name": "ASCORIL LD SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 148,
+   "composition": ""
+  },
+  {
+   "code": "GLEN036",
+   "name": "ASCORIL LS DROPS",
+   "pack": "15 ml",
+   "mrp": 96,
+   "composition": ""
+  },
+  {
+   "code": "GLEN066",
+   "name": "ASCORIL LS JUNUIOR",
+   "pack": "60 ml",
+   "mrp": 119,
+   "composition": ""
+  },
+  {
+   "code": "GLEN032",
+   "name": "ASCORIL LS+SYP",
+   "pack": "100 ml",
+   "mrp": 158,
+   "composition": ""
+  },
+  {
+   "code": "GLD031",
+   "name": "ASCORIL PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN035",
+   "name": "ASCORIL SF SYP",
+   "pack": "100 ml",
+   "mrp": 173,
+   "composition": ""
+  },
+  {
+   "code": "GLEN135",
+   "name": "ASCORIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASCORIL123",
+   "name": "ASCORIL TAB PLUS",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN017",
+   "name": "ASCORIL-LS SYP1",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLE2",
+   "name": "ASCORIL+EXP GINGER+LEMON",
+   "pack": "1 × 120 ml",
+   "mrp": 157.97,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE004",
+   "name": "ASCOVENT SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN79",
+   "name": "AZIFINE  XL  SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN014",
+   "name": "AZIFINE 100ML SUSP",
+   "pack": "15 ml",
+   "mrp": 54.38,
+   "composition": ""
+  },
+  {
+   "code": "GLEN015",
+   "name": "AZIFINE 200MG SUSP",
+   "pack": "15 ml",
+   "mrp": 54.82,
+   "composition": ""
+  },
+  {
+   "code": "GLEN002",
+   "name": "AZIFINE 250MG TAB",
+   "pack": "1 × 10",
+   "mrp": 125.26,
+   "composition": ""
+  },
+  {
+   "code": "GLEN003",
+   "name": "AZIFINE C TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN025",
+   "name": "AZIFINE L 250 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN026",
+   "name": "AZIFINE L 500 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN1232",
+   "name": "AZIFINE XL-200 SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": 109.66,
+   "composition": ""
+  },
+  {
+   "code": "GLEN024",
+   "name": "AZIFINE-C 250 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN001",
+   "name": "AZIFINE+500 MG TAB",
+   "pack": "15",
+   "mrp": 126.74,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001009",
+   "name": "BELTAS FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001010",
+   "name": "BELTAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL033",
+   "name": "BILAMOVE SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL031",
+   "name": "BILAMOVE TAB",
+   "pack": "1 × 103",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL034",
+   "name": "BILAMOVE- M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN123A",
+   "name": "BILAZAP M TAB",
+   "pack": "1 × 10",
+   "mrp": 204,
+   "composition": ""
+  },
+  {
+   "code": "GLEN159",
+   "name": "BILAZAP ORAL SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN23",
+   "name": "BILAZEP M SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN17",
+   "name": "BILAZEP TAB",
+   "pack": "1 × 10",
+   "mrp": 152.82,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN005",
+   "name": "BON -K2 TAB",
+   "pack": "1 × 10",
+   "mrp": 352.5,
+   "composition": ""
+  },
+  {
+   "code": "GLEN050",
+   "name": "BON D LIGHT DROP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN008",
+   "name": "BON DK 60 CAP",
+   "pack": "1 × 4",
+   "mrp": 131.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN011",
+   "name": "BON DK SHOT 5ML",
+   "pack": "1 × 4",
+   "mrp": 106.4,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN032",
+   "name": "BON-NXT TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN009",
+   "name": "BONE K2 HD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI016",
+   "name": "BRUXALBIM 20  SOLUTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 8999,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL013",
+   "name": "BYE-LLERGY",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN028",
+   "name": "CANDIBIOTIC EAR",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MILEU002",
+   "name": "CANDIBIOTIC PLUS EAR DROPS",
+   "pack": "1 × 5 ml",
+   "mrp": 108.75,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC010",
+   "name": "CANDID ACTIVE",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GNM789456",
+   "name": "CANDID B CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 129.37,
+   "composition": ""
+  },
+  {
+   "code": "GLEN034",
+   "name": "CANDID B CREAM 20GM",
+   "pack": "20 g",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC011",
+   "name": "CANDID B CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN057",
+   "name": "CANDID B LOTION",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC016",
+   "name": "CANDID B LOTION 30 ML",
+   "pack": "1",
+   "mrp": 259,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC002",
+   "name": "CANDID CL SUPPPOSITRIES",
+   "pack": "1",
+   "mrp": 178.59,
+   "composition": ""
+  },
+  {
+   "code": "GLEN033",
+   "name": "CANDID CREAM",
+   "pack": "20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC013",
+   "name": "CANDID CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 96.71,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC012",
+   "name": "CANDID CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MILEU001",
+   "name": "CANDID EAR DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": 115,
+   "composition": ""
+  },
+  {
+   "code": "GLEN064",
+   "name": "CANDID GOLD CREAM",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC017",
+   "name": "CANDID GOLD CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 160.13,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC014",
+   "name": "CANDID GOLD POWDER",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC022",
+   "name": "CANDID K SHAMPOO",
+   "pack": "1 × 75 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC010",
+   "name": "CANDID KZ CREAM 15GM",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN040",
+   "name": "CANDID LOTIN",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC006",
+   "name": "CANDID LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 124.74,
+   "composition": ""
+  },
+  {
+   "code": "UMK054",
+   "name": "CANDID MOUTH PAINT",
+   "pack": "15 ml",
+   "mrp": 194.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC001",
+   "name": "CANDID POWDER 120GM",
+   "pack": "1 × 100 g",
+   "mrp": 178,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC008",
+   "name": "CANDID POWDER 60GM",
+   "pack": "1 × 60 mg",
+   "mrp": 106.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC020",
+   "name": "CANDID SHOP",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN037",
+   "name": "CANDID TV SUSP",
+   "pack": "1-75ML",
+   "mrp": 362.81,
+   "composition": ""
+  },
+  {
+   "code": "GLEN029",
+   "name": "CANDID V GEL",
+   "pack": "30 g",
+   "mrp": 164.06,
+   "composition": ""
+  },
+  {
+   "code": "GLEN030",
+   "name": "CANDID V6 TAB",
+   "pack": "6",
+   "mrp": 63.06,
+   "composition": ""
+  },
+  {
+   "code": "GLM2369",
+   "name": "CANDIDERMA OINT 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 216.5,
+   "composition": ""
+  },
+  {
+   "code": "313Q",
+   "name": "CANDIDERMA+CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 133.13,
+   "composition": ""
+  },
+  {
+   "code": "GLEN369",
+   "name": "CANDIDOX CREAM",
+   "pack": "1 × 50 g",
+   "mrp": 363.28,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR021",
+   "name": "CANDIDOX LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI002",
+   "name": "CANDIPOZ-GR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC023",
+   "name": "CANDITRAL  SB  130MG",
+   "pack": "1 × 10",
+   "mrp": 307.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC008",
+   "name": "CANDITRAL 100CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC009",
+   "name": "CANDITRAL 200 CAp",
+   "pack": "1 × 10",
+   "mrp": 236.25,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC222",
+   "name": "CANDITRAL CAP 100 MG",
+   "pack": "1 × 10",
+   "mrp": 149.72,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC015",
+   "name": "CANDITRAL CAP 5 10",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GNM1",
+   "name": "CANDITRAL SB 50 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3210",
+   "name": "CANDITRAL-SB 65 CAP",
+   "pack": "1 × 10",
+   "mrp": 157.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN022",
+   "name": "COLLASMART A CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN014",
+   "name": "COLLASMART CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN1231",
+   "name": "D ACNE PLUS GEL",
+   "pack": "1 × 20 g",
+   "mrp": 232.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC007",
+   "name": "D ACNE SHOP 75GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE011",
+   "name": "DERIVA BPO  GEL",
+   "pack": "1 × 20 g",
+   "mrp": 561,
+   "composition": ""
+  },
+  {
+   "code": "GRECE026",
+   "name": "DERIVA BPO FORTE GEL",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE017",
+   "name": "DERIVA CMS  GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 477.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR024",
+   "name": "DERIVA I 20CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE028",
+   "name": "DERIVA-I8 CAPSULES 15 S",
+   "pack": "1 × 15",
+   "mrp": 277.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR020",
+   "name": "DERIVA-MS GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 387.19,
+   "composition": ""
+  },
+  {
+   "code": "GLEN062",
+   "name": "DIGIHALER FB 200INHALER",
+   "pack": "1",
+   "mrp": 379.26,
+   "composition": ""
+  },
+  {
+   "code": "GLEN061",
+   "name": "DIGIHALER FB 400INHALER",
+   "pack": "1",
+   "mrp": 432.18,
+   "composition": ""
+  },
+  {
+   "code": "GLEN076",
+   "name": "DIGIHALER SF 125",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN059",
+   "name": "DIZIRON D TAB",
+   "pack": "10",
+   "mrp": 145.5,
+   "composition": ""
+  },
+  {
+   "code": "GLEN018",
+   "name": "DIZIRON TAB",
+   "pack": "20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR017",
+   "name": "DOSETIL CREAM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR002",
+   "name": "DOSETIL LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN008",
+   "name": "DOXOVENT 400 TAB",
+   "pack": "10",
+   "mrp": 38.44,
+   "composition": ""
+  },
+  {
+   "code": "GLEN023",
+   "name": "DOXOVENT INJ",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN045",
+   "name": "DOXOVENT SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN016",
+   "name": "DOXOVENT-MTAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN027",
+   "name": "DUBINAC SR  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN040",
+   "name": "DUBINOR -D",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN025",
+   "name": "DUBINOR OINTMENT",
+   "pack": "1 × 30 g",
+   "mrp": 399,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN021",
+   "name": "DUBINOR PM CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN041",
+   "name": "DUBINOR SPRAY 35GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN012",
+   "name": "DUBINOR TAB",
+   "pack": "1 × 10",
+   "mrp": 295,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN034",
+   "name": "DUOSTOP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN017",
+   "name": "DYCERIN CAP 50MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN019",
+   "name": "DYCERIN GM  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN026",
+   "name": "DYCERN A TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN029",
+   "name": "EBOV PG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN030",
+   "name": "EBOV-MR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN031",
+   "name": "EBOVE 90TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GNM5632",
+   "name": "ELOVERA AD  LOTION 300ML",
+   "pack": "1",
+   "mrp": 1146,
+   "composition": ""
+  },
+  {
+   "code": "GLEN049",
+   "name": "ELOVERA CREAM",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR019",
+   "name": "ELOVERA CREAM 150GM",
+   "pack": "1 × 150 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE012",
+   "name": "EPISOFT  CREAM",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "21KK",
+   "name": "EPISOFT AC 75G",
+   "pack": "1 × 75 ml",
+   "mrp": 678,
+   "composition": ""
+  },
+  {
+   "code": "GRECE022",
+   "name": "EPISOFT AC SPF50+",
+   "pack": "1 × 50 g",
+   "mrp": 899,
+   "composition": ""
+  },
+  {
+   "code": "GRECE023",
+   "name": "EPISOFT CLEANSING LOTION 250ML",
+   "pack": "1 × 250 ml",
+   "mrp": 600,
+   "composition": ""
+  },
+  {
+   "code": "GRECE024",
+   "name": "EPISOFT OC GEL 125ML",
+   "pack": "1 × 125 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO011",
+   "name": "EPTUS 25MG TAB",
+   "pack": "1 × 15",
+   "mrp": 675,
+   "composition": ""
+  },
+  {
+   "code": "GLEO012",
+   "name": "EPTUS 50MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ006",
+   "name": "EPTUS T 10 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C005",
+   "name": "EPTUS T10 KT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ011",
+   "name": "EPTUS T20MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN015",
+   "name": "ESOZ -L CAP",
+   "pack": "1 × 10",
+   "mrp": 387.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN006",
+   "name": "ESOZ 20MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN007",
+   "name": "ESOZ 40 MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN023",
+   "name": "ESOZ D 20MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN028",
+   "name": "ESOZ D 40CAP 15",
+   "pack": "1 × 15",
+   "mrp": 380.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN018",
+   "name": "ESOZ FAST  40MG CAP",
+   "pack": "1 × 10",
+   "mrp": 127.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN035",
+   "name": "ESOZ INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN042",
+   "name": "ESOZ JUN.SACHET 1GM",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN047",
+   "name": "ESOZ-D 40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN044",
+   "name": "ESOZ-IT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEAN136",
+   "name": "FABIFLU TAB 200",
+   "pack": "1 × 34",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEAN171",
+   "name": "FABIFLU TAB 400MG",
+   "pack": "1 × 17",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEAN1",
+   "name": "FABISPRAY 25ML",
+   "pack": "1 each",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC019",
+   "name": "FENZA CREAM",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL038",
+   "name": "FIBORESP 200 MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO025",
+   "name": "FIBORESP FORTE TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA001",
+   "name": "FINTOP CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL026",
+   "name": "FLUBLOCK NASAL SPRAY",
+   "pack": "1 × 120 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA011",
+   "name": "FLUCORT C SKIN CREAM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA017",
+   "name": "FLUCORT LOTION",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA006",
+   "name": "FLUCORT N SKIN CREAM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA022",
+   "name": "FLUCORT SKIN CREAM",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN326",
+   "name": "FOLIGLO CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL036",
+   "name": "FOURTIFY SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN12",
+   "name": "GEFE-MAX 1GM",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN007",
+   "name": "GEMEZ 320MG TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": "GEMIFLOXACIN"
+  },
+  {
+   "code": "GLENDR006",
+   "name": "GETLITE CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE003",
+   "name": "GLEMONT - F TAB TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE005",
+   "name": "GLEMONT A TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR014",
+   "name": "GLENAMRK LZ-CAN",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN361",
+   "name": "GLENCEE-D CHEWABLE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI015",
+   "name": "GLENFERR FCM 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 4105.31,
+   "composition": ""
+  },
+  {
+   "code": "GLEN048",
+   "name": "GLEVO-POD TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "GLHELTH009",
+   "name": "GLIMULIN -1 TAB",
+   "pack": "1 × 15",
+   "mrp": 59.22,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH010",
+   "name": "GLIMULIN 2MF TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH007",
+   "name": "GLIMULIN 3MF TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH001",
+   "name": "GLIMULIN MF TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA021",
+   "name": "GLIMULIN-2MG Tab",
+   "pack": "15 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN072",
+   "name": "GUTSPERT ORAL SUSP",
+   "pack": "5 ml",
+   "mrp": 415,
+   "composition": ""
+  },
+  {
+   "code": "GLEN046",
+   "name": "GUTSPERT SACHET",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE004",
+   "name": "HAIR 4U  F 60ML",
+   "pack": "1 EACH ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA025",
+   "name": "HAIR 4U-F-5 SOLUTION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "II22",
+   "name": "HAIR-4U 5",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GL2",
+   "name": "HAIR4U BOOST 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC003",
+   "name": "HALOVATE CREAM 15GMS",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ014",
+   "name": "HALOVATE CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR008",
+   "name": "IFIN -250MG",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR009",
+   "name": "IFIN-500MG",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "D1D2",
+   "name": "IMIQUAD CREAM 0.25GM",
+   "pack": "10.25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001001",
+   "name": "INBILT F-SOLUTION 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 954,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001004",
+   "name": "INBILT-5 SOLUTION 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 850,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL024",
+   "name": "INSTAHALER P",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN039",
+   "name": "IZORB  POWEDER 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN036",
+   "name": "IZORB OINT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL009",
+   "name": "KEFPOD  200 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 220,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "GLENMAL005",
+   "name": "KEFPOD 100MG DT TAB",
+   "pack": "1 × 10",
+   "mrp": 137.34,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "GLENMAL015",
+   "name": "KEFPOD 50 ORANGE SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": 96.56,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "GLENMAL008",
+   "name": "KEFPOD CV 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "GLENMAL014",
+   "name": "KEFPOD-O TAB",
+   "pack": "1 × 10",
+   "mrp": 252.19,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "GLENDR007",
+   "name": "KIDGLO BATHING BAR",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "21NEW 23",
+   "name": "LA SHIELD FISICO. MATE SUNSCEERN 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 750,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001002",
+   "name": "LA SHIELD IR GEL 60GM",
+   "pack": "1 × 60 g",
+   "mrp": 981,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001003",
+   "name": "LA SHIELD LITE GEL SPF50+",
+   "pack": "1 × 50 g",
+   "mrp": 980,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001005",
+   "name": "LA SHIELD MAX SUNSCREEN 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 999,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001007",
+   "name": "LA SHIELD SUNSCREEN GEL SPF 40",
+   "pack": "1 × 50 g",
+   "mrp": 850,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC015",
+   "name": "LASHIED MAX SUNSCREEN",
+   "pack": "1 each",
+   "mrp": 814.17,
+   "composition": ""
+  },
+  {
+   "code": "GLE56986",
+   "name": "LIRAFIT PEN",
+   "pack": "1 × 1 pen",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE027",
+   "name": "LITEGLO FACE WASH 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 550,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN043",
+   "name": "LIZOLID DRY SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN001",
+   "name": "LIZOLID I.V. 300ML",
+   "pack": "1 × 300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN004",
+   "name": "LIZOLID TABLETS",
+   "pack": "1 × 10",
+   "mrp": 383,
+   "composition": ""
+  },
+  {
+   "code": "GLEO029",
+   "name": "LOB G 0.5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO030",
+   "name": "LOB G 1",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN027",
+   "name": "LRN-8MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN021",
+   "name": "LRN-8P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE020",
+   "name": "LULICAN  S CREAM",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE006",
+   "name": "LULICAN CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE021",
+   "name": "LULICAN CREAM 20 GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE005",
+   "name": "LULICAN CREAM 30GM",
+   "pack": "1 each",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR025",
+   "name": "LULICAN SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 435,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR015",
+   "name": "LZ-CAN",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR016",
+   "name": "LZ-CAN SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL018",
+   "name": "MACLAR 500MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL016",
+   "name": "MACLAR SUSP 125 MG",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL017",
+   "name": "MACLAR250MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR011",
+   "name": "MAXRICH CREAM 150GM",
+   "pack": "1 × 150",
+   "mrp": 525,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI007",
+   "name": "MERROBE 0.5 GM INJ",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI003",
+   "name": "MERROBE 1GM INJ 1 S",
+   "pack": "1 × 1 g",
+   "mrp": 1024.38,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C010",
+   "name": "MIGNAR -25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC011",
+   "name": "MIGNAR 25-MF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE014",
+   "name": "MIGNAR 50 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH015",
+   "name": "MIGNAR 50MF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CML536",
+   "name": "MILIBACT 375 MG INJ",
+   "pack": "1 vial",
+   "mrp": 84.38,
+   "composition": ""
+  },
+  {
+   "code": "GNML56",
+   "name": "MILIBACT 750MG INJ",
+   "pack": "1 vial",
+   "mrp": 143.44,
+   "composition": ""
+  },
+  {
+   "code": "MILEU003",
+   "name": "MILIBACT INJ 1.5GM",
+   "pack": "11.5 g",
+   "mrp": 262,
+   "composition": ""
+  },
+  {
+   "code": "GLEN070",
+   "name": "MILICLAV 625MG",
+   "pack": "10",
+   "mrp": 195.51,
+   "composition": ""
+  },
+  {
+   "code": "GLEN079",
+   "name": "MILICLAV SYP 228.5MG DRY",
+   "pack": "1 × 30 ml",
+   "mrp": 64.89,
+   "composition": ""
+  },
+  {
+   "code": "GNK659",
+   "name": "MILIXIM 100 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 85.5,
+   "composition": ""
+  },
+  {
+   "code": "CNM561",
+   "name": "MILIXIM 200 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 88.44,
+   "composition": ""
+  },
+  {
+   "code": "CBML1",
+   "name": "MILIXIM 50SYP",
+   "pack": "1 × 50 mg",
+   "mrp": 52.61,
+   "composition": ""
+  },
+  {
+   "code": "CNCM126",
+   "name": "MILIXIM O 100 TAB",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "MKL236",
+   "name": "MILIXIM O 200 MG",
+   "pack": "1 × 10",
+   "mrp": 182.82,
+   "composition": ""
+  },
+  {
+   "code": "GL01",
+   "name": "MILIXIM-100 DRY SYP.",
+   "pack": "1 × 30 ml",
+   "mrp": 76.55,
+   "composition": ""
+  },
+  {
+   "code": "GLE23",
+   "name": "MINISCALP F 5",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI012",
+   "name": "MINYUM 100 MG",
+   "pack": "1 vail",
+   "mrp": 3636.1,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA002",
+   "name": "MOMATE CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 330,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA024",
+   "name": "MOMATE F CREAM",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA012",
+   "name": "MOMATE LOTION",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA015",
+   "name": "MOMATE LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA003",
+   "name": "MOMATE OINTMENT",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA014",
+   "name": "MOMATE-S OINTMENT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA007",
+   "name": "MOMATE-XL 40GM",
+   "pack": "1 × 40 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL040",
+   "name": "MUCARYL  AB TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL022",
+   "name": "MUCARYL -LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN002",
+   "name": "NALFY INJ 10MG",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN003",
+   "name": "NALFY INJ 20MG",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE24",
+   "name": "NEBZERT-FB 0.5 RES.",
+   "pack": "11RES.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN01",
+   "name": "NEBZMART B0.5MG",
+   "pack": "1 each",
+   "mrp": 204.56,
+   "composition": ""
+  },
+  {
+   "code": "GLEN071",
+   "name": "NEBZMART BL SMATULES",
+   "pack": "7",
+   "mrp": 355.12,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE22",
+   "name": "NEBZMART FB 0.5",
+   "pack": "15",
+   "mrp": 456.05,
+   "composition": ""
+  },
+  {
+   "code": "GLEN156",
+   "name": "NEBZMART G SMART SULES",
+   "pack": "1 × 1 ml",
+   "mrp": 510,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE28",
+   "name": "NEBZMART-GFB SMARTULES",
+   "pack": "1 × 10",
+   "mrp": 505,
+   "composition": ""
+  },
+  {
+   "code": "GLEN69",
+   "name": "NEBZMART-IL SMARTULES",
+   "pack": "1 × 8 respul",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "GRECE008",
+   "name": "NEW HAIR4U 10  60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 1026.56,
+   "composition": ""
+  },
+  {
+   "code": "NHAIR",
+   "name": "NEW HAIR4U 5  60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 826.41,
+   "composition": ""
+  },
+  {
+   "code": "GRECE029",
+   "name": "NEW HAIR4U AHF SHAMPOO 250ML",
+   "pack": "1 × 250 ml",
+   "mrp": 442.5,
+   "composition": ""
+  },
+  {
+   "code": "GLEN068",
+   "name": "NICEDRIN 200ML SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN067",
+   "name": "NICEDRIN SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN54",
+   "name": "NINDANIB 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN078",
+   "name": "OLFIT  CAP 7S",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL021",
+   "name": "OLFIT PRO -V  200GM",
+   "pack": "1 × 200",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN077",
+   "name": "OLFIT TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL019",
+   "name": "OLFIT ZINC 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO010",
+   "name": "OLMAX -3D  20MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO008",
+   "name": "OLMAX -CH TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO001",
+   "name": "OLMAX 20TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO007",
+   "name": "OLMAX 40TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO009",
+   "name": "OLMAX AM  TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO006",
+   "name": "OLMAX AM 40TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO003",
+   "name": "OLMAX H TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO023",
+   "name": "OLMAX M 50TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO020",
+   "name": "OLMAX M25 MG TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO021",
+   "name": "OLMAX-40 H TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO002",
+   "name": "OLMAX-AM 20 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN123",
+   "name": "OLSIVIR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA013",
+   "name": "ONABET -B CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEAN231",
+   "name": "ONABET B CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA016",
+   "name": "ONABET CREAM 15GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA005",
+   "name": "ONABET CREAM 30GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA010",
+   "name": "ONABET LOTION",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA019",
+   "name": "ONABET MAX CREAM",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA008",
+   "name": "ONABET SD 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN024",
+   "name": "OXUBA 200 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN010",
+   "name": "OXUBA OD 600MG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI001",
+   "name": "PEPAR 4.5GM",
+   "pack": "14.5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C004",
+   "name": "RAZEL 10MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C007",
+   "name": "RAZEL 20MG",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE013",
+   "name": "RAZEL 5MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C008",
+   "name": "RAZEL F 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C012",
+   "name": "RAZEL F10 FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C011",
+   "name": "RAZEL F5 FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C009",
+   "name": "RAZEL F5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C019",
+   "name": "RAZEL GOLD 10 MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C013",
+   "name": "RAZEL GOLD CAP 20CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C015",
+   "name": "RAZEL-A 150CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C014",
+   "name": "RAZEL-A 75 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C017",
+   "name": "RAZEL-CV 10  75 tab",
+   "pack": "1 × 010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ018",
+   "name": "REMO -M V 1000",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH011",
+   "name": "REMO 100MG TAB",
+   "pack": "1 × 15",
+   "mrp": 241.41,
+   "composition": ""
+  },
+  {
+   "code": "GLEO024",
+   "name": "REMO M 20 500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C020",
+   "name": "REMO MV 500 TAB",
+   "pack": "1 × 10",
+   "mrp": 202.5,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH013",
+   "name": "REMO- M  100+500  TAB",
+   "pack": "1 × 10",
+   "mrp": 169.22,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH014",
+   "name": "REMO-V  100+50MG  TAB",
+   "pack": "1 × 10",
+   "mrp": 189,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C018",
+   "name": "REMO-ZEN M -500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO026",
+   "name": "REMOZEN 100TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL037",
+   "name": "RYALTRIS AZ 75MD",
+   "pack": "1 each",
+   "mrp": 234.37,
+   "composition": ""
+  },
+  {
+   "code": "GLN075",
+   "name": "RYALTRIS MONO NASAL SPRAY",
+   "pack": "1 × 120 md",
+   "mrp": 263,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC012",
+   "name": "SCALP PLUS  LOTION",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC009",
+   "name": "SCALPE LOTION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC007",
+   "name": "SCALPE+ SHAMPOO 75ML",
+   "pack": "1 × 75 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC002",
+   "name": "SENSUR GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC001",
+   "name": "SENSUR LOTION 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": 198,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC004",
+   "name": "SENSUR RUB OINTMENT",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ030",
+   "name": "SITAZIT 100 TAB",
+   "pack": "1 × 10",
+   "mrp": 162.66,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH018",
+   "name": "SITAZIT 50",
+   "pack": "1 × 10",
+   "mrp": 118.13,
+   "composition": ""
+  },
+  {
+   "code": "GLENSYN33",
+   "name": "SITAZIT D 10 100 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 243.5,
+   "composition": ""
+  },
+  {
+   "code": "GY22001",
+   "name": "SITAZIT D 5 50 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO027",
+   "name": "SITAZIT D10 100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENSYN25",
+   "name": "SITAZIT GM FORTE 1",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ033",
+   "name": "SITAZIT M ER 1000MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ029",
+   "name": "SITAZIT M50 1000TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENSYN234",
+   "name": "SITAZIT- M ER -500",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ028",
+   "name": "SITAZIT-M 50 500TAB",
+   "pack": "1 × 10",
+   "mrp": 168.5,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ032",
+   "name": "SITAZIT50TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR023",
+   "name": "SORVATE C OINTMENT",
+   "pack": "1 -20GM",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN037",
+   "name": "STILOZ 100 TAB 15 S",
+   "pack": "1 × 15 tab",
+   "mrp": 712.5,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C001",
+   "name": "STILOZ 100TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN038",
+   "name": "STILOZ 50 TAB 15 S",
+   "pack": "1 × 15 tab",
+   "mrp": 368.5,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C002",
+   "name": "STILOZ 50TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR001",
+   "name": "SUPROCIN OINT 5GM",
+   "pack": "1 × 5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE018",
+   "name": "SYNTRAN 100CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA009",
+   "name": "SYNTRAN CAP 200MG",
+   "pack": "1 × 10",
+   "mrp": 236.25,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR022",
+   "name": "SYNTRAN SB130 CAP",
+   "pack": "1 × 10",
+   "mrp": 307.5,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "GLENCRI005",
+   "name": "T-PLANIN 400 MG INJ",
+   "pack": "1400MG IN",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI006",
+   "name": "T-PLANIN INJ 200MG",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE015",
+   "name": "TACROZ FORE OINT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE033",
+   "name": "TACROZ FORT OINTMENT XL",
+   "pack": "1 × 40 g",
+   "mrp": 1026.56,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001011",
+   "name": "TACROZ FORTE SOLUTION 20ML",
+   "pack": "1-20ML",
+   "mrp": 796.88,
+   "composition": ""
+  },
+  {
+   "code": "GRECE002",
+   "name": "TACROZ OINTMENT 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 215.63,
+   "composition": ""
+  },
+  {
+   "code": "GRECE034",
+   "name": "TACROZ OINTMENT 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 351.56,
+   "composition": ""
+  },
+  {
+   "code": "GRECE007",
+   "name": "TAZRET FORTE CREAM",
+   "pack": "1 × 20",
+   "mrp": 651,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA020",
+   "name": "TAZRET GEL",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI017",
+   "name": "TEDIZ TAB 200MG",
+   "pack": "1 × 6 tab",
+   "mrp": 1090,
+   "composition": ""
+  },
+  {
+   "code": "GY22005",
+   "name": "TELMA -DAPA 40 10",
+   "pack": "1 × 10",
+   "mrp": 191.84,
+   "composition": ""
+  },
+  {
+   "code": "GLEN038",
+   "name": "TELMA 20MG TAB",
+   "pack": "1 × 30",
+   "mrp": 123.6,
+   "composition": ""
+  },
+  {
+   "code": "GLEN039",
+   "name": "TELMA 40MG TAB",
+   "pack": "1 × 30",
+   "mrp": 216.72,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C003",
+   "name": "TELMA 80 AM TAB",
+   "pack": "1 × 15",
+   "mrp": 505.79,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ001",
+   "name": "TELMA 80 TAB",
+   "pack": "1 × 15",
+   "mrp": 165.99,
+   "composition": ""
+  },
+  {
+   "code": "TE00001",
+   "name": "TELMA 80H TAB",
+   "pack": "1 × 15",
+   "mrp": 590.15,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ020",
+   "name": "TELMA ACT 40 12.5",
+   "pack": "1 × 10",
+   "mrp": 222.65,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ019",
+   "name": "TELMA ACT40 6.25",
+   "pack": "1",
+   "mrp": 202.5,
+   "composition": ""
+  },
+  {
+   "code": "GLEN051",
+   "name": "TELMA AM",
+   "pack": "15",
+   "mrp": 341.72,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ002",
+   "name": "TELMA AMH 40 TAB",
+   "pack": "1 × 15",
+   "mrp": 343.13,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ010",
+   "name": "TELMA AMH 80 TAB",
+   "pack": "1 × 15",
+   "mrp": 471.57,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ009",
+   "name": "TELMA BETA 25 TAB",
+   "pack": "1 × 10",
+   "mrp": 238.13,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ008",
+   "name": "TELMA BETA 50MG TAB",
+   "pack": "1 × 10",
+   "mrp": 305.15,
+   "composition": ""
+  },
+  {
+   "code": "GY22004",
+   "name": "TELMA BS 5 tab",
+   "pack": "1 × 10",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ003",
+   "name": "TELMA CT 40 6.25 TAB",
+   "pack": "1 × 15",
+   "mrp": 321,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ007",
+   "name": "TELMA CT 80 12.5",
+   "pack": "1 × 15",
+   "mrp": 498.28,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ004",
+   "name": "TELMA CT 80 6.25",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ005",
+   "name": "TELMA CT40 12.5",
+   "pack": "1 × 15",
+   "mrp": 331.87,
+   "composition": ""
+  },
+  {
+   "code": "GLEN0001",
+   "name": "TELMA H  15S",
+   "pack": "1 × 15",
+   "mrp": 344.53,
+   "composition": ""
+  },
+  {
+   "code": "GLEN041",
+   "name": "TELMA H TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ013",
+   "name": "TELMA LN 40 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ016",
+   "name": "TELMA LNB 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ017",
+   "name": "TELMA LNB 50 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH006",
+   "name": "TELMA LNC - TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ022",
+   "name": "TELMA MCT 25 12.5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ021",
+   "name": "TELMA MCT 25 6.25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C022",
+   "name": "TELMA MCT 50 6.25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ023",
+   "name": "TELMA MCT- 25 12.5",
+   "pack": "1 × 10",
+   "mrp": 161.72,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ024",
+   "name": "TELMA-MCT 25 12.5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ025",
+   "name": "TELMA-MCT 25 6.25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ027",
+   "name": "TELMA-MCT 50 6.25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C006",
+   "name": "TELMAXX 50MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ012",
+   "name": "TELMAXX-25 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI010",
+   "name": "TENEPACT 30 KIT 1 S",
+   "pack": "1 × 1",
+   "mrp": 32056.52,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI009",
+   "name": "TENPACT 40 KIT 1 S",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN049",
+   "name": "THRON-10MG TAB",
+   "pack": "1 × 10",
+   "mrp": 270.94,
+   "composition": ""
+  },
+  {
+   "code": "GLEN56897",
+   "name": "TOBRAZA 11 XR TAB",
+   "pack": "1 × 10",
+   "mrp": 225.94,
+   "composition": ""
+  },
+  {
+   "code": "GLENM42569",
+   "name": "TOBRAZA 5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GNMK3",
+   "name": "TOBRAZA XR  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI011",
+   "name": "TREZAM 1GM",
+   "pack": "1 × 1 g",
+   "mrp": 925.31,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI014",
+   "name": "TREZAM 2GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 1874.06,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH003",
+   "name": "TRIGULIN 1MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH002",
+   "name": "TRIGULIN 2MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN033",
+   "name": "ULTRAHEAL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC006",
+   "name": "V  WASH PLUS 20ML",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC005",
+   "name": "V WASH PLUS 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE26",
+   "name": "VILOR  FG 100 120MDI",
+   "pack": "1 × 120",
+   "mrp": 1299,
+   "composition": ""
+  },
+  {
+   "code": "GEN355",
+   "name": "VILOR -FG 100MG 15",
+   "pack": "1 × 15 tab",
+   "mrp": 615,
+   "composition": ""
+  },
+  {
+   "code": "GLEN237",
+   "name": "VILOR F 200 cap",
+   "pack": "1 × 30 cap",
+   "mrp": 840.93,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE21",
+   "name": "VILOR FG 50 120 MDI",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENRE27",
+   "name": "VILOR-F- 100MCG DPI CAP",
+   "pack": "1 each",
+   "mrp": 479.06,
+   "composition": ""
+  },
+  {
+   "code": "GLEN069",
+   "name": "VOMISPRAY SPRAY",
+   "pack": "spr",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN016",
+   "name": "VORTH -TP 50MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN020",
+   "name": "VORTH TM TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI008",
+   "name": "VOSICAZ 200 TAB",
+   "pack": "110S-",
+   "mrp": 2457.5,
+   "composition": ""
+  },
+  {
+   "code": "GLEO014",
+   "name": "X MET-TRIO 2MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMAL007",
+   "name": "XARIA PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO015",
+   "name": "XMET -G 1MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO019",
+   "name": "XMET 500MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO016",
+   "name": "XMET-G 2MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO018",
+   "name": "XMET-SR 1GM TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO017",
+   "name": "XMET-SR 500MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO013",
+   "name": "XMET-TRI 1MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GXZCHG",
+   "name": "XMET-TRIO 500 0.2 2",
+   "pack": "10 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN046",
+   "name": "XORI-20 TAB 10 S",
+   "pack": "1 × 10",
+   "mrp": 113,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN045",
+   "name": "XORI-40 TAB 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN042",
+   "name": "ZINOX 200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN058",
+   "name": "ZITA 50TAB",
+   "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN87956",
+   "name": "ZITA D 50 500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH004",
+   "name": "ZITA MET  20 500MG",
+   "pack": "1 × 15",
+   "mrp": 323.44,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH005",
+   "name": "ZITA PLUS TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH016",
+   "name": "ZITA PLUS-R TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN056",
+   "name": "ZITA TAB",
+   "pack": "1 × 115",
+   "mrp": 178.68,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C023",
+   "name": "ZITA-D TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C025",
+   "name": "ZITA-PIO MET 500 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO005",
+   "name": "ZITEN -M 20MG 500",
+   "pack": "1 × 15",
+   "mrp": 354,
+   "composition": ""
+  },
+  {
+   "code": "GLEO022",
+   "name": "ZITEN M 20 1000",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO004",
+   "name": "ZITEN TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN013",
+   "name": "ZUBACEF 1GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN009",
+   "name": "ZUBACEF 250MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI013",
+   "name": "ZUBACEF SD INJ.1.5GM",
+   "pack": "1 × 1 vial",
+   "mrp": 540.94,
+   "composition": ""
+  },
+  {
+   "code": "GLEN022",
+   "name": "ZUBACEF-500MG",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

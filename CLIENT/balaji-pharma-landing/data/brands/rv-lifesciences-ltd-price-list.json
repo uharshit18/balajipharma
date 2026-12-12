@@ -1,0 +1,289 @@
+{
+ "slug": "rv-lifesciences-ltd-price-list",
+ "name": "Rv Lifesciences Ltd",
+ "sheetName": "Rv Lifesciences Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CCC4",
+   "name": "6XE CONDOM  LITCHI",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "QX2XQ",
+   "name": "6XE CONDOMS  MINT",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DDE25",
+   "name": "6XE DOTTED CONDOMS LITCHI 3 S",
+   "pack": "1 × 3",
+   "mrp": 30,
+   "composition": ""
+  },
+  {
+   "code": "23333",
+   "name": "BATH TOWEL RV GIFT",
+   "pack": "1 × 1 pcs",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
+   "code": "RV333",
+   "name": "BC-Z GOLD SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 169,
+   "composition": ""
+  },
+  {
+   "code": "RV554",
+   "name": "BZ-Z GOLD JUNIOR SYP 18",
+   "pack": "1 × 100 ml",
+   "mrp": 90.76,
+   "composition": ""
+  },
+  {
+   "code": "RVCNB",
+   "name": "CEFOD-CV",
+   "pack": "1 × 10",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "RVCEFPODO",
+   "name": "CEFPO-O TAB",
+   "pack": "1 × 10",
+   "mrp": 241.88,
+   "composition": ""
+  },
+  {
+   "code": "1D2DD",
+   "name": "CELIN CHEWABLE TABS",
+   "pack": "1 × 15",
+   "mrp": 41.48,
+   "composition": ""
+  },
+  {
+   "code": "RV546",
+   "name": "CELIN GOLD TAB",
+   "pack": "1 × 15",
+   "mrp": 177.96,
+   "composition": ""
+  },
+  {
+   "code": "RVCEF",
+   "name": "CEPOD-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 195.94,
+   "composition": ""
+  },
+  {
+   "code": "RVPOWDER",
+   "name": "CHOCOPRO GOLD POWDER 200GM",
+   "pack": "1 × 200 g",
+   "mrp": 2050.55,
+   "composition": ""
+  },
+  {
+   "code": "30049069",
+   "name": "COMFORT MULTI STOOL",
+   "pack": "1 × 1",
+   "mrp": 531.4,
+   "composition": ""
+  },
+  {
+   "code": "1S3",
+   "name": "DIZZO EFFERVESCENT TAB",
+   "pack": "1 × 4",
+   "mrp": 37.5,
+   "composition": ""
+  },
+  {
+   "code": "RVDRO",
+   "name": "DROWIN PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 115.31,
+   "composition": ""
+  },
+  {
+   "code": "RVGUTNORM",
+   "name": "GUTNORM CAP 18",
+   "pack": "1 × 10",
+   "mrp": 96.99,
+   "composition": ""
+  },
+  {
+   "code": "RVMM",
+   "name": "IBU-C SUSP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 53.43,
+   "composition": ""
+  },
+  {
+   "code": "SS1S2",
+   "name": "K H FREE CHECK DUO",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV24",
+   "name": "K H PAIN FREE-NP TABS",
+   "pack": "1 × 10",
+   "mrp": 107.5,
+   "composition": ""
+  },
+  {
+   "code": "RV25",
+   "name": "MIMUVIT-GIN CAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "X.3SX",
+   "name": "MONTYLAJ LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV21",
+   "name": "MOXYLAJ CV DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TV22",
+   "name": "NSURE-72 TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RGG2",
+   "name": "PAIN -FREE -SP TAB",
+   "pack": "1 × 10",
+   "mrp": 110.84,
+   "composition": ""
+  },
+  {
+   "code": "RVLI001004",
+   "name": "PAIN FREE-AP TAB",
+   "pack": "1 × 10",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "2655",
+   "name": "PANYLAJ-D SR",
+   "pack": "1 × 15",
+   "mrp": 216.56,
+   "composition": ""
+  },
+  {
+   "code": "RVLI001001",
+   "name": "PURO CLASSIC 900  WATER BOTTLE",
+   "pack": "1 × 1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RVDSR",
+   "name": "RABOYE-DSR",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "RVLI001002",
+   "name": "RENOVA GIFT SET",
+   "pack": "1 × 1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RVNJ",
+   "name": "RV CEFPOD-CV DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 102.19,
+   "composition": ""
+  },
+  {
+   "code": "RV545",
+   "name": "RV CEPOD 200 TAB",
+   "pack": "1 × 10",
+   "mrp": 195.94,
+   "composition": ""
+  },
+  {
+   "code": "RVCEFPO",
+   "name": "RV CEPOD-O Tab",
+   "pack": "1 × 10",
+   "mrp": 241.88,
+   "composition": ""
+  },
+  {
+   "code": "RVSOMNIA",
+   "name": "RV-SOMNIA TAB",
+   "pack": "1 × 10",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "GSK71",
+   "name": "SEPTRAN  PEADIATRIC SUSP 60ML",
+   "pack": "1 × 60",
+   "mrp": 18.9,
+   "composition": ""
+  },
+  {
+   "code": "001001",
+   "name": "SEPTRAN CV TAB",
+   "pack": "1 × 10",
+   "mrp": 192.04,
+   "composition": ""
+  },
+  {
+   "code": "GSK26",
+   "name": "SEPTRAN DS TAB",
+   "pack": "1 × 10",
+   "mrp": 24.57,
+   "composition": ""
+  },
+  {
+   "code": "RV222",
+   "name": "SMYLE ADULSA SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV23",
+   "name": "SMYLE CANDY JAR",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV2",
+   "name": "SMYLE MOUTH ULCER GEL 10GM",
+   "pack": "110+2GM",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "RVWOCAL",
+   "name": "WOCAL K2-7 TAB",
+   "pack": "1 × 10",
+   "mrp": 181.52,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "fdc-price-list",
+ "name": "Fdc Pharma",
+ "sheetName": "Fdc",
+ "aliases": [],
+ "products": [
+  {
+   "code": "FD005",
+   "name": "SIMYL-MCT OIL 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FD003",
+   "name": "VITCOFOL DROPS",
+   "pack": "15 ml",
+   "mrp": 45.38,
+   "composition": ""
+  },
+  {
+   "code": "FD004",
+   "name": "VITCOFOL SYP",
+   "pack": "1 × 80 ml",
+   "mrp": 184.65,
+   "composition": ""
+  },
+  {
+   "code": "FD002",
+   "name": "VITCOFOL VIAL",
+   "pack": "10 ml",
+   "mrp": 108.9,
+   "composition": ""
+  },
+  {
+   "code": "FD001",
+   "name": "VITCOFOL.C.INJ",
+   "pack": "",
+   "mrp": 21.65,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,1094 @@
+{
+ "slug": "intas-price-list",
+ "name": "Intas Pharmaceuticals",
+ "sheetName": "Intas",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ITS135",
+   "name": "AMITONE PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS056",
+   "name": "AMTAS -M 25TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS070",
+   "name": "AMTAS 2.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS031",
+   "name": "AMTAS 5",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS058",
+   "name": "AMTAS AT TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS073",
+   "name": "AMTAS-HT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS055",
+   "name": "AMTAS-M 50 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS030",
+   "name": "ARRENO CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS084",
+   "name": "ARVAST-10 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS117",
+   "name": "ARVAST-20TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS112",
+   "name": "ARVAST-40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS111",
+   "name": "ARVAST-F-10",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS152",
+   "name": "ATORVA 40TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS128",
+   "name": "AXEPTA 10MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS078",
+   "name": "AZERVA -20 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS077",
+   "name": "AZERVA-10 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS082",
+   "name": "BEXOL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS081",
+   "name": "BEXOL-DT 100 TAB",
+   "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS057",
+   "name": "CARCA 3.125 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS089",
+   "name": "CARCA 6.25MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS153",
+   "name": "CARCA CR 10TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS100",
+   "name": "CEFTAS 400 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "ITS041",
+   "name": "CEFTAS-200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "ITS079",
+   "name": "CETADOM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS127",
+   "name": "CLAVIX 300TAB",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS054",
+   "name": "CLAVIX 75 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS047",
+   "name": "CLAVIX AS 75",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS048",
+   "name": "CLAVIX-AS 150",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS068",
+   "name": "CLOBA 5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS035",
+   "name": "CLOBA-10",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS142",
+   "name": "DEPRAN-10",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS143",
+   "name": "DEPRAN-10MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS146",
+   "name": "DIVAA OD 750 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS071",
+   "name": "DIVAA-250 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS140",
+   "name": "DIVAA-OD 1000",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS088",
+   "name": "DIVAA-OD 250",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS066",
+   "name": "DIVAA-OD 500",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS110",
+   "name": "EMBETA HT 50",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS049",
+   "name": "EMBETA XR-25 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS050",
+   "name": "EMBETA XR-50 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS074",
+   "name": "EMBETA-AM 25",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS107",
+   "name": "EMBETA-AM 50",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS061",
+   "name": "ENAPRIL 2.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS069",
+   "name": "ENAPRIL 5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS011",
+   "name": "ENTACOM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS038",
+   "name": "ESPIN -AT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS131",
+   "name": "ESPIN -TM",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS036",
+   "name": "ESPIN-2.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS037",
+   "name": "ESPIN-5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS093",
+   "name": "ETILAAM 0.25 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS092",
+   "name": "ETILAAM 0.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS129",
+   "name": "EVADIOL 2 TAB",
+   "pack": "28",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS104",
+   "name": "FELICITA-OD CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS091",
+   "name": "FOSTERA 10MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS090",
+   "name": "FOSTERA 5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS150",
+   "name": "GABAPIN -ME",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS086",
+   "name": "GABAPIN-300",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS099",
+   "name": "HIFENAC-D",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS040",
+   "name": "HIFENAC-P TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS039",
+   "name": "HIFENAC-SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS144",
+   "name": "HIFENEC-TA",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS076",
+   "name": "LAN-30 CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS080",
+   "name": "LCD-125 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS118",
+   "name": "LETHYROX-100 TAB",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS114",
+   "name": "LIPI EZ TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS015",
+   "name": "LIPICURE-10 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS019",
+   "name": "LIPICURE-20",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS020",
+   "name": "LIPICURE-40",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS046",
+   "name": "LOMELA CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS134",
+   "name": "LOOZ 450ML",
+   "pack": "450 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS044",
+   "name": "LOOZ SYP",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS115",
+   "name": "LUKOTAS-3D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS094",
+   "name": "MIRNITE MELTAB 7.5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS095",
+   "name": "MIRNITE-15",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS130",
+   "name": "MONIT 10 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS013",
+   "name": "MONIT 20 TAB",
+   "pack": "20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS033",
+   "name": "MONIT 30SR",
+   "pack": "10",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "ITS141",
+   "name": "MONIT 60SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS105",
+   "name": "MONIT GTN 6.4MG",
+   "pack": "30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS014",
+   "name": "MONIT-GTN -2.6 TAB",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS067",
+   "name": "MOZA MPS",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS148",
+   "name": "NAPRA-D 250",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS113",
+   "name": "NERVAZ-B CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS003",
+   "name": "NERVZ CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS051",
+   "name": "NILOL TAB",
+   "pack": "10",
+   "mrp": 57.19,
+   "composition": ""
+  },
+  {
+   "code": "ITS096",
+   "name": "OLIMELT 2.5MGTAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS098",
+   "name": "OLIMELT-10MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS097",
+   "name": "OLIMELT-5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS101",
+   "name": "OLIZA-2.5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS102",
+   "name": "OLIZA-5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS106",
+   "name": "OLMARK H40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS116",
+   "name": "OLMARK-H TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS157",
+   "name": "PANTIUM DSR CAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS123",
+   "name": "PIOLET-15 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS010",
+   "name": "PRAMIROL 0.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS137",
+   "name": "PRAMIROL SR-1.05 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS136",
+   "name": "PRAMIROLE 0.125 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS124",
+   "name": "PREVA TAB",
+   "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS125",
+   "name": "PREVA-AS 75MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS156",
+   "name": "QUTAN 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS139",
+   "name": "RABIUM PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS043",
+   "name": "RABIUM-20",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS042",
+   "name": "RABIUM-DSR CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS018",
+   "name": "RISDONE PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS075",
+   "name": "SARTEL -H-80 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS012",
+   "name": "SARTEL-20MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS001",
+   "name": "SARTEL-40TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS009",
+   "name": "SARTEL-AM",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS121",
+   "name": "SARTEL-AM-80 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS002",
+   "name": "SARTEL-H TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS065",
+   "name": "SERTIMA-50 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS103",
+   "name": "TAH-40 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS008",
+   "name": "TAH-5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS155",
+   "name": "TENEVA-M TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS151",
+   "name": "TENIVA TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS126",
+   "name": "TOPAZ 100",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS045",
+   "name": "TOPAZ-50TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS064",
+   "name": "TRAZONIL -50TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS122",
+   "name": "TRIOCYL EYE DROP",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS023",
+   "name": "VALPROL CR 200",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS024",
+   "name": "VALPROL CR 300",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS085",
+   "name": "VALPROL CR 500",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS149",
+   "name": "VALPROL CR 750MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS062",
+   "name": "VELTAM 0.4 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS059",
+   "name": "VELTAM PLUS TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS060",
+   "name": "VELTAM-F -TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS108",
+   "name": "VENTAB XL 37.5",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS083",
+   "name": "VENTAB-XL -75 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS026",
+   "name": "VOGLITAB 0.2 TAB",
+   "pack": "10",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "ITS027",
+   "name": "VOGLITAB 0.3 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS072",
+   "name": "ZAPIZ 0.25 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS032",
+   "name": "ZAPIZ 0.5",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS132",
+   "name": "ZAPIZ 1 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS087",
+   "name": "ZAPIZ-2 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS154",
+   "name": "ZEN 100TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS029",
+   "name": "ZEN RATARD-200",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS028",
+   "name": "ZEN RETARD -300",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS133",
+   "name": "ZEN RETARD 400TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS025",
+   "name": "ZEN-200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS063",
+   "name": "ZENOXA-300",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS052",
+   "name": "ZOLAX 0.25 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "ITS053",
+   "name": "ZOLAX 0.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "ITS145",
+   "name": "ZORAM HT 2.5",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS005",
+   "name": "ZORYL -M2 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS016",
+   "name": "ZORYL 1",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS147",
+   "name": "ZORYL 1MG TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS017",
+   "name": "ZORYL 2",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS006",
+   "name": "ZORYL M1 FORTE",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS007",
+   "name": "ZORYL M2 FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS004",
+   "name": "ZORYL-M1 TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS021",
+   "name": "ZORYL-MP-1",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS022",
+   "name": "ZORYL-MP-2",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS109",
+   "name": "ZORYL-MP-2FORTE",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS119",
+   "name": "ZORYL-MV-1 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ITS120",
+   "name": "ZORYL-MV-2 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

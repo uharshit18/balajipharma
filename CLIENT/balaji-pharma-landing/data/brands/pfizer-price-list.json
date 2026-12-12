@@ -1,0 +1,142 @@
+{
+ "slug": "pfizer-price-list",
+ "name": "Pfizer",
+ "sheetName": "Pfizer",
+ "aliases": [],
+ "products": [
+  {
+   "code": "PFZ04",
+   "name": "BECOSULES CAP.",
+   "pack": "1 × 20",
+   "mrp": 68.6,
+   "composition": ""
+  },
+  {
+   "code": "PF-07",
+   "name": "BECOSULES SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ11",
+   "name": "BECOSULES SYP.120 ML",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ-08",
+   "name": "BECOSULES- CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ01",
+   "name": "COREX 50ML SYP.",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ02",
+   "name": "COREX DX 100ML SYP.",
+   "pack": "100 ml",
+   "mrp": 159.83,
+   "composition": ""
+  },
+  {
+   "code": "PFZ049",
+   "name": "COREX T",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ18",
+   "name": "COREX-DX  100ML",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ17",
+   "name": "COREX-DX SYP",
+   "pack": "50 ml",
+   "mrp": 105.48,
+   "composition": ""
+  },
+  {
+   "code": "PFZ16",
+   "name": "DEPO PROVERA PFS INJ",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ13",
+   "name": "DEPO-MEDROL 1ML",
+   "pack": "amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ12",
+   "name": "DEPO-MEDROL 2ML",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ05",
+   "name": "DOLONEX DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ010",
+   "name": "DOLONEX INJ 2ML",
+   "pack": "52 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ14",
+   "name": "MINIPRESS-XL 2.5MG",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ06",
+   "name": "NEBASULF POW",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ03",
+   "name": "OXYTETRA 500MG CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ039",
+   "name": "OXYTETRA INJ",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PFZ026",
+   "name": "TERAMYCIN SF CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

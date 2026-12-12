@@ -1,0 +1,79 @@
+{
+ "slug": "tablet-india-price-list",
+ "name": "Tablet India",
+ "sheetName": "TABLET-INDIA",
+ "aliases": [],
+ "products": [
+  {
+   "code": "TABLETS010",
+   "name": "ASTYFER XT TAB 15 S",
+   "pack": "1 × 15",
+   "mrp": 288,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS003",
+   "name": "ASTYMIN -C DROPS 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 96.99,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS004",
+   "name": "ASTYMIN -FORTE CAPS.2 15",
+   "pack": "12.15",
+   "mrp": 400.42,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS006",
+   "name": "ASTYMIN-3 INJ.20ML",
+   "pack": "1 × 20 ml",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS007",
+   "name": "ASTYMIN-3.INJ 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 695,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS005",
+   "name": "ASTYMIN-M FORTE CAP",
+   "pack": "1 × 215",
+   "mrp": 489.4,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS001",
+   "name": "ECOVIVA DROPS 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 304.68,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS002",
+   "name": "ECOVIVA DRY SYP",
+   "pack": "1 × 10 g",
+   "mrp": 280.31,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS008",
+   "name": "SARCOVIVA TABLET",
+   "pack": "1 × 10",
+   "mrp": 390,
+   "composition": ""
+  },
+  {
+   "code": "TABLETS009",
+   "name": "SARCOVIVA-PLUS SACHET",
+   "pack": "1 × 10",
+   "mrp": 660,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,296 @@
+{
+ "slug": "nabarun-life-sciences-price-list",
+ "name": "Nabarun Life Sciences",
+ "sheetName": "Nabarun Life Sciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "NABA038",
+   "name": "CC-FOL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA005",
+   "name": "CLEANBEST CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA037",
+   "name": "L-PEP KID TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA008",
+   "name": "LIZONAB DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA009",
+   "name": "LIZONAB TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA010",
+   "name": "NABIBONE-ISO CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA032",
+   "name": "NABICLAV 625MG",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA011",
+   "name": "NABICLAV DRY SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA041",
+   "name": "NABICLAV FORTE SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA012",
+   "name": "NABICORT SUSP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA013",
+   "name": "NABICORT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA014",
+   "name": "NABIFER-S 5ML",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA015",
+   "name": "NABIFER-XT DROP",
+   "pack": "15M L",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA016",
+   "name": "NABIFER-XT SYP",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA035",
+   "name": "NABIFER-XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA003",
+   "name": "NABIFLO TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA004",
+   "name": "NABIFLO-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA017",
+   "name": "NABILID TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA018",
+   "name": "NABILID-C TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA019",
+   "name": "NABIRAB -DSR CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA020",
+   "name": "NABIRAB-LS CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA021",
+   "name": "NABISERA TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA022",
+   "name": "NABITAX -1GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA023",
+   "name": "NABITAX -250MG",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA024",
+   "name": "NABITAX-500MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA025",
+   "name": "NABITAX-O-200TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA042",
+   "name": "NABITAX-O-LB TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA026",
+   "name": "NABITAX-S 1.5GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA028",
+   "name": "NABITAX-S 375 MG",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA027",
+   "name": "NABITAX-S 750MG",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA029",
+   "name": "NABITAX-T-1.125GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA034",
+   "name": "NABITUSS SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA007",
+   "name": "OFLARUN SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA006",
+   "name": "OFLARUN TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA030",
+   "name": "QMOL SUSP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA040",
+   "name": "QMOL-COLD SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA031",
+   "name": "QMOL-MF SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA036",
+   "name": "RACI-GUT SYP",
+   "pack": "ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA039",
+   "name": "TRIPTO-BTR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA001",
+   "name": "TRIPTOFLAM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NABA002",
+   "name": "TRIPTOFLAM-MR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

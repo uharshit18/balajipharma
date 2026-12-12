@@ -1,0 +1,30 @@
+{
+ "slug": "e-merck-price-list",
+ "name": "E Merck",
+ "sheetName": "E-MERCK",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MPK002",
+   "name": "CONCOR COR 1.25",
+   "pack": "1 × 10",
+   "mrp": 79.53,
+   "composition": ""
+  },
+  {
+   "code": "MER",
+   "name": "D-25  100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MPK001",
+   "name": "EVION-600 CAP.",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

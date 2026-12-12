@@ -1,0 +1,128 @@
+{
+ "slug": "amagen-india-life-sciences-price-list",
+ "name": "Amagen India Life Sciences",
+ "sheetName": "Amagen India Life Sciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "AMAZ007",
+   "name": "AMAGEN CCM TAB",
+   "pack": "1 × 30",
+   "mrp": 280.31,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ016",
+   "name": "AMAGEN FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ012",
+   "name": "AMSIL CAP",
+   "pack": "1 × 10",
+   "mrp": 214,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ002",
+   "name": "CYCLONIK SYP",
+   "pack": "1 × 300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ005",
+   "name": "CYPRONIK-35",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ011",
+   "name": "DOXINIK-OD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ006",
+   "name": "DYDRONIK TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ017",
+   "name": "FENTIK-600 VAG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ003",
+   "name": "FERNIK-XT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ004",
+   "name": "FERTINIK-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ013",
+   "name": "FOSFONIK SACHET",
+   "pack": "1 × 8 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ018",
+   "name": "GESTONIK-200SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ009",
+   "name": "GESTONIK-AQ25 MG INJ",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ001",
+   "name": "INDOVA DS KIT",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ010",
+   "name": "MYONIK-DS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ008",
+   "name": "REGUNIK",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AMAZ014",
+   "name": "VISNAGEN GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,16 @@
+{
+ "slug": "mapra-pharmaceuticals-price-list",
+ "name": "Mapra Pharmaceuticals",
+ "sheetName": "Mapra Pharmaceuticals",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MAPRA001",
+   "name": "CB-12 BLISTER PACK",
+   "pack": "1 amp",
+   "mrp": 22.5,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

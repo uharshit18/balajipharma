@@ -82,6 +82,16 @@ export const openWhatsApp = (text: string) => {
   window.open(url, '_blank');
 };
 
+/** ISO time -> "12 Dec 2026, 3:01 pm IST" (fixed format and time zone, same on server and browser). */
+export const formatDateTimeIST = (iso: string | null | undefined) => {
+  const t = iso ? Date.parse(iso) : NaN;
+  if (Number.isNaN(t)) return '';
+  const d = new Date(t + 5.5 * 3600 * 1000); // shift to IST, then read the UTC fields
+  const h = d.getUTCHours();
+  const mm = String(d.getUTCMinutes()).padStart(2, '0');
+  return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}, ${h % 12 || 12}:${mm} ${h < 12 ? 'am' : 'pm'} IST`;
+};
+
 /** "16+" years in business, derived from foundingYear; blank when the year is unknown. */
 export const yearsInBusiness = () =>
   SITE.foundingYear ? `${new Date().getFullYear() - Number(SITE.foundingYear)}+` : '';

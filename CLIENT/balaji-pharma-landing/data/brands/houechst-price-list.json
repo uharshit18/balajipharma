@@ -1,0 +1,17 @@
+{
+ "slug": "houechst-price-list",
+ "name": "Houechst Pharma",
+ "sheetName": "HOUECHST",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "ALLEGRA-180",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

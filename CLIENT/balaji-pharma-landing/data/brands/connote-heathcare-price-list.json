@@ -1,0 +1,93 @@
+{
+ "slug": "connote-heathcare-price-list",
+ "name": "Connote Heathcare",
+ "sheetName": "Connote Heathcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CONH010",
+   "name": "CLOPAD CR  CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH011",
+   "name": "CLOPAD S OINT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH009",
+   "name": "CONRISE CREAM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH004",
+   "name": "DERMOLITE CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH003",
+   "name": "DERMOLITE H CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH001",
+   "name": "DOXYWER-LB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH005",
+   "name": "FUKET CR",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH006",
+   "name": "FUKET PLUS SHAMPOO",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH012",
+   "name": "GRIFIT 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH002",
+   "name": "ISOPAD 20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH008",
+   "name": "ITRAGLAD -200CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CONH007",
+   "name": "LULIPOSE CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

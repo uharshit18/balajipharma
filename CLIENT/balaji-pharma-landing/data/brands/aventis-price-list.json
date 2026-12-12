@@ -1,0 +1,555 @@
+{
+ "slug": "aventis-price-list",
+ "name": "Aventis Pharma",
+ "sheetName": "Aventis",
+ "aliases": [],
+ "products": [
+  {
+   "code": "HMR098",
+   "name": "ALLEGRA SYP.",
+   "pack": "60ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR006",
+   "name": "ALLEGRA-120MG-TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR007",
+   "name": "ALLEGRA-180Mg-TAB.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR080",
+   "name": "ALLEGRA-30Mg TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR084",
+   "name": "AMARYL 3MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR009",
+   "name": "AMARYL-1MG-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR010",
+   "name": "AMARYL-2Mg-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR096",
+   "name": "AVIL 25 MG TAB",
+   "pack": "15 tab",
+   "mrp": 13.66,
+   "composition": ""
+  },
+  {
+   "code": "ACS001",
+   "name": "AVIL NU 10 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR004",
+   "name": "AVIL VIAL INJ",
+   "pack": "10 ml",
+   "mrp": 22.15,
+   "composition": ""
+  },
+  {
+   "code": "HMR001",
+   "name": "AVIL-25Mg.TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR093",
+   "name": "AVIL-2ML.AMP.",
+   "pack": "1 × 102 ml",
+   "mrp": 58.9,
+   "composition": ""
+  },
+  {
+   "code": "HMR002",
+   "name": "AVIL-50MG TAB.",
+   "pack": "1 × 10",
+   "mrp": 15.1,
+   "composition": ""
+  },
+  {
+   "code": "HMR039",
+   "name": "BARALGAN D 40MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR045",
+   "name": "BARALGAN D 80MG",
+   "pack": "1 × 10 ta",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR033",
+   "name": "BARALGAN D AMP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR089",
+   "name": "BARALGAN DM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ACS002",
+   "name": "BARALGAN NU TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR011",
+   "name": "BARALGAN-M-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR090",
+   "name": "CARDACE 5MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR077",
+   "name": "CARDACE H-2.5 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR014",
+   "name": "CARDACE-1.25Mg.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR078",
+   "name": "CARDACE-10MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR015",
+   "name": "CARDACE-2.5Mg TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR016",
+   "name": "CARDACE-5MG-CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR094",
+   "name": "CARDACE-H-5 Mg.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR018",
+   "name": "CEFROM-1GM-INJ.",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR101",
+   "name": "CETAPIN XR 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR099",
+   "name": "CLAFORAN O 200MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "HMR085",
+   "name": "CLEXANE 80MG INJ.",
+   "pack": "0.8 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR083",
+   "name": "CLEXANE-40Mg INJ.",
+   "pack": "P F S",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR082",
+   "name": "CLEXANE-60Mg INJ.",
+   "pack": "P F S",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMRO056",
+   "name": "COMBIFLAM CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ACS003",
+   "name": "COMBIFLAM PLUS TAB",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AVNT",
+   "name": "COMBIFLAM SYP. 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR095",
+   "name": "COMBIFLAM TAB. 1 15 TAB.",
+   "pack": "1 × 15",
+   "mrp": 57.45,
+   "composition": ""
+  },
+  {
+   "code": "HMR022",
+   "name": "COMBIFLAM-SYP.",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR025",
+   "name": "COSAVIL FLU TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMRO82",
+   "name": "COSAVIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR026",
+   "name": "DAONIL-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "APC002",
+   "name": "ENTEROGERMINA SUSP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR028",
+   "name": "FESTAL-N-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AAD001",
+   "name": "FJJGHJGH",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR029",
+   "name": "FRISIUM-5Mg-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "APC001",
+   "name": "HAEMACCEL500ML",
+   "pack": "500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AAD002",
+   "name": "HF",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR036",
+   "name": "INSUMAN-25 75 INJ.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR037",
+   "name": "INSUMAN-50 50 INJ.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR038",
+   "name": "INSUMAN-BASAL-INJ.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR035",
+   "name": "INSUMAN-RAPID-INJ.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR088",
+   "name": "INSUMAN50 50INJ.3ML.",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AAD003",
+   "name": "JH",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR012",
+   "name": "LaNTUS-OPTISETS",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR041",
+   "name": "LASILACTONE-50Mg-TAB.",
+   "pack": "1 × 10",
+   "mrp": 73.52,
+   "composition": ""
+  },
+  {
+   "code": "HMR097",
+   "name": "LASIX TAB",
+   "pack": "15 tab",
+   "mrp": 14.51,
+   "composition": ""
+  },
+  {
+   "code": "ACS004",
+   "name": "LASIX-4ML AMP",
+   "pack": "1 × 4 ml",
+   "mrp": 12.84,
+   "composition": ""
+  },
+  {
+   "code": "HMR040",
+   "name": "LASIX-AMP.",
+   "pack": "102 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR043",
+   "name": "NOVALGIN-AMP.",
+   "pack": "102 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR042",
+   "name": "NOVALGIN-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR044",
+   "name": "NOVALGIN-VIAL.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR046",
+   "name": "PROCTOSEDYL-OINT.",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR052",
+   "name": "RABIPUR-INJ.",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR055",
+   "name": "SEMI-DAONIL-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR065",
+   "name": "SOFRACORT-E E DROP.",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR062",
+   "name": "SOFRADEX-CREAM.",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR064",
+   "name": "SOFRADEX-F-CREAM.",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR057",
+   "name": "SOFRAMYCIN SKIN-CREAM.",
+   "pack": "30 g",
+   "mrp": 62.45,
+   "composition": ""
+  },
+  {
+   "code": "HMR059",
+   "name": "SOFRAMYCIN-EYE-DROPS.",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR01",
+   "name": "TACEHEXT INJ1000MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR073",
+   "name": "TARGOCID-200Mg-INJ.",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR074",
+   "name": "TARGOCID-400Mg-INJ.",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR066",
+   "name": "TARIVID-200Mg.TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR067",
+   "name": "TARIVID-400Mg.TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR068",
+   "name": "TARIVID-IV-INJ.100ML",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR075",
+   "name": "TAVINIC-500Mg-TAB.",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR079",
+   "name": "TAVINIC-I.V.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR071",
+   "name": "TRENTAL INJ.",
+   "pack": "1 × 55 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR070",
+   "name": "TRENTAL-400Mg-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

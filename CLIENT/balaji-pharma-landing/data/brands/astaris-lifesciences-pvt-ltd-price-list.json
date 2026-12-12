@@ -1,0 +1,65 @@
+{
+ "slug": "astaris-lifesciences-pvt-ltd-price-list",
+ "name": "Astaris Lifesciences Pvt Ltd",
+ "sheetName": "Astaris Lifesciences Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ASTARIS003",
+   "name": "ASTAPRAZ-D CAP",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS002",
+   "name": "GLUTAMUNE IV 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS001",
+   "name": "GLUTAMUNE IV 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS009",
+   "name": "IROMUNE TAB",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS007",
+   "name": "PROMIN -TH 600MG",
+   "pack": "1 × 10",
+   "mrp": 2097,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS008",
+   "name": "QRIMIN 8   200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 899,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS005",
+   "name": "SULBAMAX-1GM INJ",
+   "pack": "1 × 10 ml",
+   "mrp": 278.44,
+   "composition": ""
+  },
+  {
+   "code": "ASTARIS006",
+   "name": "TRACE I V AMP 3ML",
+   "pack": "1 × 1",
+   "mrp": 202,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

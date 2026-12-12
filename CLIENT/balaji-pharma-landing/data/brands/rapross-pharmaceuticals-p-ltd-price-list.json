@@ -1,0 +1,177 @@
+{
+ "slug": "rapross-pharmaceuticals-p-ltd-price-list",
+ "name": "Rapross Pharmaceuticals P Ltd",
+ "sheetName": "Rapross Pharmaceuticals P.Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ACRA",
+   "name": "ACERAP TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ACERP",
+   "name": "ACERAP-P TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP008",
+   "name": "CALEX 1000 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP006",
+   "name": "CALEX-D TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAPC01",
+   "name": "CEFIRAP-100 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAPC02",
+   "name": "CEFIRAP-200 TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP009",
+   "name": "DOMTAC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP010",
+   "name": "ETEX T TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP011",
+   "name": "GINLAC-V TAB.",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP013",
+   "name": "LCZ TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAPLX",
+   "name": "LCZ XP SYP.",
+   "pack": "100ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP012",
+   "name": "LCZ-PLUS TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP020",
+   "name": "RUBEX GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP023",
+   "name": "TEXID INJ 5ML",
+   "pack": "5 × 5 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP021",
+   "name": "TEXID MF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP022",
+   "name": "TEXID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP031",
+   "name": "TOFIT PWR",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP024",
+   "name": "ZINASE 20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP028",
+   "name": "ZINASE A TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP025",
+   "name": "ZINASE AP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP026",
+   "name": "ZINASE CLAVE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP027",
+   "name": "ZINASE DP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP030",
+   "name": "ZINASE FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RAP029",
+   "name": "ZINASE-D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

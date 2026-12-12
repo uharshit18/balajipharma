@@ -1,0 +1,24 @@
+{
+ "slug": "apex-price-list",
+ "name": "Apex Pharma",
+ "sheetName": "APEX",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "ZINCOVIT SYP 1*",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZINCOVIT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

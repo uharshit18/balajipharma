@@ -1,0 +1,347 @@
+{
+ "slug": "group-pharmaceuticals-limited-price-list",
+ "name": "Group Pharmaceuticals Limited",
+ "sheetName": "Group Pharmaceuticals Limited.",
+ "aliases": [
+  "group-pharmaceuticals-limited--price-list"
+ ],
+ "products": [
+  {
+   "code": "GP001",
+   "name": "AMINOL D.S SYP.",
+   "pack": "60 ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP00",
+   "name": "AMINOL DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP26",
+   "name": "AZOO 100 TABLET",
+   "pack": "4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP61",
+   "name": "AZOO 250 TABLET",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP60",
+   "name": "AZOO 500 TABLET",
+   "pack": "3 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP64",
+   "name": "CEFANTIB SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP62",
+   "name": "CLINDY GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP67",
+   "name": "CONRAGE TABLET",
+   "pack": "6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP13",
+   "name": "DIMPY SUSPENSION",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP44",
+   "name": "ESS CAL 500 TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP40",
+   "name": "EUSPAS TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP37",
+   "name": "FOLNATE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP42",
+   "name": "FORACORT 200 INH",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP43",
+   "name": "FUNGISTAT 150 TAB",
+   "pack": "1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP01",
+   "name": "GEEFLAM KID TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP63",
+   "name": "GEEFLAM SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP65",
+   "name": "GRET 200 TABLET",
+   "pack": "5 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP66",
+   "name": "GRET 400 TABLET",
+   "pack": "5 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP71",
+   "name": "HEMOGOLD CAP",
+   "pack": "30 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP73",
+   "name": "HEMOGOLD SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP35",
+   "name": "HEMOZINK SYRUP",
+   "pack": "300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP03",
+   "name": "M CID SYRUP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP02",
+   "name": "M CID TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP59",
+   "name": "MEGATRUM OINTMENT",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP18",
+   "name": "NIMPIDASE TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP69",
+   "name": "OFICER TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP70",
+   "name": "P-COOL ONIT.",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP45",
+   "name": "PREGNIMINE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP72",
+   "name": "PROMIZINK POWDER",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP41",
+   "name": "REGULATE TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP04",
+   "name": "SAPHRINE CREAM 15 GM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP33",
+   "name": "SAPHRINE CREAM 5 GM",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP31",
+   "name": "SAPHRINE JAR",
+   "pack": "250 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP22",
+   "name": "SAPHRINE POWDER",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP06",
+   "name": "SCABIMIDE LOT. 50 ML",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP07",
+   "name": "SCABIMIDE OINTMENT",
+   "pack": "25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP10",
+   "name": "SENQUEL F 50 GM PASTE",
+   "pack": "50 g",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "GP50",
+   "name": "SKINTOP CREAM 10 GM.",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP24",
+   "name": "SUDIN  COLD TAB",
+   "pack": "10 tab",
+   "mrp": 70,
+   "composition": ""
+  },
+  {
+   "code": "GP27",
+   "name": "SUDIN D SYRUP 100 ML",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP23",
+   "name": "SUDIN D SYRUP 60 ML",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP30",
+   "name": "SUDIN EX SYRUP 60 ML",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP21",
+   "name": "SUDIN KID SYRUP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP20",
+   "name": "SUDIN NASAL DROPS",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP48",
+   "name": "SUDIN PD DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP54",
+   "name": "SUDIN PD NASAL DROP",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP85",
+   "name": "SUDIN SERA TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP29",
+   "name": "SUPRAFLAM INJECTION",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,88 @@
+{
+ "slug": "syncom-formulations-i-ltd-price-list",
+ "name": "Syncom Formulations (I) Ltd.",
+ "sheetName": "Syncom Formulations (I) Ltd.",
+ "aliases": [
+  "syncom-formulations-i-ltd--price-list"
+ ],
+ "products": [
+  {
+   "code": "SYMM25008",
+   "name": "CFORD- S 1.5GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 430,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25005",
+   "name": "CRATOCEF 1GM INJ.",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25004",
+   "name": "CRATOCEF-S 1.5GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": 142.03,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25003",
+   "name": "DOLOCRAT 100ML I V",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25009",
+   "name": "GERDPAN INJ.40MG",
+   "pack": "1 × 1",
+   "mrp": 52.97,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25013",
+   "name": "MEROPULSE 1000 INJ",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25014",
+   "name": "PIRITAZ 4.5GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25017",
+   "name": "PIRITAZ 4.5GM INJ.",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25002",
+   "name": "POLYTOSS-500000IU",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25012",
+   "name": "PROSURE D M POWDER",
+   "pack": "1 × 400 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25001",
+   "name": "TIGEPRO INJ.50MG",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,842 @@
+{
+ "slug": "cachet-price-list",
+ "name": "Cachet Pharmaceuticals",
+ "sheetName": "Cachet",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CIL128",
+   "name": "CACEF CV 100MG SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL129",
+   "name": "CACEF CV 200MG TAB",
+   "pack": "10",
+   "mrp": 358.5,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL127",
+   "name": "CACEF CV 50MG SYP",
+   "pack": "30 ml",
+   "mrp": 128,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL065",
+   "name": "CACEF DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL004",
+   "name": "CACEF-100MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL005",
+   "name": "CACEF-200MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "CIL133",
+   "name": "CACHLAX POWDER",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL058",
+   "name": "CADBE DROP FOOD",
+   "pack": "1 × 15 ml",
+   "mrp": 59,
+   "composition": ""
+  },
+  {
+   "code": "CIL061",
+   "name": "CADBE SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 170.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL015",
+   "name": "CADBE TABLET  FOOD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CVT",
+   "name": "CAVIT K2 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL063",
+   "name": "CAVIT PM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL066",
+   "name": "CAVIT TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL134",
+   "name": "CAVIT-PM TAB",
+   "pack": "15 tab",
+   "mrp": 326.5,
+   "composition": ""
+  },
+  {
+   "code": "CRCJ001",
+   "name": "CAVIT-XT TABLETS",
+   "pack": "1 × 15",
+   "mrp": 358.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL059",
+   "name": "CEDBE SYP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CRCJ003",
+   "name": "CELZA TAB",
+   "pack": "1 × 10",
+   "mrp": 156.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL175",
+   "name": "COMBILOX-CV 625MG",
+   "pack": "1 × 10",
+   "mrp": 196.64,
+   "composition": ""
+  },
+  {
+   "code": "22QQW",
+   "name": "COMBILOX-CV DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 64.83,
+   "composition": ""
+  },
+  {
+   "code": "CIL060",
+   "name": "COMBILOX-CV DS SYP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL062",
+   "name": "CRYSTACAL SOFG",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL108",
+   "name": "CRYSTACAL SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL070",
+   "name": "DYNURO CAP",
+   "pack": "1 × 10",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "CIL0710",
+   "name": "DYNURO D CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL078",
+   "name": "EMITINO INJ. 5 AMP. 2ML",
+   "pack": "1 × 1 amp",
+   "mrp": 63.61,
+   "composition": ""
+  },
+  {
+   "code": "CIL079",
+   "name": "EMITINO SYRUP",
+   "pack": "1 × 30 ml",
+   "mrp": 40.32,
+   "composition": ""
+  },
+  {
+   "code": "CIL026",
+   "name": "EMITINO TAB",
+   "pack": "1 × 6 tab",
+   "mrp": 55.15,
+   "composition": ""
+  },
+  {
+   "code": "CRCJ002",
+   "name": "FORNERVE NT TAB",
+   "pack": "1 × 10",
+   "mrp": 254.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL172",
+   "name": "GEOVIN ORAL SOLUTION",
+   "pack": "1 × 200 ml",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "CIL177",
+   "name": "HILIV 150 TAB",
+   "pack": "1 × 15 tab",
+   "mrp": 315,
+   "composition": ""
+  },
+  {
+   "code": "CIL178",
+   "name": "HILIV 300 TAB",
+   "pack": "1 × 15 tab",
+   "mrp": 600,
+   "composition": ""
+  },
+  {
+   "code": "CIL179",
+   "name": "HILIV SUSP.",
+   "pack": "1 × 100 ml",
+   "mrp": 396,
+   "composition": ""
+  },
+  {
+   "code": "CIL014",
+   "name": "I UP TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 191.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL095",
+   "name": "I-UP DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 116.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL082",
+   "name": "I-UP INJECTION",
+   "pack": "15 amp",
+   "mrp": 243.92,
+   "composition": ""
+  },
+  {
+   "code": "CIL030",
+   "name": "I-UP SUSP.",
+   "pack": "1 × 200 ml",
+   "mrp": 192,
+   "composition": ""
+  },
+  {
+   "code": "CIL136",
+   "name": "LACTOCLAAV 150MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL137",
+   "name": "LACTOCLAAV 300MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL020",
+   "name": "LACTOCLAAV 375MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 259.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL029",
+   "name": "LACTOCLAAV BID DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 64.83,
+   "composition": ""
+  },
+  {
+   "code": "CIL086",
+   "name": "LACTOCLAAV INJ 1.2GM",
+   "pack": "1 vial",
+   "mrp": 151.2,
+   "composition": ""
+  },
+  {
+   "code": "CIL021",
+   "name": "LACTOCLAAV KID TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 116.72,
+   "composition": ""
+  },
+  {
+   "code": "CIL110",
+   "name": "LACTOCLAV DSDRY SYP",
+   "pack": "30 ml",
+   "mrp": 189,
+   "composition": ""
+  },
+  {
+   "code": "CIL019",
+   "name": "LACTOCLAVE 625 TAB",
+   "pack": "1 × 10",
+   "mrp": 196.94,
+   "composition": ""
+  },
+  {
+   "code": "CIL132",
+   "name": "LAULIKI CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL064",
+   "name": "LOOBID SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL022",
+   "name": "LOOBID TAB",
+   "pack": "1 × 10",
+   "mrp": 177.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL114",
+   "name": "LYSO SPAS TAB",
+   "pack": "10",
+   "mrp": 156,
+   "composition": ""
+  },
+  {
+   "code": "CIL105",
+   "name": "LYSOFLAM AQ INJ",
+   "pack": "amp",
+   "mrp": 26,
+   "composition": ""
+  },
+  {
+   "code": "CCT004",
+   "name": "LYSOFLAM FORTE TAB",
+   "pack": "15",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "CIL096",
+   "name": "LYSOFLAM GEL30G",
+   "pack": "tube",
+   "mrp": 119.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL018",
+   "name": "LYSOFLAM INJ",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL013",
+   "name": "LYSOFLAM MR TAB",
+   "pack": "1 × 10",
+   "mrp": 213,
+   "composition": ""
+  },
+  {
+   "code": "CIL027",
+   "name": "LYSOFLAM TAB",
+   "pack": "10 × 10",
+   "mrp": 172,
+   "composition": ""
+  },
+  {
+   "code": "CPIL3",
+   "name": "NE 400 CAP 15",
+   "pack": "1 × 15",
+   "mrp": 193,
+   "composition": ""
+  },
+  {
+   "code": "CIL007",
+   "name": "NE 400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL117",
+   "name": "NE FORTE  TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL119",
+   "name": "NE POWDER  FOOD",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL071",
+   "name": "NE-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL072",
+   "name": "NE-C TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 162.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL121",
+   "name": "NEW CAVIT SYP",
+   "pack": "1 × 50 ml",
+   "mrp": 178,
+   "composition": ""
+  },
+  {
+   "code": "CIL123",
+   "name": "NEW CAVIT TAB",
+   "pack": "15",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "CIL139",
+   "name": "NEW CHACHLAX POWDER",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL099",
+   "name": "NEW COMBILOX CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL074",
+   "name": "NEW EASCOF EXP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL135",
+   "name": "NEW NE-C TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL087",
+   "name": "PERTUM INJ4.5GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL122",
+   "name": "PHYTOFLAM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL176",
+   "name": "PHYTOFLAM-D",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL138",
+   "name": "PNZ 20MD TAB",
+   "pack": "10",
+   "mrp": 97.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL037",
+   "name": "PNZ 20MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL039",
+   "name": "PNZ 40MG INJ",
+   "pack": "1 vial",
+   "mrp": 54.24,
+   "composition": ""
+  },
+  {
+   "code": "CIL038",
+   "name": "PNZ 40MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL173",
+   "name": "PNZ MPS SUSUP",
+   "pack": "1 × 200 ml",
+   "mrp": 127,
+   "composition": ""
+  },
+  {
+   "code": "CIL180",
+   "name": "PNZ RAFT SUSP",
+   "pack": "1 × 150 ml",
+   "mrp": 173.44,
+   "composition": ""
+  },
+  {
+   "code": "CIL112",
+   "name": "PNZ-D CAPS",
+   "pack": "1 × 15",
+   "mrp": 221.25,
+   "composition": ""
+  },
+  {
+   "code": "CIL067",
+   "name": "RECART PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CPIL170",
+   "name": "SPID COLD  SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL170",
+   "name": "SPID COLD P SYP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 109,
+   "composition": ""
+  },
+  {
+   "code": "CIL159+",
+   "name": "SPID COLD TAB",
+   "pack": "1 × 10",
+   "mrp": 69,
+   "composition": ""
+  },
+  {
+   "code": "CIL171",
+   "name": "SPID DX SYP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 116.25,
+   "composition": ""
+  },
+  {
+   "code": "CPIL001",
+   "name": "SPID EXPECTORANT",
+   "pack": "1 × 100 ml",
+   "mrp": 119,
+   "composition": ""
+  },
+  {
+   "code": "CIL169",
+   "name": "SPID KID SYP",
+   "pack": "1",
+   "mrp": 91,
+   "composition": ""
+  },
+  {
+   "code": "CIL181",
+   "name": "SPID-LD SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "CIL043",
+   "name": "TOPDOM CAP",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "CIL044",
+   "name": "TOPDOM OD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL113",
+   "name": "TRAXOF 100DT",
+   "pack": "10",
+   "mrp": 119.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL111",
+   "name": "TRAXOF TAB",
+   "pack": "10",
+   "mrp": 229,
+   "composition": ""
+  },
+  {
+   "code": "CIL107",
+   "name": "TRAXOL  INJ 2GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL076",
+   "name": "TRAXOL 1GM INJ HS",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL016",
+   "name": "TRAXOL CV 100MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL017",
+   "name": "TRAXOL CV 200MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL032",
+   "name": "TRAXOL CV DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL046",
+   "name": "TRAXOL INJ 125MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL049",
+   "name": "TRAXOL INJ 1GM",
+   "pack": "1 vial",
+   "mrp": 67.06,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL047",
+   "name": "TRAXOL INJ 250MG",
+   "pack": "1 vial",
+   "mrp": 30.27,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL048",
+   "name": "TRAXOL INJ 500MG",
+   "pack": "1 vial",
+   "mrp": 53.69,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CACHET",
+   "name": "TRAXOL O 100DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 74.97,
+   "composition": ""
+  },
+  {
+   "code": "CIL080",
+   "name": "TRAXOL O DROP",
+   "pack": "10 ml",
+   "mrp": 86.5,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL056",
+   "name": "TRAXOL-0 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": 105.03,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "CIL055",
+   "name": "TRAXOL-O 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL054",
+   "name": "TRAXOL-O DRY SYP",
+   "pack": "30 ml",
+   "mrp": 52.24,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL001",
+   "name": "TRAXOL-S 1500 INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL050",
+   "name": "TRAXOL-S INJ 1.5GM",
+   "pack": "1 vial",
+   "mrp": 237,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL051",
+   "name": "TRAXOL-S INJ 187.5MG",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL052",
+   "name": "TRAXOL-S INJ 375 MG",
+   "pack": "1 vial",
+   "mrp": 74.5,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL053",
+   "name": "TRAXOL-S INJ 750MG",
+   "pack": "1 vial",
+   "mrp": 107.34,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL069",
+   "name": "TRAXOL-T 250 INJ",
+   "pack": "vial",
+   "mrp": 73,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL002",
+   "name": "TRAXOL-T.1GM",
+   "pack": "vial",
+   "mrp": 255.5,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL109",
+   "name": "TRAXOL-T125 INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "CIL126",
+   "name": "VITOC -D DROPS",
+   "pack": "10 ml",
+   "mrp": 118,
+   "composition": ""
+  },
+  {
+   "code": "CIL124",
+   "name": "VITOC -D GRANUEULS",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL125",
+   "name": "VITOC -D SOFTGEL",
+   "pack": "4",
+   "mrp": 241.83,
+   "composition": ""
+  },
+  {
+   "code": "CIL131",
+   "name": "VITZIN SYRUP  FOOD",
+   "pack": "1 × 200 ml",
+   "mrp": 186,
+   "composition": ""
+  },
+  {
+   "code": "CIL130",
+   "name": "VITZIN TAB",
+   "pack": "10",
+   "mrp": 165.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL120",
+   "name": "VIVA-D DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL118",
+   "name": "VIVA-D POWDER",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CIL174",
+   "name": "VIVADASE DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 107.5,
+   "composition": ""
+  },
+  {
+   "code": "CIL057",
+   "name": "VIVADASE SYP",
+   "pack": "200 ml",
+   "mrp": 146.5,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

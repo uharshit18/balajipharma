@@ -28,3 +28,10 @@ dist-ssr
 "src/backend/service-account.json" 
 "src/backend/service-account.json" 
 "src/backend/service-account.json" 
+
+# CRM private feed (trade rate + stock) - never commit
+data/private/
+# generated at build from data/brands
+public/master-data.json
+# local copy of the CRM product/stock export (contains trade rates) - never commit
+data/crm-snapshot/

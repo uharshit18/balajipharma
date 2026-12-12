@@ -1,0 +1,380 @@
+{
+ "slug": "glaxosmithkline-price-list",
+ "name": "Glaxosmithkline",
+ "sheetName": "Glaxosmithkline",
+ "aliases": [],
+ "products": [
+  {
+   "code": "GSK01",
+   "name": "ACTIFIED PLUS TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK03",
+   "name": "ACTIFIED SYRUP.",
+   "pack": "60ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK02",
+   "name": "ACTIFIED TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK92",
+   "name": "AUGMENTIN 1.2GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK99",
+   "name": "AUGMENTIN-625 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK94",
+   "name": "AUGMETIN 625 DUO",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK023",
+   "name": "BACTROBAN OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK98",
+   "name": "BECADEXAMIN -CAP",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK97",
+   "name": "BECOTROL CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK91",
+   "name": "BETNELAN TAB.",
+   "pack": "10 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK07",
+   "name": "BETNESOL  TAB.",
+   "pack": "20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK09",
+   "name": "BETNESOL FORTE TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK08",
+   "name": "BETNESOL INJ.",
+   "pack": "1ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK10",
+   "name": "BETNISOL -N E E DRP",
+   "pack": "5ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK36",
+   "name": "BETNISOL O D",
+   "pack": "15ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK19",
+   "name": "BETNOVATE GM OINT.",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK091",
+   "name": "BETNOVATE OINT",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK18",
+   "name": "BETNOVATE-C OINT.",
+   "pack": "20 g",
+   "mrp": 80.3,
+   "composition": ""
+  },
+  {
+   "code": "GSK17",
+   "name": "BETNOVATE-N",
+   "pack": "20GM.",
+   "mrp": 68.9,
+   "composition": ""
+  },
+  {
+   "code": "GSK038",
+   "name": "CALPOL 250 MG SYP",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK0019",
+   "name": "CALPOL 500MG TAB",
+   "pack": "10",
+   "mrp": 14.35,
+   "composition": ""
+  },
+  {
+   "code": "GSK62",
+   "name": "CALPOL DROPS",
+   "pack": "15ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK0018",
+   "name": "CALPOL SUSP.",
+   "pack": "60ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK96",
+   "name": "CALPOL-T TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK14",
+   "name": "DEPENDAL M SYP.",
+   "pack": "60ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK13",
+   "name": "DEPENDAL M TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK95",
+   "name": "ELTROXIN TAB",
+   "pack": "100 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK46",
+   "name": "FEFOL CAP.",
+   "pack": "30CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK50",
+   "name": "FEFOL-Z CAP.",
+   "pack": "15CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK53",
+   "name": "FUROXONE TAB.",
+   "pack": "10TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GPL025",
+   "name": "GRISOVIN FP 250MG",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK37",
+   "name": "LANOXIN TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK31",
+   "name": "NEOSPORIN OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK48",
+   "name": "NEOSPORIN POW.",
+   "pack": "10GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK51",
+   "name": "NEOSPORIN SKIN 20GM.",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK571",
+   "name": "NEOSPORIN-H DROP",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK32",
+   "name": "NEOSPORIN-H OINT.",
+   "pack": "5GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK23",
+   "name": "OSTOCALCIUM B12 SYP.",
+   "pack": "200ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK57",
+   "name": "OSTOCALCIUM TAB.",
+   "pack": "60 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK58",
+   "name": "PIRITON EXP.",
+   "pack": "115ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK61",
+   "name": "PIRITON-CS SYP.",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK87",
+   "name": "SEPMAX DS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK52",
+   "name": "SEPTRAN  A  TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK39",
+   "name": "TENOVATE CREAM",
+   "pack": "30GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK40",
+   "name": "TENOVATE GN CREAM",
+   "pack": "10GM.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK56",
+   "name": "VENTORLIN EXP.",
+   "pack": "120ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK49",
+   "name": "VENTORLIN SYP.",
+   "pack": "120ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK24",
+   "name": "VITNEURIN INJ.",
+   "pack": "8 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK22",
+   "name": "ZENTEL SYRUP",
+   "pack": "10ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK38",
+   "name": "ZENTEL TAB. 400",
+   "pack": "1X1TB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK35",
+   "name": "ZEVIT CAP.",
+   "pack": "30CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK41",
+   "name": "ZINETAC 150MG.",
+   "pack": "10TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK42",
+   "name": "ZINETAC 300",
+   "pack": "10TAB.",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

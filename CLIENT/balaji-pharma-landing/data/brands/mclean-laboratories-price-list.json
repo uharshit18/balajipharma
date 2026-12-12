@@ -1,0 +1,240 @@
+{
+ "slug": "mclean-laboratories-price-list",
+ "name": "Mclean Laboratories",
+ "sheetName": "Mclean Laboratories",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MCL001",
+   "name": "ATERLIN AX SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL018",
+   "name": "BRAIN  TALL CAP",
+   "pack": "60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL002",
+   "name": "CO-ENZ SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL029",
+   "name": "COFLIN  JUNIOR SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL028",
+   "name": "CONQER SUSP",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL026",
+   "name": "CONQUER PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL003",
+   "name": "CONQUER TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL009",
+   "name": "CUCEF-100 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL010",
+   "name": "CUCEF-200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL024",
+   "name": "DGO SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL019",
+   "name": "EVORAB-LS CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL004",
+   "name": "GYNACURE SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL005",
+   "name": "HEPTIN DS SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL034",
+   "name": "HEPTOCYP-L SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL006",
+   "name": "KOSLIN DM SYP",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL027",
+   "name": "MACLAVE 625 LB TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL021",
+   "name": "MCVIT-D3 SACHET",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL007",
+   "name": "MCVIT-Z CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL008",
+   "name": "MCVIT-Z POWDER",
+   "pack": "200 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL033",
+   "name": "McZOLAM - 20C",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL030",
+   "name": "MCZOLAM 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL022",
+   "name": "MECOFEN-P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL016",
+   "name": "NEPHRIN SYP",
+   "pack": "200 ml",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "MCL011",
+   "name": "NEUROBAL FORTE  TAB",
+   "pack": "10",
+   "mrp": 168.75,
+   "composition": ""
+  },
+  {
+   "code": "MCL020",
+   "name": "NEUROBAL-LSYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL023",
+   "name": "NITRO-CR 2.6 TAB",
+   "pack": "30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL017",
+   "name": "ROLEF OZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL012",
+   "name": "ROLEF-OZ SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL025",
+   "name": "ROLEF-R SUSP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL013",
+   "name": "SERAMEC-D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL014",
+   "name": "STANPRO XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL032",
+   "name": "STANPRO-XT SYP",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MCL015",
+   "name": "ULTRAMAC D TAB",
+   "pack": "10",
+   "mrp": 84.5,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

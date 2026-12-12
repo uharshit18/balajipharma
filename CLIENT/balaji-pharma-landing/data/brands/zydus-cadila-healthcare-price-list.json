@@ -1,0 +1,296 @@
+{
+ "slug": "zydus-cadila-healthcare-price-list",
+ "name": "Zydus Cadila Healthcare",
+ "sheetName": "Zydus Cadila Healthcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ZDC24",
+   "name": "ALERID SYP",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC20",
+   "name": "ALTHROCIN DROP",
+   "pack": "10 ml",
+   "mrp": 63,
+   "composition": ""
+  },
+  {
+   "code": "ZDC15",
+   "name": "AMLOPRESS AT",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC13",
+   "name": "APTIVATE SYP",
+   "pack": "1 × 75 ml",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "ZDC010",
+   "name": "ARTE PLUS CD",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAD015",
+   "name": "ATEN AM",
+   "pack": "2014",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC26",
+   "name": "CIPLOX  D DROPS",
+   "pack": "10 ml",
+   "mrp": 30.1,
+   "composition": ""
+  },
+  {
+   "code": "ZDC22",
+   "name": "CIPLOX  DROPS",
+   "pack": "5 ml",
+   "mrp": 16.58,
+   "composition": ""
+  },
+  {
+   "code": "ZDC31",
+   "name": "COLICAID DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC28",
+   "name": "DEFLAZEN 6 TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC021",
+   "name": "FALCIGO PLUS TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC12",
+   "name": "HOPACE 2.5 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC17",
+   "name": "KETOROL INJ",
+   "pack": "1 ml",
+   "mrp": 37.72,
+   "composition": ""
+  },
+  {
+   "code": "ZDC03",
+   "name": "LEVODAY 750 TAB",
+   "pack": "15 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "ZDC022",
+   "name": "LINID INF",
+   "pack": "1 × 300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC09",
+   "name": "LINID TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC14",
+   "name": "NISE TAB",
+   "pack": "15",
+   "mrp": 147.98,
+   "composition": ""
+  },
+  {
+   "code": "ZDC16",
+   "name": "NISE-MR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC05",
+   "name": "NUCOXIA 120 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC06",
+   "name": "NUCOXIA 90 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CDA07",
+   "name": "NUCOXIA MR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC04",
+   "name": "NUCOXIA P TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC012",
+   "name": "NUCOXIA-60 TAB",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC025",
+   "name": "OCID IV",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC007",
+   "name": "OCID QRS TAB",
+   "pack": "1020 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC0087",
+   "name": "OFLIN 200 MG",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC089",
+   "name": "OFLIN INJ",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC02",
+   "name": "OFLIN O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC19",
+   "name": "OMEZ 20",
+   "pack": "15",
+   "mrp": 92.42,
+   "composition": ""
+  },
+  {
+   "code": "ZDC32",
+   "name": "OMEZ-DSR CAP",
+   "pack": "15",
+   "mrp": 231.56,
+   "composition": ""
+  },
+  {
+   "code": "ZDC18",
+   "name": "OPTINURON INJ",
+   "pack": "amp",
+   "mrp": 14.3,
+   "composition": ""
+  },
+  {
+   "code": "ZDC11",
+   "name": "OSTIGARD 100 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC01",
+   "name": "OXALGIN NANO GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZD011",
+   "name": "PAZUBID 500 MG INF",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZD015",
+   "name": "PAZUBID I.V.300MG",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC27",
+   "name": "QST EC 300TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC29",
+   "name": "SPASMOKEM-D INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC21",
+   "name": "STYPTOVIT -K TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC020",
+   "name": "TOLFREE 150TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ZDC23",
+   "name": "URGENDOL-2ML INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "ZDC30",
+   "name": "URIMAX 0.4 MG",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

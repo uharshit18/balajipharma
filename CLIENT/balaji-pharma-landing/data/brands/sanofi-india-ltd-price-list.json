@@ -1,0 +1,80 @@
+{
+ "slug": "sanofi-india-ltd-price-list",
+ "name": "Sanofi India Ltd",
+ "sheetName": "SANOFI INDIA LTD",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "AVIL 2ML AMP. 10X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AVIL RC 10ML 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BUSCOGAST AMP 1 X",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BUSCOGAST TABLET",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "COMBIFLAM TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "COMBIFLAM-SYP. 1X",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GER 01      ",
+   "name": "DULCOFLAX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LASIX INJ.",
+   "pack": "1X10X2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LASIX-40MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SOFRAMYCIN SKIN 1X",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

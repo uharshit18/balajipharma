@@ -1,0 +1,331 @@
+{
+ "slug": "cadila-price-list",
+ "name": "Cadila Pharma",
+ "sheetName": "Cadila",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CADL15",
+   "name": "AMLODAC 5MG. TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL16",
+   "name": "AMLODAC-AT TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL17",
+   "name": "AMLODAC-L TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL14",
+   "name": "AMLOSAFE 5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL45",
+   "name": "ASA TAB.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL07",
+   "name": "ATEN 25 TAB.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL08",
+   "name": "ATEN 50 TAB.",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL18",
+   "name": "ATEN-D TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL01",
+   "name": "CADIPHYLATE ELIXIR",
+   "pack": "200ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL46",
+   "name": "CADISPER C TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CDL31",
+   "name": "CALCIROL",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL03",
+   "name": "CODINE LINCTUS",
+   "pack": "1X100ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL26",
+   "name": "CODINE SULPHATE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL02",
+   "name": "CODOMOLINDON TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL04",
+   "name": "DEXONA 20ML VIAL",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CDV",
+   "name": "DEXONA 2MLVIAL",
+   "pack": "6 × 1",
+   "mrp": 10.94,
+   "composition": ""
+  },
+  {
+   "code": "CDL01",
+   "name": "DEXONA INJ.",
+   "pack": "2ML.",
+   "mrp": 10.94,
+   "composition": ""
+  },
+  {
+   "code": "CADL25",
+   "name": "DEXONA TAB",
+   "pack": "1 × 20",
+   "mrp": 6.93,
+   "composition": ""
+  },
+  {
+   "code": "CADL05",
+   "name": "DIONINDON TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL49",
+   "name": "ENVAS 2.5 TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL42",
+   "name": "ENVAS-5 TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL13",
+   "name": "EPSOLIN AMP.",
+   "pack": "2ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL36",
+   "name": "EPSOLIN TAB.",
+   "pack": "100 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CDL32",
+   "name": "FLUDAC CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL54",
+   "name": "HAEM UP SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL31",
+   "name": "L.M.X 250 KID TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL74",
+   "name": "L.M.X 250 MG. CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL32",
+   "name": "L.M.X.500 MG.CAP.",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL51",
+   "name": "LEVODAY 500 TAB.",
+   "pack": "15 tab",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "CADL61",
+   "name": "NEUROTRAT CAPS.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL35",
+   "name": "NODON 2.5 MG. TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL34",
+   "name": "NODON AM TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL33",
+   "name": "NODON TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL11",
+   "name": "OCID 20MG.CAP.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL22",
+   "name": "OCID-DSR CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM023",
+   "name": "ORAHEX -PRO M WASH",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL12",
+   "name": "OXALGIN DP TAB.",
+   "pack": "1 × 20",
+   "mrp": 203.64,
+   "composition": ""
+  },
+  {
+   "code": "CADL09",
+   "name": "PANTODAC 20MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL010",
+   "name": "PANTODAC 40 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BNMLK",
+   "name": "R-LOC 150MG",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "STCP",
+   "name": "STpase-15LAC-ING.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCDG",
+   "name": "TAZOWIN INJ",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAD75",
+   "name": "THROMBOFOB GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL06",
+   "name": "THROMBOPHOB OINT.",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL47",
+   "name": "TRIOFLAM TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CADL48",
+   "name": "VASOGRAIN TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

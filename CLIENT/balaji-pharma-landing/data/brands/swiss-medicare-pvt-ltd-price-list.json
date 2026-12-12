@@ -1,0 +1,431 @@
+{
+ "slug": "swiss-medicare-pvt-ltd-price-list",
+ "name": "Swiss Medicare Pvt Ltd",
+ "sheetName": "Swiss Medicare Pvt.Ltd.",
+ "aliases": [
+  "swiss-medicare-pvt-ltd--price-list"
+ ],
+ "products": [
+  {
+   "code": "SWISS24028",
+   "name": "ACECLOTAB SP",
+   "pack": "1 × 10 tab",
+   "mrp": 95,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24001",
+   "name": "ACECLOTAB-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 40,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24034",
+   "name": "ASTHACARE-PLUS DS TAB",
+   "pack": "1 × 10",
+   "mrp": 14.06,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24053",
+   "name": "ASTHACURE LS DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 67.5,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24029",
+   "name": "ASTHACURE PLUS TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 9.38,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24040",
+   "name": "ASTHACURE-AM EXP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 83,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24037",
+   "name": "BABYMOL 250 DT TAB",
+   "pack": "1 × 10",
+   "mrp": 13.13,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24020",
+   "name": "BABYMOL-500",
+   "pack": "1 × 10",
+   "mrp": 13.59,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24002",
+   "name": "BABYMOL-650 TAB",
+   "pack": "1 × 10",
+   "mrp": 21,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24043",
+   "name": "BRICALINE-PLUS  TAB",
+   "pack": "1 × 10",
+   "mrp": 28.13,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24063",
+   "name": "BRICALINE-PLUS EXP.100ML",
+   "pack": "1",
+   "mrp": 74.06,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24041",
+   "name": "BRICALINE-PLUS EXP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 55,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24047",
+   "name": "CITIZEN-DT TAB",
+   "pack": "1 × 10",
+   "mrp": 19.69,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24057",
+   "name": "CITIZEN-H  TAB",
+   "pack": "1 × 15",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24010",
+   "name": "CITIZEN-L MD",
+   "pack": "1 × 10",
+   "mrp": 37.5,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24017",
+   "name": "CITIZEN-LVM TAB",
+   "pack": "1 × 10",
+   "mrp": 103,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24050",
+   "name": "COLITAB  TABLET",
+   "pack": "1 × 10",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24024",
+   "name": "COLITAB DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 56.25,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24054",
+   "name": "COLITAB-AQ INJ",
+   "pack": "1 × 1 ml",
+   "mrp": 21,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24004",
+   "name": "COLITAB-DMF",
+   "pack": "1 × 10",
+   "mrp": 95,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24003",
+   "name": "COLITAB-MF TAB",
+   "pack": "1 × 10",
+   "mrp": 51,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24016",
+   "name": "COZYTAB-PLUS DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 72.75,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24006",
+   "name": "COZYTAB-PLUS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24005",
+   "name": "COZYTAB-PLUS TABLET",
+   "pack": "1-10",
+   "mrp": 42.19,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24008",
+   "name": "DICLOTAB GEL 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24009",
+   "name": "DICLOTAB GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24042",
+   "name": "DICLOTAB MR TAB",
+   "pack": "1 × 10",
+   "mrp": 56.25,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24051",
+   "name": "DICLOTAB-AQ INJ",
+   "pack": "1 × 1 ml",
+   "mrp": 25,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24007",
+   "name": "DICLOTAB-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 47,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24046",
+   "name": "DOMFAST-CZ TAB",
+   "pack": "1 × 10",
+   "mrp": 70,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24061",
+   "name": "DOMFAST-OPZ CAP",
+   "pack": "1 × 10",
+   "mrp": 48.75,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24030",
+   "name": "DOMIFAST-OPZ CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24036",
+   "name": "ETOLET-120",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24023",
+   "name": "ETOLET-90",
+   "pack": "1 × 10",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24045",
+   "name": "ETOLET-MR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24012",
+   "name": "ETOLET-P",
+   "pack": "1 × 10",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24027",
+   "name": "IBULET PLUS SUSP. 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": 43,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24015",
+   "name": "IBULET-KID TAB",
+   "pack": "1 × 10",
+   "mrp": 9.38,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24056",
+   "name": "MCIL-CV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24062",
+   "name": "MCIL-CV SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 65,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24058",
+   "name": "MEFTAB -MD TAB",
+   "pack": "1 × 10",
+   "mrp": 23.44,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24033",
+   "name": "MUCORYL EXP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 65.63,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24035",
+   "name": "NEUROSWISS CAP",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24049",
+   "name": "NIMULET-DT TAB",
+   "pack": "1 × 10",
+   "mrp": 37.5,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24038",
+   "name": "NIMULET-MD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24013",
+   "name": "NIMULET-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24044",
+   "name": "NORLOX-KID TAB",
+   "pack": "1 × 10",
+   "mrp": 23.44,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24052",
+   "name": "OFLATTABLLIN-OZ TAB",
+   "pack": "1 × 10",
+   "mrp": 84.38,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24031",
+   "name": "OFTAB-200",
+   "pack": "1 × 10",
+   "mrp": 60.94,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24060",
+   "name": "OFTAB-M SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 89,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24021",
+   "name": "OFTAB-OZ",
+   "pack": "1 × 10",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24014",
+   "name": "PANTOSULE-DSR",
+   "pack": "1 × 10",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24048",
+   "name": "PREGNITAB-MCZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24059",
+   "name": "S-COLD-DMR TAB",
+   "pack": "10",
+   "mrp": 65,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24022",
+   "name": "STEMINOL-MD TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24018",
+   "name": "STUGENOL-FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24019",
+   "name": "STUGENOL-MD",
+   "pack": "1 × 10",
+   "mrp": 47,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24055",
+   "name": "SWIVIT-60K",
+   "pack": "1 × 4",
+   "mrp": 104,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24025",
+   "name": "VERTILET-16 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 95,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24026",
+   "name": "VERTILET-8 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 51.56,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

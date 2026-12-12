@@ -1,0 +1,457 @@
+{
+ "slug": "wallace-price-list",
+ "name": "Wallace Pharma",
+ "sheetName": "Wallace",
+ "aliases": [],
+ "products": [
+  {
+   "code": "WP073",
+   "name": "B BACT OINT",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP048",
+   "name": "B-BACT OINT",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP077",
+   "name": "CAMYDA 300INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP060",
+   "name": "CINTIGO FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP050",
+   "name": "CINTIGO TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP052",
+   "name": "COLIMAX DF DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP019",
+   "name": "COLIMAX DROP",
+   "pack": "1 × 10 ml",
+   "mrp": 100.8,
+   "composition": ""
+  },
+  {
+   "code": "WP067",
+   "name": "COLIMAX MF TAB",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP007",
+   "name": "COLIMAX SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 75.5,
+   "composition": ""
+  },
+  {
+   "code": "WP010",
+   "name": "COLIMAX TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP046",
+   "name": "DEFZA 6TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP018",
+   "name": "DIOVOL BUBB.GUM",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP009",
+   "name": "DIOVOL LA MINT SUSP",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP011",
+   "name": "DIOVOL MINT.SUSP.",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP066",
+   "name": "DIOVOL-LA SUSP",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EBD001",
+   "name": "ELDERVIT SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "EDP",
+   "name": "ELDERVIT-12 INJ",
+   "pack": "11.5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP071",
+   "name": "EUGI CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP051",
+   "name": "EUGI SACHETS",
+   "pack": "sac",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP075",
+   "name": "FLUCOLD CLEAR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP054",
+   "name": "FLUCOLD DS",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP013",
+   "name": "FLUCOLD SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 68.44,
+   "composition": ""
+  },
+  {
+   "code": "WP012",
+   "name": "FLUCOLD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP025",
+   "name": "FLUCOLD-DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP057",
+   "name": "FLUCOLD-P DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP047",
+   "name": "FUCIWAL -B CREAM",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP0031",
+   "name": "FUCIWAL OINT 10GM",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP0021",
+   "name": "FUSIWAL OINT",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP017",
+   "name": "LYNX 250CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP006",
+   "name": "LYNX 500MG CAP",
+   "pack": "1 × 15 cap",
+   "mrp": 228.8,
+   "composition": ""
+  },
+  {
+   "code": "WP001",
+   "name": "LYNX ING 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 27.9,
+   "composition": ""
+  },
+  {
+   "code": "WP005",
+   "name": "LYNX INJ 1ML",
+   "pack": "1 × 1 ml",
+   "mrp": 17.3,
+   "composition": ""
+  },
+  {
+   "code": "WP015",
+   "name": "LYNX SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 92.8,
+   "composition": ""
+  },
+  {
+   "code": "WP080",
+   "name": "LYNX-OD TAB",
+   "pack": "15 tab",
+   "mrp": 245,
+   "composition": ""
+  },
+  {
+   "code": "WP014",
+   "name": "MAXERON INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP016",
+   "name": "MAXERON VIAL",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP070",
+   "name": "N-ABLE 625 TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP063",
+   "name": "N-ABLE A DS SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP053",
+   "name": "N-ABLE SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP049",
+   "name": "N-ABLE TAB",
+   "pack": "tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP069",
+   "name": "OXWAL -200TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP064",
+   "name": "OXWAL OZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP008",
+   "name": "PARAMET TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP061",
+   "name": "PERSOL FORTE CREAM",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP062",
+   "name": "RABSER-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP065",
+   "name": "RABZER-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP059",
+   "name": "SAZO 1000",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP079",
+   "name": "SENSIWAL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP076",
+   "name": "SINAREST SYRUP 60ML",
+   "pack": "60 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP058",
+   "name": "WALADERM CREAM",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP055",
+   "name": "WALADROX 250 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP056",
+   "name": "WALADROX 500TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP026",
+   "name": "WALAMYCIN DS SYP",
+   "pack": "30 ml",
+   "mrp": 126.75,
+   "composition": ""
+  },
+  {
+   "code": "WP003",
+   "name": "WALAMYCIN SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 70.55,
+   "composition": ""
+  },
+  {
+   "code": "WP081",
+   "name": "WALATRAL ORS 21.8GM",
+   "pack": "121.8 g",
+   "mrp": 21.24,
+   "composition": ""
+  },
+  {
+   "code": "WP074",
+   "name": "WALLPHAGE 500 MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP023",
+   "name": "WALTUZ BR SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP072",
+   "name": "WALYATE LEMON POW",
+   "pack": "1 × 22 g",
+   "mrp": 23.26,
+   "composition": ""
+  },
+  {
+   "code": "WP004",
+   "name": "WALYTE POWDER",
+   "pack": "14.2 g",
+   "mrp": 4.64,
+   "composition": ""
+  },
+  {
+   "code": "WP002",
+   "name": "WALYTE POWER  ORANGE",
+   "pack": "1 × 22 g",
+   "mrp": 23.41,
+   "composition": ""
+  },
+  {
+   "code": "WP068",
+   "name": "WALYTE-L APPLE",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WYL040",
+   "name": "WALYTE-L ORANGE",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP078",
+   "name": "Z D SYP 20DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WP045",
+   "name": "ZN-20  DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

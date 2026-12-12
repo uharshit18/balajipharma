@@ -1,0 +1,611 @@
+{
+ "slug": "segull-price-list",
+ "name": "Segull Pharma",
+ "sheetName": "Segull",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SPL35",
+   "name": "ALERTEC M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL14",
+   "name": "ANPROX MR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL019",
+   "name": "ANPROX TAB",
+   "pack": "10",
+   "mrp": 31.88,
+   "composition": ""
+  },
+  {
+   "code": "SPL30",
+   "name": "AYUSH KWATH",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL001",
+   "name": "BLUDEC AP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL023",
+   "name": "BLUDEC AQ INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL014",
+   "name": "BLUDEC SPAS RF INJ.",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL002",
+   "name": "BLUDEC SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": 89.81,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL028",
+   "name": "BLUDEC-ASP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL036",
+   "name": "BLUDEC-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 35.81,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL040",
+   "name": "BRONCOCET ACB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL003",
+   "name": "BRONCOCET FORTE NF    TAB",
+   "pack": "110 × 10",
+   "mrp": 102.09,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL008",
+   "name": "CAPEX ANTI COLD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL013",
+   "name": "CAPEX BRON",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL010",
+   "name": "CAPEX C SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL015",
+   "name": "CAPEX DMR 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL031",
+   "name": "CAPEX HERBAL DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 74.06,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL039",
+   "name": "CAPEX HKD 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL020",
+   "name": "CAPEX LS DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL009",
+   "name": "CAPEX RF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL017",
+   "name": "CAPEX-CZ SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL016",
+   "name": "CAPEX-DMR SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL041",
+   "name": "CAPEX-H EXP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL019",
+   "name": "CAPEX-LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 94.13,
+   "composition": ""
+  },
+  {
+   "code": "SPL37",
+   "name": "CARMOZYME SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL39",
+   "name": "CHARCAPS",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL15",
+   "name": "CLARIE DRY SYRUP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL32",
+   "name": "COMIG -500  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL12",
+   "name": "COMIG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM2379",
+   "name": "FIGOLAX DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 74.06,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL025",
+   "name": "FIGOLAX SYP",
+   "pack": "1 boo",
+   "mrp": 118.13,
+   "composition": ""
+  },
+  {
+   "code": "SPL21",
+   "name": "FQ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL18",
+   "name": "FQ-OZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL16",
+   "name": "GITZER CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL10",
+   "name": "GITZER SACHET",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL45",
+   "name": "KIDOCID SUSP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "SPL07",
+   "name": "LEVOTAC TAB",
+   "pack": "1 × 10",
+   "mrp": 15,
+   "composition": ""
+  },
+  {
+   "code": "SPL19",
+   "name": "LEVOTEC-M TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": "LEVOFLOXACIN"
+  },
+  {
+   "code": "SPL38",
+   "name": "LOOCHECK SUS",
+   "pack": "1 × 30",
+   "mrp": 54,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL027",
+   "name": "LOPASERV-P",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL026",
+   "name": "MECONERGY SUPER INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL24",
+   "name": "MEFPREX-P SYP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL042",
+   "name": "MEFPREX-P SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL41",
+   "name": "MEFPREX-P TAB",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL40",
+   "name": "MEFREX-P DS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL17",
+   "name": "MENOGUARDTAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL13",
+   "name": "MOREPLEX CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL44",
+   "name": "MUCIDAY SYP.",
+   "pack": "1-100ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL27",
+   "name": "MUCIDAY TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL28",
+   "name": "NEZEN-DP TAB",
+   "pack": "10 × 1",
+   "mrp": 54,
+   "composition": ""
+  },
+  {
+   "code": "SPL34",
+   "name": "NIMPREX -SP  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL015",
+   "name": "NIMPREX P SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL06",
+   "name": "NIMPREX P TAB",
+   "pack": "1 × 15",
+   "mrp": 59.99,
+   "composition": ""
+  },
+  {
+   "code": "SPL22",
+   "name": "NIMPREX TAB",
+   "pack": "10",
+   "mrp": 27,
+   "composition": ""
+  },
+  {
+   "code": "SPL09",
+   "name": "NIMPREX-SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL33",
+   "name": "NOVACOR SKIN CREAM",
+   "pack": "1 × 15 g",
+   "mrp": 50.63,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL006",
+   "name": "NOVOFRAN -200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL005",
+   "name": "NOVOFRAN-OZ TAB",
+   "pack": "1 × 25",
+   "mrp": 107.31,
+   "composition": ""
+  },
+  {
+   "code": "SPL08",
+   "name": "NVM FORTE INJ",
+   "pack": "2ML AMP",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL11",
+   "name": "NVM M12 OD TAB",
+   "pack": "10",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "SPL03",
+   "name": "NVM M12 RF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL010",
+   "name": "NVM TAB  30S",
+   "pack": "1 × 30",
+   "mrp": 46.17,
+   "composition": ""
+  },
+  {
+   "code": "SPL36",
+   "name": "NVM-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 199.99,
+   "composition": ""
+  },
+  {
+   "code": "SPL26",
+   "name": "NVM-M12 INJ",
+   "pack": "2 ml",
+   "mrp": 22.46,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL030",
+   "name": "PANSERV-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL007",
+   "name": "PANTOVA-DSR  1+1",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL42",
+   "name": "RABOPEP-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL43",
+   "name": "RABOPEP-L CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL035",
+   "name": "RABOSERV-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL034",
+   "name": "RABOSERV-LP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL038",
+   "name": "SIBER GEL FORTE",
+   "pack": "1 × 170 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL20",
+   "name": "SUPER SAPS GEL",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL001",
+   "name": "SUPER SPAS INJ",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL05",
+   "name": "SUPERRSPAS INJ VIAL",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SPL29",
+   "name": "SUPERSPAS DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 50,
+   "composition": ""
+  },
+  {
+   "code": "SPL23",
+   "name": "SUPERSPAS RF INJ",
+   "pack": "2 ml",
+   "mrp": 21.89,
+   "composition": ""
+  },
+  {
+   "code": "SPL002",
+   "name": "SUPERSPAS TAB",
+   "pack": "1 × 10",
+   "mrp": 59.06,
+   "composition": ""
+  },
+  {
+   "code": "SPL25",
+   "name": "SUPERSPAS-RF VIAL",
+   "pack": "20 ml",
+   "mrp": 108,
+   "composition": ""
+  },
+  {
+   "code": "SPL31",
+   "name": "ULVIN -500TAB",
+   "pack": "1 × 10",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL037",
+   "name": "UTROLWEL SYP",
+   "pack": "1 × 300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL024",
+   "name": "XENADA-L SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL022",
+   "name": "XENADO FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL021",
+   "name": "XENADO LB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL032",
+   "name": "XENADO-FE DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL029",
+   "name": "XENADO-L SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SEAGL011",
+   "name": "ZERUB  AYUR   CREAM",
+   "pack": "1 × 25 g",
+   "mrp": 94.13,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

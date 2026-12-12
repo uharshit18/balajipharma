@@ -1,0 +1,415 @@
+{
+ "slug": "research-pharma-price-list",
+ "name": "Research Pharma",
+ "sheetName": "Research Pharma",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ACCU020",
+   "name": "ADEVIT-4G CAP",
+   "pack": "10",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "SNP081",
+   "name": "AVITAL-Z CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER056",
+   "name": "BROACE-100 CAP",
+   "pack": "1",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "SER016",
+   "name": "BROX -V CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RCCJ",
+   "name": "CARETAN FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": 135,
+   "composition": ""
+  },
+  {
+   "code": "ACCU024",
+   "name": "ELCY-D3",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RE 23",
+   "name": "EMOST 3D TAB",
+   "pack": "1 × 10",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "SER042",
+   "name": "FULWAS SYP",
+   "pack": "1",
+   "mrp": 155,
+   "composition": ""
+  },
+  {
+   "code": "SER015",
+   "name": "HEMRECH 200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER040",
+   "name": "IPON SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 130,
+   "composition": ""
+  },
+  {
+   "code": "SER052",
+   "name": "LUMMAR-AB INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER033",
+   "name": "LYCOTEC-M SUP.",
+   "pack": "1 × 200 ml",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "SER035",
+   "name": "LYCOZ CREAM 30gm",
+   "pack": "1 × 30 g",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "SER031",
+   "name": "MATICAL -MZ SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER006",
+   "name": "MATICAL -MZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER041",
+   "name": "NURALID -P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER024",
+   "name": "OFRECH-M SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 65,
+   "composition": ""
+  },
+  {
+   "code": "SER057",
+   "name": "OVERSPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER044",
+   "name": "PEPLEX CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER022",
+   "name": "PEPMIN 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER023",
+   "name": "PICOFID SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 115,
+   "composition": ""
+  },
+  {
+   "code": "SER020",
+   "name": "RECH -CZ POWD",
+   "pack": "1 × 105 g",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "SER036",
+   "name": "RECH -MPS SUSP",
+   "pack": "1 × 170 ml",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "SER014",
+   "name": "RECH-3 CREAM",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER025",
+   "name": "RECH-4 CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER027",
+   "name": "RECHCEF 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER046",
+   "name": "RECHCEF-O SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 89.06,
+   "composition": ""
+  },
+  {
+   "code": "SER048",
+   "name": "RECHCEF-O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER051",
+   "name": "RECHCEF-S 1.5GM INJ",
+   "pack": "1 vial",
+   "mrp": 154,
+   "composition": ""
+  },
+  {
+   "code": "SER009",
+   "name": "RECHCET-M TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "SER010",
+   "name": "RECHCOF-100SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER007",
+   "name": "RECHCOF-D SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER003",
+   "name": "RECHCOF-L SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER028",
+   "name": "RECHCOLD SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER050",
+   "name": "RECHCOLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER039",
+   "name": "RECHDENT MOUTH WAH",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER038",
+   "name": "RECHDENT MOUTH WASH",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER008",
+   "name": "RECHDOX-200MG TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "SER054",
+   "name": "RECHDOX-325 TAB",
+   "pack": "1 × 6",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "SER030",
+   "name": "RECHDOX-CV  SUSP.",
+   "pack": "30 × 1",
+   "mrp": 130,
+   "composition": ""
+  },
+  {
+   "code": "SER021",
+   "name": "RECHLIV-DS 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER005",
+   "name": "RECHMOX -625 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER043",
+   "name": "RECHNAC GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER029",
+   "name": "RECHNAC SP TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER049",
+   "name": "RECHNAC-SR TAB",
+   "pack": "1 × 10",
+   "mrp": 85,
+   "composition": ""
+  },
+  {
+   "code": "SER019",
+   "name": "RECHPRIN-40SR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RESSPAS",
+   "name": "RECHSPAS TAB",
+   "pack": "1 × 10",
+   "mrp": 56,
+   "composition": ""
+  },
+  {
+   "code": "SER058",
+   "name": "RECHTRON-4 MD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 54.9,
+   "composition": ""
+  },
+  {
+   "code": "SER053",
+   "name": "RECHTUM-500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER045",
+   "name": "RECITRA SYP 100ML",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER055",
+   "name": "REOLAC-PLUS CAP",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SNP024",
+   "name": "RESIPRO POW.",
+   "pack": "200 g",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "ACCU005",
+   "name": "SDP RECH TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER011",
+   "name": "V -CORT 6 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SER002",
+   "name": "VEREB-DSR",
+   "pack": "1 × 10",
+   "mrp": 130,
+   "composition": ""
+  },
+  {
+   "code": "ACCU018",
+   "name": "VIRDOX TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RC23",
+   "name": "VP-CORT TAB",
+   "pack": "1 × 10",
+   "mrp": 155,
+   "composition": ""
+  },
+  {
+   "code": "SER012",
+   "name": "VTRACON  100MG cap",
+   "pack": "1 × 4",
+   "mrp": 70,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

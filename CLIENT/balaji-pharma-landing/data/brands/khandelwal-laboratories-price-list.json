@@ -1,0 +1,324 @@
+{
+ "slug": "khandelwal-laboratories-price-list",
+ "name": "Khandelwal Laboratories",
+ "sheetName": "Khandelwal Laboratories",
+ "aliases": [],
+ "products": [
+  {
+   "code": "23KLAB026",
+   "name": "AVAPAR INJ",
+   "pack": "1 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB022",
+   "name": "AVAPAR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB028",
+   "name": "AZINEX 250 TAB",
+   "pack": "1 × 6",
+   "mrp": 121.25,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB038",
+   "name": "AZINEX 500 TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB018",
+   "name": "CEFOCLOX 100DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB017",
+   "name": "CEFOCLOX 200MG",
+   "pack": "1 × 10 t",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB019",
+   "name": "CEFOCLOX DS 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB001",
+   "name": "CEFOCLOX-XL",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB036",
+   "name": "CEFSAFE CV 10T",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB031",
+   "name": "CEFSAFE-250 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB029",
+   "name": "CEFSAFE-500MG TAB",
+   "pack": "1 × 10",
+   "mrp": 327.72,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB021",
+   "name": "CLARENCE DS 228.5MG",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB035",
+   "name": "CLARENCE DS DUO SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB030",
+   "name": "CLARENCE-625MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB011",
+   "name": "DICALCIIPLEX-N  TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NYAL25016",
+   "name": "DICALCIIPLEX-N 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 104.43,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB033",
+   "name": "EXIPLON SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB045",
+   "name": "GENLEVO TABLETS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB041",
+   "name": "GLIMCHEK M1",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB025",
+   "name": "OFLA  200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB002",
+   "name": "OFLA-OZ",
+   "pack": "1 × 10 tab",
+   "mrp": 120.94,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB010",
+   "name": "OFLA-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 130.88,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB043",
+   "name": "PANARON 40 TAB 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB024",
+   "name": "PARAFORTAN INJ 1ML",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB044",
+   "name": "PREVENTIC CAP.",
+   "pack": "1 × 10",
+   "mrp": 173.51,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB039",
+   "name": "RAB SFO 200ML SUSP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB042",
+   "name": "RAB-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB003",
+   "name": "RAB-D CAP",
+   "pack": "1 × 10 cap",
+   "mrp": 156.83,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB005",
+   "name": "ROBI-D INJ. 3ML",
+   "pack": "1 × 3 ml",
+   "mrp": 37.75,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB037",
+   "name": "ROBIFLAM TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB012",
+   "name": "ROBIFLAM-SP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB027",
+   "name": "ROBINAXOL TAB",
+   "pack": "1 × 10",
+   "mrp": 98.06,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB004",
+   "name": "ROBINAXOL-D",
+   "pack": "1 × 10",
+   "mrp": 151,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB015",
+   "name": "ROBINI GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB013",
+   "name": "SILVERON GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 121.6,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB023",
+   "name": "SPASMONORM -M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB007",
+   "name": "SPASMONORM INJ. 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 33.6,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB006",
+   "name": "SPASMONORM TAB",
+   "pack": "1 × 10",
+   "mrp": 75.93,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB016",
+   "name": "URAFIL 300MG TAB",
+   "pack": "1 × 10",
+   "mrp": 299,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB020",
+   "name": "URAFIL TAB 150MG",
+   "pack": "1 × 10",
+   "mrp": 159,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB008",
+   "name": "VERMISOL-150",
+   "pack": "1 × 1",
+   "mrp": 34.45,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB009",
+   "name": "VERMISOL-50",
+   "pack": "1 × 1",
+   "mrp": 18.18,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB034",
+   "name": "XIBRA -90 P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB032",
+   "name": "XOFEX-100 DT",
+   "pack": "1 × 10 dt",
+   "mrp": 56.72,
+   "composition": ""
+  },
+  {
+   "code": "23KLAB014",
+   "name": "XOFEX-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 93.09,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

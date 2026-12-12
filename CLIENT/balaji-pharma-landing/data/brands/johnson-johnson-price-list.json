@@ -1,0 +1,282 @@
+{
+ "slug": "johnson-johnson-price-list",
+ "name": "Johnson Johnson",
+ "sheetName": "Johnson & Johnson",
+ "aliases": [],
+ "products": [
+  {
+   "code": "JJ005",
+   "name": "CLISTIM-DMR",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ006",
+   "name": "CLISTIN.SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ59",
+   "name": "CORION 5000MG ING.",
+   "pack": "1 amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ009",
+   "name": "DAKTARIN GEL",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ010",
+   "name": "DICARIS-150.TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ066",
+   "name": "DICARIS-50.MG.TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO14",
+   "name": "GASTRACTIVE TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ013",
+   "name": "GASTRACTIVE- DROP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ016",
+   "name": "GYNODAKTARIN GEL",
+   "pack": "1 × 20 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO15",
+   "name": "GYNOTERAZOLE.OIN",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO22",
+   "name": "IMODIUM-CAP.",
+   "pack": "1 × 4 cap",
+   "mrp": 16,
+   "composition": ""
+  },
+  {
+   "code": "JJ067",
+   "name": "IMOSEC-M TAB",
+   "pack": "1 × 4 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ068",
+   "name": "MAGNICAL FORTE TAB",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO25",
+   "name": "MAGNICAL.TAB",
+   "pack": "1 × 30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO27",
+   "name": "MOTILIUM.M.TAB",
+   "pack": "1 × 30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO29",
+   "name": "NIZRAL CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO30",
+   "name": "NIZRAL SHAMPOO",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO31",
+   "name": "NIZRAL TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ60",
+   "name": "ORAP.4.MG.TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO36",
+   "name": "PARAFLAX.FORTE.TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO038",
+   "name": "PARAFON TAB",
+   "pack": "1 × 20 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ45",
+   "name": "PEDIA SYP.",
+   "pack": "60ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO39",
+   "name": "PEDIA-3 SYP.",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO44",
+   "name": "RARICAP COMBI TAB",
+   "pack": "1 × 30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO45",
+   "name": "RARICAP FORT.TAB",
+   "pack": "1 × 30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO47",
+   "name": "RARICAP-L-SYP.",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO43",
+   "name": "RARICAP.TAB",
+   "pack": "1 × 40 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO49",
+   "name": "RESPREN.TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO50",
+   "name": "RETINO-A 025",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO51",
+   "name": "RETINO-A 5",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO56",
+   "name": "SIBELIUM-10.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO57",
+   "name": "SIBELIUM-5",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ58",
+   "name": "SINE-AID TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ060",
+   "name": "STA.CHEWABLE.TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ061",
+   "name": "STUGERON-25MG.TAB",
+   "pack": "1 × 25 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ062",
+   "name": "STUGERON-FORT-TAB.",
+   "pack": "1 × 20 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ063",
+   "name": "STUGIL-TAB.",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ065",
+   "name": "TWC-30.TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJ069",
+   "name": "ULTRACET TAB",
+   "pack": "1 × 15",
+   "mrp": 325.1,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,457 @@
+{
+ "slug": "innovcare-price-list",
+ "name": "Innovcare Pharma",
+ "sheetName": "Innovcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "INF017",
+   "name": "BENEFLEX CREAM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF014",
+   "name": "BENEFLEX TAB",
+   "pack": "1 × 10",
+   "mrp": 279.41,
+   "composition": ""
+  },
+  {
+   "code": "INF020",
+   "name": "BENEFLEX-DS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF009",
+   "name": "CDZ TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV019",
+   "name": "CINNULIN PASTILES",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV044",
+   "name": "COLLASHOT C2 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CC2PLINV",
+   "name": "COLLASHOT C2 PLUS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV042",
+   "name": "COLLASHOT R SOLUTION",
+   "pack": "1 × 25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV005",
+   "name": "COLLASHOT SOLUTION",
+   "pack": "25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2111123",
+   "name": "COLLASHOT-GLOW",
+   "pack": "1 × 25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV016",
+   "name": "DERMACOL-H CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF008",
+   "name": "DINOPIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF012",
+   "name": "EDRIVE MX SACHET",
+   "pack": "1 × 10 g",
+   "mrp": 90.76,
+   "composition": ""
+  },
+  {
+   "code": "INV003",
+   "name": "EDRIVE SACHET",
+   "pack": "15 g",
+   "mrp": 165.5,
+   "composition": ""
+  },
+  {
+   "code": "INF003",
+   "name": "EDRIVE T -2.5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV033",
+   "name": "EDRIVE-C TAB",
+   "pack": "1 × 10",
+   "mrp": 600,
+   "composition": ""
+  },
+  {
+   "code": "INF004",
+   "name": "EDRIVE-TD TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV007",
+   "name": "EFEM 1000CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV046",
+   "name": "EFEM ACTIVE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV006",
+   "name": "EFEM CAP",
+   "pack": "10",
+   "mrp": 253.13,
+   "composition": ""
+  },
+  {
+   "code": "INV041",
+   "name": "EFEM MENO TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV013",
+   "name": "FERTILIX 100 TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV014",
+   "name": "FERTILIX 300 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV127",
+   "name": "FERTILIX OVA TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV012",
+   "name": "FERTILIX TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV024",
+   "name": "FERTILIX-50TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV018",
+   "name": "GARLIP CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV008",
+   "name": "GINGEROLE PASTILLES",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV124",
+   "name": "IB 11 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV022",
+   "name": "INNOLIV PLUS TAB",
+   "pack": "10",
+   "mrp": 247.36,
+   "composition": ""
+  },
+  {
+   "code": "INV002",
+   "name": "INNOVCARE  S T3 CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INLF01",
+   "name": "INNOVCARE S T3-LC CAP",
+   "pack": "1 × 10",
+   "mrp": 292.5,
+   "composition": ""
+  },
+  {
+   "code": "INV025",
+   "name": "INNOVCARE T3D3 CAP",
+   "pack": "15",
+   "mrp": 370.31,
+   "composition": ""
+  },
+  {
+   "code": "INV123",
+   "name": "INNOVD3 60K TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV001",
+   "name": "INNOVFOL CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV031",
+   "name": "INNOVFOL D3 CAP",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF002",
+   "name": "INNOVFOL HB SYP",
+   "pack": "1 × 150 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV032",
+   "name": "INNOVFOL HB TAB",
+   "pack": "10",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "INV021",
+   "name": "INNOVGOLD CAP",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV047",
+   "name": "INNOVMAG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV049",
+   "name": "INSTACTIV -OA",
+   "pack": "10",
+   "mrp": 610.4,
+   "composition": ""
+  },
+  {
+   "code": "INF019",
+   "name": "INSTACTIV OIL 30ML",
+   "pack": "1-30ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "64564",
+   "name": "INSTACTIV PN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF015",
+   "name": "INSTACTIV SPRAY 55GM",
+   "pack": "1 × 55 g",
+   "mrp": 220.31,
+   "composition": ""
+  },
+  {
+   "code": "INF006",
+   "name": "INSTAFLEX 4X  SPRAY",
+   "pack": "1 × 35 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF001",
+   "name": "INSTAFLEX AR CAP",
+   "pack": "1 × 10",
+   "mrp": 120.94,
+   "composition": ""
+  },
+  {
+   "code": "INV026",
+   "name": "INSTAFLEX AT 4 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV009",
+   "name": "INSTAFLEX AT CAP",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV125",
+   "name": "INSTAFLEX BR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV028",
+   "name": "INSTAFLEX GEL",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV043",
+   "name": "INSTAFLEX NANO GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV011",
+   "name": "INSTAFLEX-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV010",
+   "name": "INSTAFLEX-P TAB",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INIF01",
+   "name": "LIGASHOT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV023",
+   "name": "MET-INNOFOL TAB",
+   "pack": "1 × 15",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "INV027",
+   "name": "NAC-INNOVFOL TAB",
+   "pack": "10",
+   "mrp": 316,
+   "composition": ""
+  },
+  {
+   "code": "INV048",
+   "name": "PRO-INNOVFOL SACHE",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV030",
+   "name": "RICHKAL 1000 PWD",
+   "pack": "7 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INJ639",
+   "name": "RICHKAL BIO TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV015",
+   "name": "TARMAX PASTILLES",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV020",
+   "name": "TENDOSHOT CAP",
+   "pack": "10",
+   "mrp": 343,
+   "composition": ""
+  },
+  {
+   "code": "INF010",
+   "name": "TENDOSHOT PRO TAB",
+   "pack": "1 × 15",
+   "mrp": 621,
+   "composition": ""
+  },
+  {
+   "code": "INF005",
+   "name": "UB10LC CAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV017",
+   "name": "YOUNGEVITY- TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

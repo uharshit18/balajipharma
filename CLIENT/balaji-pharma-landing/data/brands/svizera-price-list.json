@@ -1,0 +1,1339 @@
+{
+ "slug": "svizera-price-list",
+ "name": "Svizera Healthcare",
+ "sheetName": "Svizera",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SVIG110",
+   "name": "2CV-625 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM094",
+   "name": "2SACHET++",
+   "pack": "",
+   "mrp": 27.38,
+   "composition": ""
+  },
+  {
+   "code": "SVIM096",
+   "name": "3 SACHET",
+   "pack": "30",
+   "mrp": 40.22,
+   "composition": ""
+  },
+  {
+   "code": "SVIM103",
+   "name": "3LW SACHET",
+   "pack": "30",
+   "mrp": 34.13,
+   "composition": ""
+  },
+  {
+   "code": "SVIM102",
+   "name": "4LW SACHET",
+   "pack": "1",
+   "mrp": 42.08,
+   "composition": ""
+  },
+  {
+   "code": "SVIM095",
+   "name": "4SACHET+",
+   "pack": "",
+   "mrp": 45.47,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ001",
+   "name": "ALERNYL B+",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ002",
+   "name": "ALERNYL B+60ML",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ157",
+   "name": "ALERNYL LS SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM104",
+   "name": "AMBRIL PLUS SYP",
+   "pack": "100 ml",
+   "mrp": 107.77,
+   "composition": ""
+  },
+  {
+   "code": "SVIG081",
+   "name": "ANOLET 5MG TAB",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG001",
+   "name": "ANOLET TAB 2.5",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM113",
+   "name": "ANOXL  TAB  10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM114",
+   "name": "ANXOL  TAB",
+   "pack": "1 × 10",
+   "mrp": 97.27,
+   "composition": "DIAZEPAM"
+  },
+  {
+   "code": "SVIZ099",
+   "name": "ARRESTIN P TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ145",
+   "name": "ARRESTIN PT 4MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ146",
+   "name": "ARRESTIN PT 8MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ140",
+   "name": "ARRESTIN SP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ100",
+   "name": "ARRESTIN SR TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM004",
+   "name": "BACTOF OZ TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ036",
+   "name": "BOOSTICILLIN 4.5GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ138",
+   "name": "BOOSTICLAV 625 TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG125",
+   "name": "BOOSTIM 375 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ131",
+   "name": "BOOSTIM 600MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ125",
+   "name": "BOOSTIM DS SUSP",
+   "pack": "30 ml",
+   "mrp": 190.27,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ101",
+   "name": "BOOSTIM IV 1.2INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ102",
+   "name": "BOOSTIM IV150MG INJ",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ103",
+   "name": "BOOSTIM IV300MG",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ003",
+   "name": "BOOSTIM LB 625",
+   "pack": "10",
+   "mrp": 275.14,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ130",
+   "name": "BOOSTIM LB SR1000MG",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ004",
+   "name": "BOOSTIM SYP",
+   "pack": "1 × 50 ml",
+   "mrp": 108.06,
+   "composition": ""
+  },
+  {
+   "code": "SVIM116",
+   "name": "BROGARD AB TAB",
+   "pack": "10 tab",
+   "mrp": 192.19,
+   "composition": ""
+  },
+  {
+   "code": "SVIM003",
+   "name": "CALPANTO FORTE CAP",
+   "pack": "10",
+   "mrp": 159.35,
+   "composition": ""
+  },
+  {
+   "code": "SVIG098",
+   "name": "CAMFORTE 0.25MG",
+   "pack": "2",
+   "mrp": 132.47,
+   "composition": ""
+  },
+  {
+   "code": "SVIG085",
+   "name": "CAMFORTE 0.5MG  TAB",
+   "pack": "2",
+   "mrp": 291.56,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ159",
+   "name": "CEFAROCK 250 TAB",
+   "pack": "1 × 10",
+   "mrp": 270,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ156",
+   "name": "CEFAROCK 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ155",
+   "name": "CEFAROCK CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG002",
+   "name": "CLOFERT 50TAB",
+   "pack": "10 tab",
+   "mrp": 94.94,
+   "composition": ""
+  },
+  {
+   "code": "SVIG100",
+   "name": "CLOFERT MAX KIT",
+   "pack": "55 tab",
+   "mrp": 1508.62,
+   "composition": ""
+  },
+  {
+   "code": "SVIG068",
+   "name": "CLOFERT-100TAB",
+   "pack": "5",
+   "mrp": 74.46,
+   "composition": ""
+  },
+  {
+   "code": "SVIG062",
+   "name": "CLOFERT-25 TAB",
+   "pack": "30",
+   "mrp": 360,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ015",
+   "name": "CORINITE TAB",
+   "pack": "10",
+   "mrp": 53.44,
+   "composition": ""
+  },
+  {
+   "code": "SVIM079",
+   "name": "DENIM JUICY TAB",
+   "pack": "10",
+   "mrp": 106.79,
+   "composition": ""
+  },
+  {
+   "code": "SVIM091",
+   "name": "DENIM-P TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM092",
+   "name": "DENIM-P TAB .",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ005",
+   "name": "DIBACT 1GM",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG119",
+   "name": "DOXINATE 24 TAB",
+   "pack": "1 × 15",
+   "mrp": 339.06,
+   "composition": ""
+  },
+  {
+   "code": "SVIG116",
+   "name": "DOXINATE EPO SOFGEL",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG112",
+   "name": "DOXINATE FORTE TAB",
+   "pack": "1 × 15",
+   "mrp": 231.88,
+   "composition": ""
+  },
+  {
+   "code": "SVIG003",
+   "name": "DOXINATE OD TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG120",
+   "name": "DOXINATE OD TAB  30S",
+   "pack": "1 × 30",
+   "mrp": 508.97,
+   "composition": ""
+  },
+  {
+   "code": "SVIG004",
+   "name": "DOXINATE PLUS",
+   "pack": "1 × 30",
+   "mrp": 348.87,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ016",
+   "name": "DOXINATE TAB",
+   "pack": "1 × 30",
+   "mrp": 314.43,
+   "composition": ""
+  },
+  {
+   "code": "SVIG128",
+   "name": "DOXINATE XT  TAB",
+   "pack": "1 × 15",
+   "mrp": 340.23,
+   "composition": ""
+  },
+  {
+   "code": "SVIG114",
+   "name": "DOXINATE-A CREAM",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG115",
+   "name": "DOXINATE-G TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG113",
+   "name": "DOXINATE-SERA TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM089",
+   "name": "DOXYLA B6 FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM081",
+   "name": "DOXYLA B6 PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM080",
+   "name": "DOXYLA B6 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM117",
+   "name": "DOXYLA-PF TAB",
+   "pack": "1 × 15",
+   "mrp": 215.22,
+   "composition": ""
+  },
+  {
+   "code": "SVIG084",
+   "name": "DROVERA INJ2ML",
+   "pack": "2 ml",
+   "mrp": 33.73,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ035",
+   "name": "DROVERA MF TAB",
+   "pack": "1 × 10",
+   "mrp": 110.44,
+   "composition": ""
+  },
+  {
+   "code": "SVIM89",
+   "name": "DUOFLAM AS TAB 10 S",
+   "pack": "1 × 10 tab",
+   "mrp": 106.22,
+   "composition": ""
+  },
+  {
+   "code": "SVIM076",
+   "name": "DUOFLAM DS SYP",
+   "pack": "60 ml",
+   "mrp": 85.74,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ033",
+   "name": "DUOFLAM GEL",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG096",
+   "name": "DUOFLAM GEL30",
+   "pack": "1 × 30 g",
+   "mrp": 149.72,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ011",
+   "name": "DUOFLAM KID",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM068",
+   "name": "DUOFLAM KID SUSP",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM066",
+   "name": "DUOFLAM N TAB",
+   "pack": "15",
+   "mrp": 76.82,
+   "composition": ""
+  },
+  {
+   "code": "SVIM106",
+   "name": "DUOFLAM P INJ",
+   "pack": "3 ml",
+   "mrp": 11.66,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ019",
+   "name": "DUOFLAM PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM098",
+   "name": "DUOFLAM PLUS+",
+   "pack": "10",
+   "mrp": 83.69,
+   "composition": ""
+  },
+  {
+   "code": "SVIM069",
+   "name": "DUOFLAM SP",
+   "pack": "10",
+   "mrp": 143.44,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ010",
+   "name": "DUOFLAM TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM107",
+   "name": "DUOFLAM-P 650",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG005",
+   "name": "DYSMEN TAB",
+   "pack": "10 tab",
+   "mrp": 72.71,
+   "composition": ""
+  },
+  {
+   "code": "SVIG006",
+   "name": "EBEXID  TAB",
+   "pack": "10 tab",
+   "mrp": 75.37,
+   "composition": ""
+  },
+  {
+   "code": "SVIG082",
+   "name": "EDVAL-2 TAB",
+   "pack": "28",
+   "mrp": 559.04,
+   "composition": ""
+  },
+  {
+   "code": "SVIM006",
+   "name": "ELFERI PLUS SYP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG067",
+   "name": "ELFERI TONIC",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG069",
+   "name": "ELFERI Z CAP",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG130",
+   "name": "ELFERI-XT NEU TAB",
+   "pack": "1 × 10",
+   "mrp": 183.04,
+   "composition": ""
+  },
+  {
+   "code": "SVIG070",
+   "name": "ELFERI-XT TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG131",
+   "name": "ELFERRI NEU SUSP.150ML",
+   "pack": "1 × 150 ml",
+   "mrp": 213.56,
+   "composition": ""
+  },
+  {
+   "code": "SVIG111",
+   "name": "EN-CLOFERT-50 SOFGEL",
+   "pack": "5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ104",
+   "name": "ERACID-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ148",
+   "name": "FEBRINIL -T TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ127",
+   "name": "FEBRINIL 125SUS",
+   "pack": "60 ml",
+   "mrp": 23.71,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ141",
+   "name": "FEBRINIL 3ML",
+   "pack": "3 ml",
+   "mrp": 11.66,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ105",
+   "name": "FEBRINIL 650MG TAB",
+   "pack": "10",
+   "mrp": 32.05,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ032",
+   "name": "FEBRINIL CC CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ068",
+   "name": "FEBRINIL DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 72.6,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ134",
+   "name": "FEBRINIL IV 100ML",
+   "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ143",
+   "name": "FEBRINIL M SYP",
+   "pack": "60 ml",
+   "mrp": 79.27,
+   "composition": ""
+  },
+  {
+   "code": "SVIM108",
+   "name": "FEBRINIL MAX SACHET",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ046",
+   "name": "FEBRINIL SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 42.21,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ069",
+   "name": "FEBRINIL VIAL",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ150",
+   "name": "FEBRINIL VIAL 20ML",
+   "pack": "vial",
+   "mrp": 78.8,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ147",
+   "name": "FEBRINIL-CFSUSP",
+   "pack": "60 ml",
+   "mrp": 82.13,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ154",
+   "name": "FEBRINIL-L INJ 3ML",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM090",
+   "name": "FELINI GEL",
+   "pack": "-30GM",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG026",
+   "name": "FEMARELLE CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG122",
+   "name": "FEMARELLE RECHARGE CAP",
+   "pack": "1 × 15",
+   "mrp": 488.43,
+   "composition": ""
+  },
+  {
+   "code": "SVIG101",
+   "name": "FEQ-10 SOF CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM087",
+   "name": "FIXMAN 100DT",
+   "pack": "10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "SVIM088",
+   "name": "FIXMAN 200DT TAB",
+   "pack": "10",
+   "mrp": 105.05,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "SVIM92",
+   "name": "FIXMAN DRY SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 52.6,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ160",
+   "name": "FIXMAN-CV 200 TAB",
+   "pack": "1 × 10",
+   "mrp": 381.39,
+   "composition": ""
+  },
+  {
+   "code": "SVIM90",
+   "name": "FIXMAN-O TAB",
+   "pack": "1 × 10",
+   "mrp": 173.58,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "SVIZ018",
+   "name": "FLANZEN D TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ108",
+   "name": "FLANZEN-10 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ106",
+   "name": "FLANZEN-2.5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ109",
+   "name": "FLANZEN-20 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ107",
+   "name": "FLANZEN-5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ158",
+   "name": "FLANZEN-BTR TAB",
+   "pack": "1 × 10",
+   "mrp": 262.5,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ110",
+   "name": "FLANZEN-D TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ111",
+   "name": "FLANZEN-DP TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ",
+   "name": "FNIL",
+   "pack": "1 × 2 ml",
+   "mrp": 11.58,
+   "composition": ""
+  },
+  {
+   "code": "SVIG071",
+   "name": "FOLERA MD SGCAP",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG007",
+   "name": "FOLERA TAB",
+   "pack": "30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ142",
+   "name": "GOPO SACHET",
+   "pack": "2.25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG008",
+   "name": "GYNOTOCIN INJ   5IU",
+   "pack": "1 ml",
+   "mrp": 19.17,
+   "composition": ""
+  },
+  {
+   "code": "SVIG072",
+   "name": "GYNOTRIM KIT",
+   "pack": "kit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM109",
+   "name": "IBS FREE 200 TAB",
+   "pack": "1 × 10",
+   "mrp": 244.05,
+   "composition": ""
+  },
+  {
+   "code": "SVIM110",
+   "name": "IBS FREE 400TAB",
+   "pack": "1 × 10",
+   "mrp": 449.99,
+   "composition": ""
+  },
+  {
+   "code": "SVIG129",
+   "name": "LACTOFLOW VEG CAP",
+   "pack": "1 × 10",
+   "mrp": 222.45,
+   "composition": ""
+  },
+  {
+   "code": "SVIM099",
+   "name": "LEVOGYL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM093",
+   "name": "MCV DS SYP",
+   "pack": "50 ml",
+   "mrp": 129.67,
+   "composition": ""
+  },
+  {
+   "code": "SVIM112",
+   "name": "MCV FORTE SUSP 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": 178.13,
+   "composition": ""
+  },
+  {
+   "code": "SVIM91",
+   "name": "MCV-625 LB TAB 10 S",
+   "pack": "1 × 10",
+   "mrp": 226.88,
+   "composition": ""
+  },
+  {
+   "code": "SVIM085",
+   "name": "MCV-625 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG117",
+   "name": "MEDROGEST TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG074",
+   "name": "MENTONE SYP",
+   "pack": "200 ml",
+   "mrp": 146.96,
+   "composition": ""
+  },
+  {
+   "code": "SVIM086",
+   "name": "MEXIVIT CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG075",
+   "name": "MOMPLAN 200GM",
+   "pack": "jar",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ137",
+   "name": "MTN-D3 GRANULES",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ113",
+   "name": "MUSKEL GEL",
+   "pack": "35 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ151",
+   "name": "MUSKEL GEL15GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ112",
+   "name": "MUSKEL TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM010",
+   "name": "NIMCET JUICY TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ013",
+   "name": "NIMCET PLUS TAB",
+   "pack": "10",
+   "mrp": 89.82,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ149",
+   "name": "NVG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ153",
+   "name": "OKGi tab",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG083",
+   "name": "OVILOW TAB",
+   "pack": "21",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG009",
+   "name": "OVIPAUZ-L TAB",
+   "pack": "21 tab",
+   "mrp": 67.73,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ114",
+   "name": "P-FIXIM 50SYP",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ124",
+   "name": "P-FIXIM-CV200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM061",
+   "name": "PHENCODINE  N  100ml",
+   "pack": "syp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG080",
+   "name": "PROVIGIL 5000I.U.",
+   "pack": "amp",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG118",
+   "name": "PURE-HCG 5000I.U",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG076",
+   "name": "REMENS 100MG",
+   "pack": "100 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG079",
+   "name": "REMENS INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG108",
+   "name": "REMENS INJ 100MG",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ097",
+   "name": "REMENS-200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG102",
+   "name": "REMENS-300 SOFG GEL",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG109",
+   "name": "REMENSE-200TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM082",
+   "name": "RETHERMA -AC SYP",
+   "pack": "60 ml",
+   "mrp": 105.6,
+   "composition": ""
+  },
+  {
+   "code": "SVIM111",
+   "name": "RETHERMA 125 SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM118",
+   "name": "RETHERMA SUSP. 60ML",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM084",
+   "name": "RHINOMONT SYP",
+   "pack": "60 ml",
+   "mrp": 113.44,
+   "composition": ""
+  },
+  {
+   "code": "SVIM100",
+   "name": "RHINOMONT TAB",
+   "pack": "10",
+   "mrp": 85.07,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ006",
+   "name": "SI-FIXIM 100TAB",
+   "pack": "10",
+   "mrp": 87.66,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ007",
+   "name": "SI-FIXIM 200TAB",
+   "pack": "10",
+   "mrp": 104.37,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ008",
+   "name": "SI-FIXIM 50MG",
+   "pack": "10",
+   "mrp": 52.26,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ115",
+   "name": "SI-FIXIM 50MG SYP",
+   "pack": "30 ml",
+   "mrp": 52.26,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ116",
+   "name": "SI-FIXIM CV 100MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ009",
+   "name": "SI-FIXIM CV200",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ129",
+   "name": "SI-FIXIM O TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ026",
+   "name": "SI-FIXIM XL 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ017",
+   "name": "SIGMACALVIT INJ",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ014",
+   "name": "SIGMADERM-N 15GM",
+   "pack": "15 g",
+   "mrp": 135.81,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ031",
+   "name": "SIGMADERM-N 5GM",
+   "pack": "15 g",
+   "mrp": 49.88,
+   "composition": ""
+  },
+  {
+   "code": "SVIM014",
+   "name": "SIRAB TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ086",
+   "name": "SIRAB-DM CAP",
+   "pack": "",
+   "mrp": 128.08,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ132",
+   "name": "SURECAL K2 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ123",
+   "name": "SURECAL SOFT CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ025",
+   "name": "SURECAL SUSP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG103",
+   "name": "TRICAL HD TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG077",
+   "name": "TRICAL-D500",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG015",
+   "name": "UTERGIN ING",
+   "pack": "1 × 1 ml",
+   "mrp": 16.06,
+   "composition": ""
+  },
+  {
+   "code": "SVIG",
+   "name": "UTERGIN TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 96.02,
+   "composition": ""
+  },
+  {
+   "code": "SVIG078",
+   "name": "VALOSIN INJ 1ML",
+   "pack": "1 ml",
+   "mrp": 29.02,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ117",
+   "name": "VITEXID + SYP",
+   "pack": "200 ml",
+   "mrp": 200.37,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ133",
+   "name": "VITEXID P75 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ058",
+   "name": "VITEXID PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIM105",
+   "name": "VOMY-G TAB",
+   "pack": "10",
+   "mrp": 114.47,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ122",
+   "name": "ZETORIN 500MG TAB",
+   "pack": "500 mg",
+   "mrp": 74.98,
+   "composition": ""
+  },
+  {
+   "code": "SVIM115",
+   "name": "ZIMUNE CHEWA TAB 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

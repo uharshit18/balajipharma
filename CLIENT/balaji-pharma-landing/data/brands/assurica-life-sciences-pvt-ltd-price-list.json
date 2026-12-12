@@ -1,0 +1,121 @@
+{
+ "slug": "assurica-life-sciences-pvt-ltd-price-list",
+ "name": "Assurica Life Sciences Pvt Ltd",
+ "sheetName": "Assurica Life Sciences Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ASS011",
+   "name": "a MINTPINE  ORANGE",
+   "pack": "1 × 72",
+   "mrp": 131,
+   "composition": ""
+  },
+  {
+   "code": "ASS010",
+   "name": "a STRAWCAL  SYP",
+   "pack": "1 × 72",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS006",
+   "name": "ASSUREFERT-M TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS017",
+   "name": "ASSURFERT-F",
+   "pack": "1 × 10",
+   "mrp": 245.67,
+   "composition": ""
+  },
+  {
+   "code": "ASS001",
+   "name": "ASSURFOL TAB",
+   "pack": "10",
+   "mrp": 152,
+   "composition": ""
+  },
+  {
+   "code": "ASS002",
+   "name": "ASSURFOL-D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS014",
+   "name": "CITRA DAILY TAB",
+   "pack": "1 × 10",
+   "mrp": 199,
+   "composition": ""
+  },
+  {
+   "code": "ASS012",
+   "name": "CLINSWIFT  TAB",
+   "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS005",
+   "name": "ENDOPRIME-Q TAB",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS013",
+   "name": "FENTAGET TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS004",
+   "name": "IROSURE CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS007",
+   "name": "MINTPINE MF",
+   "pack": "1 × 172",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS008",
+   "name": "MINTPINE ORANGE SUS",
+   "pack": "1 × 172 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS003",
+   "name": "OVAJOY",
+   "pack": "10",
+   "mrp": 366,
+   "composition": ""
+  },
+  {
+   "code": "ASS015",
+   "name": "RICACEFF CV 625 TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ASS009",
+   "name": "STRAWCAL SUSP",
+   "pack": "1 × 172 ml",
+   "mrp": 158.44,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

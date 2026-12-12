@@ -1,0 +1,800 @@
+{
+ "slug": "laures-pharmacetical-pvt-ltd-price-list",
+ "name": "Laures Pharmacetical Pvt Ltd",
+ "sheetName": "Laures Pharmacetical Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "LPLP104",
+   "name": "AZOCAL -XT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP046",
+   "name": "AZOCAL-500MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP040",
+   "name": "AZOCAL-60K",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP037",
+   "name": "AZOCAL-K2",
+   "pack": "1 -10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP026",
+   "name": "AZODEM-10MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP109",
+   "name": "AZOWEN-100 OD",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP103",
+   "name": "BESERT-25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP068",
+   "name": "BESERT-50",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP067",
+   "name": "CALDICO TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP058",
+   "name": "CILNIROZ-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP064",
+   "name": "CILNIROZ-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP069",
+   "name": "CILNIROZ-T",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP027",
+   "name": "CLAVLAUR-CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP060",
+   "name": "CLOSPAM 0.5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP061",
+   "name": "CLOSPAM-0.25 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP096",
+   "name": "CRESLAUR A 75",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP052",
+   "name": "CRESLAUR F-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP005",
+   "name": "CRESLAUR GOLD 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP006",
+   "name": "CRESLAUR GOLD 20TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP070",
+   "name": "CRESLAUR-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP071",
+   "name": "CRESLAUR-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP055",
+   "name": "DAPAROZ-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP057",
+   "name": "DERMAKET CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP073",
+   "name": "DERMAKET TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON043",
+   "name": "DERMOLIN G.M CREAM",
+   "pack": "1 × 10 g",
+   "mrp": 82.9,
+   "composition": ""
+  },
+  {
+   "code": "LPLP028",
+   "name": "DILNIT 2.6 TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP074",
+   "name": "DILNIT-6.4",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP075",
+   "name": "DOXFINE-LB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP092",
+   "name": "ESTALOR 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP044",
+   "name": "ESTALOR PLUS-10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP012",
+   "name": "ESTALOR PLUS-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP029",
+   "name": "ETILAUR-90 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP020",
+   "name": "ETILAUR-MR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP076",
+   "name": "ETILAUR-P",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP093",
+   "name": "FAROSTAR-200",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP108",
+   "name": "FAROSTAR-ER",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP014",
+   "name": "FASTURO-0.4",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP013",
+   "name": "FASTURO-D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP059",
+   "name": "FCAN-150MG",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP062",
+   "name": "GABAFLOW-100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP015",
+   "name": "GABAFLOW-M",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP042",
+   "name": "GABAFLOW-NT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP107",
+   "name": "HEPAWELL SACHETS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP079",
+   "name": "ITRODERM 100MG",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP021",
+   "name": "ITRODERM-200",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP078",
+   "name": "IVAROZ-5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP017",
+   "name": "L-TORVA -10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP110",
+   "name": "L-TORVA GOLD 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP018",
+   "name": "L-TORVA-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP007",
+   "name": "LAURATEL -40TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP010",
+   "name": "LAURATEL -80TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP011",
+   "name": "LAURATEL-80H",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP030",
+   "name": "LAURATEL-BETA 50TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP009",
+   "name": "LAURATEL-H TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP016",
+   "name": "LAURPENT-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP022",
+   "name": "LAURPENT-L",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP098",
+   "name": "LAURTEL -BETA25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP095",
+   "name": "LAURTEL 80H",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP008",
+   "name": "LAURTEL-AM",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP047",
+   "name": "LAURTEL-AMH",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP094",
+   "name": "LAURTEL-H",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP035",
+   "name": "LOREB -DSR",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP023",
+   "name": "LOREB-ES CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP066",
+   "name": "LORPOD-CV",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP102",
+   "name": "LPITAM-C",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP080",
+   "name": "NEBSHINE ADULT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP081",
+   "name": "NEBSHINE PAEDIATRIC",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP054",
+   "name": "NICOROZ-5",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP043",
+   "name": "OBICUT-120",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP065",
+   "name": "OTOSHINE EAR DROPS",
+   "pack": "1 × 5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP031",
+   "name": "PRELAUR-75 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP019",
+   "name": "PRELAUR-M 75",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP041",
+   "name": "PRELAUR-NT",
+   "pack": "1 -10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP090",
+   "name": "PROBEGUT CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP032",
+   "name": "RAMILAUR -2.5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP033",
+   "name": "RAMILAUR-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP036",
+   "name": "RANIDIL 500TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP091",
+   "name": "ROSIBEST TRIO",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP049",
+   "name": "ROZFER-XT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP100",
+   "name": "ROZMET G2 FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP034",
+   "name": "ROZMET-G1",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP111",
+   "name": "ROZMET-G1 FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP001",
+   "name": "ROZMET-G2 TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP025",
+   "name": "ROZMET-VG2.3",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP003",
+   "name": "ROZVOG 0.3 tab",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON163",
+   "name": "SERTALIN CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP101",
+   "name": "SILOSHINE-8",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP024",
+   "name": "SILOSHINE-D8",
+   "pack": "1 -10CAP",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP105",
+   "name": "SITAROZ-100",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP106",
+   "name": "SITAROZ-50 500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP082",
+   "name": "SKIMITE CREAM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP097",
+   "name": "SKINMITE CREAM",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP051",
+   "name": "SMUG-P",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP112",
+   "name": "TACDIL TAB",
+   "pack": "1-14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP056",
+   "name": "TENROZ",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP004",
+   "name": "TENROZ M 500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP083",
+   "name": "TEXALAUR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP039",
+   "name": "THROKAST",
+   "pack": "1 -10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP045",
+   "name": "THROKAST-FA",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP084",
+   "name": "TOROZ--10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP085",
+   "name": "TOROZ-20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP086",
+   "name": "TOROZ-5",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP038",
+   "name": "TOROZ-PLUS 10",
+   "pack": "1 × 010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP087",
+   "name": "TOROZ-PLUS 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM066",
+   "name": "UDCAHEP-300",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP053",
+   "name": "VI MAGIC D3",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP048",
+   "name": "VI MAGIC LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP063",
+   "name": "VI-MAGIC- CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP088",
+   "name": "VILROZ-50",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP113",
+   "name": "VILROZ-D 10",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP050",
+   "name": "VILROZ-M500",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP099",
+   "name": "Z M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP089",
+   "name": "ZEDFLEXIN-PLUS",
+   "pack": "1 × 110",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

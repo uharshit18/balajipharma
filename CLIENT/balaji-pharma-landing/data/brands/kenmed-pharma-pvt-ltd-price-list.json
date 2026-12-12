@@ -1,0 +1,142 @@
+{
+ "slug": "kenmed-pharma-pvt-ltd-price-list",
+ "name": "Kenmed Pharma Pvt Ltd",
+ "sheetName": "Kenmed Pharma Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "KENM010",
+   "name": "CANDYCAL TAB",
+   "pack": "0 × 110",
+   "mrp": 124.57,
+   "composition": ""
+  },
+  {
+   "code": "KENM011",
+   "name": "CANDYCAL-K2 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KENM006",
+   "name": "ED-GUARD TAB",
+   "pack": "1 × 10",
+   "mrp": 499,
+   "composition": ""
+  },
+  {
+   "code": "KENM001",
+   "name": "K-JOINT TAB",
+   "pack": "1 × 10",
+   "mrp": 749,
+   "composition": ""
+  },
+  {
+   "code": "KENM015",
+   "name": "K-JOINT-DN TAB",
+   "pack": "1 × 10",
+   "mrp": 243.75,
+   "composition": ""
+  },
+  {
+   "code": "KENM013",
+   "name": "K-JOINT-HD TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KENM004",
+   "name": "KENFOL CAPSULES",
+   "pack": "1 × 10",
+   "mrp": 178.13,
+   "composition": ""
+  },
+  {
+   "code": "KENM014",
+   "name": "KENFOL-MAX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KENM017",
+   "name": "KENSHOT TAB",
+   "pack": "1 × 10",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "KENM005",
+   "name": "KTH-4 TAB",
+   "pack": "1 × 10",
+   "mrp": 310,
+   "composition": ""
+  },
+  {
+   "code": "KENM008",
+   "name": "LIGAFLEX  TAB",
+   "pack": "1",
+   "mrp": 449,
+   "composition": ""
+  },
+  {
+   "code": "KENM003",
+   "name": "LIVKEN TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "KENM018",
+   "name": "TOCFEM 1000 CAP",
+   "pack": "1 × 10",
+   "mrp": 222.19,
+   "composition": ""
+  },
+  {
+   "code": "KENM012",
+   "name": "TOCFEM CAP",
+   "pack": "1 × 10",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "KENM016",
+   "name": "TOCSHOT -PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 310,
+   "composition": ""
+  },
+  {
+   "code": "KENM002",
+   "name": "TOCSHOT CAPSULES",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "KENM007",
+   "name": "TOCSHOT-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 350,
+   "composition": ""
+  },
+  {
+   "code": "KENM019",
+   "name": "TOCSHOT-MG TAB",
+   "pack": "1 × 10",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "KENM009",
+   "name": "TOCSHOT-NP",
+   "pack": "1 × 10",
+   "mrp": 210,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

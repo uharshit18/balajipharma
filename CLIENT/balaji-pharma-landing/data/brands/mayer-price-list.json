@@ -1,0 +1,17 @@
+{
+ "slug": "mayer-price-list",
+ "name": "Mayer Pharma",
+ "sheetName": "MAYER",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "WELLWOMAN CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

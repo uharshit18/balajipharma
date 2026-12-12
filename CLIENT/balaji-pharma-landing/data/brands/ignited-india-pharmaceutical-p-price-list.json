@@ -1,0 +1,142 @@
+{
+ "slug": "ignited-india-pharmaceutical-p-price-list",
+ "name": "Ignited India Pharmaceutical P",
+ "sheetName": "Ignited India Pharmaceutical P",
+ "aliases": [],
+ "products": [
+  {
+   "code": "IGNITED016",
+   "name": "COMBICOOL-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED013",
+   "name": "COMBITRAM  TAB",
+   "pack": "1 × 10",
+   "mrp": 86,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED003",
+   "name": "COMBITRAM-D",
+   "pack": "1 × 10",
+   "mrp": 122.53,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED004",
+   "name": "COMBITRAM-SEMI",
+   "pack": "1 × 10",
+   "mrp": 68.25,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED008",
+   "name": "ECOFLAM MR TAB",
+   "pack": "1 × 10",
+   "mrp": 248.43,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED007",
+   "name": "ECOFLAM SP",
+   "pack": "1 × 10",
+   "mrp": 130.13,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED001",
+   "name": "ECOFLAM TAB",
+   "pack": "1 × 10",
+   "mrp": 57.03,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED017",
+   "name": "ECOFLAM TC TAB",
+   "pack": "1 × 10",
+   "mrp": 170,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED002",
+   "name": "ECOFLAM-OD TAB",
+   "pack": "1 × 10",
+   "mrp": 132,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED012",
+   "name": "IGD3 NANO SHOT 5ML",
+   "pack": "15 ml",
+   "mrp": 77.34,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED006",
+   "name": "PERIFLAM",
+   "pack": "1 × 10",
+   "mrp": 182.81,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED019",
+   "name": "QUCIKBOND-CQ",
+   "pack": "1 × 10",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED009",
+   "name": "REDFER TAB",
+   "pack": "1 × 10",
+   "mrp": 119.67,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED015",
+   "name": "RETRO HEAL EA SACHET",
+   "pack": "1 × 1",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED011",
+   "name": "ROLOCOLD DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 72,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED010",
+   "name": "ROLOCOLD SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 79.86,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED005",
+   "name": "TENDORICH",
+   "pack": "1 × 10",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED018",
+   "name": "VEGEBOND-LG",
+   "pack": "1 × 10",
+   "mrp": 89,
+   "composition": ""
+  },
+  {
+   "code": "IGNITED014",
+   "name": "ZINCYCAL-CM TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

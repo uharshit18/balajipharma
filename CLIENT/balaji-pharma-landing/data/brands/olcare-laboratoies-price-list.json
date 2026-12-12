@@ -1,0 +1,534 @@
+{
+ "slug": "olcare-laboratoies-price-list",
+ "name": "Olcare Laboratoies",
+ "sheetName": "Olcare  Laboratoies",
+ "aliases": [],
+ "products": [
+  {
+   "code": "OLNEW ADB",
+   "name": "ADBON-GOLD TAB",
+   "pack": "1 × 10",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "OL127",
+   "name": "AM-FINE CREAM",
+   "pack": "1 × 15",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "O4",
+   "name": "ARGINOL-SCHAT.",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLNEWA",
+   "name": "ARGINOL-SUPER SACHET 5GM",
+   "pack": "15 g",
+   "mrp": 77.7,
+   "composition": ""
+  },
+  {
+   "code": "OLL2",
+   "name": "B-FREE LIQUID SHOP",
+   "pack": "1 × 100",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "2548",
+   "name": "CAPITRAX-500",
+   "pack": "1",
+   "mrp": 197.2,
+   "composition": ""
+  },
+  {
+   "code": "222",
+   "name": "CHYMEX FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLLTG",
+   "name": "COZISOFT LOTION",
+   "pack": "1 × 1",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "OL2323",
+   "name": "CRAMPFREE-PLUS",
+   "pack": "1 × 10",
+   "mrp": 340,
+   "composition": ""
+  },
+  {
+   "code": "OLS2",
+   "name": "CRAMPFREEE TAB",
+   "pack": "1 × 10",
+   "mrp": 228.68,
+   "composition": ""
+  },
+  {
+   "code": "OLLDERMA22",
+   "name": "CUBETA-S CREAM",
+   "pack": "1 × 1",
+   "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "004OLL",
+   "name": "CUBINA CREAM",
+   "pack": "1 × 1",
+   "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "OLCAREDERMA1",
+   "name": "CUMET-F CREAM",
+   "pack": "1",
+   "mrp": 135,
+   "composition": ""
+  },
+  {
+   "code": "OL126",
+   "name": "CUMETH CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 54,
+   "composition": ""
+  },
+  {
+   "code": "OL128",
+   "name": "CUZRAL CREAM",
+   "pack": "1 × 30",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "OLLCARE",
+   "name": "CYTIN-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 102,
+   "composition": ""
+  },
+  {
+   "code": "OL123",
+   "name": "D-DROX -25 TAB",
+   "pack": "1 × 10",
+   "mrp": 74.53,
+   "composition": ""
+  },
+  {
+   "code": "OL01",
+   "name": "DEFOLT-TM TABS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OL129",
+   "name": "DERCROL CREAM",
+   "pack": "1 × 30",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "L125",
+   "name": "DERLUTIC CREAM",
+   "pack": "1",
+   "mrp": 54,
+   "composition": ""
+  },
+  {
+   "code": "O3",
+   "name": "E-FERT-F TAB",
+   "pack": "1 × 10",
+   "mrp": 244,
+   "composition": ""
+  },
+  {
+   "code": "WDWDD",
+   "name": "E-FERT-FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1213",
+   "name": "E-FERT-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLCARE23",
+   "name": "E-GEST 300 SR TAB",
+   "pack": "1 × 10",
+   "mrp": 539,
+   "composition": ""
+  },
+  {
+   "code": "0OLE",
+   "name": "E-GEST-200SR",
+   "pack": "1 × 10",
+   "mrp": 422,
+   "composition": ""
+  },
+  {
+   "code": "OL CA001",
+   "name": "EVA-35 TAB",
+   "pack": "1 × 21",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "OJ333",
+   "name": "EVADRONE -10MG TAB",
+   "pack": "1 × 10",
+   "mrp": 646.5,
+   "composition": ""
+  },
+  {
+   "code": "OLCAREEVA",
+   "name": "EVAFIT-ISO TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "DSDQD",
+   "name": "EVAFLAV-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 168.5,
+   "composition": ""
+  },
+  {
+   "code": "CNM23697",
+   "name": "EVAGLOW-1000 TAB",
+   "pack": "1 × 10",
+   "mrp": 154.5,
+   "composition": ""
+  },
+  {
+   "code": "OLCARE",
+   "name": "EVAGLOW-ZXT TAB",
+   "pack": "1 × 10",
+   "mrp": 154.5,
+   "composition": ""
+  },
+  {
+   "code": "OL3",
+   "name": "EVALAC-V TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLMINO",
+   "name": "EVAMINO CAP",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "O2",
+   "name": "EVASAF-KIT",
+   "pack": "1 × 1",
+   "mrp": 140.5,
+   "composition": ""
+  },
+  {
+   "code": "OL8979",
+   "name": "EVASPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11255",
+   "name": "EXTENDER-FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": 499.5,
+   "composition": ""
+  },
+  {
+   "code": "OL12",
+   "name": "FEMI -D  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLDD2",
+   "name": "FEMI-21 TAB",
+   "pack": "1",
+   "mrp": 67.5,
+   "composition": ""
+  },
+  {
+   "code": "OLCAREFENY",
+   "name": "FENYFUNG SOFT CAP.",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "300490",
+   "name": "FOSJET SACHET",
+   "pack": "1 × 1 scahet",
+   "mrp": 515,
+   "composition": ""
+  },
+  {
+   "code": "OLCXA",
+   "name": "FULLCAL STRONG TAB",
+   "pack": "1 × 30 tab",
+   "mrp": 559.5,
+   "composition": ""
+  },
+  {
+   "code": "OLLL1",
+   "name": "GRAVIDA TAB",
+   "pack": "1 × 10",
+   "mrp": 128.5,
+   "composition": ""
+  },
+  {
+   "code": "OL2",
+   "name": "HIGABA-NT PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OL26",
+   "name": "HYPOBETA-100 TAB",
+   "pack": "1 × 15",
+   "mrp": 217.97,
+   "composition": ""
+  },
+  {
+   "code": "OL331",
+   "name": "LUNAZ-FORTE  O",
+   "pack": "1 × 10",
+   "mrp": 84,
+   "composition": ""
+  },
+  {
+   "code": "MMU",
+   "name": "MANOBERRY SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 176,
+   "composition": ""
+  },
+  {
+   "code": "OL233",
+   "name": "MENOR -10CR TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "OL332",
+   "name": "MENOR-N TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DD",
+   "name": "MOON-FX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLMM",
+   "name": "MUPIBIT CREAM",
+   "pack": "1 × 1",
+   "mrp": 107,
+   "composition": ""
+  },
+  {
+   "code": "OLL3",
+   "name": "NEO-ENZY-Q TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "QWDSDQ",
+   "name": "NID-D3 CAP",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLCARAE",
+   "name": "OBETY-N TAB",
+   "pack": "1 × 60 tab",
+   "mrp": 1500,
+   "composition": ""
+  },
+  {
+   "code": "OLCAREOLDI",
+   "name": "OLDILAN TAB",
+   "pack": "1 × 15",
+   "mrp": 43.5,
+   "composition": ""
+  },
+  {
+   "code": "DDQD",
+   "name": "OLDILAN-SR",
+   "pack": "1 × 10",
+   "mrp": 43.5,
+   "composition": ""
+  },
+  {
+   "code": "OL02",
+   "name": "OLSAVO-FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OL001",
+   "name": "OLTRYPSIN-AP",
+   "pack": "1 × 10",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "OLCARE 25",
+   "name": "ONITA-200 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLLLPLUS",
+   "name": "ONLIMOX-CV PLUS",
+   "pack": "1 × 10",
+   "mrp": 257.81,
+   "composition": ""
+  },
+  {
+   "code": "OL",
+   "name": "ONVIT FORTE TAB",
+   "pack": "1",
+   "mrp": 98.44,
+   "composition": ""
+  },
+  {
+   "code": "OLCARE 26",
+   "name": "OUT-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLXD2",
+   "name": "OVIREST-300 SR TAB",
+   "pack": "1 × 10",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
+   "code": "OLL25",
+   "name": "OXIM-250 TAB",
+   "pack": "1 × 10",
+   "mrp": 314,
+   "composition": ""
+  },
+  {
+   "code": "OLLLLLCARE",
+   "name": "OXIM-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 546.4,
+   "composition": ""
+  },
+  {
+   "code": "R2R2R2C",
+   "name": "P-BIT DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OL232",
+   "name": "PREGACARE-FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLL;L",
+   "name": "PUNTO-40 TAB",
+   "pack": "1 × 10",
+   "mrp": 79.69,
+   "composition": ""
+  },
+  {
+   "code": "OL25",
+   "name": "PUNTO-DXL CAP",
+   "pack": "1 × 10",
+   "mrp": 121.8,
+   "composition": ""
+  },
+  {
+   "code": "OL526",
+   "name": "R-BIT-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "OLDASR",
+   "name": "RABITART-DSR",
+   "pack": "1 × 10",
+   "mrp": 98,
+   "composition": ""
+  },
+  {
+   "code": "RFX23",
+   "name": "RFX -200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OL012",
+   "name": "RFX-M TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WFWFW",
+   "name": "RUSH-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 123.7,
+   "composition": ""
+  },
+  {
+   "code": "OLLL",
+   "name": "TROZA-DHA POWDER",
+   "pack": "1 × 1 unit",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "OLSP",
+   "name": "ZUNAC-SP",
+   "pack": "1 × 20",
+   "mrp": 83.43,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

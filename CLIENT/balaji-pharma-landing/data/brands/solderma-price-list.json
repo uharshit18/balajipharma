@@ -1,0 +1,394 @@
+{
+ "slug": "solderma-price-list",
+ "name": "Solderma Pharma",
+ "sheetName": "Solderma",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SOL024",
+   "name": "1",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL021",
+   "name": "ACSTOP BAR SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL001",
+   "name": "ACSTOP GEL",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL035",
+   "name": "ACTAME -10CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL033",
+   "name": "ACTAME C FACE WASH",
+   "pack": "70 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL004",
+   "name": "ACTAME FACE WASH",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL002",
+   "name": "ACTAME-20CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL008",
+   "name": "ACTAME-5CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL044",
+   "name": "AILEMENT-HC CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT002",
+   "name": "ATB INJ 25MG",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL013",
+   "name": "AZISOL 250MG TAB",
+   "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT06",
+   "name": "CACHCILLIN -TZ 4.5GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT05",
+   "name": "CACHPAR IV",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT13",
+   "name": "CALIGNO JELLY 30GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT08",
+   "name": "CAPRITAZ 2.25 GM INJ",
+   "pack": "1 ial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT04",
+   "name": "CAPRITAZ 4.5 GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT14",
+   "name": "CLAVACE 625MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT09",
+   "name": "CLAVCE 1.2 GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL042",
+   "name": "DANDEL PLUS SHAMPOO",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT001",
+   "name": "DIANORA INJ",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT11",
+   "name": "EMITIVA 4ML INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT10",
+   "name": "EMITIVA INJ 2ML",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL046",
+   "name": "FSOL CREAM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL040",
+   "name": "GLYMAX CREAM",
+   "pack": "1 × 150 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL C002",
+   "name": "GLYMAX LOTION",
+   "pack": "1 × 200 ml",
+   "mrp": 556,
+   "composition": ""
+  },
+  {
+   "code": "SOL022",
+   "name": "GLYMAX SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL039",
+   "name": "HG FIVE HAIRE OIL",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL003",
+   "name": "HYSCAB CREAM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL014",
+   "name": "HYSCAB SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT003",
+   "name": "INTIFOL INJ",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL047",
+   "name": "KETAMIDE AD",
+   "pack": "1 × 90 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL015",
+   "name": "KETAMIDE SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL005",
+   "name": "KOZISOL GEL",
+   "pack": "1 × 15 g",
+   "mrp": 379,
+   "composition": ""
+  },
+  {
+   "code": "SOL029",
+   "name": "KOZISOL PLUS GEL",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL C001",
+   "name": "KOZISOL SERUM",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL023",
+   "name": "KOZISOL SOAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL016",
+   "name": "LOD-5 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL051",
+   "name": "LULISOL CREAM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL030",
+   "name": "MDELIC FACE WASH",
+   "pack": "70 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL017",
+   "name": "MELASOL CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT12",
+   "name": "MERITOVA 125MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL019",
+   "name": "MOMIVATE CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL034",
+   "name": "MONTESOL-L TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL009",
+   "name": "MYCOSOL CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL007",
+   "name": "MYCOSOL TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL011",
+   "name": "PRONURIES HAIR SERUM",
+   "pack": "40 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL045",
+   "name": "RAYSTOP  LITE  50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL043",
+   "name": "RAYSTOP -100gm",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL048",
+   "name": "SBET-S OINT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL025",
+   "name": "SEBAOFF GEL",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL018",
+   "name": "SOLCAN 150MG",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL026",
+   "name": "VIZITRA-100",
+   "pack": "4 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL027",
+   "name": "VIZITRA-200",
+   "pack": "4 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL006",
+   "name": "X-FOLIATE FACE WASH",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL041",
+   "name": "X-SCAR GEL",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

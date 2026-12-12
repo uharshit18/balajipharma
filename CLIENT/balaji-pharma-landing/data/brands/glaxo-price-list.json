@@ -1,0 +1,66 @@
+{
+ "slug": "glaxo-price-list",
+ "name": "Glaxo",
+ "sheetName": "GLAXO",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "GSK07       ",
+   "name": "BETNESOL TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BETNOVATE-N OINT 1X",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "11JB        ",
+   "name": "CALPOL 650 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CALPOL-SYP 1X",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ELTROXIN 25MG",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ELTROXIN 75MCG",
+   "pack": "1 × 120",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GSK95       ",
+   "name": "ELTROXIN TAB",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "T-BACT ONIT 1X",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

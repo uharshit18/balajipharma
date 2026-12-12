@@ -1,0 +1,282 @@
+{
+ "slug": "t-t-k-pharma-price-list",
+ "name": "T T K Pharma",
+ "sheetName": "T.T.K. Pharma",
+ "aliases": [],
+ "products": [
+  {
+   "code": "TTK045",
+   "name": "DELIVEVA CREME",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK044",
+   "name": "DOLOBEST OD TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK043",
+   "name": "DOLOBEST-P TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK001",
+   "name": "DOPAMINE-INJ.",
+   "pack": "55 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK004",
+   "name": "ELCARIM-DROPS.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK003",
+   "name": "ELCARIM-SYP.",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK002",
+   "name": "EPIDOSIN-AMP.",
+   "pack": "201 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK006",
+   "name": "LACTARE-CAP.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK009",
+   "name": "LACTARE-GRNS-POW.",
+   "pack": "1200GR.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK005",
+   "name": "LUKURE-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK035",
+   "name": "METALINE-Z CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK032",
+   "name": "MEZICA-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK007",
+   "name": "MUSTONG-TAB.",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK008",
+   "name": "NIMULASE-D TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK028",
+   "name": "NIMULASE-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK013",
+   "name": "NUROBEST CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK012",
+   "name": "NUROBEST INJ.",
+   "pack": "1 × 1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK014",
+   "name": "NUROBEST OD CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK040",
+   "name": "NUROBEST XL CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK010",
+   "name": "OFORD-LB-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK018",
+   "name": "ORICITRAL-SYP..",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK019",
+   "name": "OSSOFEZ-CAP.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK023",
+   "name": "OSSOFEZ-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK011",
+   "name": "OSSOGEMS-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK031",
+   "name": "OSSOPAN-1000Mg TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK030",
+   "name": "OSSOPAN-500Mg TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK038",
+   "name": "OSSOPAN-ALFA CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK034",
+   "name": "OSSOPAN-D SYP.",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK017",
+   "name": "OSSOPAN-FORTE-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK015",
+   "name": "OSSOPAN-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK046",
+   "name": "OSSOTRIOL CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK037",
+   "name": "TEFROLIV FORTE SYP.",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK036",
+   "name": "TEFROLIV FORTE TAB.",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK021",
+   "name": "TEFROLIV-SYP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK020",
+   "name": "TEFROLIV-TAB.",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK041",
+   "name": "UROKINASE 250000 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK042",
+   "name": "UROKINASE 500000 INJ.",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK016",
+   "name": "UTRONORM SYRUP.",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "TTK022",
+   "name": "VIRILAX-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -4,7 +4,7 @@ import SEOHead from '../components/SEOHead';
 import { Phone, CheckCircle2, Search, ArrowLeft, Loader2, MessageCircle } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { searchService } from '../utils/searchService';
-import { SITE, waLink, absoluteUrl, LANDLINE, MOBILE } from '../config/site';
+import { SITE, waLink, absoluteUrl, formatDateTimeIST, LANDLINE, MOBILE } from '../config/site';
 import { getBrandData } from '../data/mockData';
 import { usePageData } from '../context/PageData';
 import { resolveBrandPage } from '../utils/brandPage';
@@ -70,7 +70,7 @@ interface Product {
 
 // Helper for price display
 const formatPrice = (price: string | number | null | undefined) => {
-    if (!price || price === '0' || price === 0 || price === '' || price === '0.00' || price === '0.0') return '₹';
+    if (!price || price === '0' || price === 0 || price === '' || price === '0.00' || price === '0.0') return '—';
     return `₹${price}`;
 };
 
@@ -89,6 +89,9 @@ const BrandPriceList: React.FC = () => {
     const [seoKeywords, setSeoKeywords] = useState(initial ? initial.seoKeywords : '');
     // Stock arrives from the live stock feed after load; until then the column shows "—".
     const [stockLoaded, setStockLoaded] = useState(false);
+    // When the catalogue (or, once loaded, the live rate/stock feed) was last updated.
+    const [lastUpdated, setLastUpdated] = useState(initial?.updatedAt || '');
+    const [legacy, setLegacy] = useState(Boolean(initial?.legacy));
 
     useEffect(() => {
         const fetchData = async () => {
@@ -110,6 +113,10 @@ const BrandPriceList: React.FC = () => {
                 if (!view) throw new Error("Brand not found in live data");
 
                 setBrandName(view.brandName);
+                setLegacy(Boolean(view.legacy));
+                const synced = searchService.stockSyncedAt;
+                setStockLoaded(Boolean(synced)); // feed unavailable: keep "—" rather than claim out of stock
+                setLastUpdated([view.updatedAt, synced].filter(Boolean).sort().pop() || '');
                 if (view.error) {
                     setError(view.error);
                 } else {
@@ -136,6 +143,7 @@ const BrandPriceList: React.FC = () => {
                         division: p.brand_name
                     }));
                     setProducts(mappedProducts);
+                    setStockLoaded(true);
 
                     // Mock SEO Logic
                     const topProducts = mappedProducts.slice(0, 6);
@@ -146,7 +154,6 @@ const BrandPriceList: React.FC = () => {
                 }
             } finally {
                 setLoading(false);
-                setStockLoaded(true);
             }
         };
 
@@ -242,16 +249,18 @@ const BrandPriceList: React.FC = () => {
                             "@type": "Brand",
                             "name": brandName
                         },
-                        "offers": {
-                            "@type": "Offer",
-                            "priceCurrency": "INR",
-                            "price": product.saleRate,
-                            "availability": "https://schema.org/InStock",
-                            "seller": {
-                                "@type": "WholesaleStore",
-                                "name": "Balaji Pharma"
+                        // Public MRP only: the trade rate and stock are private (never in schema or HTML).
+                        ...(product.mrp ? {
+                            "offers": {
+                                "@type": "Offer",
+                                "priceCurrency": "INR",
+                                "price": product.mrp,
+                                "seller": {
+                                    "@type": "WholesaleStore",
+                                    "name": "Balaji Pharma"
+                                }
                             }
-                        }
+                        } : {})
                     }))
                 ])}
             />
@@ -295,6 +304,9 @@ const BrandPriceList: React.FC = () => {
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">100% Genuine</span>
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">Latest Batch</span>
                     </div>
+                    {lastUpdated && (
+                        <p className="mt-4 text-sm text-slate-400">Last updated: {formatDateTimeIST(lastUpdated)}</p>
+                    )}
                 </div>
             </div>
 
@@ -317,6 +329,12 @@ const BrandPriceList: React.FC = () => {
                             <CheckCircle2 size={16} /> Live Stock Status
                         </div>
                     </div>
+
+                    {legacy && (
+                        <p className="px-6 py-4 bg-amber-50 border-b border-amber-100 text-sm text-amber-800">
+                            These {brandName} products are from our earlier list and are not in our current stock system. Please contact us for availability and rates.
+                        </p>
+                    )}
 
                     {/* Table */}
                     <div className="overflow-x-auto">

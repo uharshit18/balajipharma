@@ -1,0 +1,186 @@
+{
+ "slug": "arinna-lifesciences-pvt-ltd-price-list",
+ "name": "Arinna Lifesciences Pvt Ltd",
+ "sheetName": "Arinna Lifesciences Pvt Ltd.",
+ "aliases": [
+  "arinna-lifesciences-pvt-ltd--price-list"
+ ],
+ "products": [
+  {
+   "code": "ARINA023",
+   "name": "ATORVA 20",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA007",
+   "name": "DIRESTA OD",
+   "pack": "..........",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA002",
+   "name": "FORTINERV CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA008",
+   "name": "LONAFEST 0.25MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA009",
+   "name": "LONAFEST 0.50MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA010",
+   "name": "LONAFEST 2MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA013",
+   "name": "LORANZA 1MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA012",
+   "name": "LORANZA 2MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA011",
+   "name": "MIGIPLEX 10 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA003",
+   "name": "MIGIPLEX 5MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA025",
+   "name": "ORESTA 10MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA018",
+   "name": "PAROXTA 12.5MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA017",
+   "name": "PAROXTA 25 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA026",
+   "name": "PATROXTA PLUS 12.5",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA014",
+   "name": "QTRIPIL 50",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA024",
+   "name": "QTRIPIL SR 100MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA015",
+   "name": "ROLMIZAC D CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA020",
+   "name": "SAMION D3 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA006",
+   "name": "SAMION OD CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA001",
+   "name": "STROZINA 500MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA016",
+   "name": "TALOPREX 10 MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA004",
+   "name": "TALOPREX LS 10TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA005",
+   "name": "TALOPREX PLUS TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA021",
+   "name": "VOXINIX 50MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARINA022",
+   "name": "VOXINIX CR 100MG",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

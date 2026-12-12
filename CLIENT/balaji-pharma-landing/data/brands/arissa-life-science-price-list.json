@@ -1,0 +1,58 @@
+{
+ "slug": "arissa-life-science-price-list",
+ "name": "Arissa Life Science",
+ "sheetName": "Arissa Life Science",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ALS006",
+   "name": "ARICOBAL OD TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS001",
+   "name": "ARIGESIC TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS002",
+   "name": "ARIPAN DSR TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS003",
+   "name": "ARISCOGEM XT TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS004",
+   "name": "LVX-500 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS009",
+   "name": "MALRISA  INJ",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ALS005",
+   "name": "ORNISA OZ TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,1348 @@
+{
+ "slug": "universal-pharmaceuticals-pvt-price-list",
+ "name": "Universal Pharmaceuticals Pvt",
+ "sheetName": "Universal Pharmaceuticals Pvt.",
+ "aliases": [
+  "universal-pharmaceuticals-pvt--price-list"
+ ],
+ "products": [
+  {
+   "code": "WEL23GP057",
+   "name": "AKNIRED GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP058",
+   "name": "AKNIRED SHOP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP210",
+   "name": "ALBD -400 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP131",
+   "name": "ALBD SUS.10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP059",
+   "name": "ALOESOFT GEL 120GM",
+   "pack": "1 × 120 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP240",
+   "name": "ALOESOFT LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP100",
+   "name": "ALOESOFT MOIST.CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 84.53,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP001",
+   "name": "ALOESOFT SHOP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP002",
+   "name": "ATAERGY-25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP105",
+   "name": "AZICIN-250",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP060",
+   "name": "AZICIN-500 TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP004",
+   "name": "B-COFOL",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP061",
+   "name": "B-COMSULES CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP231",
+   "name": "BCOFOL CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP062",
+   "name": "BETNOVATE N  CRAM",
+   "pack": "1 × 20 g",
+   "mrp": 68.9,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP064",
+   "name": "BURNSIL CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP133",
+   "name": "CAVEGRA FORCE TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP107",
+   "name": "CAVEGRA-100 TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP005",
+   "name": "CAVERA-100",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP155",
+   "name": "CEFIME-50MG DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP244",
+   "name": "CEFOPOD-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP007",
+   "name": "CELCAL-500",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP066",
+   "name": "CELCAL-XT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP223",
+   "name": "CETACIN DM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP204",
+   "name": "CETACIN TAB",
+   "pack": "1 × 15",
+   "mrp": 15.9,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP006",
+   "name": "CETIZINE SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP134",
+   "name": "CHYMLOPIN FORTE TAB",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP184",
+   "name": "CLINDATOP -300 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP008",
+   "name": "CLINDATOP CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP099",
+   "name": "CLOBETA GM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP241",
+   "name": "CLOBETA GM NEO 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP109",
+   "name": "CLOZOB POW 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP010",
+   "name": "CLOZOTIC EAR DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP051",
+   "name": "COLD   FLU XN5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP068",
+   "name": "COLDACTIV CAP",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP011",
+   "name": "COLDACTIVE DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP168",
+   "name": "CONOBIOTIC CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP169",
+   "name": "CREATOVAS 10MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP224",
+   "name": "CROALL EYE DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP235",
+   "name": "CUF-Q TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP069",
+   "name": "CYCLOMOL DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP135",
+   "name": "CYPROCTIN DROPS 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP110",
+   "name": "CYPROCTIN TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP111",
+   "name": "D-DERM 5 CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP112",
+   "name": "D-DERM-CT CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP113",
+   "name": "D-DERM-KT CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP114",
+   "name": "D-DERM-OC CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP052",
+   "name": "DENTAL TONIC ULS 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP199",
+   "name": "DERMI-ICY CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP245",
+   "name": "DESLOUGH -DR SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP200",
+   "name": "DESLOUGH TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP136",
+   "name": "DFC-6 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP013",
+   "name": "DICLOEZE-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP014",
+   "name": "DIPCLOSOL-F OINTMENT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP015",
+   "name": "DOMITINE SUSP.30ML",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP070",
+   "name": "DOXBROL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP016",
+   "name": "DOXY-L CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP138",
+   "name": "DOXY-L TAB  BLISTER",
+   "pack": "1 × 8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP017",
+   "name": "DUCODYL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP101",
+   "name": "ELERGIN -L TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP156",
+   "name": "ERYTHROCIN-250 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP195",
+   "name": "ESOTRIC-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP180",
+   "name": "ESOTRIC-L CAP",
+   "pack": "1010",
+   "mrp": 173.44,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP219",
+   "name": "ETOXYFLAM-90",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP102",
+   "name": "ETOXYFLAM-P",
+   "pack": "1 × 10",
+   "mrp": 107.81,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP071",
+   "name": "EVOM-400 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP246",
+   "name": "FERROS-XT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP115",
+   "name": "FEXERGY-180 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP072",
+   "name": "FLUKONA-400 TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP222",
+   "name": "FOLFIZ-Z CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP018",
+   "name": "FRESHEYE DROP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP097",
+   "name": "FRULOMET PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP073",
+   "name": "FUNGZOL B LOTION",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP098",
+   "name": "FUSILACT CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP236",
+   "name": "GABAXIETY 100 NT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP228",
+   "name": "GABAXIETY-100",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP229",
+   "name": "GABAXIETY-300",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP230",
+   "name": "GABAXIETY-400 NT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP074",
+   "name": "GEMSONIC SOFTGEL CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP019",
+   "name": "GENTACOL  EYE DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP157",
+   "name": "GENTACOL INJ.2ML",
+   "pack": "1 × 2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP158",
+   "name": "GENTACOL VIAL 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP103",
+   "name": "GLIMRIDE-GP 1 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP104",
+   "name": "GLIMRIDE-GP2",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP020",
+   "name": "GLOWSHINE FAIRNESS CREAM",
+   "pack": "1 × 25 g",
+   "mrp": 52.5,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP116",
+   "name": "HALOWAC CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP075",
+   "name": "HALOWAC LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP130",
+   "name": "HEALTH FRESH TABS",
+   "pack": "1 × 30 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP170",
+   "name": "HEM-FEMALE 200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP076",
+   "name": "ITCHCREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP171",
+   "name": "ITRACON SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP149",
+   "name": "ITRACON-100",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP021",
+   "name": "ITRACON-200",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP194",
+   "name": "KETZ -CT SHOP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP022",
+   "name": "KETZ SHAMPOO POUCH",
+   "pack": "1 × 7 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP161",
+   "name": "KETZ SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP055",
+   "name": "KETZ ZPTO SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2WD2W",
+   "name": "KETZ-B LOTION",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP242",
+   "name": "KOZICONIC SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP117",
+   "name": "LICEKER 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": 65.63,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP220",
+   "name": "LIMDA ULS SHOP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP140",
+   "name": "LOPMIDE CAP",
+   "pack": "1 × 1 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP173",
+   "name": "LOPMIDE TAB  BLISTER",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP023",
+   "name": "LOZSILS -DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP118",
+   "name": "LOZSILS LS JUN SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP175",
+   "name": "LOZSILS TOTAL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP150",
+   "name": "LOZSILS-LS 100ML SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP024",
+   "name": "LOZSILS-XT SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP025",
+   "name": "LULICOZ CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP078",
+   "name": "LULICOZ LOTION 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP026",
+   "name": "MEFOREX-DS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP205",
+   "name": "MEFOREX-FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP027",
+   "name": "MEFOREX-SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP178",
+   "name": "METHYLVIT FORTE CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP248",
+   "name": "MOMITA CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP186",
+   "name": "MOMITA-F CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP032",
+   "name": "MONTNEST-LC SYP",
+   "pack": "1-60ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP031",
+   "name": "MONTNEST-LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP033",
+   "name": "MOXICIN EYE DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP142",
+   "name": "MOXICIN-DX EYE DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP234",
+   "name": "MUPRIBACT OINT.5GM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP176",
+   "name": "MUSLI PLUS CAP. AYURVEDIC",
+   "pack": "1 × 30",
+   "mrp": 703.13,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP163",
+   "name": "NEORACIN OINT.15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP080",
+   "name": "NEUROCIUM FORTE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP120",
+   "name": "NISULIDE COLD   FLU",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP211",
+   "name": "NISULIDE NPC",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP164",
+   "name": "NISULIDE-MD TAB",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP034",
+   "name": "O-PILL TAB",
+   "pack": "1 × 21",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP083",
+   "name": "ODN SYRUP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP035",
+   "name": "ODN-MD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP122",
+   "name": "OFLOXA-OZ SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP181",
+   "name": "OLMROKE-40AM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP084",
+   "name": "OMEZEG CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP085",
+   "name": "OMEZEG-D CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP036",
+   "name": "OMINAC HOT GEL 30GM",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP037",
+   "name": "ORAL-L TAB",
+   "pack": "1 × 21",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP086",
+   "name": "ORASMILE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP124",
+   "name": "ORTHO-D OIL 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP038",
+   "name": "OTOCOL AC EAR DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "JJO34",
+   "name": "OTOGIC EAR DROP",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP182",
+   "name": "PANTAPRA LS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP144",
+   "name": "PANTAPRA-40 INJ.",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP187",
+   "name": "PANTOPRA-DSR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP125",
+   "name": "PERMTRIN CREAM 30GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP056",
+   "name": "PERMTRIN LOTION 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP126",
+   "name": "POVIONE OINT.15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP127",
+   "name": "POVIONE-M",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP243",
+   "name": "PREGANIB NT TAB",
+   "pack": "1011",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP233",
+   "name": "PREGANIB-300 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP188",
+   "name": "PREGANIB-M TAB",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP039",
+   "name": "PRIMON-N TAB",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP212",
+   "name": "PYRICOL EYE DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP088",
+   "name": "QUELIDERM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP041",
+   "name": "QUELIDERMA CREAM 5GM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP152",
+   "name": "RABEPRA DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP165",
+   "name": "RESTON COLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP089",
+   "name": "SENSOGEL F 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP145",
+   "name": "SENSOGEL-F 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP090",
+   "name": "SOFACIN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP042",
+   "name": "SOLEARWAX EAR DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP043",
+   "name": "SUCC-C TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP091",
+   "name": "TADASLEX-20 TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP166",
+   "name": "TALPIDOL-100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP146",
+   "name": "TELMISART-AM",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP221",
+   "name": "THYROCONIC-25",
+   "pack": "1 × 120",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARICO003",
+   "name": "THYROCONIC-75",
+   "pack": "1 × 100 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP213",
+   "name": "TORBTIC-D EYE DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP183",
+   "name": "U FORCE 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP128",
+   "name": "U FORCE DOTTED",
+   "pack": "1 × 3",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP046",
+   "name": "U VEE CREAM 60GM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP044",
+   "name": "UNI-NEEM SHOP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP209",
+   "name": "UNIBRU SUS.60ML",
+   "pack": "1-60ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP153",
+   "name": "UNIKOF CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP045",
+   "name": "UNIKOF DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP147",
+   "name": "UNILIV-DS SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP214",
+   "name": "UNIMOX-250 LB CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP189",
+   "name": "UNIMOX-500 LB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP129",
+   "name": "UNINEEM SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP226",
+   "name": "UNLIV DS SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 112.5,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP227",
+   "name": "URINARITE",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP095",
+   "name": "UVEE CREAM 25GM",
+   "pack": "1 × 25 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP202",
+   "name": "UVEE CREAM 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP047",
+   "name": "VOMI TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP154",
+   "name": "VOMIVERT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP216",
+   "name": "ZERCLONAC GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP218",
+   "name": "ZERCLONAC-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP096",
+   "name": "ZERCLONAC-P SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP048",
+   "name": "ZINVIT DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP177",
+   "name": "ZINVIT SYP.200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP239",
+   "name": "ZINVIT TAB  A A",
+   "pack": "1021",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WEL23GP247",
+   "name": "ZOSTVIG CREAM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

@@ -1,0 +1,94 @@
+{
+ "slug": "biochem-price-list",
+ "name": "Biochem Pharma",
+ "sheetName": "BIOCHEM",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "",
+   "name": "AMICIN-100 INJ. 1 X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMICIN-250 INJ. 1 X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMICIN-500 INJ. 1 X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMPILOX 500 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMPILOX LB CAP",
+   "pack": "1 × 8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMPILOX-1GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMPILOX-500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM05       ",
+   "name": "BIOGARACIN 80 INJ. 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BIOTAX-1GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BIOTAX-250 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BIOTAX-500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONOTAX",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

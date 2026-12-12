@@ -1,0 +1,17 @@
+{
+ "slug": "psycotropics-price-list",
+ "name": "PSYCOTROPICS",
+ "sheetName": "PSYCOTROPICS",
+ "aliases": [],
+ "legacy": true,
+ "products": [
+  {
+   "code": "PIL01       ",
+   "name": "ORTHODEX-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2025-12-20T16:56:09.992Z"
+}

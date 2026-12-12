@@ -1,0 +1,30 @@
+{
+ "slug": "raptakos-brett-co-ltd-price-list",
+ "name": "Raptakos Brett Co Ltd",
+ "sheetName": "Raptakos,Brett& Co,Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "RPBN002",
+   "name": "NEOPEPTINE DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPBN001",
+   "name": "NORASH CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPBN004",
+   "name": "THREPTIN-DISK",
+   "pack": "1 × 275 g",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

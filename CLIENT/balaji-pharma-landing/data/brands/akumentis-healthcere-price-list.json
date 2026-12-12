@@ -1,0 +1,394 @@
+{
+ "slug": "akumentis-healthcere-price-list",
+ "name": "Akumentis Healthcere",
+ "sheetName": "Akumentis Healthcere",
+ "aliases": [],
+ "products": [
+  {
+   "code": "AKU24029",
+   "name": "12KA4 SACHETS",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24051",
+   "name": "ACETWIT MR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24039",
+   "name": "ACETWIT-P",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24040",
+   "name": "ACETWIT-SR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24052",
+   "name": "AKU-BIOTIC CAP",
+   "pack": "1 × 10",
+   "mrp": 113.44,
+   "composition": ""
+  },
+  {
+   "code": "AKU24041",
+   "name": "AKUCET-L5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24053",
+   "name": "AQVAFAST GEL 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 108.28,
+   "composition": ""
+  },
+  {
+   "code": "AKU24003",
+   "name": "AQVAFAST PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24004",
+   "name": "CEFFPOD 200 DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24005",
+   "name": "CEFFPOD CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24006",
+   "name": "CEFFPOD-50MG SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24054",
+   "name": "CEFTRIWEL 1GM",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24007",
+   "name": "CINAFROZ-DX SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24035",
+   "name": "CYPOWEL 200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24042",
+   "name": "DEFLAFEN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24022",
+   "name": "FLOXICORE-500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24046",
+   "name": "FLOXO - OZ TAB  BL",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24023",
+   "name": "FLOXO IV 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 113.44,
+   "composition": ""
+  },
+  {
+   "code": "AKU24045",
+   "name": "FLOXO TAB  ALU",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24036",
+   "name": "FLOXO-M 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24063",
+   "name": "FREZCOLD ADVANCE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24064",
+   "name": "FREZCOLD-L S JUN SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24047",
+   "name": "GELOGENE MPS SUSP 170 ML",
+   "pack": "1 × 170 ml",
+   "mrp": 122.28,
+   "composition": ""
+  },
+  {
+   "code": "AKU24049",
+   "name": "HADROCORT-100 INJ",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24008",
+   "name": "HAPPI NEWS KIT",
+   "pack": "50PC1BOX",
+   "mrp": 62.81,
+   "composition": ""
+  },
+  {
+   "code": "AKU24009",
+   "name": "HITONCOLD SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24065",
+   "name": "IBUCURE SYP.60ML",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24062",
+   "name": "JOYCLAV 1.2GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24011",
+   "name": "JOYCLAV DROPS 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24012",
+   "name": "JOYCLAV SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "12SHS104",
+   "name": "JOYCLAV-625MG TAB",
+   "pack": "1 × 10",
+   "mrp": 192,
+   "composition": ""
+  },
+  {
+   "code": "AKU24028",
+   "name": "JOYCLAV-ODT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24013",
+   "name": "KOLDFAST ADVANCE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24034",
+   "name": "LACTAB-DS TAB",
+   "pack": "1 × 15",
+   "mrp": 81.1,
+   "composition": ""
+  },
+  {
+   "code": "AKU24055",
+   "name": "MAGICTHRO-100MG SYP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24015",
+   "name": "MAGICTHRO-200MG SYP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24018",
+   "name": "MAGICTHRO-250",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24031",
+   "name": "MAHAFOL-S INJ 5ML",
+   "pack": "15 ml",
+   "mrp": 301.35,
+   "composition": ""
+  },
+  {
+   "code": "AKU24037",
+   "name": "MAHAFOL-XT TAB",
+   "pack": "1010",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24024",
+   "name": "MECUMS PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24014",
+   "name": "MEGICTHRO-250",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24027",
+   "name": "METROMAX I V 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 22.05,
+   "composition": ""
+  },
+  {
+   "code": "AKU24025",
+   "name": "MONTERGIC LC TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24059",
+   "name": "MYTXIM POD 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24060",
+   "name": "MYTXIM POD CV TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24056",
+   "name": "MYTXIM-200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24043",
+   "name": "ONDMANTIL SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24033",
+   "name": "ORS AKUMANTIS 21.8GM",
+   "pack": "1 × 25",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24001",
+   "name": "PAIN O RELIF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24048",
+   "name": "PENTAPEN DSR CAP  AL",
+   "pack": "1 × 10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24032",
+   "name": "PENTAPEN INJ 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24057",
+   "name": "PIPTRABAC 4.5GM INJ",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24058",
+   "name": "RESCODYL SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 102.09,
+   "composition": ""
+  },
+  {
+   "code": "AKU24026",
+   "name": "TENTADOL-100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24038",
+   "name": "WICET TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

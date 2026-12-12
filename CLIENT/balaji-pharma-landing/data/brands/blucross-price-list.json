@@ -1,0 +1,1346 @@
+{
+ "slug": "blucross-price-list",
+ "name": "Blucross Pharma",
+ "sheetName": "Blucross",
+ "aliases": [],
+ "products": [
+  {
+   "code": "BL39865",
+   "name": "ANGICAM -H TAB",
+   "pack": "1 × 15",
+   "mrp": 33.75,
+   "composition": ""
+  },
+  {
+   "code": "AN00001",
+   "name": "ANGICAM BETA TAB",
+   "pack": "1 default",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "BLC0153",
+   "name": "ANGICAM-5 TAB",
+   "pack": "1 × 15",
+   "mrp": 25.45,
+   "composition": ""
+  },
+  {
+   "code": "BLC0103",
+   "name": "ANGICAM-LT TABS",
+   "pack": "1 × 10",
+   "mrp": 67,
+   "composition": ""
+  },
+  {
+   "code": "3004AB",
+   "name": "AZIBEST 100MG SUP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC13",
+   "name": "AZIBEST 200MG SUSP.",
+   "pack": "1 × 15 ml",
+   "mrp": 50.63,
+   "composition": ""
+  },
+  {
+   "code": "BLC041",
+   "name": "AZIBEST 250TAB",
+   "pack": "1 × 6 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC048",
+   "name": "AZIBEST 500 TAB",
+   "pack": "1 × 3 tab",
+   "mrp": 119.8,
+   "composition": ""
+  },
+  {
+   "code": "BLC038",
+   "name": "BLUDROX-250-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC037",
+   "name": "BLUDROX-500-TAB.",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC085",
+   "name": "BLUDROX-CA625",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SS23",
+   "name": "BLUGLIP-M TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE1",
+   "name": "BLUMETA-25 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE2",
+   "name": "BLUMETA-50 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC81",
+   "name": "BLUMIKA-500VIAL",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC058",
+   "name": "BLUMOX 500 CAP",
+   "pack": "1 × 10 cap",
+   "mrp": 114.38,
+   "composition": ""
+  },
+  {
+   "code": "BLC098",
+   "name": "BLUMOX CA 1.2 G INJ",
+   "pack": "1 vial",
+   "mrp": 148.8,
+   "composition": ""
+  },
+  {
+   "code": "BLC101",
+   "name": "BLUMOX CA375MG.TAB.",
+   "pack": "6CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC102",
+   "name": "BLUMOX CA625 TAB.",
+   "pack": "6CAP.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC88",
+   "name": "BLUMOX PLUS CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2A23A2",
+   "name": "BLUMOX-CA  FORTE DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 131.25,
+   "composition": ""
+  },
+  {
+   "code": "BLC103",
+   "name": "BLUMOX-CA DRY SYP.",
+   "pack": "30 ml",
+   "mrp": 60.94,
+   "composition": ""
+  },
+  {
+   "code": "BLC004",
+   "name": "BLUMOX-DT-250 TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC005",
+   "name": "BLUMOX-P-125 TAB.",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLULIF001",
+   "name": "BLUPRAZ TABS",
+   "pack": "1 × 15",
+   "mrp": 60.93,
+   "composition": ""
+  },
+  {
+   "code": "BLCA12",
+   "name": "BLUVIT -D3 DROPS",
+   "pack": "1 × 1 g",
+   "mrp": 79.68,
+   "composition": ""
+  },
+  {
+   "code": "BLC135",
+   "name": "BLUVIT D3 GRANUELS",
+   "pack": "1 × 1 g",
+   "mrp": 9.4,
+   "composition": ""
+  },
+  {
+   "code": "BLC139",
+   "name": "BLUVIT INJ",
+   "pack": "1 × 1 g",
+   "mrp": 32.81,
+   "composition": ""
+  },
+  {
+   "code": "BLC369",
+   "name": "BLUVIT TAB",
+   "pack": "1 × 15",
+   "mrp": 53.5,
+   "composition": ""
+  },
+  {
+   "code": "BCL231",
+   "name": "BLUVIT-CZ CHEWABLE TAB",
+   "pack": "1 × 15",
+   "mrp": 67,
+   "composition": ""
+  },
+  {
+   "code": "BLC006",
+   "name": "CEBRAN-250 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC007",
+   "name": "CEBRAN-500 TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC109",
+   "name": "CEDON  200 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 195.5,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLC107",
+   "name": "CEDON  50 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLC121",
+   "name": "CEDON  DRY SYP.",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLC108",
+   "name": "CEDON 100 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 165,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLC0105",
+   "name": "CEDON DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": 108,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLUE003",
+   "name": "CEDON PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 206.25,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLUECROOS",
+   "name": "CEDON-CV 100 SYP 30ML",
+   "pack": "1030 ml",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "BLUCEDON",
+   "name": "CEDON-CV 50 SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 114,
+   "composition": ""
+  },
+  {
+   "code": "BLC128",
+   "name": "CEDON-CV TABS",
+   "pack": "1",
+   "mrp": 335,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "BLC197",
+   "name": "CEDONE DRY SYP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC198",
+   "name": "CEDONE DS DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC127",
+   "name": "CEDONEX 1.5GM",
+   "pack": "1 × 1.5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BCL165",
+   "name": "CEDOP-P DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC200",
+   "name": "CILINIBLU-5 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC199",
+   "name": "CILNIBLU-10TB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC236",
+   "name": "DIABIZ 10MG",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUC240",
+   "name": "DIABIZ 5MG",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC621",
+   "name": "DICLOTAL -SR TAB",
+   "pack": "1 × 15",
+   "mrp": 77.06,
+   "composition": ""
+  },
+  {
+   "code": "BLC87",
+   "name": "DICLOTAL AQ INJ",
+   "pack": "1 ml",
+   "mrp": 30,
+   "composition": ""
+  },
+  {
+   "code": "BLC069",
+   "name": "DICLOTAL FORTE GEL",
+   "pack": "1 × 30 g",
+   "mrp": 128.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC82",
+   "name": "DICLOTAL INJ",
+   "pack": "3 ml",
+   "mrp": 5.42,
+   "composition": ""
+  },
+  {
+   "code": "BLC91",
+   "name": "DICLOTAL MR TAB",
+   "pack": "10",
+   "mrp": 58.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC169",
+   "name": "DICLOTAL PLUS GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DICLOSPAS",
+   "name": "DICLOTAL SPAS INJ 2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 20,
+   "composition": ""
+  },
+  {
+   "code": "BLC83",
+   "name": "DICLOTAL-FORET TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC79",
+   "name": "DICLOTAL-SP TAB",
+   "pack": "10",
+   "mrp": 55.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC0111",
+   "name": "DOLOSTAT + MR TAB",
+   "pack": "1 × 10",
+   "mrp": 59.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC0110",
+   "name": "DOLOSTAT + R CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0112",
+   "name": "DOLOSTAT-PC TAB",
+   "pack": "1",
+   "mrp": 33,
+   "composition": ""
+  },
+  {
+   "code": "BLU001",
+   "name": "DOLOSTAT-SP TAB",
+   "pack": "10",
+   "mrp": 60.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC117",
+   "name": "ENGEL 500MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE007",
+   "name": "ENGEL SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE005",
+   "name": "ENGEL-250MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "13BLUL",
+   "name": "ENGEL-250MG TABS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0113",
+   "name": "ETERNA INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 12.75,
+   "composition": ""
+  },
+  {
+   "code": "BLC86",
+   "name": "ETERNA MD 4 TAB",
+   "pack": "10",
+   "mrp": 33,
+   "composition": ""
+  },
+  {
+   "code": "BLC0114",
+   "name": "ETERNA SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 35.85,
+   "composition": ""
+  },
+  {
+   "code": "BLC80",
+   "name": "ETERNA VIAL",
+   "pack": "10 ml",
+   "mrp": 37.38,
+   "composition": ""
+  },
+  {
+   "code": "BLC053",
+   "name": "EXTACEF 200 MG TAB.",
+   "pack": "1 × 10",
+   "mrp": 93.4,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC149",
+   "name": "EXTACEF DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC89",
+   "name": "EXTACEF DS SYP",
+   "pack": "30 ml",
+   "mrp": 75,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC051",
+   "name": "EXTACEF DT 50MG TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC054",
+   "name": "EXTACEF P DRY SYP.",
+   "pack": "30 ml",
+   "mrp": 50.62,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC97",
+   "name": "EXTACEF XL 1.5GM",
+   "pack": "",
+   "mrp": 170.5,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC031",
+   "name": "EXTACEF-100-TAB.",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC039",
+   "name": "EXTACEF-125MG-INJ.",
+   "pack": "vial",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC029",
+   "name": "EXTACEF-1GM-INJ.  H",
+   "pack": "1",
+   "mrp": 66.56,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC123",
+   "name": "EXTACEF-I 1GM INJ",
+   "pack": "1 × 10 ml",
+   "mrp": 66.56,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC129",
+   "name": "EXTACEF-PLUS 200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC099",
+   "name": "EXTACEF-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC95",
+   "name": "EXTACEF-TAZO 1125MG  INJ",
+   "pack": "vial",
+   "mrp": 239,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "BLC23",
+   "name": "FAVIBLU 200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1J  MK1",
+   "name": "FAVIBLUZ-400MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC94",
+   "name": "K-GLIM M1 TAB",
+   "pack": "10",
+   "mrp": 67,
+   "composition": ""
+  },
+  {
+   "code": "BLC1256",
+   "name": "K-GLIM TRIO 1MG TAB",
+   "pack": "1 × 15",
+   "mrp": 128.43,
+   "composition": ""
+  },
+  {
+   "code": "BLC141",
+   "name": "K-GLIM TRIO 2MG",
+   "pack": "1 × 10",
+   "mrp": 169,
+   "composition": ""
+  },
+  {
+   "code": "BLC142",
+   "name": "K-GLIM-2MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC143",
+   "name": "K-GLIM-M2 TAB",
+   "pack": "1 × 15",
+   "mrp": 77,
+   "composition": ""
+  },
+  {
+   "code": "BLC191",
+   "name": "K-MET500MG  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC12",
+   "name": "K-PIO GM 1 MG TABS",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC111",
+   "name": "K-PIO-G TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0104",
+   "name": "K-PIO-GM 2MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC091",
+   "name": "K-PIO-M TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC136",
+   "name": "K-VOG-03 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC10",
+   "name": "KOLQ - TAB",
+   "pack": "10",
+   "mrp": 61.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC361",
+   "name": "KOLQ AF DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "311BBU",
+   "name": "KOLQ AF SYRUP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BL231",
+   "name": "KOLQ INHALENT",
+   "pack": "1 un",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC96",
+   "name": "KOLQ- PLUS SYP",
+   "pack": "60",
+   "mrp": 70.31,
+   "composition": ""
+  },
+  {
+   "code": "BLC097",
+   "name": "KOLQ-C SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC077",
+   "name": "KOLQ-SYRUP.",
+   "pack": "1 × 60 ml",
+   "mrp": 67,
+   "composition": ""
+  },
+  {
+   "code": "NMKL12",
+   "name": "KYGLIP -50TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM236781",
+   "name": "KYGLIP 100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM546",
+   "name": "KYGLIP-M 50TAB",
+   "pack": "1 × 10",
+   "mrp": 108,
+   "composition": ""
+  },
+  {
+   "code": "BLC070",
+   "name": "LIPONORM-10MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC071",
+   "name": "LIPONORM-40MG.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC251",
+   "name": "LIPONORM-ASP CAPS",
+   "pack": "1 × 15",
+   "mrp": 50.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC092",
+   "name": "LIPONORM-EZ TAB.",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KB21",
+   "name": "LIPONORM-F TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC072",
+   "name": "LOSTAT-25TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC073",
+   "name": "LOSTAT-50MG.TAB.",
+   "pack": "1 × 15",
+   "mrp": 58.12,
+   "composition": ""
+  },
+  {
+   "code": "BLC081",
+   "name": "LOSTAT-H TAB.",
+   "pack": "1 × 15",
+   "mrp": 76.87,
+   "composition": ""
+  },
+  {
+   "code": "BLC075",
+   "name": "MEFTAGESIC  DS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 68,
+   "composition": ""
+  },
+  {
+   "code": "BLUE077X",
+   "name": "MEFTAGESIC DS SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 84.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC0116",
+   "name": "MEFTAGESIC P TAB",
+   "pack": "1 × 10",
+   "mrp": 30,
+   "composition": ""
+  },
+  {
+   "code": "ZQB1722",
+   "name": "MEFTAGESIC TAB",
+   "pack": "1 × 10",
+   "mrp": 47,
+   "composition": ""
+  },
+  {
+   "code": "MFGS17",
+   "name": "MEFTAGESIC-P SYP 60ML",
+   "pack": "1",
+   "mrp": 53.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC09652",
+   "name": "MEFTAL FORTE JR TAB",
+   "pack": "1 × 10",
+   "mrp": 41,
+   "composition": ""
+  },
+  {
+   "code": "BLUE008",
+   "name": "MEFTAL SPAS 60ML SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 103,
+   "composition": ""
+  },
+  {
+   "code": "BLC057",
+   "name": "MEFTAL SPAS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC84",
+   "name": "MEFTAL SPAS VIAL",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC011",
+   "name": "MEFTAL SPAS-TAB.",
+   "pack": "1 × 10",
+   "mrp": 56.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC015",
+   "name": "MEFTAL-250- DT TAB",
+   "pack": "1 × 10",
+   "mrp": 21.7,
+   "composition": ""
+  },
+  {
+   "code": "BLC013",
+   "name": "MEFTAL-500-TAB.",
+   "pack": "1 × 10",
+   "mrp": 31.87,
+   "composition": ""
+  },
+  {
+   "code": "BLC019",
+   "name": "MEFTAL-FORTE TAB.",
+   "pack": "1 × 10",
+   "mrp": 47,
+   "composition": ""
+  },
+  {
+   "code": "BLC032",
+   "name": "MEFTAL-FORTE-CREAM.",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC014",
+   "name": "MEFTAL-MR-TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KKXX",
+   "name": "MEFTAL-P SYP 100ml",
+   "pack": "1 × 100 ml",
+   "mrp": 58.12,
+   "composition": ""
+  },
+  {
+   "code": "BLC026",
+   "name": "MEFTAL-P SYP.",
+   "pack": "1 × 60 ml",
+   "mrp": 34.9,
+   "composition": ""
+  },
+  {
+   "code": "BLC008",
+   "name": "MEFTAL-P-TAB.",
+   "pack": "1 × 10",
+   "mrp": 35.62,
+   "composition": ""
+  },
+  {
+   "code": "BLC001",
+   "name": "MEFTAL-SPAS DROP.",
+   "pack": "10 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "BLC016",
+   "name": "MEFTAL-SPAS-DS-TAB.",
+   "pack": "1 × 10",
+   "mrp": 63.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC020",
+   "name": "MEFTAL-SPAS-INJ.",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC056",
+   "name": "MEFTAL-TX TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MSBP",
+   "name": "MEFTALSPAS 60ML SYP",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC055",
+   "name": "MEGO INJECTION.",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC046",
+   "name": "MEGO SUBLETS TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC047",
+   "name": "MEGO XL CAPS.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC080",
+   "name": "MEGO XL INJ",
+   "pack": "1 × 2 ml",
+   "mrp": 38,
+   "composition": ""
+  },
+  {
+   "code": "BLULIF005",
+   "name": "MEGO-D3 TABS",
+   "pack": "1 × 15",
+   "mrp": 108,
+   "composition": ""
+  },
+  {
+   "code": "BLC85",
+   "name": "O-CEBRAN-OZ I.V",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC201",
+   "name": "O-CEBRAN-OZ TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE002",
+   "name": "OCEBRON-O SYP",
+   "pack": "30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC049",
+   "name": "ODIPRIL 2.5MG CAPS.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC050",
+   "name": "ODIPRIL 5 MG CAPS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC110",
+   "name": "ODIPRIL H TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC171",
+   "name": "OLMEBLU H 40 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0101",
+   "name": "OLMEBLU-20TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0100",
+   "name": "OLMEBLU-AM TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC144",
+   "name": "OLMEBLU-H 20TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC234",
+   "name": "OMEPREN -D CAP",
+   "pack": "1 × 15",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "BLC104",
+   "name": "OMEPREN-20CAP.",
+   "pack": "15 CAP.",
+   "mrp": 42.19,
+   "composition": ""
+  },
+  {
+   "code": "BLC98",
+   "name": "P-PPI 40TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLUE001",
+   "name": "P-PPI VIAL",
+   "pack": "10 ml",
+   "mrp": 54.1,
+   "composition": ""
+  },
+  {
+   "code": "BLUE004",
+   "name": "P-PPI-L CAP",
+   "pack": "1 × 10",
+   "mrp": 144,
+   "composition": ""
+  },
+  {
+   "code": "BLC090",
+   "name": "P-RD CAP",
+   "pack": "1 × 15",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC99",
+   "name": "R-PPI-L CAP",
+   "pack": "10",
+   "mrp": 144,
+   "composition": ""
+  },
+  {
+   "code": "BLC086",
+   "name": "R-RD CAP",
+   "pack": "1 × 15",
+   "mrp": 82.5,
+   "composition": ""
+  },
+  {
+   "code": "BLUCROASAS",
+   "name": "RAFTBLU SUSPENSION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "BLC0992",
+   "name": "ROVASTAT 10 TABS",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC0197",
+   "name": "S-PPI-L CAP",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC094",
+   "name": "S-RD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC90",
+   "name": "SOLITAIR TAB",
+   "pack": "10",
+   "mrp": 89.5,
+   "composition": ""
+  },
+  {
+   "code": "BLUE006",
+   "name": "SONADERM -NM CREAM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BL78965",
+   "name": "SONADERM- L CREAM",
+   "pack": "1 × 30 g",
+   "mrp": 195.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC126",
+   "name": "TENEBLU TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC2011",
+   "name": "TENEBLU-M FORTE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC2012",
+   "name": "TENEBLU-M TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC231",
+   "name": "TUSQ -DX DT TAB",
+   "pack": "1 × 10",
+   "mrp": 56.25,
+   "composition": ""
+  },
+  {
+   "code": "BLC92",
+   "name": "TUSQ DX TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLU009",
+   "name": "TUSQ LS SF SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC105",
+   "name": "TUSQ-D LOZENGE HONEY",
+   "pack": "1 × 6",
+   "mrp": 55.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC022",
+   "name": "TUSQ-D-LOZ.  ORANGE",
+   "pack": "1 × 6",
+   "mrp": 55.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC01",
+   "name": "TUSQ-DX SYP  S.F",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC023",
+   "name": "TUSQ-DX-SYP.",
+   "pack": "1 × 100 ml",
+   "mrp": 113,
+   "composition": ""
+  },
+  {
+   "code": "BLU",
+   "name": "TUSQ-LS JUNIOR 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 79.69,
+   "composition": ""
+  },
+  {
+   "code": "BLC0102",
+   "name": "TUSQ-LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 107.81,
+   "composition": ""
+  },
+  {
+   "code": "BLC002",
+   "name": "TUSQ-P  ORAL DROPS",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC093",
+   "name": "TUSQ-X SUGAR FREE SY",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC024",
+   "name": "TUSQ-X-SYP.",
+   "pack": "100 ml",
+   "mrp": 113,
+   "composition": ""
+  },
+  {
+   "code": "BLC017",
+   "name": "VEBA PLUS TAB",
+   "pack": "1 × 15",
+   "mrp": 92.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC067",
+   "name": "WOMIBAN SYP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC078",
+   "name": "WOMIBAN TAB",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLC112",
+   "name": "XSTAN -H  TAB",
+   "pack": "1",
+   "mrp": 87.5,
+   "composition": ""
+  },
+  {
+   "code": "2A1AA",
+   "name": "XSTAN-40 TAB",
+   "pack": "1 × 15",
+   "mrp": 51.56,
+   "composition": ""
+  },
+  {
+   "code": "BLC269",
+   "name": "XSTAN-AM TAB",
+   "pack": "1 × 15",
+   "mrp": 87.5,
+   "composition": ""
+  },
+  {
+   "code": "BLC181",
+   "name": "XSTAN-AMH TAB",
+   "pack": "1 × 15",
+   "mrp": 93.75,
+   "composition": ""
+  },
+  {
+   "code": "BLC170",
+   "name": "XSTAN-BETA 25 TAB",
+   "pack": "1 × 15",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "BLULIF007",
+   "name": "XSTAN-BETA 50 TAB.",
+   "pack": "1 × 15",
+   "mrp": 93.75,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

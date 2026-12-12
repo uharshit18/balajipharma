@@ -1,0 +1,583 @@
+{
+ "slug": "indoco-price-list",
+ "name": "Indoco Remedies",
+ "sheetName": "Indoco",
+ "aliases": [],
+ "products": [
+  {
+   "code": "INDCH001",
+   "name": "AGONAC-PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 78.83,
+   "composition": ""
+  },
+  {
+   "code": "INDCM01",
+   "name": "ATM XL 200SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCOM1",
+   "name": "ATM-100SUSP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCOM15",
+   "name": "ATM-XL-100SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCOM10",
+   "name": "BACTOGARD 100DT",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCM03",
+   "name": "BACTOGARD 200TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDC3",
+   "name": "BACTOGARD 50DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INCOM16",
+   "name": "BACTOGARD DROPS",
+   "pack": "1",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDC16",
+   "name": "BACTOGARD100DS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCH054",
+   "name": "BACTOROCIN OINT 5GM",
+   "pack": "15 g",
+   "mrp": 107.16,
+   "composition": ""
+  },
+  {
+   "code": "INDCH031",
+   "name": "BIDICAL-D3 SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 109.69,
+   "composition": ""
+  },
+  {
+   "code": "INDCH037",
+   "name": "BUDERAFT RESPULES",
+   "pack": "15",
+   "mrp": 51.18,
+   "composition": ""
+  },
+  {
+   "code": "INDCH038",
+   "name": "CEFTCHEK-200 DT",
+   "pack": "1 × 10",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "INDCH043",
+   "name": "CEFTICHECK 200 DT TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "INDCH020",
+   "name": "CEFTICHEK-OF TAB",
+   "pack": "1 × 10",
+   "mrp": 298.79,
+   "composition": ""
+  },
+  {
+   "code": "INDCH002",
+   "name": "CEPOROCK-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 173.9,
+   "composition": ""
+  },
+  {
+   "code": "INDCH003",
+   "name": "CEPOROCK-CV TAB",
+   "pack": "1 × 10",
+   "mrp": 363,
+   "composition": ""
+  },
+  {
+   "code": "INDCH051",
+   "name": "CETDOCO TAB",
+   "pack": "1 × 10",
+   "mrp": 19.8,
+   "composition": ""
+  },
+  {
+   "code": "INDCH044",
+   "name": "CHYMOPROVE BRD TAB",
+   "pack": "2010",
+   "mrp": 309,
+   "composition": ""
+  },
+  {
+   "code": "INDCH004",
+   "name": "CHYMOPROVE-AP TAB",
+   "pack": "1 × 10",
+   "mrp": 168,
+   "composition": ""
+  },
+  {
+   "code": "INDCH021",
+   "name": "CLAVUNOM DRY SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 64.8,
+   "composition": ""
+  },
+  {
+   "code": "INDCH052",
+   "name": "CLAVUNOM-375 TAB",
+   "pack": "1 × 10",
+   "mrp": 270,
+   "composition": ""
+  },
+  {
+   "code": "INDCH032",
+   "name": "CLAVUNOM-625",
+   "pack": "1 × 10",
+   "mrp": 196.62,
+   "composition": ""
+  },
+  {
+   "code": "INDCH053",
+   "name": "CLAVUNOM-DDS SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 169.9,
+   "composition": ""
+  },
+  {
+   "code": "INDCH055",
+   "name": "CLOTICHEK EAR DROP 5ML",
+   "pack": "15 ml",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "INDCH005",
+   "name": "CREMACHECK PLUS SYP",
+   "pack": "1 × 225 ml",
+   "mrp": 243.75,
+   "composition": ""
+  },
+  {
+   "code": "IND01",
+   "name": "CYCLOPAM DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM19",
+   "name": "CYCLOPAM SYP",
+   "pack": "1 × 30",
+   "mrp": 71,
+   "composition": ""
+  },
+  {
+   "code": "MBLP",
+   "name": "CYCLOPAM SYP 60ML",
+   "pack": "1 × 30",
+   "mrp": 101.5,
+   "composition": ""
+  },
+  {
+   "code": "COM38",
+   "name": "CYCLOPAM TAB",
+   "pack": "10",
+   "mrp": 62.5,
+   "composition": ""
+  },
+  {
+   "code": "INDCH027",
+   "name": "DECACHEK-50 INJ.",
+   "pack": "1 × 1",
+   "mrp": 362.9,
+   "composition": ""
+  },
+  {
+   "code": "INDCH028",
+   "name": "DOLOROFF-DS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 42.83,
+   "composition": ""
+  },
+  {
+   "code": "INDCH006",
+   "name": "DOXYDRUM-LB CAP",
+   "pack": "1 × 10",
+   "mrp": 128.8,
+   "composition": ""
+  },
+  {
+   "code": "INDCH007",
+   "name": "DROTADOC-M TAB",
+   "pack": "1 × 10",
+   "mrp": 131.25,
+   "composition": ""
+  },
+  {
+   "code": "INDCH039",
+   "name": "DUOGUIDE RESPULES",
+   "pack": "15",
+   "mrp": 56,
+   "composition": ""
+  },
+  {
+   "code": "INDC2",
+   "name": "E-ZINT",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCH045",
+   "name": "ENTERODOC SUSP",
+   "pack": "5105 ml",
+   "mrp": 67.5,
+   "composition": ""
+  },
+  {
+   "code": "INDCH040",
+   "name": "ETORIPOWER-90",
+   "pack": "1 × 10",
+   "mrp": 117,
+   "composition": ""
+  },
+  {
+   "code": "INDCH008",
+   "name": "ETORIPOWER-P TAB",
+   "pack": "010",
+   "mrp": 159.37,
+   "composition": ""
+  },
+  {
+   "code": "INDCH009",
+   "name": "ETORIPOWER-TH 4",
+   "pack": "1 × 10",
+   "mrp": 234.3,
+   "composition": ""
+  },
+  {
+   "code": "INDCH046",
+   "name": "EVAREN-400 CAP",
+   "pack": "2010",
+   "mrp": 56.55,
+   "composition": ""
+  },
+  {
+   "code": "INDCH010",
+   "name": "EVAREN-PLUS CAP.",
+   "pack": "1 × 10",
+   "mrp": 118.55,
+   "composition": ""
+  },
+  {
+   "code": "INDCH011",
+   "name": "FAROCHEK-300 ER TAB",
+   "pack": "1 × 6",
+   "mrp": 945,
+   "composition": ""
+  },
+  {
+   "code": "INDCH029",
+   "name": "FAROCHEK-CV TAB",
+   "pack": "1+6",
+   "mrp": 928,
+   "composition": ""
+  },
+  {
+   "code": "INDC002",
+   "name": "FEBERX PLUS DS",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCM02",
+   "name": "FEBREX CCF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDC003",
+   "name": "FEBREX PLUS DROPS",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDC001",
+   "name": "FEBREX PLUS SYP",
+   "pack": "60 ml",
+   "mrp": 115.5,
+   "composition": ""
+  },
+  {
+   "code": "INDCH033",
+   "name": "FERIGUIDE INJ 5ML",
+   "pack": "15 ml",
+   "mrp": 303.3,
+   "composition": ""
+  },
+  {
+   "code": "INDCM06",
+   "name": "FEVORIT -O DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "INDCM05",
+   "name": "FEVORIT-O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
+   "code": "INDCH022",
+   "name": "FLAMAR PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": 39.66,
+   "composition": ""
+  },
+  {
+   "code": "INDCH047",
+   "name": "FLUCOGOLD 200 TAB",
+   "pack": "5011",
+   "mrp": 18.32,
+   "composition": ""
+  },
+  {
+   "code": "INDCH041",
+   "name": "FLUCOGOLD-150",
+   "pack": "1 × 2",
+   "mrp": 25.74,
+   "composition": ""
+  },
+  {
+   "code": "INDCH042",
+   "name": "FLUCOGOLD-400",
+   "pack": "1 × 1",
+   "mrp": 31.76,
+   "composition": ""
+  },
+  {
+   "code": "INDCH048",
+   "name": "FORMOCHEK 200 CAP",
+   "pack": "1 × 30",
+   "mrp": 184,
+   "composition": ""
+  },
+  {
+   "code": "INDCH049",
+   "name": "FORMOCHEK 400 CAP",
+   "pack": "1 × 30",
+   "mrp": 224,
+   "composition": ""
+  },
+  {
+   "code": "INDCH012",
+   "name": "GABALARG-M TAB",
+   "pack": "1 × 10",
+   "mrp": 242.25,
+   "composition": ""
+  },
+  {
+   "code": "INDCH013",
+   "name": "HDXQUIN-200 TAB",
+   "pack": "1 × 15",
+   "mrp": 101.96,
+   "composition": ""
+  },
+  {
+   "code": "INDCH014",
+   "name": "IBUFLAMAR-P SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 39.8,
+   "composition": ""
+  },
+  {
+   "code": "INDCH034",
+   "name": "IBUFLAMAR-P TAB",
+   "pack": "1 × 15",
+   "mrp": 30.62,
+   "composition": ""
+  },
+  {
+   "code": "INCOM01",
+   "name": "KARVOL PLUS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL6",
+   "name": "LIGNOX 2  A INJ",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCH015",
+   "name": "LIGNOX-2  INJ",
+   "pack": "1 × 1 vail",
+   "mrp": 36.09,
+   "composition": ""
+  },
+  {
+   "code": "INDCH016",
+   "name": "LIGNOX-2  JELLY",
+   "pack": "1 × 30 g",
+   "mrp": 34.58,
+   "composition": ""
+  },
+  {
+   "code": "INDCH017",
+   "name": "LVR-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 138.6,
+   "composition": ""
+  },
+  {
+   "code": "INDCH030",
+   "name": "MISS PREGA TEST KIT",
+   "pack": "1 × 1",
+   "mrp": 84.4,
+   "composition": ""
+  },
+  {
+   "code": "INDCH024",
+   "name": "MONTULARG-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 175.27,
+   "composition": ""
+  },
+  {
+   "code": "INDCH018",
+   "name": "NIMIND PLUS GOLD TAB",
+   "pack": "1 × 10",
+   "mrp": 64.9,
+   "composition": ""
+  },
+  {
+   "code": "INDCH050",
+   "name": "OFLOREN SUSP 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": 51.56,
+   "composition": ""
+  },
+  {
+   "code": "INDC",
+   "name": "OFLOREN-200 TAB",
+   "pack": "1 × 10",
+   "mrp": 64.85,
+   "composition": ""
+  },
+  {
+   "code": "INDCH025",
+   "name": "OFLOREN-OZ TAB",
+   "pack": "1 × 10",
+   "mrp": 130.97,
+   "composition": ""
+  },
+  {
+   "code": "INDC01",
+   "name": "OTOREX EAR DROPS",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNML1",
+   "name": "OXIPOD -200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
+   "code": "INDCH035",
+   "name": "PRAZTAC-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 150.56,
+   "composition": ""
+  },
+  {
+   "code": "INDCH036",
+   "name": "REFLXZOL DSR CAP",
+   "pack": "1 × 10",
+   "mrp": 129.85,
+   "composition": ""
+  },
+  {
+   "code": "INDCV",
+   "name": "SEVELATUM-400 TAB",
+   "pack": "1 × 10",
+   "mrp": 276.56,
+   "composition": ""
+  },
+  {
+   "code": "INDCH019",
+   "name": "SEVELATUM-800 TAB",
+   "pack": "1 × 10",
+   "mrp": 421.88,
+   "composition": ""
+  },
+  {
+   "code": "INCM01",
+   "name": "TRIZ SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 42.21,
+   "composition": ""
+  },
+  {
+   "code": "INDCM12",
+   "name": "TRIZ TAB",
+   "pack": "1 × 10",
+   "mrp": 20.05,
+   "composition": ""
+  },
+  {
+   "code": "INDCOM2",
+   "name": "TUSPEL-PX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INDCH026",
+   "name": "TUSSOL-DX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 122.3,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

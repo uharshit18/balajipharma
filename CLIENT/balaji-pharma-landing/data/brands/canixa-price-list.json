@@ -1,0 +1,968 @@
+{
+ "slug": "canixa-price-list",
+ "name": "Canixa Pharma",
+ "sheetName": "Canixa",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CANIXA3004",
+   "name": "ACZIT SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 990,
+   "composition": ""
+  },
+  {
+   "code": "CJFJW",
+   "name": "AGE-Q UNDER EYE CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 1900,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA AVERZ",
+   "name": "AVERZINE -25 TAB",
+   "pack": "1 × 15",
+   "mrp": 78,
+   "composition": ""
+  },
+  {
+   "code": "CAN037",
+   "name": "AVERZINE LOTION",
+   "pack": "1 × 75 ml",
+   "mrp": 395,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA23",
+   "name": "AVERZINE SR 50",
+   "pack": "1 × 15",
+   "mrp": 173.44,
+   "composition": ""
+  },
+  {
+   "code": "CAN048",
+   "name": "AVERZINE SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 88,
+   "composition": ""
+  },
+  {
+   "code": "CAN341",
+   "name": "AZIMIC-500 TAB",
+   "pack": "15",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "CAN004",
+   "name": "BENZONIX GEL WASH 60GM",
+   "pack": "20 g",
+   "mrp": 276,
+   "composition": ""
+  },
+  {
+   "code": "CAN039",
+   "name": "CIOLOA SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 305,
+   "composition": ""
+  },
+  {
+   "code": "CAN005",
+   "name": "CLINXA A GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN006",
+   "name": "CLINXA GEL",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA001",
+   "name": "CURIZMOIST LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 434,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA X",
+   "name": "CURLZ-F 5",
+   "pack": "1 × 60 ml",
+   "mrp": 875,
+   "composition": ""
+  },
+  {
+   "code": "CANIXANEW",
+   "name": "CURLZFIN TAB",
+   "pack": "1 × 10",
+   "mrp": 88,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA",
+   "name": "CURLZMIN-AT 2  LATION 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 539.06,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA2",
+   "name": "CURLZMIN-AT 5  LOTION 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 920,
+   "composition": ""
+  },
+  {
+   "code": "CAN032",
+   "name": "CURLZPEP",
+   "pack": "1 × 060",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN023",
+   "name": "CURLZVIT TAB",
+   "pack": "10",
+   "mrp": 179,
+   "composition": ""
+  },
+  {
+   "code": "CANCUT01",
+   "name": "CUTINIX CLEANSER",
+   "pack": "1 × 100 ml",
+   "mrp": 292,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3008",
+   "name": "CUTINIX CREAM 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 363,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3009",
+   "name": "CUTINIX LOTION 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 330,
+   "composition": ""
+  },
+  {
+   "code": "CAN007",
+   "name": "CUVIA AQUA GEL",
+   "pack": "50 g",
+   "mrp": 299,
+   "composition": ""
+  },
+  {
+   "code": "D2EDC",
+   "name": "CUVIA ULTRA SUNSCREEN GEL 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 795,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA1",
+   "name": "CUVIA-XL 50GM CREAM",
+   "pack": "1 × 50 g",
+   "mrp": 660,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3005",
+   "name": "DREMZ PLUS CREAM 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 599,
+   "composition": ""
+  },
+  {
+   "code": "CAN024",
+   "name": "DREMZ ULTRA",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "00CANIXA",
+   "name": "DUTAVERSE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN043",
+   "name": "EZIMET CR -10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN044",
+   "name": "EZIMET CR 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 270,
+   "composition": ""
+  },
+  {
+   "code": "CAN045",
+   "name": "EZIMET F CREAM  15GM",
+   "pack": "1 × 15 g",
+   "mrp": 275,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3007",
+   "name": "EZYZONE CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 98,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3006",
+   "name": "EZYZONE-M CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 131,
+   "composition": ""
+  },
+  {
+   "code": "CAN236",
+   "name": "FACEMOIST CREAM 60GM",
+   "pack": "1 × 60 g",
+   "mrp": 540,
+   "composition": ""
+  },
+  {
+   "code": "CNM3269",
+   "name": "FACEMOIST RES-Q NIGHT SERUM",
+   "pack": "1 × 30 ml",
+   "mrp": 1390,
+   "composition": ""
+  },
+  {
+   "code": "CAN049",
+   "name": "FENIXA ORAL SUSP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 174,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA 2",
+   "name": "FENIXA-120MG TAB",
+   "pack": "1 × 10",
+   "mrp": 131,
+   "composition": ""
+  },
+  {
+   "code": "CAN2",
+   "name": "FENTIDERM CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 276.56,
+   "composition": ""
+  },
+  {
+   "code": "CAN621",
+   "name": "FUZINIX CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 103,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA255",
+   "name": "GLOWRIANCE CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 975,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL96",
+   "name": "GLOWRIANCE F W 100ML",
+   "pack": "1",
+   "mrp": 420,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA121",
+   "name": "GREVIVE HAIR SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 825,
+   "composition": ""
+  },
+  {
+   "code": "CAN332",
+   "name": "GREVIVE HUE HAIR COLOR  BLACK",
+   "pack": "1 × 120 g",
+   "mrp": 1200,
+   "composition": ""
+  },
+  {
+   "code": "CAN2322",
+   "name": "GREVIVE HUE HAIR COLOR  DARK BROWN",
+   "pack": "1 × 120 g",
+   "mrp": 1200,
+   "composition": ""
+  },
+  {
+   "code": "CNM5629",
+   "name": "HALONEXT 3S LOTION",
+   "pack": "1 × 10",
+   "mrp": 293,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA 66",
+   "name": "HALONEXT CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "FFF",
+   "name": "HALONEXT LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "22S2S",
+   "name": "HALONEXT OINTMENT 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "DQDQ",
+   "name": "HALONEXT S OINT.30GM",
+   "pack": "1 × 30 g",
+   "mrp": 320,
+   "composition": ""
+  },
+  {
+   "code": "SQ2S",
+   "name": "HALONEXT-3S OINTMENT 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 293,
+   "composition": ""
+  },
+  {
+   "code": "CAN028",
+   "name": "IMOGRAF FORTE 10GM",
+   "pack": "10 g",
+   "mrp": 339,
+   "composition": ""
+  },
+  {
+   "code": "CAN057",
+   "name": "IMOGRAF FORTE LOTION",
+   "pack": "1 × 20 ml",
+   "mrp": 639,
+   "composition": ""
+  },
+  {
+   "code": "CAN035",
+   "name": "IMOGRAF OINTMENT  10GM",
+   "pack": "1 × 10 g",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
+   "code": "CANI2333",
+   "name": "IMOJAC-5 TAB",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA NEW 1",
+   "name": "IMOJAC-XR TAB",
+   "pack": "1 × 10",
+   "mrp": 263,
+   "composition": ""
+  },
+  {
+   "code": "CAN054",
+   "name": "IMOPRIMNE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANICXA1",
+   "name": "IMOTRAX-2.5MG",
+   "pack": "1 × 10",
+   "mrp": 53,
+   "composition": ""
+  },
+  {
+   "code": "CAN041",
+   "name": "ITIN 12 TAB",
+   "pack": "1 × 2 tab",
+   "mrp": 59.06,
+   "composition": ""
+  },
+  {
+   "code": "CAN040",
+   "name": "ITIN 6 TAB",
+   "pack": "1 × 2 tab",
+   "mrp": 42,
+   "composition": ""
+  },
+  {
+   "code": "01CANIXA",
+   "name": "ITIN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 174,
+   "composition": ""
+  },
+  {
+   "code": "CAN633",
+   "name": "ITIN SHAMPOO 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": 149,
+   "composition": ""
+  },
+  {
+   "code": "CAN009",
+   "name": "ITIN-A FORTE",
+   "pack": "8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN008",
+   "name": "ITIN-A TAB",
+   "pack": "8",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNANI2",
+   "name": "LAMIFIN BODY LOTION 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 281,
+   "composition": ""
+  },
+  {
+   "code": "CAN010",
+   "name": "LAMIFIN CREAM",
+   "pack": "20 g",
+   "mrp": 167,
+   "composition": ""
+  },
+  {
+   "code": "CAN012",
+   "name": "LAMIFIN POWDER",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN011",
+   "name": "LAMIFIN TAB",
+   "pack": "10",
+   "mrp": 212,
+   "composition": ""
+  },
+  {
+   "code": "CAN027",
+   "name": "LEJET M TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN026",
+   "name": "LEJET TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN020",
+   "name": "LEZET M TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN019",
+   "name": "LEZET TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN241",
+   "name": "LIQUET-ULTRA GEL",
+   "pack": "1 × 15 g",
+   "mrp": 725,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3002",
+   "name": "LOGICORT-6",
+   "pack": "1 × 10",
+   "mrp": 140.63,
+   "composition": ""
+  },
+  {
+   "code": "CANS2SHMP",
+   "name": "LOGIDRUF ANTI-DANDRUFF SHAMPOO",
+   "pack": "1 × 100 ml",
+   "mrp": 405,
+   "composition": ""
+  },
+  {
+   "code": "CXA23",
+   "name": "LOGIDRUF SEL SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 402,
+   "composition": ""
+  },
+  {
+   "code": "CAN018",
+   "name": "LOGIDRUF-S SOLUTION 100ML",
+   "pack": "100 ml",
+   "mrp": 360,
+   "composition": ""
+  },
+  {
+   "code": "CAN51",
+   "name": "LOGIDRUG SEL PV 100 ML",
+   "pack": "1 × 100 ml",
+   "mrp": 427,
+   "composition": ""
+  },
+  {
+   "code": "CAN61",
+   "name": "LOGIFEEL CREAM 50 GM",
+   "pack": "1 × 50 g",
+   "mrp": 387,
+   "composition": ""
+  },
+  {
+   "code": "CAN033",
+   "name": "LOGIFEEL IMF",
+   "pack": "1",
+   "mrp": 400,
+   "composition": ""
+  },
+  {
+   "code": "CAN051",
+   "name": "LOGIFEEL MOISTURISING LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": 330,
+   "composition": ""
+  },
+  {
+   "code": "CUV367",
+   "name": "LOGIFEEL MOISTURISING250ML",
+   "pack": "1 × 250 ml",
+   "mrp": 520,
+   "composition": ""
+  },
+  {
+   "code": "QS2",
+   "name": "LOGIGRIS-500 TAB",
+   "pack": "1 × 10",
+   "mrp": 171,
+   "composition": ""
+  },
+  {
+   "code": "CAN003",
+   "name": "LOGIHAIR CAP",
+   "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN0962",
+   "name": "LOGIHAIR MEN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN0923",
+   "name": "LOGIHAIR WOMEN TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "CAN013",
+   "name": "LOGISIL CAP",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANIXAS2",
+   "name": "LOGIVIR-800 DT",
+   "pack": "15",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "CNM8546",
+   "name": "LOZISOFT LOTION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "CAN025",
+   "name": "LOZISOFT SOAP",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN232",
+   "name": "LOZISOFT-PG CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 360,
+   "composition": ""
+  },
+  {
+   "code": "CAN014",
+   "name": "LOZIVATE CR",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN015",
+   "name": "LOZIVATE F 15GM",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN016",
+   "name": "LOZIVATE MF OINTMENT",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN017",
+   "name": "LOZIVATE S CR",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH742",
+   "name": "LOZIVATE-MF XL OINT MENT",
+   "pack": "1 × 60 g",
+   "mrp": 283,
+   "composition": ""
+  },
+  {
+   "code": "CAN23",
+   "name": "LULICLINZ CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3",
+   "name": "LULICLINZ-XL CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 283,
+   "composition": ""
+  },
+  {
+   "code": "11CANIIXA",
+   "name": "LUTIDERM-E CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 311,
+   "composition": ""
+  },
+  {
+   "code": "CAN046",
+   "name": "MHG LOTION  3ML",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANMHG",
+   "name": "MHG LOTION 6ML",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN050",
+   "name": "MYCOCLIN -B CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 237,
+   "composition": ""
+  },
+  {
+   "code": "CAN047",
+   "name": "MYCOCLIN 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN030",
+   "name": "MYCOCLIN LOTION",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEMDXK",
+   "name": "MYCOCLIN MOUTH PAINT 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
+   "code": "CAN231",
+   "name": "MYCOCLIN SHAMPOO 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 360,
+   "composition": ""
+  },
+  {
+   "code": "CAN042",
+   "name": "MYCOCLIN VT TAB",
+   "pack": "1 × 1 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN056",
+   "name": "NIXICLIN  CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 335,
+   "composition": ""
+  },
+  {
+   "code": "30NCA",
+   "name": "NIXICLIN-XL",
+   "pack": "1 × 50 g",
+   "mrp": 420,
+   "composition": ""
+  },
+  {
+   "code": "CAN031",
+   "name": "NIXIDOX CAP",
+   "pack": "10 × 1",
+   "mrp": 102,
+   "composition": ""
+  },
+  {
+   "code": "CAN021",
+   "name": "NIXIPER CREAM",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN022",
+   "name": "NIXIPER LOTION 5",
+   "pack": "100 ml",
+   "mrp": 104,
+   "composition": ""
+  },
+  {
+   "code": "SHOPCANIXA",
+   "name": "NIXIPER SOAP 75GM",
+   "pack": "1 × 75 g",
+   "mrp": 98,
+   "composition": ""
+  },
+  {
+   "code": "CAN12",
+   "name": "NIXITRAL ED -130CAP",
+   "pack": "1 × 10",
+   "mrp": 255,
+   "composition": ""
+  },
+  {
+   "code": "11",
+   "name": "NIZOCLIN CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3003",
+   "name": "NIZOCLIN SOAP",
+   "pack": "1 × 100 g",
+   "mrp": 176,
+   "composition": ""
+  },
+  {
+   "code": "CAN062",
+   "name": "PIMOVATE CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 875,
+   "composition": ""
+  },
+  {
+   "code": "CAN62",
+   "name": "SAFENIX CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 170,
+   "composition": ""
+  },
+  {
+   "code": "CML56989",
+   "name": "SAFENIX LOTION  30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 155,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA NEW1",
+   "name": "SAFERET-10",
+   "pack": "1 × 10",
+   "mrp": 133,
+   "composition": ""
+  },
+  {
+   "code": "CAN002",
+   "name": "SAFERET-20 TAB",
+   "pack": "10",
+   "mrp": 163,
+   "composition": ""
+  },
+  {
+   "code": "CAN001",
+   "name": "SAFERET-30",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "3E2D",
+   "name": "SAFERET-5",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNMKL1",
+   "name": "TOFASURE -5 TAB",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA123",
+   "name": "TOFASURE -XR TAB",
+   "pack": "1 × 10",
+   "mrp": 263,
+   "composition": ""
+  },
+  {
+   "code": "CAN055",
+   "name": "TYRODIN CREAMY LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 825,
+   "composition": ""
+  },
+  {
+   "code": "25FF",
+   "name": "TYRODIN FACE SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 890,
+   "composition": ""
+  },
+  {
+   "code": "CAN034",
+   "name": "TYRODIN FSR",
+   "pack": "1 × 10",
+   "mrp": 171,
+   "composition": ""
+  },
+  {
+   "code": "CAN569",
+   "name": "TYRODINE CREAM",
+   "pack": "1 × 20 g",
+   "mrp": 445,
+   "composition": ""
+  },
+  {
+   "code": "CAN029",
+   "name": "TYRODINE TAB",
+   "pack": "10",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "CANIXA3001",
+   "name": "UBEST-20 TAB",
+   "pack": "1 × 10",
+   "mrp": 140.63,
+   "composition": ""
+  },
+  {
+   "code": "CAN052",
+   "name": "VALANIX-1000",
+   "pack": "1 × 3",
+   "mrp": 255,
+   "composition": ""
+  },
+  {
+   "code": "2QQQ2",
+   "name": "VITACYTE TAB",
+   "pack": "1 × 15",
+   "mrp": 320,
+   "composition": ""
+  },
+  {
+   "code": "CUV369",
+   "name": "ZITCARE CLEANSER 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 363,
+   "composition": ""
+  },
+  {
+   "code": "CAN24",
+   "name": "ZITCARE FOAM WASH 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 395,
+   "composition": ""
+  },
+  {
+   "code": "CAN036",
+   "name": "ZITCARE FORTE CAP",
+   "pack": "1 × 15",
+   "mrp": 107,
+   "composition": ""
+  },
+  {
+   "code": "CAN",
+   "name": "ZITCARE S GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": 245,
+   "composition": ""
+  },
+  {
+   "code": "CAN053",
+   "name": "ZITMOIST GEL  DRUG",
+   "pack": "1 × 50 g",
+   "mrp": 415,
+   "composition": ""
+  },
+  {
+   "code": "CABNL2",
+   "name": "ZIVINIX HC CAP",
+   "pack": "1 × 30",
+   "mrp": 389,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

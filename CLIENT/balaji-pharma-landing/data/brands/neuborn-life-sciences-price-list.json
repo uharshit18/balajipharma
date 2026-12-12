@@ -1,0 +1,828 @@
+{
+ "slug": "neuborn-life-sciences-price-list",
+ "name": "Neuborn Life Sciences",
+ "sheetName": "Neuborn Life Sciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "NEUBLFS024",
+   "name": "ARTCEF-O TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS013",
+   "name": "ASTHABORN -BUDI",
+   "pack": "15",
+   "mrp": 127.13,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS007",
+   "name": "ASTHABORN -DX SYP",
+   "pack": "1 × 100 ml",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS032",
+   "name": "ASTHABORN -LB RESPULES",
+   "pack": "52 ml",
+   "mrp": 234.4,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS012",
+   "name": "ASTHABORN -LEVO",
+   "pack": "1 × 5",
+   "mrp": 185,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS010",
+   "name": "ASTHABORN -LS 100 ML",
+   "pack": "1 × 100 ml",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS009",
+   "name": "ASTHABORN -LS DROP",
+   "pack": "1 × 30 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS008",
+   "name": "ASTHABORN -LS JUNIOR SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 82,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS011",
+   "name": "ASTHABORN -NS",
+   "pack": "14 ML REP",
+   "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS083",
+   "name": "ASTHABORN SYP",
+   "pack": "1",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS023",
+   "name": "AZB 500MG TAB",
+   "pack": "15",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS067",
+   "name": "AZB-250",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "12SHS055",
+   "name": "BBORN-C TAB",
+   "pack": "1 × 10",
+   "mrp": 70.31,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS076",
+   "name": "BENZOFORCE GEL 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS105",
+   "name": "BENZOFORCE MOUTH WASH 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS057",
+   "name": "BKT-DT TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS095",
+   "name": "BORNTEARS DROP",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS110",
+   "name": "CALCIBORN ONE SHOT 1 4",
+   "pack": "1 × 4",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS106",
+   "name": "CALCIBORN SUSP.200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 112.5,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS028",
+   "name": "CALCIBORN TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS034",
+   "name": "CALCIBORN-D3 DROP",
+   "pack": "1 × 30 ml",
+   "mrp": 112,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS077",
+   "name": "DDBORN-50MG",
+   "pack": "1 × 10",
+   "mrp": 175,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS051",
+   "name": "DOXIBORN TAB",
+   "pack": "1 × 30",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS052",
+   "name": "DOXIBORN-F",
+   "pack": "1 × 10",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS030",
+   "name": "ESOBORN-L CAP",
+   "pack": "1 × 10",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS029",
+   "name": "ESOBORN-RD CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS070",
+   "name": "ETONIL-400ER",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS111",
+   "name": "FLORICON-100",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS089",
+   "name": "FLORICON-200",
+   "pack": "1 × 10",
+   "mrp": 275,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS101",
+   "name": "FOXIZINE-10",
+   "pack": "1 × 10",
+   "mrp": 50,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS069",
+   "name": "FOXIZINE-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS066",
+   "name": "FURIC-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS072",
+   "name": "GASTRO-20 TAB",
+   "pack": "1 × 10",
+   "mrp": 99,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS022",
+   "name": "GASTRO-DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS068",
+   "name": "GASTRO-LS CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS098",
+   "name": "HTREX-10 TAB",
+   "pack": "1 × 15",
+   "mrp": 65,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS039",
+   "name": "HTREX-25MG TAB",
+   "pack": "1 × 15 tab",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS047",
+   "name": "HTREX-DROPS 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS049",
+   "name": "LIZOSAFE DRY SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS036",
+   "name": "LIZOSAFE TAB",
+   "pack": "1 × 10",
+   "mrp": 383,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS074",
+   "name": "MF-100 SUS.60ML",
+   "pack": "1-60ML",
+   "mrp": 35.9,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS071",
+   "name": "MF-100DT TAB",
+   "pack": "1 × 10",
+   "mrp": 46.88,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS005",
+   "name": "MF-P SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 78,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS006",
+   "name": "MF-P50 SYP",
+   "pack": "1 × 60 ml",
+   "mrp": 72,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS061",
+   "name": "MF-PLUS",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS114",
+   "name": "MF-PLUS INJ.2ML",
+   "pack": "1 × 2 ml",
+   "mrp": 29.9,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS050",
+   "name": "MOXIBORN-400",
+   "pack": "1 × 10",
+   "mrp": 277.5,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS093",
+   "name": "MOXIBORN-5ML DROP",
+   "pack": "15 ml",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS094",
+   "name": "MOXIBORN-D EYE DROP",
+   "pack": "15 ml",
+   "mrp": 102.19,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS079",
+   "name": "MYCOSAFE CREAM",
+   "pack": "1 × 15 g",
+   "mrp": 85,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS053",
+   "name": "MYXPOL-C",
+   "pack": "15 ml",
+   "mrp": 84.38,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS112",
+   "name": "MYXPOL-D DROPS",
+   "pack": "15 ml",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS080",
+   "name": "NABBORN-D 250",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS088",
+   "name": "NABBORN-D 500",
+   "pack": "1 × 10",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS046",
+   "name": "NAPCORT SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 92.81,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS042",
+   "name": "NAPCORT-6MG TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS063",
+   "name": "NELOZ-DSR  CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS086",
+   "name": "NELOZ-HP KIT",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS085",
+   "name": "NELOZ-IV INJ",
+   "pack": "1 × 10 ml",
+   "mrp": 53.85,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS103",
+   "name": "NEOCRAL- O SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 120.94,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS091",
+   "name": "NEOCYP SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 160,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS099",
+   "name": "NEOFER XT DROP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS064",
+   "name": "NEOFER XT SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS027",
+   "name": "NEOFER-XT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS078",
+   "name": "NEOLID TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS113",
+   "name": "NEUBOLAX 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 299,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS016",
+   "name": "NEUCYP DROP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS017",
+   "name": "NEUGUT -S SACHET",
+   "pack": "1 × 1 g",
+   "mrp": 39.38,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS102",
+   "name": "NEUGUT CAP DRUG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS056",
+   "name": "NEUGUT-S SACHET 1GM",
+   "pack": "1 × 1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS025",
+   "name": "NEUMOL-P TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS026",
+   "name": "NEUMOL-SP TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS109",
+   "name": "NEUXOL-FM TAB",
+   "pack": "1 × 10",
+   "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS092",
+   "name": "NEWPEP DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS097",
+   "name": "NEWPEP SYP 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS108",
+   "name": "NFURONTOIN-SR TAB",
+   "pack": "1 × 10",
+   "mrp": 86.5,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS096",
+   "name": "OKFLO-0.4 TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS107",
+   "name": "OKFLO-8 CAP",
+   "pack": "1 × 10",
+   "mrp": 175,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS043",
+   "name": "OKFLO-D8 CAP",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS065",
+   "name": "ONDAACURE-MD INJ",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS001",
+   "name": "ONDACURE SYP",
+   "pack": "1 × 30 ml",
+   "mrp": 45,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS084",
+   "name": "ONDACURE-MD INJ",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS060",
+   "name": "ONDACURE-MD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 55.23,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS082",
+   "name": "POLYGERMINA GG DUO SACHET",
+   "pack": "1-10",
+   "mrp": 52,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS031",
+   "name": "POLYGERMINA SUSP",
+   "pack": "15 ml",
+   "mrp": 50,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS041",
+   "name": "PREGABORN-SR",
+   "pack": "1 × 10",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS038",
+   "name": "RISOGOOD",
+   "pack": "1 × 4",
+   "mrp": 200,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS045",
+   "name": "SILIBORN-L 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "NABA033",
+   "name": "TRIPTOGESIC  GEL 30GM",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NABA043",
+   "name": "TRIPTOGESIC -MR TAB",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS019",
+   "name": "TRIPTOGESIC AQ INJ",
+   "pack": "1 × 1 ml",
+   "mrp": 30,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS018",
+   "name": "TRIPTOGESIC TAB",
+   "pack": "1 × 10",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS062",
+   "name": "TRIPTONAC-AB TAB",
+   "pack": "1 × 10",
+   "mrp": 199,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS090",
+   "name": "URSOBORN SYRUP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 349,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS104",
+   "name": "URSOBORN-150",
+   "pack": "1 × 10",
+   "mrp": 320,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS081",
+   "name": "URSOBORN-300 TAB",
+   "pack": "1 × 10",
+   "mrp": 550,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH365",
+   "name": "VEGCLEAN CAP",
+   "pack": "1 × 3",
+   "mrp": 113.44,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS015",
+   "name": "VITSOON -200ML SYP",
+   "pack": "1 × 200 ml",
+   "mrp": 164.06,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS100",
+   "name": "VITSOON CAP.",
+   "pack": "1 × 10",
+   "mrp": 99,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS014",
+   "name": "VITSOON DROP",
+   "pack": "1 × 30 ml",
+   "mrp": 71.18,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS055",
+   "name": "VOTRIZ COLD -AF SYP 60ML",
+   "pack": "1-60ML",
+   "mrp": 84.37,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS054",
+   "name": "VOTRIZ COLD AF DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS073",
+   "name": "VOTRIZ COLD DROP 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS021",
+   "name": "VOTRIZ COLD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS037",
+   "name": "VOTRIZ-3D TAB",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS035",
+   "name": "VOTRIZ-COLD 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 80,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS004",
+   "name": "VOTRIZ-ER DROP",
+   "pack": "15 ml",
+   "mrp": 79.69,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS058",
+   "name": "VOTRIZ-M KID TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS003",
+   "name": "VOTRIZ-M SUSP",
+   "pack": "1 × 1",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS040",
+   "name": "VOTRIZ-M TAB .",
+   "pack": "1 × 10",
+   "mrp": 170,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS002",
+   "name": "VOTRIZ-N 20ML SPRAY",
+   "pack": "1 × 20 ml",
+   "mrp": 68,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS075",
+   "name": "VOTRIZ-WAX DROP",
+   "pack": "1 × 15 ml",
+   "mrp": 79,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS048",
+   "name": "VOTRIZ-X 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": 66,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS087",
+   "name": "ZINCOMUCH  DROP 30ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS033",
+   "name": "ZINCOMUCH SYP.100ML",
+   "pack": "100",
+   "mrp": 102.19,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS020",
+   "name": "ZOCIDOM",
+   "pack": "1 × 10 tab",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "NEUBLFS059",
+   "name": "ZOCIDOM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}

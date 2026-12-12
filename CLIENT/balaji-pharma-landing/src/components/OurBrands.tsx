@@ -210,7 +210,7 @@ const OurBrands: React.FC = () => {
                                     {results.brands.map((brand) => (
                                         <Link
                                             key={brand.sheetName || brand.companyName}
-                                            to={`/wholesale-medicines/pharmaceutical-brands/${createBrandSlug(brand.companyName)}`}
+                                            to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug || createBrandSlug(brand.companyName)}`}
                                             className="block h-full"
                                         >
                                             <Card className="h-full flex flex-col items-center justify-between !p-5 group cursor-pointer border-slate-200">
@@ -301,11 +301,13 @@ const OurBrands: React.FC = () => {
                                                             );
                                                         })()}
                                                     </div>
+                                                    {product.brandSlug && (
                                                     <Link to={`/wholesale-medicines/pharmaceutical-brands/${product.brandSlug}`} className="flex-1">
                                                         <Button variant="secondary" fullWidth size="sm">
                                                             Pricelist
                                                         </Button>
                                                     </Link>
+                                                    )}
                                                 </div>
                                             </Card>
                                         ))}

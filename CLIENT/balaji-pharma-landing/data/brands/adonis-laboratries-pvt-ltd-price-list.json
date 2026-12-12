@@ -1,0 +1,205 @@
+{
+ "slug": "adonis-laboratries-pvt-ltd-price-list",
+ "name": "Adonis Laboratries Pvt Ltd",
+ "sheetName": "Adonis Laboratries Pvt Ltd",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ADO028",
+   "name": "2VIT -CZ TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO020",
+   "name": "AMINOGLOBIN TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO014",
+   "name": "AMINOGLOBIN XT SYP",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO008",
+   "name": "ARDEN -JR TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO029",
+   "name": "ARDEN 250TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO018",
+   "name": "ARDEN 325 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO007",
+   "name": "ARDEN 500TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO006",
+   "name": "ARDEN 650TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO004",
+   "name": "ARDEN A TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO001",
+   "name": "ARDEN MF SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO030",
+   "name": "ARDEN SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO011",
+   "name": "COLDAID -TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO012",
+   "name": "COLDAID SUSP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO021",
+   "name": "CONIDERM 200 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO009",
+   "name": "CONIDERM L OINT",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO024",
+   "name": "CONIDERM MX CREAM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO027",
+   "name": "DP 7 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO017",
+   "name": "KUBIK -DSR CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO015",
+   "name": "LEMOAID  Tab",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO025",
+   "name": "LEMOAID JUNIOR SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO022",
+   "name": "LORAMYL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO023",
+   "name": "ORT+ TAB",
+   "pack": "1 pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO019",
+   "name": "SERVI BABY PLUS SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO016",
+   "name": "SERVIL  D NEW SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO010",
+   "name": "SERVIL BABY LS DROP",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO002",
+   "name": "SERVIL JUNIOR NEW",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO003",
+   "name": "SERVIL LS JUNIOR",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO013",
+   "name": "SERVIL LS SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-12T13:17:40.697Z"
+}
