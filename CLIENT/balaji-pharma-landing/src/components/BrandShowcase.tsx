@@ -2,24 +2,22 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { getOptimizedLogoUrl } from '../utils/imageProxy';
 
-interface BrandCardProps {
-  brand: { name: string; logo: string };
-}
+// slug = the brand's data file in data/brands (its page URL); logo = the copy in public/brands.
+type ShowcaseBrand = { name: string; slug: string; logo: string };
 
-const createBrandSlug = (brandName: string) => {
-  return brandName.toLowerCase().replace(/[^a-z0-9]+/g, '-') + '-price-list';
-};
+interface BrandCardProps {
+  brand: ShowcaseBrand;
+}
 
 const BrandCard: React.FC<BrandCardProps> = ({ brand }) => {
   // Logic to enlarge specific small logos
   const shouldScaleUp = brand.name.includes("Indchemie") || brand.name.includes("Unimarck");
-  const slug = createBrandSlug(brand.name);
 
   // Optimize: Resize to 200px width (retina ready for 100px display) and webp
   const optimizedLogo = getOptimizedLogoUrl(brand.logo, 200);
 
   return (
-    <Link to={`/wholesale-medicines/pharmaceutical-brands/${slug}`} className="block">
+    <Link to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`} className="block">
       <div className="w-[180px] h-28 mx-6 flex-shrink-0 flex items-center justify-center p-4 bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-blue-100 transition-all duration-300 group cursor-pointer">
         <img
           src={optimizedLogo}
@@ -39,7 +37,7 @@ const BrandCard: React.FC<BrandCardProps> = ({ brand }) => {
   );
 };
 
-const MarqueeRow: React.FC<{ brands: { name: string; logo: string }[], reverse?: boolean }> = ({ brands, reverse = false }) => {
+const MarqueeRow: React.FC<{ brands: ShowcaseBrand[], reverse?: boolean }> = ({ brands, reverse = false }) => {
   return (
     <div className="flex overflow-hidden select-none w-full mb-8">
       <div className={`flex shrink-0 items-center justify-around min-w-full gap-12 ${reverse ? 'animate-marquee-reverse' : 'animate-marquee'}`}>
@@ -58,36 +56,36 @@ const MarqueeRow: React.FC<{ brands: { name: string; logo: string }[], reverse?:
 
 export const BrandShowcase: React.FC = () => {
   // ... brands array ...
-  const allBrands = [
+  const allBrands: ShowcaseBrand[] = [
     // Original Brands
-    { name: "Sun Pharma", logo: "https://upload.wikimedia.org/wikipedia/en/5/50/Sun_Pharma_logo.svg" },
-    { name: "Dr. Reddy’s", logo: "https://baselarea.swiss//wp-content/uploads/2020/06/dr-reddys-logo.jpg" },
-    { name: "Cipla", logo: "https://upload.wikimedia.org/wikipedia/commons/b/be/Cipla_logo.svg" },
-    { name: "Mankind", logo: "https://i0.wp.com/spicyip.com/wp-content/uploads/2025/08/image-34.png?resize=1024%2C560&ssl=1" },
-    { name: "Zydus", logo: "https://upload.wikimedia.org/wikipedia/en/thumb/0/0f/Zydus_Lifesciences.svg/1200px-Zydus_Lifesciences.svg.png" },
-    { name: "Torrent", logo: "https://images.cnbctv18.com/uploads/2024/06/torrent-pharma-logo-2024-06-0bef5070e6f7acf2072a9951f836938f-780x438.jpg" },
-    { name: "Glenmark", logo: "https://upload.wikimedia.org/wikipedia/en/6/62/Glenmark_Pharmaceuticals_logo.png" },
-    { name: "Abbott", logo: "https://www.molecular.abbott/etc.clientlibs/abbott-platform/clientlibs/clientlib-site/resources/images/abbott-logo.png" },
-    { name: "GSK", logo: "https://corporatewatch.org/wp-content/uploads/2017/10/Glaxo-SmithKline-PLC_company_logo.jpg" },
-    { name: "Pfizer", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL16DdYjx1f8fvx9eUFGRd7zMJ7WQOcJ4WuQ&s" },
-    { name: "Intas", logo: "https://static.capitalgroup.com/content/dam/cgc/shared-content/images/private-markets/portfolio-images/Intas.cq5dam.web.1280.1280%20copy.png" },
-    { name: "Aristo", logo: "https://medicaldialogues.in/h-upload/2022/09/09/185303-aristo-logo.webp" },
+    { name: "Sun Pharma", slug: "sun-pharmaceutical-price-list", logo: "/brands/sun_pharmaceutical.png" },
+    { name: "Dr. Reddy’s", slug: "dr-reddy-price-list", logo: "/brands/dr_reddy.png" },
+    { name: "Cipla", slug: "cipla-price-list", logo: "/brands/cipla.png" },
+    { name: "Mankind", slug: "mankind-price-list", logo: "/brands/mankind_pharma.png" },
+    { name: "Zydus", slug: "zydus-cadila-healthcare-price-list", logo: "/brands/zydus_cadila_healthcare.png" },
+    { name: "Torrent", slug: "torrent-price-list", logo: "/brands/torrent_pharma.png" },
+    { name: "Glenmark", slug: "glenmark-price-list", logo: "/brands/glenmark_pharma.png" },
+    { name: "Abbott", slug: "abbott-price-list", logo: "/brands/abbott_pharma.png" },
+    { name: "GSK", slug: "glaxosmithkline-price-list", logo: "/brands/glaxosmithkline.jpg" },
+    { name: "Pfizer", slug: "pfizer-price-list", logo: "/brands/pfizer.png" },
+    { name: "Intas", slug: "intas-price-list", logo: "/brands/intas_pharmaceuticals.jpg" },
+    { name: "Aristo", slug: "aristo-price-list", logo: "/brands/aristo_pharma.png" },
 
     // New Brands
-    { name: "Kepler Healthcare", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0KI8ZqT89f7x195tjb-Ht3MRqJP4jy0rnsA&s" },
-    { name: "Svizera", logo: "https://www.doxinate.com/images/svizera.png" },
-    { name: "Blue Cross", logo: "https://www.pilanienviro.com/sitepad-data/uploads/2023/07/blue-cross.jpg" },
-    { name: "Healing Pharma", logo: "https://i0.wp.com/www.healingpharma.in/wp-content/uploads/2024/08/Healing-Pharma-Logo.png?fit=2212%2C764&ssl=1" },
-    { name: "Cachet Pharma", logo: "https://iphex-india.com/uploads/company_logo_2024/603_CACHET_PHARMACEUTICALS_PVT._LTD._comp_logo_20240712115235.png" },
-    { name: "Unimarck Pharma", logo: "https://unimarckpharma.com/wp-content/uploads/2024/10/1_History_Unimarck.png" },
-    { name: "Indchemie Health", logo: "https://www.indianpharmajobs.com/getimage/ca847392-e288-4600-a02e-0f8e59ec5af3_325x325_exact.jpeg" },
-    { name: "Canixa Lifesciences", logo: "https://www.canixalife.com/assets/images/logo.gif" },
-    { name: "Ind-Swift", logo: "https://www.indswiftgroup.com/wp-content/uploads/2025/03/logo-side.png" },
-    { name: "Lincoln Pharma", logo: "https://www.pngfind.com/pngs/m/89-897290_lincoln-pharma-hiring-for-medical-representative-lincoln-pharma.png" },
-    { name: "Kenmed Pharma", logo: "https://lh3.googleusercontent.com/proxy/ZaDLXsesOWhj7HkcXDcvWxl0WihJ6eDQzjASundqtPl6-6WGwHp7c66KgDIqVn6TW7Jw" },
-    { name: "Innovcare", logo: "https://www.innovcare.in/wp-content/uploads/2022/07/Logo.png" },
-    { name: "West Coast Pharma", logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9hrUsFLMtLv56t3KekJRvo19qID3tN6td-A&s" },
-    { name: "Comed", logo: "https://logospharma.com/wp-content/uploads/2022/04/10-scaled.jpg" }
+    { name: "Kepler Healthcare", slug: "kepler-price-list", logo: "/brands/kepler_pharma.png" },
+    { name: "Svizera", slug: "svizera-price-list", logo: "/brands/svizera_healthcare.jpg" },
+    { name: "Blue Cross", slug: "blucross-price-list", logo: "/brands/blucross_pharma.jpg" },
+    { name: "Healing Pharma", slug: "healing-pharma-india-ltd-price-list", logo: "/brands/healing_pharma_india_ltd.png" },
+    { name: "Cachet Pharma", slug: "cachet-price-list", logo: "/brands/cachet_pharmaceuticals.png" },
+    { name: "Unimarck Pharma", slug: "unimarck-price-list", logo: "/brands/unimarck_pharma.png" },
+    { name: "Indchemie Health", slug: "indchemie-price-list", logo: "/brands/indchemie.jpg" },
+    { name: "Canixa Lifesciences", slug: "canixa-price-list", logo: "/brands/canixa_pharma.png" },
+    { name: "Ind-Swift", slug: "indswift-price-list", logo: "/brands/indswift_laboratories.jpg" },
+    { name: "Lincoln Pharma", slug: "lincoln-price-list", logo: "/brands/lincoln_pharma.png" },
+    { name: "Kenmed Pharma", slug: "kenmed-pharma-pvt-ltd-price-list", logo: "/brands/kenmed_pharma_pvt_ltd.jpg" },
+    { name: "Innovcare", slug: "innovcare-price-list", logo: "/brands/innovcare_pharma.png" },
+    { name: "West Coast Pharma", slug: "westcost-price-list", logo: "/brands/westcost_pharma.png" },
+    { name: "Comed", slug: "comed-price-list", logo: "/brands/comed_pharmaceuticals.jpg" }
   ];
 
   // Split brands into two even rows
