@@ -16,8 +16,8 @@ Built with [Better Auth](https://github.com/better-auth/better-auth). The code l
 |---|---|---|
 | Turso | Database `balaji-pharma-auth`, region AWS Mumbai | done |
 | Vercel env | `TURSO_DATABASE_URL`, `BETTER_AUTH_URL` = `https://www.balaji-pharma.in`, `ADMIN_EMAILS` | done |
-| Vercel env (type **Secret**) | `TURSO_AUTH_TOKEN`: in Turso, open the database, click **Create Token** and choose Read & Write | owner |
-| Vercel env (type **Secret**) | `BETTER_AUTH_SECRET`: a long random string | owner |
+| Vercel env (type **Secret**) | `TURSO_AUTH_TOKEN`: in Turso, open the database, click **Create Token** and choose Read & Write | done |
+| Vercel env (type **Secret**) | `BETTER_AUTH_SECRET`: a long random string | done |
 
 The tables are created automatically: every Vercel build ends with `node scripts/auth-migrate.mjs --if-configured`, which adds any missing tables or columns.
 
