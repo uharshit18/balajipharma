@@ -1,13 +1,15 @@
-import { db, currentUser, isAdmin, readJson } from './_auth.js';
+import { db, currentUser, isAdmin, readJson, setTemporaryPassword } from './_auth.js';
 
 // Admin only (emails in ADMIN_EMAILS): list retailer accounts, approve or revoke them.
 //   GET  /api/retailers                          -> { retailers: [...] }
 //   POST /api/retailers  { id, approved: bool }  -> { ok: true }
+//   POST /api/retailers  { id, resetPassword: true } -> { password } (shown once, for the admin to pass on)
 export default async function handler(req, res) {
     res.setHeader('Cache-Control', 'private, no-store');
     try {
-        const user = await currentUser(req);
+        let user = await currentUser(req, res);
         if (!user) return res.status(401).json({ error: 'Login required' });
+        if (!isAdmin(user)) user = await currentUser(req, res, true); // just approved? check the database
         if (!isAdmin(user)) return res.status(403).json({ error: 'Admins only' });
 
         if (req.method === 'GET') {
@@ -21,7 +23,12 @@ export default async function handler(req, res) {
         }
 
         if (req.method === 'POST') {
-            const { id, approved } = await readJson(req);
+            const { id, approved, resetPassword } = await readJson(req);
+            if (typeof id === 'string' && resetPassword === true) {
+                const exists = await db.selectFrom('user').select('id').where('id', '=', id).executeTakeFirst();
+                if (!exists) return res.status(404).json({ error: 'No such account' });
+                return res.status(200).json({ password: await setTemporaryPassword(id) });
+            }
             if (typeof id !== 'string' || typeof approved !== 'boolean') return res.status(400).json({ error: 'id and approved are required' });
             await db.updateTable('user').set({ approved: approved ? 1 : 0, updatedAt: new Date().toISOString() }).where('id', '=', id).execute();
             // Revoking: end the retailer's sessions so the change applies at once.

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build-data-files.mjs && tsc && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/postbuild.mjs",
+    "build": "node scripts/build-data-files.mjs && tsc && vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs && node scripts/postbuild.mjs && node scripts/auth-migrate.mjs --if-configured",
     "preview": "vite preview",
     "crm:import": "node scripts/crm/import.mjs",
     "crm:sync": "node scripts/crm/sync.mjs",

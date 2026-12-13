@@ -15,12 +15,17 @@ export const PrivacyPolicy: React.FC = () => {
             </p>
 
             <H2>1. What we collect</H2>
-            <p>When you send an enquiry or an order list, we receive the details you enter, such as:</p>
+            <p>When you send an enquiry or an order list, or create a retailer account, we receive the details you enter, such as:</p>
             <ul className="list-disc pl-6 space-y-1">
                 <li>your name, shop or business name, and drug licence number;</li>
                 <li>phone number, email address and city;</li>
                 <li>the products and quantities you ask about, and your message.</li>
             </ul>
+            <p>
+                Retailer accounts (for trade rates and stock) store your name, shop name, drug licence number, mobile number and
+                email in our account database, with your password kept only in scrambled (hashed) form. Logging in sets a cookie
+                that keeps you signed in; it is used for nothing else.
+            </p>
             <p>
                 Enquiry forms are delivered to us by email through EmailJS. If you choose WhatsApp, your message goes through
                 WhatsApp and is also subject to WhatsApp's own terms. We do not take card or bank payments on this website.
@@ -28,8 +33,8 @@ export const PrivacyPolicy: React.FC = () => {
 
             <H2>2. What stays on your device</H2>
             <p>
-                To make pages faster, your browser keeps your order list and a copy of the product catalogue in its local storage.
-                This stays on your device and is sent to us only when you choose to send an order. You can clear it at any time in
+                Your browser keeps your order list in its local storage, plus a note that you have logged in before. This stays on
+                your device and is sent to us only when you choose to send an order. You can clear it at any time in
                 your browser settings.
             </p>
             <p>

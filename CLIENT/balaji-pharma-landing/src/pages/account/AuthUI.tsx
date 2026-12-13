@@ -50,4 +50,5 @@ export const ErrorText: React.FC<{ message: string }> = ({ message }) =>
     message ? <p role="alert" className="mb-4 text-sm text-red-600">{message}</p> : null;
 
 /** Only same-site paths are allowed after login (no open redirects). */
-export const safeNext = (next: string | null) => (next && next.startsWith('/') && !next.startsWith('//') ? next : '/account');
+export const safeNext = (next: string | null) =>
+    next && next.startsWith('/') && !next.startsWith('//') && !next.includes('\\') ? next : '/account';

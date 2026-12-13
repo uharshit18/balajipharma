@@ -1,7 +1,47 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAccount } from '../../context/AccountContext';
-import { AuthShell } from './AuthUI';
+import { AuthShell, Field, SubmitButton, ErrorText } from './AuthUI';
+
+// Change password (Better Auth's built-in endpoint); also how a retailer replaces a temporary password from the admin.
+const ChangePassword: React.FC = () => {
+    const [current, setCurrent] = useState('');
+    const [next, setNext] = useState('');
+    const [busy, setBusy] = useState(false);
+    const [error, setError] = useState('');
+    const [done, setDone] = useState(false);
+
+    const submit = async (e: React.FormEvent) => {
+        e.preventDefault();
+        setBusy(true);
+        setError('');
+        setDone(false);
+        const res = await fetch('/api/auth/change-password', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ currentPassword: current, newPassword: next, revokeOtherSessions: true }),
+        });
+        setBusy(false);
+        if (!res.ok) {
+            const body = await res.json().catch(() => ({}));
+            return setError(body?.message || 'Could not change the password. Check your current password.');
+        }
+        setCurrent('');
+        setNext('');
+        setDone(true);
+    };
+
+    return (
+        <form onSubmit={submit} className="mb-8 pt-6 border-t border-slate-200">
+            <h2 className="font-semibold text-slate-900 mb-4">Change password</h2>
+            <ErrorText message={error} />
+            {done && <p role="status" className="mb-4 text-sm text-emerald-700">Password changed.</p>}
+            <Field label="Current password" name="currentPassword" type="password" value={current} onChange={setCurrent} autoComplete="current-password" />
+            <Field label="New password" name="newPassword" type="password" value={next} onChange={setNext} autoComplete="new-password" minLength={8} hint="At least 8 characters." />
+            <SubmitButton busy={busy}>Change password</SubmitButton>
+        </form>
+    );
+};
 
 const Account: React.FC = () => {
     const { status, user, admin, signOut } = useAccount();
@@ -39,6 +79,7 @@ const Account: React.FC = () => {
                             <Link to="/admin/retailers" className="text-brandBlue font-semibold underline">Approve retailer accounts</Link>
                         </p>
                     )}
+                    <ChangePassword />
                     <button
                         type="button"
                         onClick={async () => { await signOut(); navigate('/'); }}

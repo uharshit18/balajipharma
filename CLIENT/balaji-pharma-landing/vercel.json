@@ -1,6 +1,7 @@
 {
     "cleanUrls": true,
     "trailingSlash": false,
+    "regions": ["bom1"],
     "functions": {
         "api/stock.js": {
             "includeFiles": "data/brands/_manifest.json"

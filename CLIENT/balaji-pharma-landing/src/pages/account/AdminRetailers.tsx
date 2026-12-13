@@ -19,6 +19,7 @@ const AdminRetailers: React.FC = () => {
     const [rows, setRows] = useState<Retailer[] | null>(null);
     const [error, setError] = useState('');
     const [busyId, setBusyId] = useState('');
+    const [tempPassword, setTempPassword] = useState<{ shop: string; password: string } | null>(null);
 
     const load = useCallback(async () => {
         const res = await fetch('/api/retailers');
@@ -41,6 +42,16 @@ const AdminRetailers: React.FC = () => {
         load();
     };
 
+    // Forgotten password: set a new temporary one and show it once, to pass on by WhatsApp or phone.
+    const resetPassword = async (r: Retailer) => {
+        if (!window.confirm(`Set a new temporary password for ${r.shopName}? Their current password stops working.`)) return;
+        setBusyId(r.id);
+        const res = await fetch('/api/retailers', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: r.id, resetPassword: true }) });
+        setBusyId('');
+        if (!res.ok) return setError('Could not reset the password. Please try again.');
+        setTempPassword({ shop: r.shopName, password: (await res.json()).password });
+    };
+
     const pending = rows?.filter((r) => !r.approved).length ?? 0;
 
     return (
@@ -49,6 +60,13 @@ const AdminRetailers: React.FC = () => {
                 <p role="alert" className="mb-4 text-red-600">
                     {error} {error.includes('log in') && <Link to="/login?next=/admin/retailers" className="underline">Log in</Link>}
                 </p>
+            )}
+            {tempPassword && (
+                <div role="status" className="mb-4 p-4 rounded-lg bg-amber-50 text-amber-900 text-sm">
+                    New temporary password for <strong>{tempPassword.shop}</strong>: <code className="font-mono text-base select-all">{tempPassword.password}</code>
+                    <br />Send it to the retailer and ask them to change it under My account. It is not shown again.
+                    <button type="button" onClick={() => setTempPassword(null)} className="ml-2 underline">Done</button>
+                </div>
             )}
             {!rows && !error && <p className="text-slate-500">Loading…</p>}
             {rows && (
@@ -80,6 +98,14 @@ const AdminRetailers: React.FC = () => {
                                                 className={`h-12 px-4 rounded-lg font-semibold ${r.approved ? 'border border-slate-300 text-slate-700' : 'bg-emerald-600 text-white'}`}
                                             >
                                                 {r.approved ? 'Approved: revoke' : 'Approve'}
+                                            </button>
+                                            <button
+                                                type="button"
+                                                disabled={busyId === r.id}
+                                                onClick={() => resetPassword(r)}
+                                                className="block mt-2 min-h-12 text-sm text-slate-600 underline"
+                                            >
+                                                Reset password
                                             </button>
                                         </td>
                                     </tr>
