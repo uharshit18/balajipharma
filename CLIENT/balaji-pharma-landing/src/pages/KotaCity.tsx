@@ -1,18 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { absoluteUrl, telHref, MOBILE } from '../config/site';
+import { telHref, MOBILE } from '../config/site';
 
 export const KotaCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Kota | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma extends its distribution network to Kota. Supplying authentic pharmaceutical products to the educational hub of Rajasthan." />
-                <meta name="keywords" content="Pharmaceutical distributor Kota, Wholesale medicine Kota, Pharma stockist Kota, Medical supplier Kota" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-kota')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Kota, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma extends its distribution network to Kota. Supplying authentic pharmaceutical products to the educational hub of Rajasthan."
+                keywords="Pharmaceutical distributor Kota, Wholesale medicine Kota, Pharma stockist Kota, Medical supplier Kota"
+                canonicalPath="/pharma-distributor-kota"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

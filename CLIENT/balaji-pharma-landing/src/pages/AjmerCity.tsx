@@ -1,18 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const AjmerCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Ajmer | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma is a leading pharmaceutical distributor in Ajmer. Servicing Kishangarh, Beawar, Pushkar, and Nasirabad with 100% genuine medicines." />
-                <meta name="keywords" content="Pharmaceutical distributor Ajmer, Wholesale medicine Ajmer, Medical supplier Kishangarh, Pharma stockist Beawar" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-ajmer')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Ajmer, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma is a leading pharmaceutical distributor in Ajmer, Rajasthan. Servicing Kishangarh, Beawar, Pushkar, and Nasirabad with 100% genuine medicines."
+                keywords="Pharmaceutical distributor Ajmer, Wholesale medicine Ajmer, Medical supplier Kishangarh, Pharma stockist Beawar"
+                canonicalPath="/pharma-distributor-ajmer"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

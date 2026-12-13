@@ -57,4 +57,6 @@ export interface BrandFile {
   legacy?: boolean;
   /** [code, name, pack, mrp (0 = none), composition] */
   products: [string, string, string, number, string][];
+  /** Owner-written copy about this brand (content/brands/<slug>.md), one string per paragraph */
+  about?: string[];
 }

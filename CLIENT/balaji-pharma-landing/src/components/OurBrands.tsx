@@ -1,6 +1,6 @@
 
-import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom";
+import React, { useState, useEffect, startTransition } from "react";
+import { Link, useSearchParams } from "react-router-dom";
 import { Search, Pill } from "lucide-react";
 import { useCart } from "../context/CartContext";
 import { useAccount } from "../context/AccountContext";
@@ -61,7 +61,15 @@ const OurBrands: React.FC = () => {
     // Pre-rendered page ships the brand list, so brand links are in the HTML before scripts run.
     const { catalog } = usePageData();
     const [allBrands, setAllBrands] = useState<BrandSummary[]>(catalog ? catalog.brands : []);
+    // ?q= opens the page with a search (the WebSite SearchAction in the site schema points here).
+    const [params] = useSearchParams();
     const [searchQuery, setSearchQuery] = useState("");
+    useEffect(() => {
+        const q = params.get("q");
+        if (q) startTransition(() => setSearchQuery(q)); // after hydration: the pre-rendered page has no query
+    }, [params]);
+    // A-Z filter for the brand grid ("#" = names that do not start with a letter).
+    const [letter, setLetter] = useState<string | null>(null);
     const [brandHits, setBrandHits] = useState<BrandHit[] | null>(null);
     const [productHits, setProductHits] = useState<SearchProduct[]>([]);
     const [searching, setSearching] = useState(false);
@@ -109,9 +117,13 @@ const OurBrands: React.FC = () => {
     }, [searchQuery, canSeeTrade]);
 
     const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
+    const initialOf = (name: string) => (/^[a-z]/i.test(name) ? name[0].toUpperCase() : '#');
+    const lettersInUse = new Set(allBrands.map((b) => initialOf(b.name)));
     const shownBrands: BrandSummary[] = brandHits
         ? brandHits.map((h) => brandBySlug.get(h.slug) || { slug: h.slug, name: h.name, logo: null, count: 0, updatedAt: '' })
-        : allBrands;
+        : letter
+            ? allBrands.filter((b) => initialOf(b.name) === letter)
+            : allBrands;
     const isSearch = brandHits !== null || searching;
 
     const formatPrice = (price: string | number | null | undefined) => {
@@ -133,11 +145,11 @@ const OurBrands: React.FC = () => {
 
                 <div className="relative z-10 text-center max-w-4xl mx-auto">
                     <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">
-                        Authorized Distribution <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-300">Partner of Giants.</span>
+                        Pharma Brands We Supply <br />
+                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-300">Across Rajasthan</span>
                     </h1>
                     <p className="text-lg text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto">
-                        Instant access to {factText(SITE.counts.brands, 'brand count')} top pharmaceutical companies. <br className="hidden md:block" /> Search brands or products to see live wholesale rates.
+                        Instant access to {factText(SITE.counts.brands, 'brand count')} top pharmaceutical companies. <br className="hidden md:block" /> Search brands or products; approved retailers also see trade rates and live stock.
                     </p>
 
                     <div className="max-w-2xl mx-auto relative group">
@@ -173,6 +185,25 @@ const OurBrands: React.FC = () => {
                                         {shownBrands.length} {shownBrands.length === 1 ? 'Company' : 'Companies'}
                                     </span>
                                 </div>
+                                {!brandHits && (
+                                    <nav aria-label="Filter brands by first letter" className="mb-8 flex flex-wrap gap-1">
+                                        {[null, ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('')].map((l) => {
+                                            const inUse = l === null || lettersInUse.has(l);
+                                            return (
+                                                <button
+                                                    key={l ?? 'all'}
+                                                    type="button"
+                                                    disabled={!inUse}
+                                                    aria-pressed={letter === l}
+                                                    onClick={() => setLetter(l)}
+                                                    className={`min-w-12 h-12 px-3 rounded-lg text-sm font-semibold border transition-colors ${letter === l ? 'bg-brandBlue text-white border-brandBlue' : inUse ? 'bg-white text-slate-700 border-slate-200 hover:border-brandBlue' : 'bg-slate-50 text-slate-300 border-slate-100 cursor-not-allowed'}`}
+                                                >
+                                                    {l ?? 'All'}
+                                                </button>
+                                            );
+                                        })}
+                                    </nav>
+                                )}
                                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
                                     {shownBrands.map((brand) => (
                                         <Link
@@ -200,6 +231,9 @@ const OurBrands: React.FC = () => {
                                                 <h3 className="text-sm font-bold text-slate-700 text-center w-full group-hover:text-brandBlue transition-colors">
                                                     {brand.name}
                                                 </h3>
+                                                {brand.count > 0 && (
+                                                    <p className="mt-1 text-xs text-slate-500">{brand.count} products</p>
+                                                )}
                                             </Card>
                                         </Link>
                                     ))}

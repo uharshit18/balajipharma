@@ -1,19 +1,19 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
 import { PHONE_DISPLAY } from '../constants';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const BeawarCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Beawar | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma connects Beawar's chemists and hospitals with top pharmaceutical brands. Reliable wholesale distribution for Beawar City and surrounding areas." />
-                <meta name="keywords" content="Pharmaceutical distributor Beawar, Wholesale medicine Beawar, Medicine supplier Agarwal market, Pharma stockist Beawar" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-beawar')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Beawar, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma connects Beawar's chemists and hospitals with top pharmaceutical brands. Reliable wholesale distribution for Beawar City and surrounding areas of Rajasthan."
+                keywords="Pharmaceutical distributor Beawar, Wholesale medicine Beawar, Medicine supplier Agarwal market, Pharma stockist Beawar"
+                canonicalPath="/pharma-distributor-beawar"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

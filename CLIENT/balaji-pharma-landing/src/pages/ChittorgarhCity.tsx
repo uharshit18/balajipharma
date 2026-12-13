@@ -1,18 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const ChittorgarhCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Chittorgarh | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma is a premier pharmaceutical distributor in Chittorgarh. Supplying medicines to Nimbahera, Kapasan, and Rawatbhata. Trusted by local hospitals and retailers." />
-                <meta name="keywords" content="Pharmaceutical distributor Chittorgarh, Wholesale medicine Chittorgarh, Medical supplier Nimbahera, Pharma stockist Rawatbhata" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-chittorgarh')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Chittorgarh, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma is a premier pharmaceutical distributor in Chittorgarh, Rajasthan. Supplying medicines to Nimbahera, Kapasan, and Rawatbhata. Trusted by local hospitals and retailers."
+                keywords="Pharmaceutical distributor Chittorgarh, Wholesale medicine Chittorgarh, Medical supplier Nimbahera, Pharma stockist Rawatbhata"
+                canonicalPath="/pharma-distributor-chittorgarh"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

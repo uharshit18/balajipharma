@@ -1,18 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const JodhpurCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Jodhpur | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma connects Jodhpur's medical network with top-tier pharmaceutical supplies. Serving the Sun City with integrity and speed." />
-                <meta name="keywords" content="Pharmaceutical distributor Jodhpur, Wholesale medicine Jodhpur, Pharma stockist Jodhpur, Medical supplier Jodhpur" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-jodhpur')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Jodhpur, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma connects Jodhpur's medical network with top-tier pharmaceutical supplies. Serving the Sun City of Rajasthan with integrity and speed."
+                keywords="Pharmaceutical distributor Jodhpur, Wholesale medicine Jodhpur, Pharma stockist Jodhpur, Medical supplier Jodhpur"
+                canonicalPath="/pharma-distributor-jodhpur"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

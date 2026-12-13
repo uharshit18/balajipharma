@@ -6,8 +6,8 @@ const Contact: React.FC = () => {
     return (
         <>
             <SEOHead
-                title="Contact Wholesale Pharma"
-                description="Contact Balaji Pharma for bulk orders and distributor inquiries."
+                title="Contact Balaji Pharma - Wholesale Medicines, Bhilwara, Rajasthan"
+                description="Contact Balaji Pharma in Bhilwara, Rajasthan for bulk medicine orders, trade rates and distributor enquiries."
             />
             <div className="pt-8">
                 <ContactForm asPageTitle />

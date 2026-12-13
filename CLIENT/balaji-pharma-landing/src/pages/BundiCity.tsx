@@ -1,19 +1,19 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
 import { PHONE_DISPLAY } from '../constants';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const BundiCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Bundi | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma supplies high-quality medicines to Bundi. Supporting the Hadoti region with consistent pharmaceutical distribution." />
-                <meta name="keywords" content="Pharmaceutical distributor Bundi, Wholesale medicine Bundi, Hadoti pharma supplier, Medicine stockist Bundi" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-bundi')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Bundi, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma supplies high-quality medicines to Bundi, Rajasthan. Supporting the Hadoti region with consistent pharmaceutical distribution."
+                keywords="Pharmaceutical distributor Bundi, Wholesale medicine Bundi, Hadoti pharma supplier, Medicine stockist Bundi"
+                canonicalPath="/pharma-distributor-bundi"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

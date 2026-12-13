@@ -1,18 +1,18 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const UdaipurCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Udaipur | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content={`Balaji Pharma is a pharmaceutical distributor serving Udaipur, Rajasthan, supplying hospitals, medical colleges and retailers in the City of Lakes${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`} />
-                <meta name="keywords" content="Pharmaceutical distributor Udaipur, Wholesale medicine Udaipur, Pharma stockist Udaipur, Medical supplier Udaipur, Medicine distributor Rajasthan" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-udaipur')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Udaipur, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description={`Balaji Pharma is a pharmaceutical distributor serving Udaipur, Rajasthan, supplying hospitals, medical colleges and retailers in the City of Lakes${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`}
+                keywords="Pharmaceutical distributor Udaipur, Wholesale medicine Udaipur, Pharma stockist Udaipur, Medical supplier Udaipur, Medicine distributor Rajasthan"
+                canonicalPath="/pharma-distributor-udaipur"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

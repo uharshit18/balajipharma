@@ -15,6 +15,8 @@ export interface BrandView {
     updatedAt: string;
     /** Brand no longer in the CRM: last-known product names, no prices */
     legacy: boolean;
+    /** Unique copy for this brand (paragraphs); empty until the owner writes it */
+    about: string[];
 }
 
 const seoFor = (name: string, products: SearchProduct[]) => {
@@ -26,7 +28,7 @@ const seoFor = (name: string, products: SearchProduct[]) => {
     cities.forEach((city) => roles.forEach((role) => keywordPermutations.push(`${name} ${role} in ${city}`)));
     topProducts.forEach((p) => keywordPermutations.push(`${p.productName} wholesale price`));
     return {
-        seoDescription: `Authorized ${name} Stockist & Wholesaler in Rajasthan. Supply to Jaipur, Jodhpur, Udaipur, Kota. Best rates for ${productNames}. Direct bulk order.`,
+        seoDescription: `${name} wholesale stockist in Bhilwara, Rajasthan, supplying Jaipur, Jodhpur, Udaipur and Kota. Price list with MRP for ${productNames}.`,
         seoKeywords: `${keywordPermutations.slice(0, 40).join(', ')}, ${name} price list rajasthan, wholesale medicine supplier`,
     };
 };
@@ -50,6 +52,7 @@ export function brandViewFromFile(file: BrandFile): BrandView {
         products,
         updatedAt: file.updatedAt,
         legacy: Boolean(file.legacy),
+        about: file.about || [],
         ...seoFor(file.name, products),
     };
 }

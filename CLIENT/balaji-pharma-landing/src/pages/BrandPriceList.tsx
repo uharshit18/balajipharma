@@ -152,69 +152,36 @@ const BrandPriceList: React.FC = () => {
                 description={view?.seoDescription || `Get the latest ${brandName} medicine price list for retailers in Rajasthan. Bulk discounts on all ${brandName} products.`}
                 keywords={view?.seoKeywords}
                 canonicalPath={canonicalPath}
-                schema={JSON.stringify([
-                    {
-                        "@context": "https://schema.org",
-                        "@type": "BreadcrumbList",
-                        "itemListElement": [
-                            {
-                                "@type": "ListItem",
-                                "position": 1,
-                                "name": "Home",
-                                "item": absoluteUrl('/')
-                            },
-                            {
-                                "@type": "ListItem",
-                                "position": 2,
-                                "name": "Brands",
-                                "item": absoluteUrl('/wholesale-medicines-rajasthan')
-                            },
-                            {
-                                "@type": "ListItem",
-                                "position": 3,
-                                "name": brandName,
-                                "item": absoluteUrl(canonicalPath)
-                            }
-                        ]
-                    },
-                    {
-                        "@context": "https://schema.org",
-                        "@type": "WholesaleStore",
-                        "name": `Balaji Pharma - ${brandName} Distributor`,
-                        "description": `Authorized wholesale stockist for ${brandName} medicines in Rajasthan. Serving Jaipur, Jodhpur, Udaipur.`,
-                        "image": view?.logo ? absoluteUrl(view.logo) : undefined,
-                        "telephone": LANDLINE || MOBILE || undefined,
-                        "address": {
-                            "@type": "PostalAddress",
-                            "addressLocality": SITE.address.city,
-                            "addressRegion": SITE.address.region,
-                            "postalCode": SITE.address.postalCode || undefined,
-                            "addressCountry": SITE.address.country
-                        },
-                        "priceRange": "₹₹"
-                    },
-                    // Built from the public catalogue only: the trade rate and stock never go into schema or HTML.
-                    ...(view?.products || []).slice(0, 10).map(product => ({
-                        "@context": "https://schema.org",
-                        "@type": "Product",
-                        "name": product.productName,
-                        "brand": {
-                            "@type": "Brand",
-                            "name": brandName
-                        },
-                        ...(product.mrp ? {
-                            "offers": {
-                                "@type": "Offer",
-                                "priceCurrency": "INR",
-                                "price": product.mrp,
-                                "seller": {
-                                    "@type": "WholesaleStore",
-                                    "name": "Balaji Pharma"
+                breadcrumbs={[
+                    { name: 'Brands', path: '/wholesale-medicines-rajasthan' },
+                    { name: brandName, path: canonicalPath },
+                ]}
+                // Built from the public catalogue only: the trade rate and stock never go into schema or HTML.
+                // ItemList of the products on the first page of the table; offers carry the MRP only.
+                schema={view ? JSON.stringify({
+                    "@context": "https://schema.org",
+                    "@type": "ItemList",
+                    "name": `${brandName} price list`,
+                    "numberOfItems": view.products.length,
+                    "itemListElement": view.products.slice(0, PAGE_SIZE).map((product, i) => ({
+                        "@type": "ListItem",
+                        "position": i + 1,
+                        "item": {
+                            "@type": "Product",
+                            "name": product.productName,
+                            ...(product.packing ? { "size": product.packing } : {}),
+                            "brand": { "@type": "Brand", "name": brandName },
+                            ...(product.mrp ? {
+                                "offers": {
+                                    "@type": "Offer",
+                                    "priceCurrency": "INR",
+                                    "price": product.mrp,
+                                    "seller": { "@type": "Organization", "name": SITE.name }
                                 }
-                            }
-                        } : {})
+                            } : {})
+                        }
                     }))
-                ])}
+                }) : undefined}
             />
 
 
@@ -247,13 +214,13 @@ const BrandPriceList: React.FC = () => {
                     {/* Rich Content for SEO */}
                     <div className="max-w-4xl text-lg text-slate-300 leading-relaxed mb-8">
                         <p>
-                            Authorized <strong className="text-white">{brandName} Wholesale Distributor & Stockist</strong> serving <span className="text-brandBlue font-semibold">Jaipur, Jodhpur, Udaipur, Kota, Bhilwara, & Ajmer</span>.
+                            <strong className="text-white">{brandName} wholesale distributor & stockist</strong> in {SITE.address.city}, serving <span className="text-brandBlue font-semibold">Jaipur, Jodhpur, Udaipur, Kota, Bhilwara, & Ajmer</span>.
                             Get the complete range of genuine medicines at best bulk rates across Rajasthan.
                         </p>
                     </div>
 
                     <div className="flex flex-wrap gap-4 text-sm font-medium text-slate-400">
-                        <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">Authorised Stockist</span>
+                        <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">Licensed Wholesaler</span>
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">100% Genuine</span>
                         <span className="bg-slate-800 px-3 py-1 rounded-full border border-slate-700">Latest Batch</span>
                     </div>
@@ -435,6 +402,16 @@ const BrandPriceList: React.FC = () => {
                         </nav>
                     )}
                 </div>
+
+                {/* Unique copy for this brand (content/brands/<slug>.md). Nothing is shown until the owner writes it. */}
+                {view && view.about.length > 0 && (
+                    <section aria-labelledby="about-brand" className="mt-12 max-w-3xl">
+                        <h2 id="about-brand" className="text-2xl font-bold text-slate-900 mb-4">About {brandName}</h2>
+                        {view.about.map((para, i) => (
+                            <p key={i} className="text-slate-700 leading-relaxed mb-4">{para}</p>
+                        ))}
+                    </section>
+                )}
 
                 {/* CTA */}
                 <div className="mt-12 text-center bg-brandBlue/5 rounded-2xl p-8 border border-brandBlue/10 mb-12">

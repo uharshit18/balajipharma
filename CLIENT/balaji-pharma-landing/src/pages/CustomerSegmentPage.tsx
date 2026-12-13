@@ -35,7 +35,7 @@ const CustomerSegmentPage: React.FC = () => {
                     title: 'Pharmaceutical Supply for Hospitals',
                     target: 'Hospitals',
                     heroImage: "https://images.unsplash.com/photo-1516549655169-df83a255eb47?auto=format&fit=crop&q=80&w=2070",
-                    desc: 'Reliable bulk medicine supply for hospitals and nursing homes. We ensure steady availability of critical care, surgicals, and general medicines at special institutional rates.',
+                    desc: 'Reliable bulk medicine supply for hospitals and nursing homes across Rajasthan. We ensure steady availability of critical care, surgicals, and general medicines at special institutional rates.',
                     stats: [
                         { label: "Availability", value: "99.9%", icon: <CheckCircle2 className="w-5 h-5 text-green-400" /> },
                         { label: "Compliance", value: "100%", icon: <ShieldCheck className="w-5 h-5 text-blue-400" /> },

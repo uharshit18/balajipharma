@@ -7,7 +7,7 @@ const About: React.FC = () => {
     return (
         <>
             <SEOHead
-                title="About Balaji Pharma - Wholesale Distributor"
+                title="About Balaji Pharma - Wholesale Pharma Distributor in Bhilwara, Rajasthan"
                 description={`Learn about Balaji Pharma, a wholesale medicines supplier in Bhilwara, Rajasthan. Reliable B2B pharmaceutical partner${SITE.foundingYear ? ` since ${SITE.foundingYear}` : ''}.`}
             />
             <AboutComponent />

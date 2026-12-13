@@ -8,7 +8,7 @@ const Compliance: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50 pb-20">
             <SEOHead
-                title="Compliance & Certifications - Balaji Pharma"
+                title="Drug Licences & Compliance - Balaji Pharma, Bhilwara, Rajasthan"
                 description="View our official drug licenses, GST registration, and compliance documents. Validated wholesale pharmaceutical distributor in Rajasthan."
                 keywords="balaji pharma compliance, drug license rajasthan, wholesale license, gstin"
             />

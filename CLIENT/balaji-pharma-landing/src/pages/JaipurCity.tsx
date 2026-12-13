@@ -1,20 +1,20 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 
 export const JaipurCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Jaipur | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content={`Balaji Pharma is a trusted pharmaceutical distributor serving Jaipur, Rajasthan, supplying hospitals and retailers across the Pink City${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`} />
-                <meta name="keywords" content="Pharmaceutical distributor Jaipur, Wholesale medicine Jaipur, Medical supplier MI Road, Pharma stockist Jaipur, Medicine distributor Mansarovar" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-jaipur')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Jaipur, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description={`Balaji Pharma is a trusted pharmaceutical distributor serving Jaipur, Rajasthan, supplying hospitals and retailers across the Pink City${SITE.counts.brands ? ` with ${SITE.counts.brands} brands` : ''}.`}
+                keywords="Pharmaceutical distributor Jaipur, Wholesale medicine Jaipur, Medical supplier MI Road, Pharma stockist Jaipur, Medicine distributor Mansarovar"
+                canonicalPath="/pharma-distributor-jaipur"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

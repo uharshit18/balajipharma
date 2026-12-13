@@ -1,19 +1,19 @@
 import React from 'react';
-import { Helmet } from 'react-helmet-async';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
 import { PHONE_DISPLAY } from '../constants';
-import { SITE, Fact, absoluteUrl, telHref, MOBILE } from '../config/site';
+import { SITE, Fact, telHref, MOBILE } from '../config/site';
 
 export const KishangarhCity: React.FC = () => {
     return (
         <div className="min-h-screen bg-slate-50">
-            <Helmet>
-                <title>Pharma Distributor in Kishangarh | Wholesale Medicines | Balaji Pharma</title>
-                <meta name="description" content="Balaji Pharma serves Kishangarh's thriving marble city with efficient pharmaceutical distribution. Supplying to Madanganj, Old City, and industrial zones." />
-                <meta name="keywords" content="Pharmaceutical distributor Kishangarh, Wholesale medicine Kishangarh, Madanganj pharma supplier, Marble city medicine stockist" />
-                <link rel="canonical" href={absoluteUrl('/pharma-distributor-kishangarh')} />
-            </Helmet>
+            <SEOHead
+                title="Pharma Distributor in Kishangarh, Rajasthan | Wholesale Medicines | Balaji Pharma"
+                description="Balaji Pharma serves Kishangarh, Rajasthan's thriving marble city with efficient pharmaceutical distribution. Supplying to Madanganj, Old City, and industrial zones."
+                keywords="Pharmaceutical distributor Kishangarh, Wholesale medicine Kishangarh, Madanganj pharma supplier, Marble city medicine stockist"
+                canonicalPath="/pharma-distributor-kishangarh"
+            />
 
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">

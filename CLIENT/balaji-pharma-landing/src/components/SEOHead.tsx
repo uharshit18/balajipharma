@@ -11,14 +11,33 @@ interface SEOHeadProps {
     canonicalPath?: string;
     schema?: string; // JSON-LD string
     noindex?: boolean;
+    /**
+     * BreadcrumbList trail after "Home". Default: Home > this page, named from the title's first part.
+     * The home page and noindex pages get none.
+     */
+    breadcrumbs?: { name: string; path: string }[];
 }
 
 // Canonical is always the www host from site.config.json + a path, never a hand-typed URL.
 const normalisePath = (path: string) => (path.length > 1 ? path.replace(/\/+$/, '') : '/');
 
-const SEOHead: React.FC<SEOHeadProps> = ({ title, description, keywords, canonicalPath, schema, noindex }) => {
+const SEOHead: React.FC<SEOHeadProps> = ({ title, description, keywords, canonicalPath, schema, noindex, breadcrumbs }) => {
     const { pathname } = useLocation();
-    const canonical = absoluteUrl(normalisePath(canonicalPath ?? pathname));
+    const path = normalisePath(canonicalPath ?? pathname);
+    const canonical = absoluteUrl(path);
+    const trail = path === '/' || noindex ? [] : breadcrumbs ?? [{ name: title.split(/ [|-] /)[0].trim(), path }];
+    const breadcrumbSchema = trail.length
+        ? JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [{ name: 'Home', path: '/' }, ...trail].map((c, i) => ({
+                '@type': 'ListItem',
+                position: i + 1,
+                name: c.name,
+                item: absoluteUrl(c.path),
+            })),
+        })
+        : '';
     const ogImage = absoluteUrl('/assets/LOGO.png');
 
     return (
@@ -42,6 +61,8 @@ const SEOHead: React.FC<SEOHeadProps> = ({ title, description, keywords, canonic
             <meta name="twitter:title" content={title} />
             <meta name="twitter:description" content={description} />
             <meta name="twitter:image" content={ogImage} />
+
+            {breadcrumbSchema && <script type="application/ld+json">{breadcrumbSchema}</script>}
 
             {/* JSON-LD Schema */}
             {schema && (
