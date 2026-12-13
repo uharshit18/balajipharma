@@ -258,11 +258,11 @@ ${formData.message}
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                         <div>
                                             <label htmlFor="contact-name" className="block text-sm font-medium text-slate-700 mb-2">Your Name *</label>
-                                            <input required id="contact-name" name="name" value={formData.name} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="John Doe" />
+                                            <input required id="contact-name" name="name" autoComplete="name" value={formData.name} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="John Doe" />
                                         </div>
                                         <div>
                                             <label htmlFor="contact-phone" className="block text-sm font-medium text-slate-700 mb-2">Phone Number *</label>
-                                            <input required id="contact-phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="+91..." />
+                                            <input required id="contact-phone" name="phone" type="tel" autoComplete="tel" inputMode="tel" value={formData.phone} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="+91..." />
                                         </div>
                                     </div>
 
@@ -271,15 +271,15 @@ ${formData.message}
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                             <div className="md:col-span-2">
                                                 <label htmlFor="contact-businessName" className="block text-sm font-medium text-slate-700 mb-2">Pharmacy / Hospital Name *</label>
-                                                <input required id="contact-businessName" name="businessName" value={formData.businessName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. City Life Pharmacy" />
+                                                <input required id="contact-businessName" name="businessName" autoComplete="organization" value={formData.businessName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="e.g. City Life Pharmacy" />
                                             </div>
                                             <div>
                                                 <label htmlFor="contact-city" className="block text-sm font-medium text-slate-700 mb-2">City *</label>
-                                                <input required id="contact-city" name="city" value={formData.city} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Bhilwara" />
+                                                <input required id="contact-city" name="city" autoComplete="address-level2" value={formData.city} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="e.g. Bhilwara" />
                                             </div>
                                             <div>
                                                 <label htmlFor="contact-drugLicense" className="block text-sm font-medium text-slate-700 mb-2">Drug License Status</label>
-                                                <select id="contact-drugLicense" name="drugLicense" value={formData.drugLicense} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
+                                                <select id="contact-drugLicense" name="drugLicense" value={formData.drugLicense} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600">
                                                     <option value="yes">Available</option>
                                                     <option value="no">Not Available</option>
                                                     <option value="applied">Applied For</option>
@@ -290,11 +290,11 @@ ${formData.message}
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                             <div className="md:col-span-2">
                                                 <label htmlFor="contact-companyName" className="block text-sm font-medium text-slate-700 mb-2">Company Name *</label>
-                                                <input required id="contact-companyName" name="companyName" value={formData.companyName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Zenith Healthcare" />
+                                                <input required id="contact-companyName" name="companyName" autoComplete="organization" value={formData.companyName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="e.g. Zenith Healthcare" />
                                             </div>
                                             <div>
                                                 <label htmlFor="contact-productCategory" className="block text-sm font-medium text-slate-700 mb-2">Product Category</label>
-                                                <select id="contact-productCategory" name="productCategory" value={formData.productCategory} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
+                                                <select id="contact-productCategory" name="productCategory" value={formData.productCategory} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600">
                                                     <option value="generic">Generic Medicines</option>
                                                     <option value="ethical">Ethical / Branded</option>
                                                     <option value="otc">OTC / Consumer Health</option>
@@ -303,7 +303,7 @@ ${formData.message}
                                             </div>
                                             <div>
                                                 <label htmlFor="contact-website" className="block text-sm font-medium text-slate-700 mb-2">Website (Optional)</label>
-                                                <input id="contact-website" name="website" value={formData.website} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="https://..." />
+                                                <input id="contact-website" name="website" type="url" autoComplete="url" inputMode="url" value={formData.website} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="https://..." />
                                             </div>
                                         </div>
                                     )}
@@ -316,7 +316,7 @@ ${formData.message}
                                     {/* Email Field if submitting via Email */}
                                     <div>
                                         <label htmlFor="contact-email" className="block text-sm font-medium text-slate-700 mb-2">Email Address *</label>
-                                        <input required id="contact-email" name="email" type="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="official@company.com" />
+                                        <input required id="contact-email" name="email" type="email" autoComplete="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none [&:user-invalid]:border-red-600" placeholder="official@company.com" />
                                     </div>
                                 </div>
 

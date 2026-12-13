@@ -1,5 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, startTransition } from 'react';
 import type { SearchProduct } from '../types';
+import { toast } from '../components/UI/Toaster';
+import { track } from '../utils/analytics';
 
 export interface CartItem extends SearchProduct {
     quantity: number;
@@ -16,6 +18,9 @@ interface CartContextType {
     setQuantity: (productName: string, qty: number) => void;
     clearCart: () => void;
     toggleCart: () => void;
+    openCart: () => void;
+    /** Replace the list with these items (Repeat last order) */
+    replaceItems: (items: CartItem[]) => void;
     cartTotal: number;
 }
 
@@ -53,7 +58,9 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
         if (restored) localStorage.setItem('cart_party_name', partyName);
     }, [partyName, restored]);
 
+    // Adding does not open the list (retailers add many items in a row): a toast confirms it and links to the list.
     const addItem = (product: SearchProduct) => {
+        const qty = (items.find((item) => item.productName === product.productName)?.quantity || 0) + 1;
         setItems(prev => {
             const existing = prev.find(item => item.productName === product.productName);
             if (existing) {
@@ -65,7 +72,8 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
             }
             return [...prev, { ...product, quantity: 1 }];
         });
-        setIsCartOpen(true);
+        toast(`Added ${product.productName} × ${qty}`, { label: 'View list', onClick: () => setIsCartOpen(true) });
+        track('order_list_add', { item_name: product.productName, item_brand: product.brandName });
     };
 
     const removeItem = (productName: string) => {
@@ -99,6 +107,8 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
     const toggleCart = () => {
         setIsCartOpen(prev => !prev);
     };
+    const openCart = () => setIsCartOpen(true);
+    const replaceItems = (next: CartItem[]) => setItems(next);
 
     const cartTotal = items.reduce((total, item) => total + item.quantity, 0);
 
@@ -114,6 +124,8 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
             setQuantity,
             clearCart,
             toggleCart,
+            openCart,
+            replaceItems,
             cartTotal
         }}>
             {children}

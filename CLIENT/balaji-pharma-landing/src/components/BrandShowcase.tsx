@@ -1,58 +1,32 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { Pause, Play, ArrowRight } from 'lucide-react';
+import { SITE, Fact } from '../config/site';
 import { Link } from 'react-router-dom';
 import { getOptimizedLogoUrl } from '../utils/imageProxy';
 
 // slug = the brand's data file in data/brands (its page URL); logo = the copy in public/brands.
 type ShowcaseBrand = { name: string; slug: string; logo: string };
 
-interface BrandCardProps {
-  brand: ShowcaseBrand;
-}
-
-const BrandCard: React.FC<BrandCardProps> = ({ brand }) => {
-  // Logic to enlarge specific small logos
-  const shouldScaleUp = brand.name.includes("Indchemie") || brand.name.includes("Unimarck");
-
-  // Optimize: Resize to 200px width (retina ready for 100px display) and webp
-  const optimizedLogo = getOptimizedLogoUrl(brand.logo, 200);
-
-  return (
-    <Link to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`} className="block">
-      <div className="w-[180px] h-28 mx-6 flex-shrink-0 flex items-center justify-center p-4 bg-white rounded-xl border border-gray-100 shadow-sm hover:shadow-md hover:border-blue-100 transition-all duration-300 group cursor-pointer">
-        <img
-          src={optimizedLogo}
-          alt={`${brand.name} Logo`}
-          width="200"
-          height="100" // Estimated ratio
-          loading="lazy"
-          className={`h-16 w-auto object-contain transition-all duration-300 mix-blend-multiply opacity-90 hover:opacity-100 hover:scale-110 ${shouldScaleUp ? 'scale-[1.6] hover:scale-[1.7]' : ''}`}
-          onError={(e) => {
-            const target = e.target as HTMLImageElement;
-            target.style.display = 'none';
-            target.parentElement!.innerHTML = `<div class="text-xs font-bold text-slate-600 text-center uppercase">${brand.name}</div>`;
-          }}
-        />
-      </div>
-    </Link>
-  );
-};
-
-const MarqueeRow: React.FC<{ brands: ShowcaseBrand[], reverse?: boolean }> = ({ brands, reverse = false }) => {
-  return (
-    <div className="flex overflow-hidden select-none w-full mb-8">
-      <div className={`flex shrink-0 items-center justify-around min-w-full gap-12 ${reverse ? 'animate-marquee-reverse' : 'animate-marquee'}`}>
-        {brands.map((brand, idx) => (
-          <BrandCard key={`a-${idx}`} brand={brand} />
-        ))}
-      </div>
-      <div className={`flex shrink-0 items-center justify-around min-w-full gap-12 ${reverse ? 'animate-marquee-reverse' : 'animate-marquee'}`}>
-        {brands.map((brand, idx) => (
-          <BrandCard key={`b-${idx}`} brand={brand} />
-        ))}
-      </div>
-    </div>
-  );
-};
+// Equal tiles: every logo sits in the same box at the same height.
+const BrandCard: React.FC<{ brand: ShowcaseBrand; hidden?: boolean }> = ({ brand, hidden = false }) => (
+  <Link
+    to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`}
+    tabIndex={hidden ? -1 : undefined}
+    aria-hidden={hidden || undefined}
+    aria-label={hidden ? undefined : `${brand.name} price list`}
+    className="flex-none w-36 h-20 md:w-44 md:h-24 flex items-center justify-center p-3 bg-white rounded-card border border-line hover:border-blue-200 hover:shadow-raised transition-shadow duration-base"
+  >
+    <img
+      src={getOptimizedLogoUrl(brand.logo, 200)}
+      alt=""
+      width="160"
+      height="64"
+      loading="lazy"
+      decoding="async"
+      className="max-h-12 md:max-h-14 max-w-full w-auto object-contain"
+    />
+  </Link>
+);
 
 export const BrandShowcase: React.FC = () => {
   // ... brands array ...
@@ -88,36 +62,51 @@ export const BrandShowcase: React.FC = () => {
     { name: "Comed", slug: "comed-price-list", logo: "/brands/comed_pharmaceuticals.jpg" }
   ];
 
-  // Split brands into two even rows
-  const midPoint = Math.ceil(allBrands.length / 2);
-  const row1 = allBrands.slice(0, midPoint);
-  const row2 = allBrands.slice(midPoint);
+  const [paused, setPaused] = useState(false);
 
   return (
-    <section id="brands" className="py-20 bg-slate-50 border-y border-gray-200 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 text-center">
-        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Authorized Distributors for Leading Brands</h2>
-        <div className="h-1.5 w-24 bg-brandBlue mx-auto rounded-full mb-6"></div>
-        <p className="text-slate-600 max-w-2xl mx-auto text-lg">
-          We are the authorized stockists in Rajasthan for over 100+ reputable pharmaceutical manufacturers, ensuring 100% genuine products for your pharmacy.
-        </p>
+    <section id="brands" aria-labelledby="brands-title" className="py-10 md:py-20 bg-surface-alt border-y border-line overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+        <div>
+          <h2 id="brands-title" className="text-2xl md:text-4xl font-bold text-ink mb-2">Leading brands we supply</h2>
+          <p className="text-muted max-w-2xl">
+            Genuine stock from <Fact value={SITE.counts.brands} label="brand count" /> pharmaceutical companies. Tap a logo for its price list.
+          </p>
+        </div>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setPaused((p) => !p)}
+            aria-pressed={paused}
+            className="inline-flex items-center gap-2 h-11 px-4 rounded-control border border-line bg-white text-sm font-semibold text-ink hover:border-brandBlue motion-reduce:hidden"
+          >
+            {paused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
+            {paused ? 'Play' : 'Pause'}
+          </button>
+          <Link to="/wholesale-medicines-rajasthan" className="inline-flex items-center gap-1 h-11 px-4 rounded-control bg-ink text-white text-sm font-semibold hover:bg-slate-800">
+            See all brands <ArrowRight size={16} aria-hidden="true" />
+          </Link>
+        </div>
       </div>
 
-      {/* Marquee Container */}
-      <div className="relative w-full group">
-        {/* Gradient Masks */}
-        <div className="absolute left-0 top-0 bottom-0 w-24 md:w-48 z-10 bg-gradient-to-r from-slate-50 to-transparent pointer-events-none"></div>
-        <div className="absolute right-0 top-0 bottom-0 w-24 md:w-48 z-10 bg-gradient-to-l from-slate-50 to-transparent pointer-events-none"></div>
-
-        <MarqueeRow brands={row1} />
-        <MarqueeRow brands={row2} reverse />
-
-      </div>
-
-      <div className="mt-8 text-center relative z-20">
-        <p className="text-sm font-semibold text-slate-500 bg-white inline-block px-6 py-2 rounded-full border border-gray-200 shadow-sm">
-          Supplying to Bhilwara, Jaipur, Udaipur, and all major cities...
-        </p>
+      {/* One auto-scrolling strip; it pauses on hover, on keyboard focus and with the Pause button.
+          With reduced motion it does not move and can be scrolled sideways instead. */}
+      <div className="group relative motion-reduce:overflow-x-auto">
+        <div className="absolute left-0 inset-y-0 w-12 md:w-32 z-10 bg-gradient-to-r from-surface-alt to-transparent pointer-events-none motion-reduce:hidden" aria-hidden="true" />
+        <div className="absolute right-0 inset-y-0 w-12 md:w-32 z-10 bg-gradient-to-l from-surface-alt to-transparent pointer-events-none motion-reduce:hidden" aria-hidden="true" />
+        <div
+          className={`flex w-max gap-4 px-4 animate-strip group-hover:[animation-play-state:paused] group-focus-within:[animation-play-state:paused] motion-reduce:animate-none ${paused ? '[animation-play-state:paused]' : ''}`}
+        >
+          {allBrands.map((brand) => (
+            <BrandCard key={`a-${brand.slug}`} brand={brand} />
+          ))}
+          {/* Second copy makes the loop seamless; hidden from screen readers and the keyboard */}
+          {allBrands.map((brand) => (
+            <span key={`b-${brand.slug}`} className="contents motion-reduce:hidden">
+              <BrandCard brand={brand} hidden />
+            </span>
+          ))}
+        </div>
       </div>
     </section>
   );

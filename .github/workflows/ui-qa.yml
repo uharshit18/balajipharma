@@ -1,0 +1,36 @@
+# UI quality gates (Chunk 10): runs on every pull request and on pushes to main.
+# 1. Playwright on 12 device sizes: no sideways scroll, no text under 12 px, no tap target under 24 px,
+#    no serious/critical axe (WCAG 2.2 AA) issues, order list reachable, search -> add -> send flow.
+# 2. Lighthouse CI (mobile, median of 3): performance >= 90, accessibility >= 95, LCP <= 2.5 s, CLS <= 0.05.
+#    Google Analytics requests are blocked in this run so the score measures the site itself.
+name: UI quality gates
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  ui:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: CLIENT/balaji-pharma-landing
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: CLIENT/balaji-pharma-landing/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:ui
+      - run: npx --yes @lhci/cli@0.14.x autorun
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-reports
+          path: |
+            CLIENT/balaji-pharma-landing/playwright-report
+            CLIENT/balaji-pharma-landing/.lighthouseci
+          if-no-files-found: ignore

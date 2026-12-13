@@ -8,6 +8,8 @@ export interface PageData {
     brand?: { urlSlug: string; file: BrandFile };
     /** Brand index (/wholesale-medicines-rajasthan): all brands */
     catalog?: { brands: BrandSummary[] };
+    /** The 404 page (served for every unknown URL) */
+    notFound?: boolean;
 }
 
 const PageDataContext = createContext<PageData>({});

@@ -1,8 +1,9 @@
-import React, { Suspense } from 'react';
+import React, { Suspense, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import PageTransition from './components/PageTransition';
 import LoadingSpinner from './components/UI/LoadingSpinner';
+import { usePageData } from './context/PageData';
 
 // Lazy Load Pages to reduce initial bundle size
 const Home = React.lazy(() => import('./pages/Home'));
@@ -37,6 +38,17 @@ const AdminRetailers = React.lazy(() => import('./pages/account/AdminRetailers')
 
 const AppRoutes: React.FC = () => {
     const location = useLocation();
+    // The pre-rendered 404 page is served for every unknown URL, including mistyped brand URLs that match a
+    // route pattern. Keep showing the 404 page for that first URL instead of the brand template.
+    const { notFound } = usePageData();
+    const firstPath = useRef(location.pathname);
+    if (notFound && location.pathname === firstPath.current) {
+        return (
+            <Suspense fallback={<LoadingSpinner />}>
+                <NotFound />
+            </Suspense>
+        );
+    }
     return (
         <Suspense fallback={<LoadingSpinner />}>
             {/* initial={false}: the first page shows straight from the pre-rendered HTML (no fade-in from invisible);

@@ -35,3 +35,8 @@ data/private/
 public/data/
 # local copy of the CRM product/stock export (contains trade rates) - never commit
 data/crm-snapshot/
+
+# UI test and Lighthouse CI output
+test-results
+playwright-report
+.lighthouseci

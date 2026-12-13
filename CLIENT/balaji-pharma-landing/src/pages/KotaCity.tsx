@@ -43,19 +43,19 @@ export const KotaCity: React.FC = () => {
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Express</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Logistics</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Logistics</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Growing</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Network</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Network</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Trusted</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Quality</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Quality</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Support</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">24/7</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">24/7</div>
                         </div>
                     </div>
                 </div>

@@ -1,67 +1,24 @@
-
-import React, { useState, useEffect, startTransition } from "react";
+import React, { useState, useEffect, useRef, startTransition } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { Search, Pill } from "lucide-react";
-import { useCart } from "../context/CartContext";
+import { Search, Pill, X, MessageCircle } from "lucide-react";
 import { useAccount } from "../context/AccountContext";
 import { usePageData } from "../context/PageData";
 import { SITE, factText, openWhatsApp } from "../config/site";
 import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
 import { loadStock, applyStock } from "../utils/stockFeed";
+import { formatINR } from "../utils/format";
+import { track } from "../utils/analytics";
+import { QtyStepper } from "./Cart/QtyStepper";
 import type { BrandSummary, SearchProduct } from "../types";
-import { Card } from "./UI/Card";
-import { Button } from "./UI/Button";
-
-// Inline editable quantity input component
-const QuantityInput: React.FC<{ productName: string; quantity: number }> = ({ productName, quantity }) => {
-    const { setQuantity } = useCart();
-    const [localQty, setLocalQty] = useState(String(quantity));
-
-    useEffect(() => {
-        setLocalQty(String(quantity));
-    }, [quantity]);
-
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-        const val = e.target.value;
-        if (val === '' || /^\d+$/.test(val)) {
-            setLocalQty(val);
-        }
-    };
-
-    const handleBlur = () => {
-        const parsed = parseInt(localQty, 10);
-        if (!parsed || parsed < 1) {
-            setQuantity(productName, 1);
-            setLocalQty('1');
-        } else {
-            setQuantity(productName, parsed);
-            setLocalQty(String(parsed));
-        }
-    };
-
-    return (
-        <input
-            type="text"
-            inputMode="numeric"
-            pattern="[0-9]*"
-            value={localQty}
-            onChange={handleChange}
-            onBlur={handleBlur}
-            onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
-            onFocus={(e) => e.target.select()}
-            className="w-12 h-8 text-sm font-bold text-slate-900 text-center bg-white border border-slate-200 rounded-md outline-none focus:ring-2 focus:ring-brandBlue/50 focus:border-brandBlue transition-all appearance-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
-        />
-    );
-};
-import { Section } from "./UI/Section";
 
 const SEARCH_DELAY_MS = 250;
+const LETTERS = [null, ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('')] as (string | null)[];
 
 const OurBrands: React.FC = () => {
     // Pre-rendered page ships the brand list, so brand links are in the HTML before scripts run.
     const { catalog } = usePageData();
     const [allBrands, setAllBrands] = useState<BrandSummary[]>(catalog ? catalog.brands : []);
-    // ?q= opens the page with a search (the WebSite SearchAction in the site schema points here).
+    // ?q= opens the page with a search (the hero search box and the WebSite SearchAction point here).
     const [params] = useSearchParams();
     const [searchQuery, setSearchQuery] = useState("");
     useEffect(() => {
@@ -74,8 +31,8 @@ const OurBrands: React.FC = () => {
     const [productHits, setProductHits] = useState<SearchProduct[]>([]);
     const [searching, setSearching] = useState(false);
     const [searchError, setSearchError] = useState('');
-    const { items, addItem, updateQuantity } = useCart();
     const { canSeeTrade } = useAccount();
+    const resultsRef = useRef<HTMLDivElement>(null);
 
     // Client-side navigation to this page: load the brand list (small) if it was not pre-rendered in.
     useEffect(() => {
@@ -102,6 +59,7 @@ const OurBrands: React.FC = () => {
                 setBrandHits(res.brands);
                 setProductHits(res.products);
                 setSearchError('');
+                track('search', { search_term: q, results: res.products.length + res.brands.length });
                 // Trade rates + stock for the results: approved, logged-in retailers only.
                 if (canSeeTrade) loadStock().then((feed) => !cancelled && setProductHits(applyStock(res.products, feed))).catch(() => {});
             } catch {
@@ -119,246 +77,197 @@ const OurBrands: React.FC = () => {
     const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
     const initialOf = (name: string) => (/^[a-z]/i.test(name) ? name[0].toUpperCase() : '#');
     const lettersInUse = new Set(allBrands.map((b) => initialOf(b.name)));
-    const shownBrands: BrandSummary[] = brandHits
-        ? brandHits.map((h) => brandBySlug.get(h.slug) || { slug: h.slug, name: h.name, logo: null, count: 0, updatedAt: '' })
-        : letter
-            ? allBrands.filter((b) => initialOf(b.name) === letter)
-            : allBrands;
-    const isSearch = brandHits !== null || searching;
-
-    const formatPrice = (price: string | number | null | undefined) => {
-        if (!price || price === '0' || price === 0 || price === '') return '—';
-        return `₹${price}`;
-    };
-
-    const handleWhatsAppInquiry = (product: SearchProduct) => {
-        const message = `Hi Balaji Pharma, I am interested in:\n\n*Product:* ${product.productName}\n*Brand:* ${product.brandName}\n*Packing:* ${product.packing}\n\nPlease share availability and rate.`;
-        openWhatsApp(message);
-    };
+    const isSearch = searchQuery.trim().length >= 2;
+    const matchedBrands: BrandSummary[] = (brandHits || [])
+        .filter((h) => h.slug)
+        .map((h) => brandBySlug.get(h.slug) || { slug: h.slug, name: h.name, logo: null, count: 0, updatedAt: '' });
+    const gridBrands = letter ? allBrands.filter((b) => initialOf(b.name) === letter) : allBrands;
 
     return (
-        <div className="bg-slate-50 min-h-screen font-sans">
-            {/* Header / Search Section */}
-            <Section background="dark" className="relative overflow-hidden !pt-40 !pb-24">
-                <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10 pointer-events-none"></div>
-                <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-brandBlue/10 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
-
-                <div className="relative z-10 text-center max-w-4xl mx-auto">
-                    <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">
-                        Pharma Brands We Supply <br />
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-300">Across Rajasthan</span>
+        <div className="bg-surface-alt min-h-screen">
+            {/* Header + search. It shrinks while a search is active so results start near the top. */}
+            <section className={`relative overflow-hidden bg-surface-dark px-4 transition-[padding] duration-base ${isSearch ? 'pt-24 pb-6 md:pt-28 md:pb-8' : 'pt-28 pb-12 md:pt-36 md:pb-16'}`}>
+                <div className="absolute top-24 -right-56 w-[640px] h-[640px] bg-brandBlue/15 rounded-full blur-[120px] pointer-events-none" aria-hidden="true"></div>
+                <div className="relative z-10 text-center max-w-3xl mx-auto">
+                    <h1 className={`font-bold text-white tracking-tight ${isSearch ? 'text-2xl md:text-3xl mb-4' : 'text-3xl md:text-5xl mb-4'}`}>
+                        Pharma Brands We Supply <span className="text-blue-300">Across Rajasthan</span>
                     </h1>
-                    <p className="text-lg text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto">
-                        Instant access to {factText(SITE.counts.brands, 'brand count')} top pharmaceutical companies. <br className="hidden md:block" /> Search brands or products; approved retailers also see trade rates and live stock.
-                    </p>
-
-                    <div className="max-w-2xl mx-auto relative group">
-                        <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/50 to-cyan-500/50 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-500"></div>
-                        <div className="relative bg-white rounded-xl shadow-2xl flex items-center p-2">
-                            <Search className="ml-4 text-slate-400 w-5 h-5" />
+                    {!isSearch && (
+                        <p className="text-base md:text-lg text-slate-300 mb-7 leading-relaxed">
+                            {factText(SITE.counts.brands, 'brand count')} pharmaceutical companies. Search brands, medicines or salts; approved retailers also see trade rates and live stock.
+                        </p>
+                    )}
+                    <form role="search" onSubmit={(e) => { e.preventDefault(); resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="relative">
+                        <div className="flex items-center bg-white rounded-card shadow-overlay p-1.5 focus-within:ring-2 focus-within:ring-blue-300">
+                            <Search className="ml-3 text-slate-500 w-5 h-5 shrink-0" aria-hidden="true" />
                             <input
                                 type="search"
                                 aria-label="Search brands, products or compositions"
-                                className="w-full p-4 text-lg outline-none text-slate-800 placeholder:text-slate-400 bg-transparent"
-                                placeholder="Search 'Glenmark', 'Dolo 650' or 'paracetamol'..."
+                                className="flex-1 min-w-0 h-12 px-3 text-base text-ink placeholder:text-slate-500 bg-transparent outline-none focus-visible:outline-none"
+                                placeholder="Glenmark, Dolo 650 or paracetamol"
                                 value={searchQuery}
                                 onFocus={() => { loadSearchIndex().catch(() => {}); }}
                                 onChange={(e) => setSearchQuery(e.target.value)}
+                                autoComplete="off"
+                                enterKeyHint="search"
                             />
+                            {searchQuery && (
+                                <button type="button" onClick={() => setSearchQuery('')} aria-label="Clear search" className="w-11 h-11 flex items-center justify-center rounded-full text-muted hover:bg-slate-100">
+                                    <X size={18} aria-hidden="true" />
+                                </button>
+                            )}
                         </div>
-                    </div>
+                    </form>
                 </div>
-            </Section>
+            </section>
 
-            <Section background="light">
-                {(
-
-                    <div className="space-y-16">
-                        {/* BRANDS GRID - Show if there are brand matches */}
-                        {shownBrands.length > 0 && (
-                            <div>
-                                <div className="flex items-center justify-between mb-8">
-                                    <h2 className="text-2xl font-bold text-slate-800">
-                                        {brandHits ? "Brand Matches" : "Available Brands"}
-                                    </h2>
-                                    <span className="text-sm font-semibold text-slate-500 bg-white border border-slate-200 px-3 py-1 rounded-full shadow-sm">
-                                        {shownBrands.length} {shownBrands.length === 1 ? 'Company' : 'Companies'}
-                                    </span>
-                                </div>
-                                {!brandHits && (
-                                    <nav aria-label="Filter brands by first letter" className="mb-8 flex flex-wrap gap-1">
-                                        {[null, ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('')].map((l) => {
-                                            const inUse = l === null || lettersInUse.has(l);
-                                            return (
-                                                <button
-                                                    key={l ?? 'all'}
-                                                    type="button"
-                                                    disabled={!inUse}
-                                                    aria-pressed={letter === l}
-                                                    onClick={() => setLetter(l)}
-                                                    className={`min-w-12 h-12 px-3 rounded-lg text-sm font-semibold border transition-colors ${letter === l ? 'bg-brandBlue text-white border-brandBlue' : inUse ? 'bg-white text-slate-700 border-slate-200 hover:border-brandBlue' : 'bg-slate-50 text-slate-300 border-slate-100 cursor-not-allowed'}`}
-                                                >
-                                                    {l ?? 'All'}
-                                                </button>
-                                            );
-                                        })}
-                                    </nav>
-                                )}
-                                <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
-                                    {shownBrands.map((brand) => (
-                                        <Link
-                                            key={brand.slug}
-                                            to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`}
-                                            className="block h-full"
-                                        >
-                                            <Card className="h-full flex flex-col items-center justify-between !p-5 group cursor-pointer border-slate-200">
-                                                <div className="h-16 w-full flex items-center justify-center mb-4">
-                                                    {brand.logo ? (
-                                                        <img
-                                                            src={brand.logo}
-                                                            alt={`${brand.name} logo`}
-                                                            loading="lazy"
-                                                            width="96"
-                                                            height="64"
-                                                            className="max-h-full max-w-full object-contain filter grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-110"
-                                                        />
-                                                    ) : (
-                                                        <div className="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-xl font-bold text-slate-400 group-hover:bg-blue-50 group-hover:text-brandBlue transition-colors">
-                                                            {brand.name.charAt(0)}
-                                                        </div>
-                                                    )}
-                                                </div>
-                                                <h3 className="text-sm font-bold text-slate-700 text-center w-full group-hover:text-brandBlue transition-colors">
-                                                    {brand.name}
-                                                </h3>
-                                                {brand.count > 0 && (
-                                                    <p className="mt-1 text-xs text-slate-500">{brand.count} products</p>
-                                                )}
-                                            </Card>
-                                        </Link>
+            <div ref={resultsRef} className="scroll-mt-20 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 md:py-12">
+                {isSearch ? (
+                    <div aria-live="polite">
+                        {/* Brands that match, as a compact row of chips */}
+                        {matchedBrands.length > 0 && (
+                            <div className="mb-8">
+                                <h2 className="text-sm font-semibold uppercase tracking-wide text-muted mb-3">Brands</h2>
+                                <ul className="flex flex-wrap gap-2">
+                                    {matchedBrands.map((b) => (
+                                        <li key={b.slug}>
+                                            <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="inline-flex items-center gap-2 min-h-11 px-3 rounded-control bg-white border border-line hover:border-brandBlue text-sm font-semibold text-ink">
+                                                {b.name}
+                                                {b.count > 0 && <span className="text-xs font-normal text-muted">{b.count} products</span>}
+                                            </Link>
+                                        </li>
                                     ))}
-                                </div>
+                                </ul>
                             </div>
                         )}
 
-                        {/* PRODUCT RESULTS */}
-                        {isSearch && (
-                            <div className="animate-fade-in-up">
-                                <h2 className="text-2xl font-bold text-slate-800 mb-6 flex items-center gap-3">
-                                    Search Results
-                                    <span className="text-sm font-normal text-slate-500 bg-white border border-slate-200 px-3 py-1 rounded-full">
-                                        {searching ? 'Searching…' : `${productHits.length} Items Found`}
-                                    </span>
-                                </h2>
+                        <h2 className="text-lg md:text-xl font-bold text-ink mb-4 flex items-center gap-3">
+                            Medicines
+                            <span className="text-sm font-normal text-muted">{searching ? 'Searching…' : `${productHits.length} found`}</span>
+                        </h2>
 
-                                {searching ? (
-                                    // Fixed-height placeholder cards while the index loads / the search runs.
-                                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" aria-hidden="true">
-                                        {Array.from({ length: 6 }, (_, i) => (
-                                            <div key={i} className="h-[196px] rounded-xl border border-slate-200 bg-white p-4 space-y-3">
-                                                <div className="h-4 w-2/3 rounded bg-slate-100 animate-pulse" />
-                                                <div className="h-3 w-1/2 rounded bg-slate-100 animate-pulse" />
-                                                <div className="h-12 rounded bg-slate-50 animate-pulse" />
-                                            </div>
-                                        ))}
+                        {searching && productHits.length === 0 ? (
+                            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" aria-hidden="true">
+                                {Array.from({ length: 6 }, (_, i) => (
+                                    <div key={i} className="h-[132px] rounded-card border border-line bg-white p-4 space-y-3">
+                                        <div className="h-4 w-2/3 rounded bg-slate-100 animate-pulse" />
+                                        <div className="h-3 w-1/2 rounded bg-slate-100 animate-pulse" />
                                     </div>
-                                ) : searchError ? (
-                                    <p className="text-center py-12 text-red-500">{searchError}</p>
-                                ) : productHits.length > 0 ? (
-                                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                                        {productHits.map((product, idx) => (
-                                            <Card key={`${product.productCode}-${idx}`} className="!p-4 border-slate-200 hover:border-blue-300">
-                                                <div className="flex justify-between items-start mb-2">
-                                                    <div>
-                                                        <h3 className="font-bold text-slate-900 line-clamp-1 text-lg mb-1">{product.productName}</h3>
-                                                        <p className="text-xs text-slate-500 font-medium uppercase tracking-wide">{product.composition}</p>
-                                                    </div>
-                                                    <span className="text-[10px] font-bold bg-blue-50 text-blue-700 px-2 py-1 rounded border border-blue-100 uppercase tracking-wider">{product.brandName}</span>
-                                                </div>
-
-                                                <div className="flex items-center gap-4 text-sm mt-4 mb-6 p-3 bg-slate-50 rounded-lg">
-                                                    <div className="flex items-center gap-1 text-slate-600">
-                                                        <Pill size={14} className="text-slate-400" /> {product.packing}
-                                                    </div>
-                                                    {canSeeTrade ? (
-                                                        <div className="ml-auto font-semibold text-slate-900 text-base">
-                                                            {formatPrice(product.saleRate)} <span className="text-xs font-medium text-slate-400 line-through ml-1">{formatPrice(product.mrp)}</span>
-                                                        </div>
-                                                    ) : (
-                                                        <div className="ml-auto text-right">
-                                                            <div className="font-semibold text-slate-900">MRP {formatPrice(product.mrp)}</div>
-                                                            <Link to="/login?next=/wholesale-medicines-rajasthan" className="text-xs font-semibold text-brandBlue underline">Login for trade price</Link>
-                                                        </div>
-                                                    )}
-                                                </div>
-
-                                                <div className="flex gap-3">
-                                                    <div className="flex gap-2 w-full">
-                                                        {(() => {
-                                                            const inCart = items.find(i => i.productName === product.productName);
-                                                            return inCart ? (
-                                                                <div className="flex items-center justify-between bg-blue-50 border border-blue-200 rounded-lg p-1 w-full">
-                                                                    <button
-                                                                        onClick={() => updateQuantity(product.productName, -1)}
-                                                                        className="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
-                                                                    >
-                                                                        -
-                                                                    </button>
-                                                                    <QuantityInput productName={product.productName} quantity={inCart.quantity} />
-                                                                    <button
-                                                                        onClick={() => updateQuantity(product.productName, 1)}
-                                                                        className="w-8 h-8 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
-                                                                    >
-                                                                        +
-                                                                    </button>
-                                                                </div>
-                                                            ) : (
-                                                                <Button
-                                                                    variant="primary"
-                                                                    fullWidth
-                                                                    size="sm"
-                                                                    onClick={() => addItem(product)}
-                                                                    className="!bg-brandBlue !shadow-lg hover:!bg-blue-700"
-                                                                >
-                                                                    Add to Cart
-                                                                </Button>
-                                                            );
-                                                        })()}
-                                                    </div>
-                                                    {product.brandSlug && (
-                                                    <Link to={`/wholesale-medicines/pharmaceutical-brands/${product.brandSlug}`} className="flex-1">
-                                                        <Button variant="secondary" fullWidth size="sm">
-                                                            Pricelist
-                                                        </Button>
+                                ))}
+                            </div>
+                        ) : searchError ? (
+                            <p className="text-center py-12 text-danger">{searchError}</p>
+                        ) : productHits.length > 0 ? (
+                            <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                                {productHits.map((product, idx) => {
+                                    const mrp = formatINR(product.mrp);
+                                    const rate = formatINR(product.saleRate);
+                                    return (
+                                        <li key={`${product.productCode}-${idx}`} className="flex flex-col rounded-card border border-line bg-white p-4 shadow-rest">
+                                            <div className="flex items-start justify-between gap-3 mb-1">
+                                                <h3 className="font-bold text-ink leading-snug">{product.productName}</h3>
+                                                {product.brandSlug ? (
+                                                    <Link to={`/wholesale-medicines/pharmaceutical-brands/${product.brandSlug}`} className="shrink-0 inline-flex items-center min-h-6 text-xs font-semibold text-brandBlue hover:underline">
+                                                        {product.brandName}
                                                     </Link>
+                                                ) : (
+                                                    <span className="shrink-0 text-xs font-semibold text-muted">{product.brandName}</span>
+                                                )}
+                                            </div>
+                                            {product.composition && <p className="text-xs text-muted mb-2 line-clamp-2">{product.composition}</p>}
+                                            <div className="mt-auto pt-3 flex items-center gap-3">
+                                                <span className="inline-flex items-center gap-1 text-sm text-muted">
+                                                    <Pill size={14} aria-hidden="true" /> {product.packing}
+                                                </span>
+                                                <span className="ml-auto text-right text-sm tabular-nums">
+                                                    {canSeeTrade && rate ? (
+                                                        <>
+                                                            <span className="font-bold text-teal-800">{rate}</span>
+                                                            {mrp && <span className="block text-xs text-muted">MRP {mrp}</span>}
+                                                        </>
+                                                    ) : (
+                                                        <span className="font-semibold text-ink">{mrp ? `MRP ${mrp}` : <span className="font-normal text-muted">MRP on request</span>}</span>
                                                     )}
-                                                </div>
-                                            </Card>
-                                        ))}
-                                    </div>
-                                ) : (
-                                    <div className="text-center py-20 bg-white rounded-2xl border border-slate-100 border-dashed">
-                                        <div className="inline-flex p-4 bg-slate-50 rounded-full mb-4">
-                                            <Search className="text-slate-400" size={24} />
-                                        </div>
-                                        <h3 className="text-lg font-bold text-slate-900 mb-1">No matches found</h3>
-                                        <p className="text-slate-500 mb-6 text-sm">We might still have it in offline stock.</p>
-                                        <Button
-                                            onClick={() => {
-                                                const message = `Hi Balaji Pharma, I am looking for "${searchQuery}". Do you have it?`;
-                                                openWhatsApp(message);
-                                            }}
-                                            className="!bg-[#1a7f42]"
-                                        >
-                                            Ask on WhatsApp
-                                        </Button>
-                                    </div>
-                                )}
+                                                </span>
+                                                <QtyStepper product={product} />
+                                            </div>
+                                        </li>
+                                    );
+                                })}
+                            </ul>
+                        ) : (
+                            <div className="text-center py-14 bg-white rounded-card border border-dashed border-line">
+                                <h3 className="text-lg font-bold text-ink mb-1">No match for "{searchQuery.trim()}"</h3>
+                                <p className="text-muted mb-6 text-sm">We may still have it in stock. Ask us and we will check.</p>
+                                <button
+                                    type="button"
+                                    onClick={() => openWhatsApp(`Hi Balaji Pharma, I am looking for "${searchQuery.trim()}". Do you have it?`)}
+                                    className="inline-flex items-center gap-2 min-h-12 px-5 rounded-control bg-[#1a7f42] hover:bg-[#166b37] text-white font-semibold"
+                                >
+                                    <MessageCircle size={18} aria-hidden="true" /> Ask on WhatsApp
+                                </button>
                             </div>
                         )}
+                        {!canSeeTrade && productHits.length > 0 && (
+                            <p className="mt-6 text-sm text-muted">
+                                Retailers: <Link to="/login?next=/wholesale-medicines-rajasthan" className="font-semibold text-brandBlue underline">log in for trade price and stock</Link>.
+                            </p>
+                        )}
+                    </div>
+                ) : (
+                    <div>
+                        <div className="flex items-center justify-between mb-3">
+                            <h2 className="text-xl md:text-2xl font-bold text-ink">All brands</h2>
+                            <span className="text-sm text-muted">{gridBrands.length} {gridBrands.length === 1 ? 'company' : 'companies'}</span>
+                        </div>
+
+                        {/* A-Z: one scrollable line that stays under the header */}
+                        <nav aria-label="Filter brands by first letter" className="sticky top-14 md:top-16 z-20 -mx-3 sm:mx-0 mb-5 bg-surface-alt/95 backdrop-blur border-b border-line">
+                            <div className="flex gap-1 overflow-x-auto px-3 sm:px-0 py-2 [scrollbar-width:thin]">
+                                {LETTERS.map((l) => {
+                                    const inUse = l === null || lettersInUse.has(l);
+                                    return (
+                                        <button
+                                            key={l ?? 'all'}
+                                            type="button"
+                                            disabled={!inUse}
+                                            aria-pressed={letter === l}
+                                            aria-label={l === null ? 'All brands' : l === '#' ? 'Brands starting with a number' : `Brands starting with ${l}`}
+                                            onClick={() => setLetter(l)}
+                                            className={`flex-none min-w-11 h-11 px-2 rounded-control text-sm font-semibold transition-colors duration-fast ${letter === l ? 'bg-brandBlue text-white' : inUse ? 'bg-white text-ink border border-line hover:border-brandBlue' : 'text-slate-400 cursor-not-allowed'}`}
+                                        >
+                                            {l ?? 'All'}
+                                        </button>
+                                    );
+                                })}
+                            </div>
+                        </nav>
+
+                        <ul className="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 md:gap-4">
+                            {gridBrands.map((brand) => (
+                                <li key={brand.slug}>
+                                    <Link
+                                        to={`/wholesale-medicines/pharmaceutical-brands/${brand.slug}`}
+                                        className="group h-full flex flex-col items-center text-center gap-2 p-2 md:p-4 bg-white rounded-card border border-line hover:border-blue-200 hover:shadow-raised transition-shadow duration-base"
+                                    >
+                                        <span className="h-10 md:h-14 w-full flex items-center justify-center">
+                                            {brand.logo ? (
+                                                <img src={brand.logo} alt="" loading="lazy" width="96" height="56" className="max-h-full max-w-full object-contain" />
+                                            ) : (
+                                                <span className="w-10 h-10 rounded-full bg-brandLight flex items-center justify-center text-lg font-bold text-brandBlue" aria-hidden="true">
+                                                    {brand.name.charAt(0)}
+                                                </span>
+                                            )}
+                                        </span>
+                                        <span className="text-xs md:text-sm font-semibold text-ink leading-tight group-hover:text-brandBlue">{brand.name}</span>
+                                        {brand.count > 0 && <span className="text-xs text-muted">{brand.count} products</span>}
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
                     </div>
                 )}
-            </Section>
+            </div>
         </div>
     );
 };

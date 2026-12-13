@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 interface PageTransitionProps {
     children: React.ReactNode;
@@ -28,7 +28,7 @@ const pageTransition = {
 
 export const PageTransition: React.FC<PageTransitionProps> = ({ children }) => {
     return (
-        <motion.div
+        <m.div
             initial="initial"
             animate="in"
             exit="out"
@@ -37,7 +37,7 @@ export const PageTransition: React.FC<PageTransitionProps> = ({ children }) => {
             className="w-full"
         >
             {children}
-        </motion.div>
+        </m.div>
     );
 };
 

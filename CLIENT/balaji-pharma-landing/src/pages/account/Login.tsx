@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAccount } from '../../context/AccountContext';
-import { AuthShell, Field, SubmitButton, ErrorText, safeNext } from './AuthUI';
+import { AuthShell, WhyLogin, Field, SubmitButton, ErrorText, safeNext } from './AuthUI';
 import { waLink, telHref, MOBILE, displayPhone } from '../../config/site';
 
 const Login: React.FC = () => {
@@ -28,7 +28,7 @@ const Login: React.FC = () => {
     };
 
     return (
-        <AuthShell title="Retailer login" seoTitle="Retailer login | Balaji Pharma">
+        <AuthShell title="Retailer login" seoTitle="Retailer login | Balaji Pharma" aside={<WhyLogin />}>
             <p className="text-sm text-slate-600 mb-6">Approved retailers can see trade rates and live stock.</p>
             <form onSubmit={submit} noValidate={false}>
                 <ErrorText message={error} />

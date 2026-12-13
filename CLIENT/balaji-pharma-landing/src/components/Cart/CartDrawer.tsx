@@ -1,18 +1,30 @@
 import React, { useRef, useEffect, useState } from 'react';
-import { X, ShoppingBag, Send, Mail, CheckCircle2 } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { X, ClipboardList, Send, Mail, CheckCircle2, RotateCcw, ChevronUp, ChevronDown } from 'lucide-react';
+import { m, AnimatePresence } from 'framer-motion';
 import emailjs from '@emailjs/browser';
 import { useCart } from '../../context/CartContext';
 import { useAccount } from '../../context/AccountContext';
 import { CartItem } from './CartItem';
 import { Button } from '../UI/Button';
-import { SITE, openWhatsApp, telHref, displayPhone, MOBILE } from '../../config/site';
+import { SITE, openWhatsApp, telHref, displayPhone, MOBILE, formatDateTimeIST } from '../../config/site';
+import type { CartItem as CartItemType } from '../../context/CartContext';
 import { EMAILJS_CONFIG } from '../../constants';
 import { track } from '../../utils/analytics';
 
 // Order list flow: add items -> review here -> send by WhatsApp or as an enquiry (email) with shop name and
 // drug licence number -> on-screen confirmation with a reference number.
-type Sent = { ref: string; method: 'whatsapp' | 'email'; lines: number; units: number };
+type Sent = { ref: string; method: 'whatsapp' | 'email'; lines: number; units: number; items: CartItemType[] };
+// The last order sent from this device, for "Repeat last order".
+type LastOrder = { at: string; items: CartItemType[] };
+const LAST_ORDER_KEY = 'last_order';
+const readLastOrder = (): LastOrder | null => {
+    try {
+        const v = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || 'null');
+        return v && Array.isArray(v.items) && v.items.length ? v : null;
+    } catch {
+        return null;
+    }
+};
 
 const newRef = () => {
     const d = new Date();
@@ -24,7 +36,7 @@ const field = 'w-full h-12 px-3 bg-slate-50 border border-slate-300 rounded-xl f
 const label = 'block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1';
 
 export const CartDrawer: React.FC = () => {
-    const { isCartOpen, toggleCart, items, cartTotal, partyName, setPartyName, clearCart } = useCart();
+    const { isCartOpen, toggleCart, items, cartTotal, partyName, setPartyName, clearCart, replaceItems } = useCart();
     const { user } = useAccount();
     const drawerRef = useRef<HTMLDivElement>(null);
     const [licence, setLicence] = useState('');
@@ -32,6 +44,18 @@ export const CartDrawer: React.FC = () => {
     const [error, setError] = useState('');
     const [sending, setSending] = useState(false);
     const [sent, setSent] = useState<Sent | null>(null);
+    const [lastOrder, setLastOrder] = useState<LastOrder | null>(null);
+    // Phones: a bottom sheet with two heights (half and full). Tablets and desktops: a right-hand drawer.
+    // Decided while rendering (the list only renders in the browser, after a tap), so the first frame
+    // already slides the right way.
+    const isPhone = isCartOpen && typeof window !== 'undefined' && window.matchMedia('(max-width: 767px)').matches;
+    const [expanded, setExpanded] = useState(false);
+    useEffect(() => {
+        if (!isCartOpen) return;
+        setLastOrder(readLastOrder());
+        setExpanded(items.length > 2);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [isCartOpen]);
 
     // Licence and mobile are remembered on this device, like the shop name.
     useEffect(() => {
@@ -130,14 +154,19 @@ Please confirm availability and dispatch.`;
             setSending(false);
         }
         track('order_list_send', { method, items: items.length, quantity: cartTotal });
-        setSent({ ref, method, lines: items.length, units: cartTotal });
+        try {
+            localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({ at: new Date().toISOString(), items }));
+        } catch {
+            // storage unavailable: no repeat order on this device
+        }
+        setSent({ ref, method, lines: items.length, units: cartTotal, items });
     };
 
     return (
         <AnimatePresence>
             {isCartOpen && (
                 <>
-                    <motion.div
+                    <m.div
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
@@ -145,22 +174,32 @@ Please confirm availability and dispatch.`;
                         aria-hidden="true"
                     />
 
-                    <motion.div
+                    <m.div
                         ref={drawerRef}
                         role="dialog"
                         aria-modal="true"
                         aria-labelledby="order-list-title"
                         tabIndex={-1}
-                        initial={{ x: '100%' }}
-                        animate={{ x: 0 }}
-                        exit={{ x: '100%' }}
-                        transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-                        className="fixed inset-y-0 right-0 z-[70] w-full max-w-md bg-slate-50 shadow-2xl flex flex-col h-full border-l border-white/20 outline-none"
+                        initial={isPhone ? { y: '100%' } : { x: '100%' }}
+                        animate={isPhone ? { y: 0 } : { x: 0 }}
+                        exit={isPhone ? { y: '100%' } : { x: '100%' }}
+                        transition={{ type: 'tween', ease: 'easeOut', duration: 0.25 }}
+                        className={`fixed z-[70] bg-surface-alt shadow-overlay flex flex-col outline-none inset-x-0 bottom-0 rounded-t-card transition-[height] duration-base ${expanded ? 'h-[92dvh]' : 'h-[60dvh]'} md:inset-x-auto md:right-0 md:top-0 md:h-full md:w-full md:max-w-md md:rounded-none`}
                     >
-                        <div className="flex items-center justify-between p-5 bg-white border-b border-slate-100 shadow-sm relative z-10">
+                        {/* Phones: handle that switches the sheet between half and full height */}
+                        <button
+                            type="button"
+                            onClick={() => setExpanded((e) => !e)}
+                            aria-label={expanded ? 'Make the order list smaller' : 'Make the order list full height'}
+                            className="md:hidden flex items-center justify-center gap-1 h-8 text-muted rounded-t-card bg-white"
+                        >
+                            <span className="w-10 h-1 rounded-full bg-slate-300" aria-hidden="true" />
+                            {expanded ? <ChevronDown size={16} aria-hidden="true" /> : <ChevronUp size={16} aria-hidden="true" />}
+                        </button>
+                        <div className="flex items-center justify-between px-4 py-3 md:p-5 bg-white border-b border-line relative z-10">
                             <div className="flex items-center gap-3">
-                                <div className="bg-brandBlue/10 p-2 rounded-lg text-brandBlue" aria-hidden="true">
-                                    <ShoppingBag size={20} />
+                                <div className="bg-brandLight p-2 rounded-control text-brandBlue" aria-hidden="true">
+                                    <ClipboardList size={20} />
                                 </div>
                                 <div>
                                     <h2 id="order-list-title" className="text-lg font-bold text-slate-900">Your order list</h2>
@@ -190,10 +229,19 @@ Please confirm availability and dispatch.`;
                                 </p>
                                 <p className="mb-1 text-sm text-slate-600">Reference</p>
                                 <p className="mb-4 font-mono text-lg font-bold text-slate-900">{sent.ref}</p>
-                                <p className="text-sm text-slate-600 mb-6">
+                                <p className="text-sm text-slate-600 mb-4">
                                     {sent.lines} products, {sent.units} units, for {partyName.trim()}.
                                     {MOBILE && <> Questions? Call <a href={telHref(MOBILE)} className="text-brandBlue font-semibold underline">{displayPhone(MOBILE)}</a>.</>}
                                 </p>
+                                <ul className="mb-4 text-left text-sm bg-white rounded-card border border-line divide-y divide-line">
+                                    {sent.items.map((i) => (
+                                        <li key={i.productName} className="flex justify-between gap-3 px-3 py-2">
+                                            <span className="text-ink">{i.productName}</span>
+                                            <span className="font-semibold tabular-nums text-ink">× {i.quantity}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                                <p className="text-xs text-muted mb-6">Next time, open the order list and tap "Repeat last order" to start from this list.</p>
                                 <div className="flex flex-col gap-3">
                                     <Button fullWidth size="lg" onClick={() => { clearCart(); close(); }}>
                                         Clear list and close
@@ -209,12 +257,22 @@ Please confirm availability and dispatch.`;
                                     {items.length === 0 ? (
                                         <div className="flex flex-col items-center justify-center h-full text-center space-y-4">
                                             <div className="w-20 h-20 bg-slate-200 rounded-full flex items-center justify-center" aria-hidden="true">
-                                                <ShoppingBag size={40} className="text-slate-500" />
+                                                <ClipboardList size={40} className="text-slate-500" />
                                             </div>
                                             <div>
                                                 <p className="text-lg font-bold text-slate-800">Your order list is empty</p>
-                                                <p className="text-sm text-slate-600">Open a brand price list and tap Add to start.</p>
+                                                <p className="text-sm text-slate-600">Search a medicine or open a brand price list and tap Add.</p>
                                             </div>
+                                            {lastOrder && (
+                                                <Button
+                                                    size="md"
+                                                    onClick={() => replaceItems(lastOrder.items)}
+                                                    className="flex items-center gap-2"
+                                                >
+                                                    <RotateCcw size={18} aria-hidden="true" />
+                                                    Repeat last order ({lastOrder.items.length} products, {formatDateTimeIST(lastOrder.at).split(',')[0]})
+                                                </Button>
+                                            )}
                                             <Button variant="outline" size="md" onClick={close}>
                                                 Continue browsing
                                             </Button>
@@ -258,7 +316,7 @@ Please confirm availability and dispatch.`;
                                 )}
                             </>
                         )}
-                    </motion.div>
+                    </m.div>
                 </>
             )}
         </AnimatePresence>

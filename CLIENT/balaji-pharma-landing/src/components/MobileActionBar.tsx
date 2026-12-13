@@ -20,7 +20,7 @@ export const MobileActionBar: React.FC = () => {
                 <ClipboardList size={20} aria-hidden="true" />
                 Order list
                 {cartTotal > 0 && (
-                    <span className="absolute top-1 right-[calc(50%-1.5rem)] min-w-5 h-5 px-1 rounded-full bg-red-600 text-white text-[11px] leading-5 text-center">
+                    <span className="absolute top-1 right-[calc(50%-1.5rem)] min-w-5 h-5 px-1 rounded-full bg-red-600 text-white text-xs leading-5 text-center">
                         {cartTotal}
                     </span>
                 )}

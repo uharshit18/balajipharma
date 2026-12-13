@@ -1,0 +1,160 @@
+import { test, expect, Page } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+
+// Pages checked on every device class.
+const PAGES = [
+    { name: 'home', path: '/' },
+    { name: 'catalogue', path: '/wholesale-medicines-rajasthan' },
+    { name: 'brand list', path: '/wholesale-medicines/pharmaceutical-brands/abbott-price-list' },
+    { name: 'city', path: '/pharma-distributor-bhilwara' },
+    { name: 'contact', path: '/contact' },
+    { name: 'login', path: '/login' },
+];
+
+// Never send test visits to the real Google Analytics property (and do not wait on its requests).
+test.beforeEach(async ({ page }) => {
+    await page.route(/google-analytics\.com|googletagmanager\.com|doubleclick\.net/, (route) => route.abort());
+});
+
+const isPhone = (page: Page) => (page.viewportSize()?.width || 0) < 768;
+
+// Layout facts measured in the page: sideways scroll, text under 12 px, tap targets under 24 px
+// (inline links inside sentences are exempt under WCAG 2.5.8), page length in screens.
+async function measure(page: Page) {
+    return page.evaluate(() => {
+        const visible = (el: Element) => {
+            const r = el.getBoundingClientRect();
+            const cs = getComputedStyle(el);
+            return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none' && Number(cs.opacity) > 0;
+        };
+        const srOnly = (el: Element) => !!el.closest('.sr-only');
+        const smallText: string[] = [];
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+        for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+            const el = n.parentElement;
+            if (!el || !n.textContent?.trim() || !visible(el) || srOnly(el) || el.closest('svg')) continue;
+            if (parseFloat(getComputedStyle(el).fontSize) < 12) smallText.push(`${el.tagName} "${n.textContent.trim().slice(0, 30)}"`);
+        }
+        const smallTargets: string[] = [];
+        document.querySelectorAll('a[href], button, input:not([type=hidden]), select, textarea, [role=button]').forEach((el) => {
+            if (!visible(el) || srOnly(el) || el.closest('[aria-hidden=true]')) return;
+            const cs = getComputedStyle(el);
+            if (el.tagName === 'A' && cs.display === 'inline') return; // link inside a sentence
+            const r = el.getBoundingClientRect();
+            if (Math.min(r.width, r.height) < 24) smallTargets.push(`${el.tagName} "${(el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 30)}" ${Math.round(r.width)}x${Math.round(r.height)}`);
+        });
+        return {
+            // clientWidth, not innerWidth: phone browsers widen the layout viewport to fit content that overflows.
+            overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+            smallText,
+            smallTargets,
+            screens: +(document.documentElement.scrollHeight / window.innerHeight).toFixed(1),
+        };
+    });
+}
+
+for (const p of PAGES) {
+    test(`${p.name}: layout, text size, tap targets, accessibility`, async ({ page }, info) => {
+        await page.goto(p.path);
+        await page.waitForLoadState('networkidle');
+        // Scroll through once so lazy sections render, then back to the top.
+        await page.evaluate(async () => {
+            for (let y = 0; y < document.documentElement.scrollHeight; y += window.innerHeight) {
+                window.scrollTo(0, y);
+                await new Promise((r) => setTimeout(r, 60));
+            }
+            window.scrollTo(0, 0);
+        });
+        await page.waitForTimeout(500); // let the navbar finish its colour change at the top of the page
+        const m = await measure(page);
+        console.log(`METRIC ${JSON.stringify({ project: info.project.name, page: p.name, ...m, smallText: m.smallText.length, smallTargets: m.smallTargets.length })}`);
+        expect(m.overflow, 'no sideways scroll').toBeLessThanOrEqual(0);
+        expect(await page.evaluate(() => window.innerWidth), 'page fits the screen width').toBeLessThanOrEqual(page.viewportSize()!.width);
+        expect(m.smallText, 'no text under 12 px').toEqual([]);
+        expect(m.smallTargets, 'no tap target under 24 px').toEqual([]);
+
+        const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+        const serious = axe.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
+        expect(serious.map((v) => `${v.id}: ${v.nodes.length} nodes`), 'no serious or critical axe violations').toEqual([]);
+    });
+}
+
+// The audit's phone target: at most 7 screens on 360x800, 390x844 and 412x915 (the phones it measured).
+test('home is at most 7 screens long on phones', async ({ page }) => {
+    const v = page.viewportSize() || { width: 0, height: 0 };
+    test.skip(!isPhone(page) || v.width < 360 || v.height < 800, 'phones from 360x800');
+    await page.goto('/');
+    await page.waitForLoadState('networkidle');
+    const { screens } = await measure(page);
+    expect(screens).toBeLessThanOrEqual(7);
+});
+
+test('the order list opens from the page at every width', async ({ page }) => {
+    await page.goto('/');
+    const opener = isPhone(page)
+        ? page.getByRole('navigation', { name: 'Quick actions' }).getByRole('button', { name: /Order list/ })
+        : page.getByRole('navigation').first().getByRole('button', { name: /^Order list/ }).first();
+    await expect(opener).toBeVisible();
+    await opener.click();
+    const dialog = page.getByRole('dialog', { name: 'Your order list' });
+    await expect(dialog).toBeVisible();
+    // Fully on screen once it has slid in (a bottom sheet on phones, a right-hand drawer from tablets up).
+    await page.waitForTimeout(600);
+    const box = (await dialog.boundingBox())!;
+    const v = page.viewportSize()!;
+    expect(box.x).toBeGreaterThanOrEqual(-1);
+    expect(box.x + box.width).toBeLessThanOrEqual(v.width + 1);
+    expect(box.y + box.height).toBeLessThanOrEqual(v.height + 1);
+    if (isPhone(page)) expect(box.width).toBeGreaterThanOrEqual(v.width - 1);
+});
+
+test('search, add two medicines, open the order list and send', async ({ page }) => {
+    // WhatsApp opens in a new window: record it instead.
+    await page.addInitScript(() => {
+        (window as unknown as { __opened: string[] }).__opened = [];
+        window.open = ((url: string) => {
+            (window as unknown as { __opened: string[] }).__opened.push(String(url));
+            return null;
+        }) as typeof window.open;
+    });
+    await page.goto('/');
+    await page.getByLabel('Search medicines or brands').fill('dolo');
+    await page.getByLabel('Search medicines or brands').press('Enter');
+    await expect(page).toHaveURL(/wholesale-medicines-rajasthan\?q=dolo/);
+    const adds = page.getByRole('button', { name: /^Add .* to order list$/ });
+    await expect(adds.first()).toBeVisible({ timeout: 15_000 });
+    await adds.nth(0).click();
+    await expect(page.getByRole('status').filter({ hasText: /^Added / }).first()).toBeVisible();
+    await adds.nth(0).click(); // the first button is now a stepper; this adds the next product
+    await page.getByRole('button', { name: 'View list' }).last().click();
+    const dialog = page.getByRole('dialog', { name: 'Your order list' });
+    await expect(dialog).toBeVisible();
+    await expect(dialog.getByText('2 items selected')).toBeVisible();
+    await dialog.getByLabel(/Shop \/ hospital name/).fill('Test Medical Store');
+    await dialog.getByLabel(/Drug licence no/).fill('TEST-20B-1');
+    await dialog.getByRole('button', { name: 'Send on WhatsApp' }).click();
+    await expect(dialog.getByText('Order list ready in WhatsApp')).toBeVisible();
+    const opened = await page.evaluate(() => (window as unknown as { __opened: string[] }).__opened);
+    expect(opened[0]).toContain('wa.me/');
+});
+
+test('a mistyped brand URL shows the 404 page with status 404', async ({ page }) => {
+    const res = await page.goto('/wholesale-medicines/pharmaceutical-brands/abbot-price-list');
+    expect(res?.status()).toBe(404);
+    await page.waitForLoadState('networkidle');
+    await expect(page.getByRole('heading', { level: 1, name: 'Page not found' })).toBeVisible();
+    await expect(page.getByRole('table')).toHaveCount(0);
+});
+
+test('Ctrl+K opens the medicine search', async ({ page }) => {
+    test.skip(isPhone(page), 'keyboard shortcut is for keyboards');
+    await page.goto('/');
+    await page.waitForLoadState('networkidle');
+    await page.keyboard.press('Control+k');
+    const dialog = page.getByRole('dialog', { name: 'Search medicines and brands' });
+    await expect(dialog).toBeVisible();
+    await dialog.getByLabel('Search medicines, brands or compositions').fill('glenmark');
+    await expect(dialog.getByRole('button', { name: /Glenmark/ }).first()).toBeVisible({ timeout: 15_000 });
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0);
+});

@@ -72,10 +72,10 @@
    ]
   },
   "adonis-laboratries-pvt-ltd-price-list": {
-   "name": "Adonis Laboratries Pvt Ltd",
+   "name": "Adonis Laboratories Pvt Ltd",
    "count": 28,
-   "hash": "a483d3d6781be1f85d3b0f788fc8376d708827b9",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "6824c3d702fa63e2f50aac01ae8622bf7b539a41",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "ADO001",
     "ADO002",
@@ -108,7 +108,7 @@
    ]
   },
   "aimill-pharama-price-list": {
-   "name": "Aimill Pharama",
+   "name": "Aimil Pharma",
    "count": 4,
    "hash": "23f663a1ca6cfb6e4dd051fdcc5505d2519060b0",
    "updatedAt": "2025-12-20T16:56:09.992Z",
@@ -129,10 +129,10 @@
    ]
   },
   "akumentis-healthcere-price-list": {
-   "name": "Akumentis Healthcere",
+   "name": "Akumentis Healthcare",
    "count": 55,
-   "hash": "2491623081645cc69b01a426f20050ef474f7328",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "08c3cbb822a6aaadb46afb33c4ea4940ed07a3ab",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "12SHS104",
     "AKU24001",
@@ -1899,10 +1899,10 @@
    ]
   },
   "connote-heathcare-price-list": {
-   "name": "Connote Heathcare",
+   "name": "Connote Healthcare",
    "count": 12,
-   "hash": "20e497956ec31e9e33189a52f8f43a9fcd74be25",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "9e9f6f316c197493dda034418899890719043f15",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "CONH001",
     "CONH002",
@@ -4113,7 +4113,7 @@
    ]
   },
   "houechst-price-list": {
-   "name": "Houechst Pharma",
+   "name": "Hoechst Pharma",
    "count": 1,
    "hash": "efa196f4278a428ba8b136f982d53ab8c9a75bdf",
    "updatedAt": "2025-12-20T16:56:09.992Z",
@@ -4147,10 +4147,10 @@
    ]
   },
   "ikon-rememdies-pvt-ltd-price-list": {
-   "name": "Ikon Rememdies Pvt Ltd",
+   "name": "Ikon Remedies Pvt Ltd",
    "count": 20,
-   "hash": "d1f51b648d56ce3f20133e848234913132b113ff",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "fd8c0bd77fbe753ad719ce9b2253a1b0248c58ae",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "IKON001",
     "IKON002",
@@ -5629,10 +5629,10 @@
    ]
   },
   "laures-pharmacetical-pvt-ltd-price-list": {
-   "name": "Laures Pharmacetical Pvt Ltd",
+   "name": "Laures Pharmaceutical Pvt Ltd",
    "count": 113,
-   "hash": "07b3a740045d4f484f91b9df30ad0b181569e1c3",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "d5bbf1a44a9da388bb77cb1c7702648490c3eeb9",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "INDCM066",
     "LINCON043",
@@ -6847,10 +6847,10 @@
    ]
   },
   "olcare-laboratoies-price-list": {
-   "name": "Olcare Laboratoies",
+   "name": "Olcare Laboratories",
    "count": 75,
-   "hash": "7fda7c7d67186cb3b66b7f6d5c7e38149946d5f8",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "8549023cce4a2c1be2047ac18089b911c7cf4b49",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "004OLL",
     "0OLE",
@@ -8674,10 +8674,10 @@
    ]
   },
   "westcost-price-list": {
-   "name": "Westcost Pharma",
+   "name": "West Coast Pharma",
    "count": 84,
-   "hash": "d7eb67f842a288bdd900d7a9906a90c93050e8f6",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "bfd0905e0cda681590e8ead72a6ac120cca05c03",
+   "updatedAt": "2026-12-13T17:44:21.005Z",
    "codes": [
     "0",
     "2131",

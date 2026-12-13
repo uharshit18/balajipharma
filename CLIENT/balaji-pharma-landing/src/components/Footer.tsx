@@ -18,30 +18,30 @@ const profileIcon = (url: string) => {
 
 export const Footer: React.FC = () => {
    return (
-      <footer className="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
+      <footer className="bg-slate-900 text-slate-400 py-10 md:py-12 border-t border-slate-800">
          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
             {/* CTA Banner */}
-            <div className="text-center mb-16 pb-12 border-b border-slate-800 min-h-[160px] flex flex-col justify-center">
+            <div className="hidden md:flex text-center mb-10 pb-8 border-b border-slate-800 flex-col justify-center">
                <h2 className="text-2xl text-white font-bold mb-2">Ready to Streamline Your Pharma Procurement?</h2>
                <p className="text-slate-400 mb-0 text-sm">Connect with Balaji Pharma today for reliable supply and service in Rajasthan.</p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-               <div className="col-span-1 md:col-span-1">
+            <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-x-6 gap-y-8 md:gap-12 mb-10 md:mb-12">
+               <div className="col-span-2 md:col-span-1">
                   <div className="flex items-center gap-4 mb-6">
                      <img
                         src={LOGO_URL}
                         alt="Balaji Pharma"
                         width="97"
                         height="126"
-                        className="h-20 w-auto object-contain bg-white/5 rounded-xl p-1"
+                        className="h-14 md:h-20 w-auto object-contain bg-white/5 rounded-xl p-1"
                      />
                      <div className="flex flex-col">
                         <span className="text-2xl font-extrabold text-white leading-none tracking-tight">
                            Balaji Pharma
                         </span>
-                        <span className="text-[10px] font-bold text-blue-400 uppercase tracking-widest mt-1">
+                        <span className="text-xs font-bold text-blue-400 uppercase tracking-widest mt-1">
                            Wholesalers & Distributors
                         </span>
                      </div>
@@ -66,53 +66,57 @@ export const Footer: React.FC = () => {
 
                <div>
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Quick Links</h3>
-                  <ul className="space-y-2 text-sm">
+                  <ul className="space-y-0.5 text-sm">
                      {FOOTER_LINKS.map((link, idx) => {
                         const isInternal = link.href.startsWith('/');
                         return (
                            <li key={idx}>
                               {isInternal ? (
-                                 <Link to={link.href} className="hover:text-white transition-colors">{link.label}</Link>
+                                 <Link to={link.href} className="inline-block py-1.5 hover:text-white transition-colors">{link.label}</Link>
                               ) : (
-                                 <a href={link.href} className="hover:text-white transition-colors">{link.label}</a>
+                                 <a href={link.href} className="inline-block py-1.5 hover:text-white transition-colors">{link.label}</a>
                               )}
                            </li>
                         );
                      })}
                   </ul>
-                  <h3 className="text-white font-semibold mt-8 mb-4 text-sm uppercase tracking-wider">Top Brands</h3>
-                  <ul className="space-y-2 text-sm">
+               </div>
+
+               {/* Own cell so brand names fit on one line on phones */}
+               <div className="col-span-2 md:col-span-1">
+                  <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Top Brands</h3>
+                  <ul className="space-y-0.5 text-sm">
                      {topBrands.map((b) => (
                         <li key={b.slug}>
-                           <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="hover:text-white transition-colors">{b.name} price list</Link>
+                           <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="inline-block py-1.5 hover:text-white transition-colors">{b.name} price list</Link>
                         </li>
                      ))}
                      <li>
-                        <Link to="/wholesale-medicines-rajasthan" className="hover:text-white transition-colors font-semibold">All brands</Link>
+                        <Link to="/wholesale-medicines-rajasthan" className="inline-block py-1.5 hover:text-white transition-colors font-semibold">All brands</Link>
                      </li>
                   </ul>
                </div>
 
                <div>
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contact Info</h3>
-                  <ul className="space-y-3 text-sm">
+                  <ul className="space-y-1 text-sm break-words">
                      <li><Fact value={ADDRESS_LINE_1} label="street address" /></li>
                      <li>{ADDRESS_LINE_2}{!SITE.address.postalCode && <> <Fact label="PIN code" /></>}</li>
-                     <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
-                     <li>{MOBILE ? <a href={telHref(MOBILE)} className="hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
-                     {MOBILE_ALT && <li><a href={telHref(MOBILE_ALT)} className="hover:text-white">{displayPhone(MOBILE_ALT)}</a></li>}
-                     <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="hover:text-white">{SITE.email}</a> : <Fact label="email" />}</li>
+                     <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="inline-block py-1.5 hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
+                     <li>{MOBILE ? <a href={telHref(MOBILE)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
+                     {MOBILE_ALT && <li><a href={telHref(MOBILE_ALT)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE_ALT)}</a></li>}
+                     <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="inline-block py-1.5 hover:text-white break-all">{SITE.email}</a> : <Fact label="email" />}</li>
                   </ul>
                </div>
 
-               <div>
+               <div className="col-span-2 md:col-span-1">
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Social</h3>
-                  <div className="flex space-x-4">
+                  <div className="flex gap-2">
                      {SITE.profileUrls.length === 0 && <Fact label="profile URLs" />}
                      {SITE.profileUrls.map((url) => {
                         const { Icon, name } = profileIcon(url);
                         return (
-                           <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`Balaji Pharma on ${name}`} className="hover:text-white transition-colors">
+                           <a key={url} href={url} target="_blank" rel="noopener noreferrer" aria-label={`Balaji Pharma on ${name}`} className="w-11 h-11 inline-flex items-center justify-center rounded-full bg-white/5 hover:bg-white/10 hover:text-white transition-colors">
                               <Icon size={20} />
                            </a>
                         );
@@ -124,11 +128,11 @@ export const Footer: React.FC = () => {
             <div className="border-t border-slate-800 pt-8 text-center text-slate-400 text-sm">
                <p>&copy; {new Date().getFullYear()} Balaji Pharma. All rights reserved.
                   <span className="mx-2 hidden md:inline">|</span>
-                  <Link to="/privacy-policy" className="hover:text-white mx-2 block md:inline">Privacy Policy</Link>
+                  <Link to="/privacy-policy" className="inline-block py-2 hover:text-white mx-2">Privacy Policy</Link>
                   <span className="mx-2 hidden md:inline">|</span>
-                  <Link to="/terms-of-service" className="hover:text-white mx-2 block md:inline">Terms of Sale</Link>
+                  <Link to="/terms-of-service" className="inline-block py-2 hover:text-white mx-2">Terms of Sale</Link>
                   <span className="mx-2 hidden md:inline">|</span>
-                  <Link to="/returns-policy" className="hover:text-white mx-2 block md:inline">Returns Policy</Link>
+                  <Link to="/returns-policy" className="inline-block py-2 hover:text-white mx-2">Returns Policy</Link>
                </p>
                <p className="mt-2 text-xs">Proudly serving Rajasthan since <Fact value={SITE.foundingYear} label="founding year" />.</p>
             </div>

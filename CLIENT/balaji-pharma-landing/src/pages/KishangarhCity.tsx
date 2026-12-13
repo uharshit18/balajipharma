@@ -44,23 +44,23 @@ export const KishangarhCity: React.FC = () => {
                     <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Fast</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Connectivity</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Connectivity</div>
                         </div>
                         {SITE.cityStats.kishangarh.stockists !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.kishangarh.stockists} label="Kishangarh stockists" /></div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Stockists</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Stockists</div>
                         </div>
                         )}
                         {SITE.cityStats.kishangarh.clinics !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.kishangarh.clinics} label="Kishangarh clinics" /></div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Clinics</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Clinics</div>
                         </div>
                         )}
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Daily</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Dispatch</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Dispatch</div>
                         </div>
                     </div>
                 </div>

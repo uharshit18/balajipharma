@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAccount } from '../../context/AccountContext';
-import { AuthShell, Field, SubmitButton, ErrorText, safeNext } from './AuthUI';
+import { AuthShell, WhyLogin, Field, SubmitButton, ErrorText, safeNext } from './AuthUI';
 
 const Register: React.FC = () => {
     const { signUp } = useAccount();
@@ -34,7 +34,7 @@ const Register: React.FC = () => {
     };
 
     return (
-        <AuthShell title="Create a retailer account" seoTitle="Create a retailer account | Balaji Pharma">
+        <AuthShell title="Create a retailer account" seoTitle="Create a retailer account | Balaji Pharma" aside={<WhyLogin />}>
             <p className="text-sm text-slate-600 mb-6">
                 For licensed buyers only. We check your drug licence before trade rates and stock are shown.
             </p>

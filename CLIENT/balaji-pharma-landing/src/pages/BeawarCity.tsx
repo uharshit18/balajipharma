@@ -44,21 +44,21 @@ export const BeawarCity: React.FC = () => {
                     <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-amber-600 mb-1">Stockist</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Brand Range</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Brand Range</div>
                         </div>
                         {SITE.cityStats.beawar.customers !== null && (
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-amber-600 mb-1"><Fact value={SITE.cityStats.beawar.customers} label="Beawar customers" /></div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Customers</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Customers</div>
                         </div>
                         )}
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-amber-600 mb-1">Safe</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Transport</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Transport</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-amber-600 mb-1">Best</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Market Rates</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Market Rates</div>
                         </div>
                     </div>
                 </div>

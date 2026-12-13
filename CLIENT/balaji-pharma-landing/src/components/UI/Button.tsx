@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion, HTMLMotionProps } from 'framer-motion';
+import { m, HTMLMotionProps } from 'framer-motion';
 
 interface ButtonProps extends HTMLMotionProps<"button"> {
     variant?: 'primary' | 'secondary' | 'outline' | 'ghost';
@@ -32,7 +32,7 @@ export const Button: React.FC<ButtonProps> = ({
     };
 
     return (
-        <motion.button
+        <m.button
             whileHover={{ scale: 1.02 }}
             whileTap={{ scale: 0.98 }}
             className={`
@@ -45,6 +45,6 @@ export const Button: React.FC<ButtonProps> = ({
             {...props}
         >
             {children}
-        </motion.button>
+        </m.button>
     );
 };

@@ -44,19 +44,19 @@ export const BundiCity: React.FC = () => {
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-indigo-600 mb-1">Direct</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Supply</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Supply</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-indigo-600 mb-1">Genuine</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Products</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Products</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-indigo-600 mb-1">Wide</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Network</div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Network</div>
                         </div>
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-indigo-600 mb-1">Trust</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Since <Fact value={SITE.foundingYear} label="founding year" /></div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Since <Fact value={SITE.foundingYear} label="founding year" /></div>
                         </div>
                     </div>
                 </div>

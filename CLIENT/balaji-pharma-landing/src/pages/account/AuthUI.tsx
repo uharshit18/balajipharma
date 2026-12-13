@@ -1,14 +1,31 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { BadgeIndianRupee, PackageCheck, RotateCcw } from 'lucide-react';
 import SEOHead from '../../components/SEOHead';
 
 // Shared building blocks for the retailer account pages (login, register, account, admin).
 
-export const AuthShell: React.FC<{ title: string; seoTitle: string; wide?: boolean; children: React.ReactNode }> = ({ title, seoTitle, wide, children }) => (
-    <div className="min-h-[70vh] bg-slate-50 pt-28 pb-16 px-4">
+// "Why log in" panel shown beside the login and register forms.
+export const WhyLogin: React.FC = () => (
+    <aside aria-label="Why log in" className="rounded-card bg-surface-dark text-white p-6 md:p-8">
+        <h2 className="text-lg font-bold mb-4">With a retailer account</h2>
+        <ul className="space-y-4 text-sm text-slate-300">
+            <li className="flex gap-3"><BadgeIndianRupee size={20} className="text-teal-400 shrink-0" aria-hidden="true" /><span><strong className="block text-white">Trade rates</strong>Your net rate beside the MRP on every price list.</span></li>
+            <li className="flex gap-3"><PackageCheck size={20} className="text-teal-400 shrink-0" aria-hidden="true" /><span><strong className="block text-white">Live stock</strong>See what is in stock before you order, updated through the day.</span></li>
+            <li className="flex gap-3"><RotateCcw size={20} className="text-teal-400 shrink-0" aria-hidden="true" /><span><strong className="block text-white">Faster repeat orders</strong>Your shop details fill in, and your last order list can be repeated.</span></li>
+        </ul>
+        <p className="mt-5 text-xs text-slate-400">For licensed buyers only. Accounts are approved after we check the drug licence.</p>
+    </aside>
+);
+
+export const AuthShell: React.FC<{ title: string; seoTitle: string; wide?: boolean; aside?: React.ReactNode; children: React.ReactNode }> = ({ title, seoTitle, wide, aside, children }) => (
+    <div className="min-h-[70vh] bg-surface-alt pt-28 pb-16 px-4">
         <SEOHead title={seoTitle} description="Retailer account for licensed buyers of Balaji Pharma." noindex />
-        <div className={`${wide ? 'max-w-5xl' : 'max-w-md'} mx-auto bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8`}>
-            <h1 className="text-2xl font-bold text-slate-900 mb-6">{title}</h1>
-            {children}
+        <div className={`${wide ? 'max-w-5xl' : aside ? 'max-w-4xl grid md:grid-cols-[1fr_0.85fr] gap-6 items-start' : 'max-w-md'} mx-auto`}>
+            <div className="bg-white rounded-card shadow-rest border border-line p-6 md:p-8">
+                <h1 className="text-2xl font-bold text-ink mb-6">{title}</h1>
+                {children}
+            </div>
+            {aside}
         </div>
     </div>
 );
@@ -22,26 +39,40 @@ export const Field: React.FC<{
     autoComplete?: string;
     hint?: string;
     minLength?: number;
-}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength }) => (
-    <div className="mb-4">
-        <label htmlFor={name} className="block text-sm font-medium text-slate-700 mb-1">{label}</label>
-        <input
-            id={name}
-            name={name}
-            type={type}
-            required
-            minLength={minLength}
-            value={value}
-            autoComplete={autoComplete}
-            onChange={(e) => onChange(e.target.value)}
-            className="w-full h-12 px-3 rounded-lg border border-slate-300 focus:border-brandBlue focus:ring-2 focus:ring-brandBlue/30 outline-none"
-        />
-        {hint && <p className="mt-1 text-xs text-slate-500">{hint}</p>}
-    </div>
-);
+}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength }) => {
+    // Inline validation: a field is checked when the visitor leaves it, and re-checked as they fix it.
+    const [problem, setProblem] = useState('');
+    const check = (el: HTMLInputElement) => setProblem(el.validity.valid ? '' : el.validationMessage);
+    const describedBy = [hint && `${name}-hint`, problem && `${name}-error`].filter(Boolean).join(' ') || undefined;
+    return (
+        <div className="mb-4">
+            <label htmlFor={name} className="block text-sm font-medium text-ink mb-1">{label}</label>
+            <input
+                id={name}
+                name={name}
+                type={type}
+                required
+                minLength={minLength}
+                value={value}
+                autoComplete={autoComplete}
+                inputMode={type === 'tel' ? 'tel' : undefined}
+                aria-invalid={problem ? true : undefined}
+                aria-describedby={describedBy}
+                onBlur={(e) => check(e.target)}
+                onChange={(e) => {
+                    onChange(e.target.value);
+                    if (problem) check(e.target);
+                }}
+                className={`w-full h-12 px-3 rounded-control border outline-none focus:ring-2 focus:ring-brandBlue/30 ${problem ? 'border-danger' : 'border-slate-300 focus:border-brandBlue'}`}
+            />
+            {hint && <p id={`${name}-hint`} className="mt-1 text-xs text-muted">{hint}</p>}
+            {problem && <p id={`${name}-error`} className="mt-1 text-sm text-red-700">{problem}</p>}
+        </div>
+    );
+};
 
 export const SubmitButton: React.FC<{ busy: boolean; children: React.ReactNode }> = ({ busy, children }) => (
-    <button type="submit" disabled={busy} className="w-full h-12 rounded-lg bg-brandBlue text-white font-semibold disabled:opacity-60">
+    <button type="submit" disabled={busy} className="w-full h-12 rounded-control bg-brandBlue hover:bg-blue-700 text-white font-semibold disabled:opacity-60">
         {busy ? 'Please wait…' : children}
     </button>
 );

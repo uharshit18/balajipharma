@@ -29,6 +29,7 @@ const pageDataFor = (urlPath) => {
         return { brand: { urlSlug, file: readData(`brands/${urlSlug}.json`) } };
     }
     if (urlPath === '/wholesale-medicines-rajasthan') return { catalog: { brands: readData('brands/index.json') } };
+    if (urlPath === '/404') return { notFound: true };
     return {};
 };
 

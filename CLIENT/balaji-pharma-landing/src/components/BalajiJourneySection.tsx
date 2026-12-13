@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { m, AnimatePresence } from 'framer-motion';
 import { Building2, Users, Truck, ArrowRight } from 'lucide-react';
 import { fadeInUp } from '../utils/animations';
 
@@ -61,7 +61,7 @@ export const BalajiJourneySection: React.FC = () => {
                 <div className="grid lg:grid-cols-2 gap-10 lg:gap-24 items-center">
 
                     {/* LEFT: Text Story Block */}
-                    <motion.div
+                    <m.div
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
@@ -117,10 +117,10 @@ export const BalajiJourneySection: React.FC = () => {
                                 </button>
                             ))}
                         </div>
-                    </motion.div>
+                    </m.div>
 
                     {/* RIGHT: Interactive Image Card */}
-                    <motion.div
+                    <m.div
                         initial={{ opacity: 0, x: 50 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
@@ -129,7 +129,7 @@ export const BalajiJourneySection: React.FC = () => {
                     >
                         <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/20 border-4 border-white bg-white ring-1 ring-slate-100">
                             <AnimatePresence mode="wait">
-                                <motion.img
+                                <m.img
                                     key={activeImageId}
                                     initial={{ opacity: 0, scale: 1.05 }}
                                     animate={{ opacity: 1, scale: 1 }}
@@ -153,7 +153,7 @@ export const BalajiJourneySection: React.FC = () => {
                         </div>
 
                         {/* Floating Badge (Moved to Top-Right to prevent overlap) */}
-                        <motion.div
+                        <m.div
                             initial={{ y: -20, opacity: 0 }}
                             whileInView={{ y: 0, opacity: 1 }}
                             transition={{ delay: 0.5 }}
@@ -167,8 +167,8 @@ export const BalajiJourneySection: React.FC = () => {
                             <p className="text-xs font-bold text-slate-800 leading-tight text-right md:text-left">
                                 <span className="text-brandBlue">Joined by 50+</span> team members <span className="hidden sm:inline">across Rajasthan</span>
                             </p>
-                        </motion.div>
-                    </motion.div>
+                        </m.div>
+                    </m.div>
 
                 </div>
             </div>

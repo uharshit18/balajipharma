@@ -100,25 +100,15 @@ All of these passed on the final build (commit `c343779` plus the one fix below)
 3. **Policy blanks** in `site.config.json` (shown as visible TODOs on the policy pages): `policies.dataRetentionPeriod`, `policies.nonReturnableItems`, `policies.creditNoteTimeline`.
 4. **`billing.exportFormat` says "CSV"**, but the CRM feed is JSON. It is only a label; tell me whether to change it.
 5. **Vercel Hobby plan** is for non-commercial use only. This is a business site, so plan on Pro.
-6. **Hotlinked photos:**
-   - The hero and city photos load from Unsplash.
-   - The "trusted by" avatars come from pravatar.cc, a random-face service: these are not your customers.
-   - Two background patterns load from transparenttextures.com.
-
-   Self-hosting them, or replacing the avatars, would remove those third-party dependencies.
-7. **Large images on desktop:**
-   - The homepage hero side image (`/assets/BANNER-IAMGE.png`) is a 6 MB PNG. Phones don't load it, but desktop visitors do; a WebP of about 100 KB would look the same.
-   - Three unused 6–7.5 MB PNGs and a 3.4 MB video in `public/assets` deploy with every build.
+6. **Stock photos (updated in Chunk 10):** the homepage no longer uses Unsplash, the pravatar.cc faces or the AI collage, and the catalogue and brand pages no longer load transparenttextures.com. The About, Contact, city and segment pages still use Unsplash photos until there are real photos of the warehouse and team (section 5, decisions).
+7. **Large files:** the 6 MB `BANNER-IAMGE.png` is no longer shown anywhere (Chunk 10). It, three other unused 6–7.5 MB PNGs and a 3.4 MB video in `public/assets` still deploy with every build; they can be deleted once you confirm nothing outside the site links to them.
 8. **Old data stays in the public git history:** the old `master-data.json` (with trade rates) and the wrong GSTIN in old commits. Removing them means rewriting the repo history, which needs your go-ahead and breaks other clones.
 9. **Composition** is filled for only 234 listed products, because the CRM's `Contents` field is mostly empty. Filling it in the CRM makes composition search useful.
 10. **Dead code, left in place:**
     - `src/pages/CityPage.tsx` and its `/pharma-wholesaler-:city` route. The server already answers 404 for those URLs, but the code could be removed.
     - `SERVER/backend/` with 2,534 committed `node_modules` files.
 11. **Removed API endpoints:** the old `/api/all-data`, `/api/companies`, `/api/company/…` and `/api/stock-status` are gone. The new site doesn't use them; if anything outside the site called them, it will get 404s.
-12. **GA4's cost on the homepage** (section 1):
-    - The option is to load Google's script only on the first scroll or tap, with a time limit.
-    - That would win back most of the 10 points, but GA4 would then miss some visitors who leave without touching the page.
-    - Your call; nothing is changed now.
+12. **GA4's cost on the homepage:** resolved by the Chunk 10 redesign. With GA4 on, the homepage now scores 97 (section 5), so there is no need to delay Google's script.
 13. **Whole-site rebuilds:** Vercel rebuilds the whole site on each data commit (about a minute), not only the changed brand pages. Only changed brand files are committed, so unchanged days cost nothing; true per-page regeneration would need a framework migration (AUDIT.md section 7).
 
 ## 4. Manual steps left for you
@@ -140,3 +130,67 @@ In order:
       - GA4 → Realtime, to confirm visits and the four events arrive.
       - One test order list by enquiry, to confirm the email reaches you.
 6. **Content when you can:** the open items 1–4 above.
+
+## 5. Chunk 10: UI/UX update (from the UI/UX audit doc)
+
+Source: the "Balaji Pharma UI/UX audit and premium upgrade plan" doc (20 findings, a page-by-page redesign, a design system, 8 retailer features and QA gates). All work is on `seo-overhaul`, on the current stack (no framework change, no paid service).
+
+### Before and after
+
+| Measure | Audit (13 Dec) | Now |
+|---|---|---|
+| Lighthouse mobile, home (GA4 on) | 71 | **97** |
+| Lighthouse mobile, Alkem / Glenmark / Bhilwara / Jaipur / catalogue | 96 / 91 / 94 / 94 / – | **98 / 93 / 97 / 96 / 96** |
+| Lighthouse accessibility (6 pages) | 96 | **100** |
+| Home length, 390×844 phone | 13.0 screens | **6.4** |
+| Home length, 360×800 / 320×568 | 14.1 / 20.5 | **6.9 / 10.4** |
+| Text under 12 px (home) | 24 | **0 on 6 pages × 12 sizes** |
+| Tap targets under 24 px (home) | 7 | **0 on 6 pages × 12 sizes** |
+| Order list reachable at 768–1279 px | no | **yes, at every width** |
+| Serious/critical axe issues (WCAG 2.2 AA) | – | **0 on 6 pages × 12 sizes** |
+| Main JS (gzipped) | 108 KB | **102.8 KB** |
+| Fonts | 5 WOFF files from Google | Inter Variable WOFF2, self-hosted |
+
+Glenmark's LCP is 2.6 s against the 2.5 s budget; everything else is inside the budgets.
+
+### What changed, by audit finding
+
+- **1 Order list on tablets:** order-list and search buttons in the compact header at every width; a summary pill ("5 products · 12 units · Review and send") on tablets and desktops.
+- **2–3 Alkem, Sun Pharmaceutical, blank MRPs:** checked against the CRM export: not an import bug. Alkem has 1 product in the export (MRP 0), Sun Pharmaceutical is not in the CRM, and the 41 Abbott rows have MRP, trade rate and stock all 0. Pages now say "On request" instead of "—", and brands with fewer than 5 products show "Ask for the full range on WhatsApp".
+- **4 Mistyped brand URL:** shows the real 404 page (status 404) instead of the brand template.
+- **5 Long homepage:** six sections: hero with search, brand strip, how ordering works, why us, coverage, testimonial + contact. The corporate profile moved to /about; licences are on /compliance and in the hero card.
+- **6–7 Search and calls to action:** hero search box (works before scripts load) and "Order on WhatsApp"; global search with Ctrl+K or "/" (full screen on phones), grouped into brands and medicines, with recent searches and an Add button on each result; the catalogue header shrinks while searching.
+- **8 A–Z filter:** one scrollable line that stays under the header. Brand tiles: 3 per row on phones, 6 on desktop.
+- **9 Brand logos:** one strip of equal tiles that pauses on hover/focus, with a Pause button; it does not move under reduced motion.
+- **10–11 Text and tap targets:** 12 px minimum everywhere; footer links, social icons and header buttons enlarged.
+- **12, 20 Price list:** compact rows, sticky search bar and column headers, sortable Product and MRP, pack under the name on phones, ₹137.50 format in tabular figures, a − 1 + stepper after the first Add, and an "Added … × 2 · View list" toast instead of opening the list each time.
+- **13 Contradictory copy:** "over 16 years" now comes from the founding year (18+).
+- **14 Imagery:** no stock photo, faces or AI collage on the homepage; the hero shows a licence card built from site.config.json.
+- **15 Navbar subtitle:** no longer cut off (hidden below 400 px wide, where it cannot fit).
+- **16 Motion and focus:** reduced-motion respected (framer-motion and CSS), a visible focus ring on every control, a "Skip to main content" link, no endless floating badges.
+- **17 Design drift:** tokens in tailwind.config.js (ink, muted, surface, line, success, danger; 2 radii; 3 shadows; 3 durations) used by all new and rewritten components; 2 dark full-width sections per page (hero, footer).
+- **19 Fonts:** Inter Variable WOFF2 self-hosted via @fontsource-variable/inter.
+- **Brand names:** 9 spelling mistakes fixed in display names (for example "Aimill Pharama" → "Aimil Pharma", "Laboratries" → "Laboratories"); URLs are unchanged. The 7 regenerated brand files show "Last updated: 13 Dec".
+
+### Retailer features
+
+- **Done:** global search; stepper and summary; shop details saved on the device; "Repeat last order" (guests, on the device); bottom sheet on phones with half and full heights, drawer on larger screens; confirmation with the item list; GA4 events `search` and `order_list_add` added; print / save as PDF of a price list for approved retailers; installable as an app (manifest and icons; no offline cache, so prices are never stale).
+- **Not done:** repeat order stored on the server for logged-in retailers, and In stock / Low / Out badges (approved retailers already see the stock quantity; a "Low" threshold is your choice). Salt/substitute search waits for composition data (open item 9).
+
+### QA gates added
+
+- `npm run test:ui`: Playwright on 12 device sizes (320 to 1920 px). It checks no sideways scroll, no text under 12 px, no tap target under 24 px, 0 serious/critical axe issues, the order list on screen at every width, search → add 2 → send, Ctrl+K, the 404, and home ≤ 7 screens on 360–412 px phones. Result: **118 passed, 0 failed**; 14 are skipped on purpose (Ctrl+K on phones, the length check on very short screens).
+- `lighthouserc.json` + `.github/workflows/ui-qa.yml`: on every pull request, mobile Lighthouse (median of 3) must reach performance 90, accessibility 95, LCP 2.5 s, CLS 0.05. Reports stay in the workflow artifacts, nothing is published. Glenmark's 2.6 s LCP may trip the LCP gate.
+- The Chunk 2–7 checks re-ran clean: 0 problems, 30/30 CRM tests, 152 pages = 152 sitemap URLs, no trade rate in any public file.
+- Not covered: real phones (one Android and one iPhone spot check before deploy), screenshot-comparison baselines (generate them in CI once, since they differ by operating system).
+
+### Decisions for you (from the audit doc)
+
+1. Are Alkem (1 product) and Sun Pharmaceutical (not in the CRM) correct in Unisolve?
+2. A half-day photo shoot (warehouse, dispatch, team) to replace the remaining stock photos on About, Contact and the city pages.
+3. Keep blue #2563EB (kept for now).
+4. The 4.8 Google rating stays as a fixed number from site.config.json; remove it or keep it?
+5. shadcn/ui was not added: the drawer, toast and search were built in the site's own code to keep the bundle small. Say if you still want it.
+6. Hindi labels for retailers.
+7. The brand strip heading no longer says "Authorized distributors" (it says "Leading brands we supply"), pending open item 1.
+8. My UI test runs before the GA fix sent a few hundred page views from host 127.0.0.1 to your GA4 property on 13–14 Dec. The tests now block GA; filter that hostname out if it shows in reports.

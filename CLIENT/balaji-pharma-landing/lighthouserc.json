@@ -1,0 +1,27 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "node scripts/serve-dist.mjs 4173",
+      "startServerReadyPattern": "serving dist",
+      "url": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/wholesale-medicines-rajasthan",
+        "http://127.0.0.1:4173/wholesale-medicines/pharmaceutical-brands/glenmark-price-list",
+        "http://127.0.0.1:4173/pharma-distributor-bhilwara"
+      ],
+      "numberOfRuns": 3,
+      "settings": {
+        "blockedUrlPatterns": ["*google-analytics.com*", "*googletagmanager.com*", "*doubleclick.net*"]
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.9, "aggregationMethod": "median-run" }],
+        "categories:accessibility": ["error", { "minScore": 0.95, "aggregationMethod": "median-run" }],
+        "largest-contentful-paint": ["error", { "maxNumericValue": 2500, "aggregationMethod": "median-run" }],
+        "cumulative-layout-shift": ["error", { "maxNumericValue": 0.05, "aggregationMethod": "median-run" }]
+      }
+    },
+    "upload": { "target": "filesystem", "outputDir": ".lighthouseci" }
+  }
+}

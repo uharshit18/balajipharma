@@ -11,15 +11,10 @@
   <link rel="icon" type="image/png" href="/assets/LOGO.png" />
   <!-- Without JavaScript, show content that would otherwise wait for its entrance animation -->
   <noscript><style>[style*="opacity:0"],[style*="opacity: 0"]{opacity:1!important;transform:none!important}</style></noscript>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://images.unsplash.com">
-
-  <!-- Font CSS inlined in index.css to prevent blocking -->
-
-  <!-- Preload Inter Font (LCP Dependency) -->
-  <link rel="preload"
-    href="https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hjp-Ek-_EeA.woff"
-    as="font" type="font/woff" crossorigin>
+  <!-- Installable on phones (home-screen icon). Fonts are self-hosted (Inter Variable, imported in main.tsx). -->
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#0B1120" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
 
 </head>
 

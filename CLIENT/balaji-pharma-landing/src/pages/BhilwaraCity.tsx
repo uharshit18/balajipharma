@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Clock, UserCheck, Stethoscope, Building2 } from 'lucide-react';
 import { PHONE_DISPLAY } from '../constants';
 import { SITE, Fact, telHref, MOBILE } from '../config/site';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '../utils/animations';
 
 export const BhilwaraCity: React.FC = () => {
@@ -20,7 +20,7 @@ export const BhilwaraCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <motion.img
+                    <m.img
                         initial={{ scale: 1.1 }}
                         animate={{ scale: 1 }}
                         transition={{ duration: 10, repeat: Infinity, repeatType: "reverse" }}
@@ -29,60 +29,60 @@ export const BhilwaraCity: React.FC = () => {
                         className="w-full h-full object-cover"
                     />
                 </div>
-                <motion.div
+                <m.div
                     initial="hidden"
                     animate="visible"
                     variants={staggerContainer}
                     className="relative z-10 max-w-7xl mx-auto px-4 text-center"
                 >
-                    <motion.span variants={fadeInUp} className="inline-block py-1 px-3 rounded-full bg-blue-900/50 border border-blue-500/30 text-blue-300 text-sm font-semibold mb-4">
+                    <m.span variants={fadeInUp} className="inline-block py-1 px-3 rounded-full bg-blue-900/50 border border-blue-500/30 text-blue-300 text-sm font-semibold mb-4">
                         <MapPin className="inline w-4 h-4 mr-1 mb-0.5" /> Serving Bhilwara District
-                    </motion.span>
-                    <motion.h1 variants={fadeInUp} className="text-4xl md:text-6xl font-bold text-white mb-6">
+                    </m.span>
+                    <m.h1 variants={fadeInUp} className="text-4xl md:text-6xl font-bold text-white mb-6">
                         Top Pharmaceutical Distributor in <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Bhilwara</span>
-                    </motion.h1>
-                    <motion.p variants={fadeInUp} className="text-lg text-slate-300 max-w-2xl mx-auto">
+                    </m.h1>
+                    <m.p variants={fadeInUp} className="text-lg text-slate-300 max-w-2xl mx-auto">
                         Bhilwara's trusted healthcare backbone. Authentic medicines delivered from {SITE.address.area || SITE.address.city} to every tehsil.
-                    </motion.p>
-                    <motion.div variants={fadeInUp} className="mt-8">
+                    </m.p>
+                    <m.div variants={fadeInUp} className="mt-8">
                         <Link to="/wholesale-medicines-rajasthan" className="inline-block bg-brandBlue text-white font-bold py-4 px-10 rounded-full shadow-lg hover:bg-blue-700 hover:shadow-xl transition-all transform hover:-translate-y-1">
                             Check Our Catalog
                         </Link>
-                    </motion.div>
-                </motion.div>
+                    </m.div>
+                </m.div>
             </section>
 
             {/* Local Stats */}
             <section className="py-12 bg-white border-b border-gray-100">
                 <div className="max-w-7xl mx-auto px-4">
-                    <motion.div
+                    <m.div
                         variants={staggerContainer}
                         initial="hidden"
                         whileInView="visible"
                         viewport={{ once: true }}
                         className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8"
                     >
-                        <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
+                        <m.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">Same Day</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery in City</div>
-                        </motion.div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Delivery in City</div>
+                        </m.div>
                         {SITE.cityStats.bhilwara.retailers !== null && (
-                        <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
+                        <m.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.bhilwara.retailers} label="Bhilwara retailers" /></div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Local Retailers</div>
-                        </motion.div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Local Retailers</div>
+                        </m.div>
                         )}
                         {SITE.cityStats.bhilwara.hospitals !== null && (
-                        <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
+                        <m.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1"><Fact value={SITE.cityStats.bhilwara.hospitals} label="Bhilwara hospitals" /></div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals Served</div>
-                        </motion.div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Hospitals Served</div>
+                        </m.div>
                         )}
-                        <motion.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
+                        <m.div variants={fadeInUp} className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-blue-600 mb-1">HQ</div>
-                            <div className="text-[10px] md:text-xs text-slate-500 uppercase font-bold tracking-widest">{SITE.address.area || SITE.address.city}</div>
-                        </motion.div>
-                    </motion.div>
+                            <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">{SITE.address.area || SITE.address.city}</div>
+                        </m.div>
+                    </m.div>
                 </div>
             </section>
 
@@ -92,7 +92,7 @@ export const BhilwaraCity: React.FC = () => {
                     <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
 
                         {/* LEFT: Coverage Map Card */}
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, x: -50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.8 }}
@@ -142,11 +142,11 @@ export const BhilwaraCity: React.FC = () => {
                                     </div>
                                 </div>
                             </div>
-                        </motion.div>
+                        </m.div>
 
 
                         {/* RIGHT: Deeply Rooted Text content */}
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, x: 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.8 }}
@@ -172,7 +172,7 @@ export const BhilwaraCity: React.FC = () => {
                                     Join Our Bhilwara Network
                                 </a>
                             </div>
-                        </motion.div>
+                        </m.div>
 
                     </div>
                 </div>
@@ -181,15 +181,15 @@ export const BhilwaraCity: React.FC = () => {
             {/* Testimonials */}
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4">
-                    <motion.h2
+                    <m.h2
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         className="text-3xl font-bold text-center text-slate-900 mb-12"
                     >
                         Trusted by Bhilwara's Best
-                    </motion.h2>
-                    <motion.div
+                    </m.h2>
+                    <m.div
                         variants={staggerContainer}
                         initial="hidden"
                         whileInView="visible"
@@ -198,20 +198,20 @@ export const BhilwaraCity: React.FC = () => {
                     >
                         {/* Testimonials come from site.config.json; only real, permitted quotes */}
                         {SITE.testimonials.length === 0 && (
-                            <motion.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100 md:col-span-3">
+                            <m.div variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100 md:col-span-3">
                                 <Fact label="testimonials - add real, permitted quotes to site.config.json" />
-                            </motion.div>
+                            </m.div>
                         )}
                         {SITE.testimonials.map((t, i) => (
-                            <motion.div key={i} variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
+                            <m.div key={i} variants={fadeInUp} className="bg-slate-50 p-8 rounded-2xl border border-gray-100">
                                 <p className="text-slate-600 italic mb-6">"{t.quote}"</p>
                                 <div className="text-sm">
                                     <p className="font-bold text-slate-900">{t.author}</p>
                                     <p className="text-slate-500">{t.role}</p>
                                 </div>
-                            </motion.div>
+                            </m.div>
                         ))}
-                    </motion.div>
+                    </m.div>
                 </div>
             </section>
         </div>

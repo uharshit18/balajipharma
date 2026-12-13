@@ -6,6 +6,7 @@ import App from './App';
 import { CartProvider } from './context/CartContext';
 import { AccountProvider } from './context/AccountContext';
 import { PageDataProvider, PageData } from './context/PageData';
+import '@fontsource-variable/inter/wght.css';
 import './index.css';
 
 const rootElement = document.getElementById('root');

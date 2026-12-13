@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import SEOHead from '../components/SEOHead';
 import { Building2, Stethoscope, Truck, Phone, ArrowRight, CheckCircle2, ShieldCheck, Users, Activity } from 'lucide-react';
 import { SITE, Fact, factText, waLink, yearsInBusiness } from '../config/site';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 const CustomerSegmentPage: React.FC = () => {
     const { segment } = useParams<{ segment: string }>();
@@ -111,26 +111,26 @@ const CustomerSegmentPage: React.FC = () => {
                 </div>
 
                 <div className="container mx-auto px-4 relative z-10 pt-20">
-                    <motion.div
+                    <m.div
                         initial="hidden"
                         animate="visible"
                         variants={containerVariants}
                         className="max-w-4xl mx-auto text-center"
                     >
-                        <motion.div variants={itemVariants} className="inline-flex items-center justify-center px-4 py-1.5 bg-blue-500/10 backdrop-blur-md border border-blue-500/20 rounded-full mb-8">
+                        <m.div variants={itemVariants} className="inline-flex items-center justify-center px-4 py-1.5 bg-blue-500/10 backdrop-blur-md border border-blue-500/20 rounded-full mb-8">
                             {React.cloneElement(data.icon as React.ReactElement, { className: "w-4 h-4 text-blue-400 mr-2" })}
                             <span className="text-blue-300 font-semibold uppercase tracking-widest text-xs">For {data.target}</span>
-                        </motion.div>
+                        </m.div>
 
-                        <motion.h1 variants={itemVariants} className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight text-white">
+                        <m.h1 variants={itemVariants} className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight tracking-tight text-white">
                             {data.title}
-                        </motion.h1>
+                        </m.h1>
 
-                        <motion.p variants={itemVariants} className="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto font-light">
+                        <m.p variants={itemVariants} className="text-lg md:text-xl text-slate-400 mb-10 leading-relaxed max-w-2xl mx-auto font-light">
                             {data.desc}
-                        </motion.p>
+                        </m.p>
 
-                        <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
+                        <m.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 justify-center">
                             <a href={waLink(`Hi, I am representing a ${data.target}. I need a quote.`)}
                                 className="bg-blue-600 hover:bg-blue-500 text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 transition-all shadow-lg hover:shadow-blue-500/25 group">
                                 <Phone size={20} className="group-hover:rotate-12 transition-transform" />
@@ -139,15 +139,15 @@ const CustomerSegmentPage: React.FC = () => {
                             <Link to="/wholesale-medicines-rajasthan" className="bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 text-white px-8 py-4 rounded-full font-bold flex items-center justify-center gap-2 transition-all hover:border-white/20">
                                 View Brand Catalog
                             </Link>
-                        </motion.div>
-                    </motion.div>
+                        </m.div>
+                    </m.div>
                 </div>
             </section>
 
             {/* Stats Section - Floating Glass Cards */}
             <section className="relative z-20 -mt-16 pb-20">
                 <div className="container mx-auto px-4">
-                    <motion.div
+                    <m.div
                         initial={{ opacity: 0, y: 40 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
@@ -163,7 +163,7 @@ const CustomerSegmentPage: React.FC = () => {
                                 <div className="text-xs font-bold text-slate-400 uppercase tracking-widest">{stat.label}</div>
                             </div>
                         ))}
-                    </motion.div>
+                    </m.div>
                 </div>
             </section>
 
@@ -171,7 +171,7 @@ const CustomerSegmentPage: React.FC = () => {
             <section className="py-20 relative overflow-hidden">
                 <div className="container mx-auto px-4 max-w-6xl relative z-10">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, x: -50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
@@ -195,9 +195,9 @@ const CustomerSegmentPage: React.FC = () => {
                                     </li>
                                 ))}
                             </ul>
-                        </motion.div>
+                        </m.div>
 
-                        <motion.div
+                        <m.div
                             initial={{ opacity: 0, x: 50 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
@@ -224,7 +224,7 @@ const CustomerSegmentPage: React.FC = () => {
                                     </div>
                                 </div>
                             </div>
-                        </motion.div>
+                        </m.div>
                     </div>
                 </div>
             </section>
