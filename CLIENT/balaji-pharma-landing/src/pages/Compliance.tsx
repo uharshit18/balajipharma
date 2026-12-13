@@ -41,14 +41,14 @@ const Compliance: React.FC = () => {
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">Wholesale Drug License</p>
                             <p className="text-lg font-mono text-slate-900 font-bold">Form 20B: <Fact value={SITE.licences.form20B} label="20B number" /></p>
                             <p className="text-lg font-mono text-slate-900 font-bold">Form 21B: <Fact value={SITE.licences.form21B} label="21B number" /></p>
-                            <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
+                            <p className="text-xs text-green-800 mt-2 flex items-center gap-1">
                                 <CheckCircleIcon /> Valid until <Fact value={formatDate(SITE.licences.drugLicenceValidUntil)} label="drug licence expiry" />
                             </p>
                         </div>
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">GSTIN</p>
                             <p className="text-2xl font-mono text-slate-900 font-bold"><Fact value={SITE.gstin} label="GSTIN" /></p>
-                            <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
+                            <p className="text-xs text-green-800 mt-2 flex items-center gap-1">
                                 <CheckCircleIcon /> Verified Business
                             </p>
                         </div>
@@ -56,7 +56,7 @@ const Compliance: React.FC = () => {
                         <div className="p-6 bg-slate-50 rounded-xl border border-slate-200">
                             <p className="text-sm text-slate-500 uppercase tracking-wider font-semibold mb-2">FSSAI Licence</p>
                             <p className="text-lg font-mono text-slate-900 font-bold"><Fact value={SITE.licences.fssai} label="FSSAI number" /></p>
-                            <p className="text-xs text-green-600 mt-2 flex items-center gap-1">
+                            <p className="text-xs text-green-800 mt-2 flex items-center gap-1">
                                 <CheckCircleIcon /> Valid until <Fact value={formatDate(SITE.licences.fssaiValidUntil)} label="FSSAI expiry" />
                             </p>
                         </div>

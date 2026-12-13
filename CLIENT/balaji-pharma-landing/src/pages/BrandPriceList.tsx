@@ -49,7 +49,8 @@ const QuantityInput: React.FC<{ productName: string; quantity: number }> = ({ pr
             onBlur={handleBlur}
             onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
             onFocus={(e) => e.target.select()}
-            className="w-12 h-6 text-sm font-bold text-slate-900 text-center bg-white border border-slate-200 rounded-md outline-none focus:ring-2 focus:ring-brandBlue/50 focus:border-brandBlue transition-all appearance-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+            aria-label={`Quantity of ${productName}`}
+            className="w-12 h-12 text-sm font-bold text-slate-900 text-center bg-white border border-slate-200 rounded-md outline-none focus:ring-2 focus:ring-brandBlue/50 focus:border-brandBlue transition-all appearance-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
         />
     );
 };
@@ -275,12 +276,12 @@ const BrandPriceList: React.FC = () => {
                         <table className="w-full text-left border-collapse">
                             <thead className="bg-slate-50/80">
                                 <tr>
-                                    <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[35%]">Product Name</th>
-                                    <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[15%]">Packing</th>
-                                    {canSeeTrade && <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[10%]">Stock</th>}
-                                    <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">MRP</th>
-                                    {canSeeTrade && <th className="p-3 md:p-5 font-semibold text-brandBlue uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">Net Rate</th>}
-                                    <th className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-center w-[20%]">Order</th>
+                                    <th scope="col" className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[35%]">Product Name</th>
+                                    <th scope="col" className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[15%]">Packing</th>
+                                    {canSeeTrade && <th scope="col" className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider w-[10%]">Stock</th>}
+                                    <th scope="col" className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">MRP</th>
+                                    {canSeeTrade && <th scope="col" className="p-3 md:p-5 font-semibold text-brandBlue uppercase text-[10px] md:text-xs tracking-wider text-right w-[15%]">Net Rate</th>}
+                                    <th scope="col" className="p-3 md:p-5 font-semibold text-slate-500 uppercase text-[10px] md:text-xs tracking-wider text-center w-[20%]">Order</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-slate-100">
@@ -331,11 +332,12 @@ const BrandPriceList: React.FC = () => {
                                                 {(() => {
                                                     const cartItem = items.find(i => i.productName === product.productName);
                                                     return cartItem ? (
-                                                        <div className="flex items-center justify-center gap-2 bg-blue-50 border border-blue-200 rounded-lg p-1 min-w-[100px] mx-auto">
+                                                        <div className="flex items-center justify-center gap-2 bg-blue-50 border border-blue-200 rounded-lg p-1 mx-auto">
                                                             <button
                                                                 onClick={() => updateQuantity(product.productName, -1)}
                                                                 aria-label={`One less ${product.productName}`}
-                                                                className="w-6 h-6 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
+                                                                type="button"
+                                                                className="w-12 h-12 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
                                                             >
                                                                 -
                                                             </button>
@@ -343,7 +345,8 @@ const BrandPriceList: React.FC = () => {
                                                             <button
                                                                 onClick={() => updateQuantity(product.productName, 1)}
                                                                 aria-label={`One more ${product.productName}`}
-                                                                className="w-6 h-6 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
+                                                                type="button"
+                                                                className="w-12 h-12 flex items-center justify-center bg-white rounded shadow-sm text-slate-700 hover:text-brandBlue font-bold"
                                                             >
                                                                 +
                                                             </button>
@@ -353,7 +356,7 @@ const BrandPriceList: React.FC = () => {
                                                             variant="primary"
                                                             size="sm"
                                                             onClick={() => addItem(product)}
-                                                            className="!px-4 !py-1 !text-xs"
+                                                            className="min-h-12 !px-5 !text-sm"
                                                         >
                                                             Add
                                                         </Button>
@@ -415,13 +418,13 @@ const BrandPriceList: React.FC = () => {
 
                 {/* CTA */}
                 <div className="mt-12 text-center bg-brandBlue/5 rounded-2xl p-8 border border-brandBlue/10 mb-12">
-                    <h3 className="text-2xl font-bold text-blue-900 mb-2">Want to order {brandName} medicines in bulk?</h3>
+                    <h2 className="text-2xl font-bold text-blue-900 mb-2">Want to order {brandName} medicines in bulk?</h2>
                     <p className="text-slate-600 mb-6">We provide same-day billing and dispatch for all major wholesale orders.</p>
                     <a
                         href={waLink(`Hi Balaji Pharma, I want to order ${brandName} products.`)}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-2 bg-[#25D366] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-[#20bd5a] hover:shadow-green-500/30 transition-all transform hover:-translate-y-1"
+                        className="inline-flex items-center gap-2 bg-[#1a7f42] text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:bg-[#166b37] hover:shadow-green-500/30 transition-all transform hover:-translate-y-1"
                     >
                         <Phone size={20} /> Order on WhatsApp
                     </a>

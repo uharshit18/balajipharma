@@ -126,5 +126,9 @@
     "creditNoteTimeline": "",
     "paymentTerms": "New accounts pay cash; credit is offered to approved regular retailers.",
     "jurisdictionCity": null
+  },
+  "analytics": {
+    "_note": "GA4 Measurement ID (G-XXXXXXXXXX) from analytics.google.com > Admin > Data streams. Empty = GA4 not loaded; events still go to window.dataLayer.",
+    "ga4MeasurementId": ""
   }
 }

@@ -160,7 +160,7 @@ const CustomerSegmentPage: React.FC = () => {
                                     {stat.icon}
                                 </div>
                                 <div className="text-3xl md:text-4xl font-bold text-white mb-1 tracking-tight">{stat.value}</div>
-                                <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">{stat.label}</div>
+                                <div className="text-xs font-bold text-slate-400 uppercase tracking-widest">{stat.label}</div>
                             </div>
                         ))}
                     </motion.div>

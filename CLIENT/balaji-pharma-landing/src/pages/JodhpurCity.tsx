@@ -71,9 +71,9 @@ export const JodhpurCity: React.FC = () => {
                         {/* LEFT: Coverage Map Card */}
                         <div className="bg-white p-2 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100">
                             <div className="p-6 pb-4">
-                                <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+                                <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
                                     <MapPin className="text-red-500" size={20} /> Sun City Network
-                                </h3>
+                                </h2>
                             </div>
 
                             {/* Map Container */}

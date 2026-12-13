@@ -100,9 +100,9 @@ export const BhilwaraCity: React.FC = () => {
                             className="bg-white p-2 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100"
                         >
                             <div className="p-6 pb-4">
-                                <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+                                <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
                                     <MapPin className="text-red-500" size={20} /> Coverage Map
-                                </h3>
+                                </h2>
                             </div>
 
                             {/* Map Container */}
@@ -123,21 +123,21 @@ export const BhilwaraCity: React.FC = () => {
                                 <div className="flex items-start gap-4 p-4 bg-blue-50/50 rounded-xl border border-blue-100/50">
                                     <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center shrink-0 text-blue-600 font-bold text-sm">1</div>
                                     <div>
-                                        <h4 className="font-bold text-slate-900 text-sm">Bhilwara City (Core)</h4>
+                                        <h3 className="font-bold text-slate-900 text-sm">Bhilwara City (Core)</h3>
                                         <p className="text-xs text-slate-500 mt-1">Nagori Garden, Shastri Nagar, RC Vyas Colony, Gandhi Nagar, Pratap Nagar.</p>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4 p-4 bg-blue-50/50 rounded-xl border border-blue-100/50">
                                     <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center shrink-0 text-blue-600 font-bold text-sm">2</div>
                                     <div>
-                                        <h4 className="font-bold text-slate-900 text-sm">Tehsils & Towns</h4>
+                                        <h3 className="font-bold text-slate-900 text-sm">Tehsils & Towns</h3>
                                         <p className="text-xs text-slate-500 mt-1">Shahpura, Jahazpur, Mandal, Asind, Bijolia, Banera, Hurda, Kotri, Raipur, Saha, Suwana.</p>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4 p-4 bg-blue-50/50 rounded-xl border border-blue-100/50">
                                     <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center shrink-0 text-blue-600 font-bold text-sm">3</div>
                                     <div>
-                                        <h4 className="font-bold text-slate-900 text-sm">Industrial Areas</h4>
+                                        <h3 className="font-bold text-slate-900 text-sm">Industrial Areas</h3>
                                         <p className="text-xs text-slate-500 mt-1">RIICO Industrial Area, Growth Centre, Suzuki Enclave.</p>
                                     </div>
                                 </div>

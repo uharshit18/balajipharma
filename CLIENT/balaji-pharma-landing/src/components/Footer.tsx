@@ -54,12 +54,12 @@ export const Footer: React.FC = () => {
                   <div className="mt-5">
                      <h3 className="text-white font-semibold mb-2 text-sm uppercase tracking-wider">Licences</h3>
                      <dl className="text-xs space-y-1">
-                        <div><dt className="inline opacity-70">GSTIN: </dt><dd className="inline font-mono"><Fact value={SITE.gstin} label="GSTIN" /></dd></div>
-                        <div><dt className="inline opacity-70">Drug Licence (Form 20B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form20B} label="20B number" /></dd></div>
-                        <div><dt className="inline opacity-70">Drug Licence (Form 21B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form21B} label="21B number" /></dd></div>
-                        <div><dt className="inline opacity-70">Drug Licence valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.drugLicenceValidUntil)} label="drug licence expiry" /></dd></div>
-                        <div><dt className="inline opacity-70">FSSAI Licence: </dt><dd className="inline font-mono"><Fact value={SITE.licences.fssai} label="FSSAI number" /></dd></div>
-                        <div><dt className="inline opacity-70">FSSAI valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.fssaiValidUntil)} label="FSSAI expiry" /></dd></div>
+                        <div><dt className="inline text-slate-300">GSTIN: </dt><dd className="inline font-mono"><Fact value={SITE.gstin} label="GSTIN" /></dd></div>
+                        <div><dt className="inline text-slate-300">Drug Licence (Form 20B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form20B} label="20B number" /></dd></div>
+                        <div><dt className="inline text-slate-300">Drug Licence (Form 21B): </dt><dd className="inline font-mono"><Fact value={SITE.licences.form21B} label="21B number" /></dd></div>
+                        <div><dt className="inline text-slate-300">Drug Licence valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.drugLicenceValidUntil)} label="drug licence expiry" /></dd></div>
+                        <div><dt className="inline text-slate-300">FSSAI Licence: </dt><dd className="inline font-mono"><Fact value={SITE.licences.fssai} label="FSSAI number" /></dd></div>
+                        <div><dt className="inline text-slate-300">FSSAI valid until: </dt><dd className="inline"><Fact value={formatDate(SITE.licences.fssaiValidUntil)} label="FSSAI expiry" /></dd></div>
                      </dl>
                   </div>
                </div>
@@ -121,7 +121,7 @@ export const Footer: React.FC = () => {
                </div>
             </div>
 
-            <div className="border-t border-slate-800 pt-8 text-center text-slate-500 text-sm">
+            <div className="border-t border-slate-800 pt-8 text-center text-slate-400 text-sm">
                <p>&copy; {new Date().getFullYear()} Balaji Pharma. All rights reserved.
                   <span className="mx-2 hidden md:inline">|</span>
                   <Link to="/privacy-policy" className="hover:text-white mx-2 block md:inline">Privacy Policy</Link>
@@ -130,7 +130,7 @@ export const Footer: React.FC = () => {
                   <span className="mx-2 hidden md:inline">|</span>
                   <Link to="/returns-policy" className="hover:text-white mx-2 block md:inline">Returns Policy</Link>
                </p>
-               <p className="mt-2 text-xs opacity-60">Proudly serving Rajasthan since <Fact value={SITE.foundingYear} label="founding year" />.</p>
+               <p className="mt-2 text-xs">Proudly serving Rajasthan since <Fact value={SITE.foundingYear} label="founding year" />.</p>
             </div>
          </div>
       </footer>

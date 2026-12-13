@@ -100,7 +100,7 @@ export const BalajiJourneySection: React.FC = () => {
                                     onClick={() => setActiveImageId(img.id)}
                                     className={`flex items-center gap-4 p-4 rounded-xl border transition-all duration-300 group text-left ${activeImageId === img.id
                                         ? 'bg-blue-50/80 border-blue-200 shadow-md ring-1 ring-blue-100 scale-[1.02]'
-                                        : 'bg-white border-slate-100 hover:border-blue-200 hover:bg-slate-50 opacity-70 hover:opacity-100 grayscale hover:grayscale-0'
+                                        : 'bg-white border-slate-100 hover:border-blue-200 hover:bg-slate-50 opacity-90 hover:opacity-100 grayscale hover:grayscale-0'
                                         }`}
                                 >
                                     <div className={`w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition-colors ${activeImageId === img.id ? 'bg-brandBlue text-white shadow-lg shadow-blue-500/30' : 'bg-slate-100 text-slate-400 group-hover:bg-blue-100 group-hover:text-brandBlue'
@@ -108,10 +108,10 @@ export const BalajiJourneySection: React.FC = () => {
                                         <img.icon size={18} />
                                     </div>
                                     <div className="flex-1">
-                                        <h4 className={`font-bold text-sm ${activeImageId === img.id ? 'text-brandBlue' : 'text-slate-900'}`}>
+                                        <h3 className={`font-bold text-sm ${activeImageId === img.id ? 'text-brandBlue' : 'text-slate-900'}`}>
                                             {img.label}
-                                        </h4>
-                                        <p className="text-xs text-slate-500 mt-0.5 line-clamp-1 sm:line-clamp-none">{img.description}</p>
+                                        </h3>
+                                        <p className="text-xs text-slate-600 mt-0.5 line-clamp-1 sm:line-clamp-none">{img.description}</p>
                                     </div>
                                     <ArrowRight size={16} className={`ml-auto transition-opacity ${activeImageId === img.id ? 'text-brandBlue opacity-100' : 'text-slate-300 opacity-0 group-hover:opacity-100'}`} />
                                 </button>

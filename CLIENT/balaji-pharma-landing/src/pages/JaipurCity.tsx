@@ -99,9 +99,9 @@ export const JaipurCity: React.FC = () => {
                             className="bg-white p-2 rounded-2xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100"
                         >
                             <div className="p-6 pb-4">
-                                <h3 className="text-xl font-bold text-slate-900 flex items-center gap-2">
+                                <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
                                     <MapPin className="text-red-500" size={20} /> Jaipur Network
-                                </h3>
+                                </h2>
                             </div>
 
                             {/* Map Container - Jaipur */}
@@ -122,7 +122,7 @@ export const JaipurCity: React.FC = () => {
                                 <div className="flex items-start gap-4 p-4 bg-blue-50/50 rounded-xl border border-blue-100/50">
                                     <div className="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center shrink-0 text-blue-600 font-bold text-sm">1</div>
                                     <div>
-                                        <h4 className="font-bold text-slate-900 text-sm">Jaipur City Center</h4>
+                                        <h3 className="font-bold text-slate-900 text-sm">Jaipur City Center</h3>
                                         <p className="text-xs text-slate-500 mt-1">MI Road, C-Scheme, Pink City, Raja Park, Bani Park.</p>
                                     </div>
                                 </div>

@@ -31,7 +31,7 @@ const BrandCard: React.FC<BrandCardProps> = ({ brand }) => {
           onError={(e) => {
             const target = e.target as HTMLImageElement;
             target.style.display = 'none';
-            target.parentElement!.innerHTML = `<div class="text-xs font-bold text-slate-400 text-center uppercase">${brand.name}</div>`;
+            target.parentElement!.innerHTML = `<div class="text-xs font-bold text-slate-600 text-center uppercase">${brand.name}</div>`;
           }}
         />
       </div>

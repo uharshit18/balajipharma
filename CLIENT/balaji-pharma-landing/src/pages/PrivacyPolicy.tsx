@@ -1,6 +1,7 @@
 import React from 'react';
 import { SITE, Fact } from '../config/site';
 import { LegalPage, H2, BusinessDetailsBlock } from '../components/LegalPage';
+import { GA4_ENABLED as GA4_ON } from '../utils/analytics';
 
 export const PrivacyPolicy: React.FC = () => {
     const p = SITE.policies;
@@ -39,6 +40,13 @@ export const PrivacyPolicy: React.FC = () => {
             </p>
             <p>
                 We use Vercel Web Analytics to count page views. It gives us totals only, without cookies, and does not identify you.
+                {GA4_ON && (
+                    <>
+                        {' '}We also use Google Analytics to see which pages and buttons are used, such as call, WhatsApp and order-list
+                        buttons. Google Analytics sets cookies on your device and does not receive your name, phone number or order
+                        details.
+                    </>
+                )}
                 Map sections are embedded from Google Maps, which may set its own cookies.
             </p>
 

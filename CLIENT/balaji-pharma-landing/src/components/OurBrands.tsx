@@ -348,7 +348,7 @@ const OurBrands: React.FC = () => {
                                                 const message = `Hi Balaji Pharma, I am looking for "${searchQuery}". Do you have it?`;
                                                 openWhatsApp(message);
                                             }}
-                                            className="!bg-[#25D366]"
+                                            className="!bg-[#1a7f42]"
                                         >
                                             Ask on WhatsApp
                                         </Button>

@@ -43,16 +43,18 @@ export const CartItem: React.FC<CartItemProps> = ({ item }) => {
         <div className="flex items-start gap-4 p-4 bg-white border border-slate-100 rounded-xl shadow-sm hover:shadow-md transition-shadow">
             <div className="flex-1">
                 <div className="flex justify-between items-start mb-1">
-                    <h4 className="font-bold text-slate-900 text-sm line-clamp-2">{item.productName}</h4>
+                    <h3 className="font-bold text-slate-900 text-sm line-clamp-2">{item.productName}</h3>
                     <button
+                        type="button"
                         onClick={() => removeItem(item.productName)}
-                        className="text-slate-400 hover:text-red-500 transition-colors p-1"
+                        aria-label={`Remove ${item.productName}`}
+                        className="w-12 h-12 -mt-3 -mr-3 flex items-center justify-center text-slate-500 hover:text-red-600 transition-colors"
                     >
                         <Trash2 size={16} />
                     </button>
                 </div>
 
-                <p className="text-xs text-slate-500 mb-3">{item.brandName} • {item.packing}</p>
+                <p className="text-xs text-slate-600 mb-3">{item.brandName} • {item.packing}</p>
 
                 <div className="flex items-center justify-between">
                     <div className="font-semibold text-slate-700 text-sm">
@@ -61,8 +63,10 @@ export const CartItem: React.FC<CartItemProps> = ({ item }) => {
 
                     <div className="flex items-center gap-2 bg-slate-50 rounded-lg p-1 border border-slate-200">
                         <button
+                            type="button"
                             onClick={() => updateQuantity(item.productName, -1)}
-                            className="w-7 h-7 flex items-center justify-center rounded-md bg-white text-slate-600 shadow-sm hover:text-brandBlue hover:bg-blue-50 transition-colors"
+                            aria-label={`Decrease quantity of ${item.productName}`}
+                            className="w-12 h-12 flex items-center justify-center rounded-md bg-white text-slate-600 shadow-sm hover:text-brandBlue hover:bg-blue-50 transition-colors"
                             disabled={item.quantity <= 1}
                         >
                             <Minus size={14} />
@@ -76,11 +80,14 @@ export const CartItem: React.FC<CartItemProps> = ({ item }) => {
                             onBlur={handleQtyBlur}
                             onKeyDown={handleKeyDown}
                             onFocus={(e) => e.target.select()}
-                            className="w-12 h-7 text-sm font-bold text-slate-900 text-center bg-white border border-slate-200 rounded-md outline-none focus:ring-2 focus:ring-brandBlue/50 focus:border-brandBlue transition-all appearance-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
+                            aria-label={`Quantity of ${item.productName}`}
+                            className="w-14 h-12 text-sm font-bold text-slate-900 text-center bg-white border border-slate-200 rounded-md outline-none focus:ring-2 focus:ring-brandBlue/50 focus:border-brandBlue transition-all appearance-none [&::-webkit-inner-spin-button]:appearance-none [&::-webkit-outer-spin-button]:appearance-none"
                         />
                         <button
+                            type="button"
                             onClick={() => updateQuantity(item.productName, 1)}
-                            className="w-7 h-7 flex items-center justify-center rounded-md bg-white text-slate-600 shadow-sm hover:text-brandBlue hover:bg-blue-50 transition-colors"
+                            aria-label={`Increase quantity of ${item.productName}`}
+                            className="w-12 h-12 flex items-center justify-center rounded-md bg-white text-slate-600 shadow-sm hover:text-brandBlue hover:bg-blue-50 transition-colors"
                         >
                             <Plus size={14} />
                         </button>

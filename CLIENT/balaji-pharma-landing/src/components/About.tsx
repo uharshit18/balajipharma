@@ -69,7 +69,7 @@ export const About: React.FC = () => {
 
                     {/* Section Header */}
                     <div className="mb-20 max-w-3xl">
-                        <div className="inline-block mb-4 px-4 py-1.5 rounded-full bg-blue-100 text-brandBlue font-bold text-sm uppercase tracking-wider">
+                        <div className="inline-block mb-4 px-4 py-1.5 rounded-full bg-blue-100 text-blue-800 font-bold text-sm uppercase tracking-wider">
                             Our Mission
                         </div>
                         <h2 className="text-4xl lg:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">
@@ -150,7 +150,7 @@ export const About: React.FC = () => {
                                                 {/* Icon Box */}
                                                 <div className={`flex-shrink-0 w-16 h-16 rounded-2xl ${item.color} bg-opacity-10 flex flex-col items-center justify-center text-center`}>
                                                     <item.icon className={`w-6 h-6 ${item.color.replace('bg-', 'text-')} mb-1`} />
-                                                    <span className={`text-xs font-bold ${item.color.replace('bg-', 'text-')}`}>{item.year}</span>
+                                                    <span className="text-xs font-bold text-slate-800">{item.year}</span>
                                                 </div>
 
                                                 <div>
@@ -195,7 +195,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">Our Team</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-blue-300 uppercase tracking-wider">Leadership</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-blue-300 uppercase tracking-wider">Leadership</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 Led by <strong>Harshit Upadhyay</strong>, our team ensures we stay ahead of market trends, forging strict quality partnerships and expanding our footprint across Rajasthan.
                             </p>
@@ -210,7 +210,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">Quality & Compliance</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-emerald-300 uppercase tracking-wider">Pharmacist Oversight</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-emerald-300 uppercase tracking-wider">Pharmacist Oversight</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 Our operations are strictly supervised by registered pharmacists. Every batch undergoes rigorous verification for <strong>authenticity, expiry, and cold-chain integrity</strong> before dispatch.
                             </p>
@@ -225,7 +225,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">Supply Team</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-orange-300 uppercase tracking-wider">Delivery</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-orange-300 uppercase tracking-wider">Delivery</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 The wheels that never stop. Our supply team ensures same-day delivery in Bhilwara and 24-hour connectivity to remote districts like Raipur and Mohangarh.
                             </p>
@@ -240,7 +240,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">Marketing Team</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-purple-300 uppercase tracking-wider">Growth</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-purple-300 uppercase tracking-wider">Growth</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 Dedicated managers for each of our {factText(SITE.counts.brands, 'brand count')} brands. They bridge the gap between pharmaceutical manufacturers and local retailers, ensuring seamless product availability.
                             </p>
@@ -255,7 +255,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">Customer Success</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-cyan-300 uppercase tracking-wider">Support</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-cyan-300 uppercase tracking-wider">Support</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 Real humans, real answers. Our support team is available to resolve order queries, track shipments, and assist with urgent hospital requirements instantly.
                             </p>
@@ -270,7 +270,7 @@ export const About: React.FC = () => {
                                 </div>
                             </div>
                             <h3 className="text-2xl font-bold mb-2">The Extended Family</h3>
-                            <p className="text-sm font-semibold text-slate-400 mb-4 group-hover:text-pink-300 uppercase tracking-wider">Culture</p>
+                            <p className="text-sm font-semibold text-slate-600 mb-4 group-hover:text-pink-300 uppercase tracking-wider">Culture</p>
                             <p className="text-slate-600 group-hover:text-slate-300 leading-relaxed">
                                 From warehouse staff to drivers, every member is part of the Balaji family, united by a single mission: delivering health to Rajasthan.
                             </p>
@@ -334,7 +334,7 @@ export const About: React.FC = () => {
             <section className="py-20 bg-brandBlue text-white text-center">
                 <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Partner with Us?</h2>
-                    <p className="text-blue-100 text-lg mb-10 max-w-2xl mx-auto">
+                    <p className="text-white text-lg mb-10 max-w-2xl mx-auto">
                         Join our network of over 500+ satisfied retailers and experience the difference of working with Rajasthan's premier medical supplier.
                     </p>
                     <Button variant="white" className="text-lg px-8 py-4 shadow-xl text-brandBlue hover:bg-blue-50" onClick={() => window.location.hash = '#contact'}>

@@ -4,6 +4,7 @@ import { Phone, Mail, MapPin, Send, MessageCircle, Building2, ShoppingBag, Arrow
 import { PHONE_DISPLAY, EMAILJS_CONFIG } from '../constants';
 import { SITE, Fact, waLink, openWhatsApp, telHref, displayPhone, LANDLINE, MOBILE, MOBILE_ALT, ADDRESS_LINE_1, ADDRESS_LINE_2 } from '../config/site';
 import emailjs from '@emailjs/browser';
+import { track } from '../utils/analytics';
 
 type Segment = 'retailer' | 'brand' | null;
 type SubmissionMethod = 'whatsapp' | 'email' | null;
@@ -11,6 +12,7 @@ type SubmissionMethod = 'whatsapp' | 'email' | null;
 /** asPageTitle: render the heading as the page's H1 (on /contact); it stays an H2 on the homepage. */
 export const ContactForm: React.FC<{ asPageTitle?: boolean }> = ({ asPageTitle = false }) => {
     const Heading = asPageTitle ? 'h1' : 'h2';
+    const SubHeading = asPageTitle ? 'h2' : 'h3';
     const [activeSegment, setActiveSegment] = useState<Segment>(null);
     const [submissionMethod, setSubmissionMethod] = useState<SubmissionMethod>(null);
     const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
@@ -83,6 +85,7 @@ ${formData.message}
 
         if (submissionMethod === 'whatsapp') {
             // WhatsApp Logic
+            track('enquiry_submit', { method: 'whatsapp', segment: activeSegment || '' });
             setTimeout(() => {
                 setStatus('success');
                 openWhatsApp(messageBody);
@@ -113,6 +116,7 @@ ${formData.message}
                     },
                     EMAILJS_CONFIG.PUBLIC_KEY
                 );
+                track('enquiry_submit', { method: 'email', segment: activeSegment || '' });
                 setStatus('success');
                 resetForm();
             } catch (error: any) {
@@ -159,7 +163,7 @@ ${formData.message}
                     <div className="bg-slate-900 p-10 text-white flex flex-col justify-between relative overflow-hidden">
                         <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
                         <div className="relative z-10">
-                            <h3 className="text-2xl font-bold mb-6">Quick Contact</h3>
+                            <SubHeading className="text-2xl font-bold mb-6">Quick Contact</SubHeading>
                             <div className="space-y-6">
                                 <a href={waLink()} target="_blank" rel="noreferrer" className="flex items-center gap-4 bg-white/10 p-4 rounded-xl hover:bg-white/20 transition-all cursor-pointer">
                                     <MessageCircle className="text-green-400" size={24} />
@@ -253,12 +257,12 @@ ${formData.message}
                                     {/* Common Fields */}
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                         <div>
-                                            <label className="block text-sm font-medium text-slate-700 mb-2">Your Name *</label>
-                                            <input required name="name" value={formData.name} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="John Doe" />
+                                            <label htmlFor="contact-name" className="block text-sm font-medium text-slate-700 mb-2">Your Name *</label>
+                                            <input required id="contact-name" name="name" value={formData.name} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="John Doe" />
                                         </div>
                                         <div>
-                                            <label className="block text-sm font-medium text-slate-700 mb-2">Phone Number *</label>
-                                            <input required name="phone" type="tel" value={formData.phone} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="+91..." />
+                                            <label htmlFor="contact-phone" className="block text-sm font-medium text-slate-700 mb-2">Phone Number *</label>
+                                            <input required id="contact-phone" name="phone" type="tel" value={formData.phone} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="+91..." />
                                         </div>
                                     </div>
 
@@ -266,16 +270,16 @@ ${formData.message}
                                     {activeSegment === 'retailer' ? (
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                             <div className="md:col-span-2">
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">Pharmacy / Hospital Name *</label>
-                                                <input required name="businessName" value={formData.businessName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. City Life Pharmacy" />
+                                                <label htmlFor="contact-businessName" className="block text-sm font-medium text-slate-700 mb-2">Pharmacy / Hospital Name *</label>
+                                                <input required id="contact-businessName" name="businessName" value={formData.businessName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. City Life Pharmacy" />
                                             </div>
                                             <div>
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">City *</label>
-                                                <input required name="city" value={formData.city} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Bhilwara" />
+                                                <label htmlFor="contact-city" className="block text-sm font-medium text-slate-700 mb-2">City *</label>
+                                                <input required id="contact-city" name="city" value={formData.city} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Bhilwara" />
                                             </div>
                                             <div>
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">Drug License Status</label>
-                                                <select name="drugLicense" value={formData.drugLicense} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
+                                                <label htmlFor="contact-drugLicense" className="block text-sm font-medium text-slate-700 mb-2">Drug License Status</label>
+                                                <select id="contact-drugLicense" name="drugLicense" value={formData.drugLicense} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
                                                     <option value="yes">Available</option>
                                                     <option value="no">Not Available</option>
                                                     <option value="applied">Applied For</option>
@@ -285,12 +289,12 @@ ${formData.message}
                                     ) : (
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                             <div className="md:col-span-2">
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">Company Name *</label>
-                                                <input required name="companyName" value={formData.companyName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Zenith Healthcare" />
+                                                <label htmlFor="contact-companyName" className="block text-sm font-medium text-slate-700 mb-2">Company Name *</label>
+                                                <input required id="contact-companyName" name="companyName" value={formData.companyName} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="e.g. Zenith Healthcare" />
                                             </div>
                                             <div>
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">Product Category</label>
-                                                <select name="productCategory" value={formData.productCategory} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
+                                                <label htmlFor="contact-productCategory" className="block text-sm font-medium text-slate-700 mb-2">Product Category</label>
+                                                <select id="contact-productCategory" name="productCategory" value={formData.productCategory} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none">
                                                     <option value="generic">Generic Medicines</option>
                                                     <option value="ethical">Ethical / Branded</option>
                                                     <option value="otc">OTC / Consumer Health</option>
@@ -298,21 +302,21 @@ ${formData.message}
                                                 </select>
                                             </div>
                                             <div>
-                                                <label className="block text-sm font-medium text-slate-700 mb-2">Website (Optional)</label>
-                                                <input name="website" value={formData.website} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="https://..." />
+                                                <label htmlFor="contact-website" className="block text-sm font-medium text-slate-700 mb-2">Website (Optional)</label>
+                                                <input id="contact-website" name="website" value={formData.website} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="https://..." />
                                             </div>
                                         </div>
                                     )}
 
                                     <div>
-                                        <label className="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
-                                        <textarea name="message" value={formData.message} onChange={handleChange} rows={3} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none resize-none" placeholder="Any specific requirements..."></textarea>
+                                        <label htmlFor="contact-message" className="block text-sm font-medium text-slate-700 mb-2">Message (Optional)</label>
+                                        <textarea id="contact-message" name="message" value={formData.message} onChange={handleChange} rows={3} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none resize-none" placeholder="Any specific requirements..."></textarea>
                                     </div>
 
                                     {/* Email Field if submitting via Email */}
                                     <div>
-                                        <label className="block text-sm font-medium text-slate-700 mb-2">Email Address *</label>
-                                        <input required name="email" type="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="official@company.com" />
+                                        <label htmlFor="contact-email" className="block text-sm font-medium text-slate-700 mb-2">Email Address *</label>
+                                        <input required id="contact-email" name="email" type="email" value={formData.email} onChange={handleChange} className="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-200 focus:border-brandBlue outline-none" placeholder="official@company.com" />
                                     </div>
                                 </div>
 
@@ -322,7 +326,7 @@ ${formData.message}
                                         type="submit"
                                         onClick={() => setSubmissionMethod('whatsapp')}
                                         disabled={status === 'submitting' || status === 'success'}
-                                        className="flex items-center justify-center gap-2 bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-xl transition-all shadow-md active:scale-95 disabled:opacity-70 disabled:cursor-not-allowed"
+                                        className="flex items-center justify-center gap-2 bg-green-700 hover:bg-green-800 text-white font-bold py-3 px-6 rounded-xl transition-all shadow-md active:scale-95 disabled:opacity-70 disabled:cursor-not-allowed"
                                     >
                                         <MessageCircle size={20} />
                                         {status === 'submitting' && submissionMethod === 'whatsapp' ? 'Opening...' : 'Send via WhatsApp'}

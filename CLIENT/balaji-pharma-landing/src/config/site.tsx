@@ -1,5 +1,6 @@
 import React from 'react';
 import raw from '../../site.config.json';
+import { track } from '../utils/analytics';
 
 // Business facts come ONLY from site.config.json. An empty value renders as a
 // visible TODO so missing facts are obvious, never silently invented.
@@ -79,6 +80,7 @@ export const openWhatsApp = (text: string) => {
     window.alert(todoText('WhatsApp number - set phones.whatsapp or phones.mobile in site.config.json'));
     return;
   }
+  track('click_whatsapp', { link_url: 'wa.me' });
   window.open(url, '_blank');
 };
 

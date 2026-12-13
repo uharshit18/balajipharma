@@ -30,7 +30,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
 
   // Pages where the navbar should always look "scrolled" (white bg, dark text)
   // because they don't have a dark hero section.
-  const WHITE_BG_PAGES = ['/contact', '/terms-of-service', '/privacy-policy'];
+  const WHITE_BG_PAGES = ['/contact', '/compliance', '/terms-of-service', '/privacy-policy', '/returns-policy', '/login', '/register', '/account', '/admin/retailers'];
   const isWhiteBgPage = WHITE_BG_PAGES.includes(currentPath);
 
   // Force scrolled appearance if it's a white page, OR if actually scrolled, OR if menu is open
@@ -83,12 +83,14 @@ export const Navbar: React.FC<NavbarProps> = () => {
 
             <div className="flex items-center gap-4 pl-4">
               <button
+                type="button"
                 onClick={toggleCart}
-                className={`relative p-2 rounded-full transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue hover:bg-blue-50' : 'text-white/90 hover:text-white hover:bg-white/10'}`}
+                className={`relative w-12 h-12 flex items-center justify-center rounded-full transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue hover:bg-blue-50' : 'text-white/90 hover:text-white hover:bg-white/10'}`}
               >
-                <ShoppingBag size={20} />
+                <span className="sr-only">{cartTotal ? 'Order list, items:' : 'Order list'}</span>
+                <ShoppingBag size={20} aria-hidden="true" />
                 {cartTotal > 0 && (
-                  <span className="absolute -top-1 -right-1 w-4 h-4 bg-red-500 text-white text-[10px] font-bold flex items-center justify-center rounded-full border border-white">
+                  <span className="absolute top-0 right-0 w-4 h-4 bg-red-600 text-white text-[10px] font-bold flex items-center justify-center rounded-full border border-white">
                     {cartTotal}
                   </span>
                 )}
