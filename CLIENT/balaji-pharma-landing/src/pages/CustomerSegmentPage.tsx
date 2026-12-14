@@ -34,7 +34,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Pharmaceutical Supply for Hospitals',
                     target: 'Hospitals',
-                    heroImage: "https://images.unsplash.com/photo-1516549655169-df83a255eb47?auto=format&fit=crop&q=80&w=2070",
+                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=2070",
                     desc: 'Reliable bulk medicine supply for hospitals and nursing homes across Rajasthan. We ensure steady availability of critical care, surgicals, and general medicines at special institutional rates.',
                     stats: [
                         { label: "Availability", value: "99.9%", icon: <CheckCircle2 className="w-5 h-5 text-green-400" /> },
@@ -54,7 +54,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Pharmaceutical Wholesale Solutions',
                     target: 'Partners',
-                    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=2000",
+                    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp",
                     desc: 'Comprehensive pharmaceutical distribution services for all healthcare providers in Rajasthan.',
                     stats: [
                         { label: "Experience", value: yearsInBusiness() ? `${yearsInBusiness()} Years` : factText('', 'founding year'), icon: <Activity className="w-5 h-5" /> },

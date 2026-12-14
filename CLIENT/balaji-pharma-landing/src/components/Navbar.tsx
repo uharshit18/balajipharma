@@ -4,7 +4,6 @@ import { openSearch } from './Search/searchEvents';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, m } from 'framer-motion';
 import { NAV_ITEMS, LOGO_URL } from '../constants';
-import { Button } from './UI/Button';
 import { useCart } from '../context/CartContext';
 import { Fact, LANDLINE, MOBILE, MOBILE_ALT, telHref, displayPhone } from '../config/site';
 import { useAccount } from '../context/AccountContext';
@@ -36,16 +35,16 @@ export const Navbar: React.FC<NavbarProps> = () => {
 
   // Force scrolled appearance if it's a white page, OR if actually scrolled, OR if menu is open
   const showWhiteNavbar = isWhiteBgPage || scrolled || isOpen;
-  // Pages whose header is the same navy as the hero: a solid navy bar at the top (looks the same, and the
-  // white logo text always has a dark background behind it).
-  const navyHero = currentPath === '/' || currentPath === '/wholesale-medicines-rajasthan' || currentPath.startsWith('/wholesale-medicines/');
+  // Pages whose header is plain navy (no photo): a solid navy bar at the top looks the same and keeps the
+  // white logo text on a dark background. The homepage keeps a transparent bar over its hero photo.
+  const navyHero = currentPath === '/wholesale-medicines-rajasthan' || currentPath.startsWith('/wholesale-medicines/');
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${showWhiteNavbar ? 'bg-white shadow-sm py-2' : navyHero ? 'bg-surface-dark py-4' : 'bg-transparent py-4'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center">
+        <div className="flex justify-between items-center gap-4">
           {/* Logo Section */}
-          <Link to="/" aria-label="Balaji Pharma home" className="flex items-center gap-2 cursor-pointer group min-w-0 mr-2" onClick={() => setIsOpen(false)}>
+          <Link to="/" aria-label="Balaji Pharma home" className="flex items-center gap-2 cursor-pointer group min-w-0 xl:shrink-0 rounded-control" onClick={() => setIsOpen(false)}>
             <img
               src={LOGO_URL}
               alt="Balaji Pharma"
@@ -63,20 +62,22 @@ export const Navbar: React.FC<NavbarProps> = () => {
             </div>
           </Link>
 
-          {/* Desktop Menu - Creada Style */}
-          <div className="hidden xl:flex items-center space-x-8">
-            <div className={`flex items-center space-x-1 p-1 rounded-full backdrop-blur-sm border transition-all duration-300 ${showWhiteNavbar ? 'bg-slate-100/50 border-white/20' : 'bg-white/10 border-white/10'}`}>
+          {/* Desktop menu (from 1280 px). Nothing in it may wrap or shrink: tests/ui/layout.spec.ts checks every
+              width from 1280 to 2560 px that no two items overlap and no label breaks onto a second line. */}
+          <div className="hidden xl:flex items-center gap-4 2xl:gap-6 shrink-0 whitespace-nowrap">
+            <div className={`flex items-center gap-1 p-1 rounded-full backdrop-blur-sm border transition-all duration-300 ${showWhiteNavbar ? 'bg-slate-100/50 border-slate-200' : 'bg-white/10 border-white/10'}`}>
               {NAV_ITEMS.map((item) => {
-                const isActive = item.href === currentPath || (item.href === '/' && currentPath === '/');
+                const isActive = item.href === currentPath;
                 return (
                   <Link
                     key={item.label}
                     to={item.href}
-                    className={`relative px-5 py-2 rounded-full text-sm font-semibold transition-all duration-300 ${isActive
+                    aria-current={isActive ? 'page' : undefined}
+                    className={`relative inline-flex items-center h-10 px-4 rounded-full text-sm font-semibold whitespace-nowrap transition-all duration-300 ${isActive
                       ? 'text-brandBlue bg-white shadow-sm'
                       : showWhiteNavbar
-                        ? 'text-slate-600 hover:text-slate-900 hover:bg-white/50'
-                        : 'text-white/80 hover:text-white hover:bg-white/10'
+                        ? 'text-slate-600 hover:text-slate-900 hover:bg-white/70'
+                        : 'text-white/85 hover:text-white hover:bg-white/10'
                       }`}
                   >
                     {item.label}
@@ -85,47 +86,49 @@ export const Navbar: React.FC<NavbarProps> = () => {
               })}
             </div>
 
-            <div className="flex items-center gap-2 pl-2">
+            <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={openSearch}
-                className={`flex items-center gap-2 h-11 pl-3 pr-2 rounded-full border text-sm transition-colors ${showWhiteNavbar ? 'border-line text-muted hover:border-brandBlue hover:text-brandBlue' : 'border-white/20 text-white/90 hover:bg-white/10'}`}
+                className={`flex items-center gap-2 h-11 pl-3 pr-3 2xl:pr-2 rounded-full border text-sm whitespace-nowrap transition-colors ${showWhiteNavbar ? 'border-slate-200 text-slate-600 hover:border-brandBlue hover:text-brandBlue' : 'border-white/20 text-white/90 hover:bg-white/10'}`}
               >
                 <Search size={18} aria-hidden="true" />
                 <span>Search</span>
-                <kbd className={`text-xs font-sans px-1.5 py-0.5 rounded ${showWhiteNavbar ? 'bg-slate-100 text-muted' : 'bg-white/10 text-white/80'}`}>Ctrl K</kbd>
+                <kbd className={`hidden 2xl:inline text-xs font-sans px-1.5 py-0.5 rounded ${showWhiteNavbar ? 'bg-slate-100 text-slate-600' : 'bg-white/10 text-white/80'}`}>Ctrl K</kbd>
               </button>
               <button
                 type="button"
                 onClick={toggleCart}
-                className={`relative w-12 h-12 flex items-center justify-center rounded-full transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue hover:bg-blue-50' : 'text-white/90 hover:text-white hover:bg-white/10'}`}
+                className={`relative w-11 h-11 flex items-center justify-center rounded-full transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue hover:bg-blue-50' : 'text-white/90 hover:text-white hover:bg-white/10'}`}
               >
                 <span className="sr-only">{cartTotal ? 'Order list, items:' : 'Order list'}</span>
                 <ClipboardList size={20} aria-hidden="true" />
                 {cartTotal > 0 && (
-                  <span className="absolute top-0.5 right-0.5 min-w-5 h-5 px-1 bg-red-600 text-white text-xs font-bold flex items-center justify-center rounded-full border border-white tabular-nums">
+                  <span className="absolute -top-0.5 -right-0.5 min-w-5 h-5 px-1 bg-red-600 text-white text-xs font-bold flex items-center justify-center rounded-full border border-white tabular-nums">
                     {cartTotal}
                   </span>
                 )}
               </button>
-
+              {/* Phone as an icon button: the number is in its label and tooltip (and in the footer and contact band) */}
               <a
                 href={telHref(LANDLINE)}
-                className={`hidden 2xl:flex items-center gap-2 font-medium text-sm transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue' : 'text-white/90 hover:text-white'}`}
+                aria-label={`Call ${displayPhone(LANDLINE)}`}
+                title={`Call ${displayPhone(LANDLINE)}`}
+                className={`flex items-center justify-center w-11 h-11 rounded-full transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue hover:bg-blue-50' : 'text-white/90 hover:text-white hover:bg-white/10'}`}
               >
-                <Phone size={16} />
-                <span><Fact value={displayPhone(LANDLINE)} label="landline" /></span>
+                <Phone size={18} aria-hidden="true" />
               </a>
               <Link
                 to={account.user ? '/account' : '/login'}
-                className={`inline-flex items-center min-h-11 px-2 font-medium text-sm transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue' : 'text-white/90 hover:text-white'}`}
+                className={`inline-flex items-center h-11 px-2 font-medium text-sm whitespace-nowrap transition-colors ${showWhiteNavbar ? 'text-slate-600 hover:text-brandBlue' : 'text-white/90 hover:text-white'}`}
               >
                 {account.user ? 'My account' : 'Retailer login'}
               </Link>
-              <Link to="/contact">
-                <Button variant="primary" size="md" className="shadow-lg shadow-blue-500/20">
-                  Enquire Now
-                </Button>
+              <Link
+                to="/contact"
+                className="inline-flex items-center h-11 px-5 rounded-control bg-brandBlue hover:bg-blue-700 text-white text-sm font-semibold whitespace-nowrap shadow-lg shadow-blue-500/20 transition-colors"
+              >
+                Enquire Now
               </Link>
             </div>
           </div>
@@ -242,10 +245,12 @@ export const Navbar: React.FC<NavbarProps> = () => {
               <Link to={account.user ? '/account' : '/login'} onClick={() => setIsOpen(false)} className="flex items-center h-12 text-lg font-semibold text-brandBlue">
                 {account.user ? 'My account' : 'Retailer login (trade rates)'}
               </Link>
-              <Link to="/contact" onClick={() => setIsOpen(false)}>
-                <Button fullWidth size="lg" className="mt-4">
-                  Start Enquiry
-                </Button>
+              <Link
+                to="/contact"
+                onClick={() => setIsOpen(false)}
+                className="mt-4 flex items-center justify-center w-full min-h-14 px-8 rounded-control bg-brandBlue hover:bg-blue-700 text-white text-lg font-semibold"
+              >
+                Start Enquiry
               </Link>
             </m.div>
           </m.div>

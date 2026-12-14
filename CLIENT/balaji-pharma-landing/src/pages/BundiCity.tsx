@@ -18,7 +18,7 @@ export const BundiCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <img src="https://images.unsplash.com/photo-1518002171953-a080ee802e12?auto=format&fit=crop&q=80&w=2000" alt="Bundi Fort" className="w-full h-full object-cover" />
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp" alt="Bundi Fort" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
                     <span className="inline-block py-1 px-3 rounded-full bg-blue-800/50 border border-blue-600/30 text-blue-200 text-sm font-semibold mb-4">

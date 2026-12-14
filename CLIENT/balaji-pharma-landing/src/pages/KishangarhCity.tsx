@@ -18,7 +18,7 @@ export const KishangarhCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=80&w=2000" alt="Kishangarh Marble" className="w-full h-full object-cover" />
+                    <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&q=50&w=1200&fm=webp" alt="Kishangarh Marble" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
                     <span className="inline-block py-1 px-3 rounded-full bg-slate-800/50 border border-slate-600/30 text-white text-sm font-semibold mb-4">

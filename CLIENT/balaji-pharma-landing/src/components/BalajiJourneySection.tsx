@@ -7,28 +7,28 @@ const JOURNEY_IMAGES = [
     {
         id: 'collage',
         label: 'Full Journey',
-        src: '/assets/journey/collage.png',
+        src: '/assets/journey/collage.webp',
         icon: Building2,
         description: 'From city center to warehouse shelves.'
     },
     {
         id: 'exterior',
         label: 'Bhilwara HQ',
-        src: '/assets/journey/exterior.png',
+        src: '/assets/journey/exterior.webp',
         icon: Building2,
         description: 'Our modern multi-storey headquarters in Bhilwara.'
     },
     {
         id: 'office',
         label: 'Office Team',
-        src: '/assets/journey/office.jpg',
+        src: '/assets/journey/office.webp',
         icon: Users,
         description: 'Dedicated staff ensuring seamless order processing.'
     },
     {
         id: 'warehouse',
         label: 'Warehouse',
-        src: '/assets/journey/warehouse.jpg',
+        src: '/assets/journey/warehouse.webp',
         icon: Truck,
         description: 'Organized inventory ready for rapid dispatch.'
     }

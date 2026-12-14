@@ -16,7 +16,7 @@ export const QtyStepper: React.FC<{ product: SearchProduct; className?: string }
                 type="button"
                 onClick={() => addItem(product)}
                 aria-label={`Add ${product.productName} to order list`}
-                className={`inline-flex items-center justify-center gap-1 h-11 min-w-[5.5rem] px-4 rounded-control border border-brandBlue text-brandBlue text-sm font-semibold hover:bg-brandBlue hover:text-white transition-colors ${className}`}
+                className={`inline-flex items-center justify-center gap-1 h-11 min-w-[4.5rem] px-3 sm:min-w-[5.5rem] sm:px-4 rounded-control border border-brandBlue text-brandBlue text-sm font-semibold hover:bg-brandBlue hover:text-white transition-colors ${className}`}
             >
                 <Plus size={16} aria-hidden="true" /> Add
             </button>

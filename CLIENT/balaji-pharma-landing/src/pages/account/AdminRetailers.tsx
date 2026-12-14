@@ -95,7 +95,7 @@ const AdminRetailers: React.FC = () => {
                                                 type="button"
                                                 disabled={busyId === r.id}
                                                 onClick={() => setApproved(r.id, !r.approved)}
-                                                className={`h-12 px-4 rounded-lg font-semibold ${r.approved ? 'border border-slate-300 text-slate-700' : 'bg-emerald-600 text-white'}`}
+                                                className={`h-12 px-4 rounded-lg font-semibold ${r.approved ? 'border border-slate-300 text-slate-700' : 'bg-emerald-700 text-white'}`}
                                             >
                                                 {r.approved ? 'Approved: revoke' : 'Approve'}
                                             </button>

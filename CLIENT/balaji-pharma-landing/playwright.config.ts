@@ -38,6 +38,13 @@ export default defineConfig({
         screen('laptop-1280', 1280, 800),
         screen('laptop-1366', 1366, 768),
         screen('desktop-1440', 1440, 900),
+        screen('laptop-1536', 1536, 864), // a 1920 screen at 125% Windows scaling, the most common laptop setting
+        screen('desktop-1600', 1600, 900),
+        screen('desktop-1680', 1680, 1050),
         screen('desktop-1920', 1920, 1080),
+        screen('desktop-2560', 2560, 1440),
+        screen('tablet-834', 834, 1194),
+        // Header sweep over 79 widths (tests/ui/layout.spec.ts); the other specs skip this project.
+        { ...screen('layout', 1280, 900), testMatch: /layout\.spec\.ts/ },
     ],
 });

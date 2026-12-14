@@ -40,3 +40,6 @@ data/crm-snapshot/
 test-results
 playwright-report
 .lighthouseci
+# BackstopJS screenshots (differ by operating system; create them with npm run visual:reference)
+tests/visual/reference
+tests/visual/output

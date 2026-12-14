@@ -1,6 +1,7 @@
 import React, { useEffect, Suspense } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Hero } from '../components/Hero';
+import { Helmet } from 'react-helmet-async';
+import { Hero, HERO_BG, HERO_BG_SRCSET, HERO_BG_SIZES } from '../components/Hero';
 import { BrandShowcase } from '../components/BrandShowcase';
 import { HowItWorks } from '../components/HowItWorks';
 import SEOHead from '../components/SEOHead';
@@ -53,6 +54,15 @@ const Home: React.FC = () => {
 
     return (
         <div className="min-h-screen bg-white">
+            {/* Hero background photo: preloaded on the homepage only (same sizes as Hero.tsx) */}
+            <Helmet>
+                <link
+                    rel="preload"
+                    as="image"
+                    href={`${HERO_BG}&w=1200`}
+                    {...{ imagesrcset: HERO_BG_SRCSET, imagesizes: HERO_BG_SIZES, fetchpriority: 'high' }}
+                />
+            </Helmet>
             <SEOHead
                 title="Balaji Pharma | Wholesale Medicines & Stockist in Rajasthan"
                 description={`Balaji Pharma is a wholesale medicine supplier in Bhilwara, Rajasthan. Authorized distributor for Cipla, Sun Pharma${SITE.counts.brands ? ` and ${SITE.counts.brands} brands` : ' and other top brands'}. Bulk delivery to Jaipur, Udaipur and Bhilwara.`}

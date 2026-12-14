@@ -13,7 +13,10 @@
     "crm:snapshot": "node scripts/crm/snapshot.mjs",
     "auth:migrate": "node scripts/auth-migrate.mjs",
     "test:ui": "playwright test",
-    "serve:dist": "node scripts/serve-dist.mjs"
+    "serve:dist": "node scripts/serve-dist.mjs",
+    "visual:reference": "npx --yes backstopjs@6 reference --config=backstop.config.cjs",
+    "visual:test": "npx --yes backstopjs@6 test --config=backstop.config.cjs",
+    "visual:approve": "npx --yes backstopjs@6 approve --config=backstop.config.cjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

@@ -184,6 +184,26 @@ Glenmark's LCP is 2.6 s against the 2.5 s budget; everything else is inside the 
 - The Chunk 2–7 checks re-ran clean: 0 problems, 30/30 CRM tests, 152 pages = 152 sitemap URLs, no trade rate in any public file.
 - Not covered: real phones (one Android and one iPhone spot check before deploy), screenshot-comparison baselines (generate them in CI once, since they differ by operating system).
 
+### Chunk 10 fixes after review (14 Dec)
+
+You found the desktop navbar overlapping at wide screens. Cause: above 1536 px it also showed the phone number and the "Ctrl K" hint inside a 1,280 px container, with nothing stopping labels from wrapping. My first tests checked text size and tap targets but not overlap or wrapping, and never at 1536 px.
+
+- **Navbar:** every label stays on one line; the phone is a 44 px icon button (number in its label and tooltip); "Ctrl K" only from 1536 px. The new header test (`tests/ui/layout.spec.ts`) checks 79 widths from 320 to 2560 px, top and scrolled, on three page styles: no overlap, no wrapped label, nothing past the edge. Against the old navbar it fails at 1536 px with exactly the wrapping in your screenshot; against the new one it passes.
+- **Homepage hero:** the warehouse background photo is back at the same 20% opacity and gradients, and the original collage is back on the right, as WebP copies of `BANNER-IAMGE.png` (36–96 KB instead of 6 MB). The two badges stay; they no longer bob up and down.
+- **Found by re-auditing every page:**
+  - 10 Unsplash photos on the About, city and segment pages had been deleted by Unsplash (404), so most city heroes showed a broken-image icon. This was also broken on the live site. They now use working photos the site already had.
+  - The 404 page's navbar was white text on a white page; it now has a dark header band.
+  - City buttons on Ajmer, Beawar and Chittorgarh had white text on light green or amber (3.2–3.8:1); they are now darker (5:1 or better). The admin approve button had the same issue.
+  - Text spilled out of its box on Compliance (GSTIN) and Udaipur at 320 px.
+  - The Glenmark price list scrolled sideways at 320 px.
+  - About's "Contact Us Today" button did nothing; it now opens /contact.
+  - The phone menu had a button inside a link.
+  - About downloaded 5.6 MB: the video now loads only on play, the journey images are WebP, and the endless zoom and whole-page fade are gone. 2,000 px hero photos on About and the city pages are now 1,200 px WebP.
+- **Tests now cover every page:** final run 494 passed, 0 failed, on 25 pages × 18 screen sizes (320 to 2560 px, including 1536, 1600, 1680 and an 834 px iPad), plus checks for text spilling out of its box and for images that fail to load.
+- **BackstopJS** (github.com/garris/BackstopJS, chosen via DeepWiki): `npm run visual:reference` then `npm run visual:test` captures all 25 pages at 12 sizes and opens a side-by-side report; `npm run visual:approve` accepts a change. Final run: 336 of 336 captures match (one Glenmark reference taken 3 px off was re-captured).
+- **Lighthouse mobile (median of 3, GA4 on):** home 89–91 (97 without the background photo you asked for), About 83 (was 68), Bhilwara 91, Jaipur 92, Glenmark 93, catalogue 94; accessibility 100 on all.
+- **For checking by eye:** Responsively App (github.com/responsively-org/responsively-app) shows one URL on many devices side by side; it is a desktop app with no automation, so it is not part of the tests.
+
 ### Decisions for you (from the audit doc)
 
 1. Are Alkem (1 product) and Sun Pharmaceutical (not in the CRM) correct in Unisolve?

@@ -308,8 +308,8 @@ const BrandPriceList: React.FC = () => {
                                         return (
                                             <tr key={product.productCode || product.productName} className="hover:bg-brandLight/60 transition-colors">
                                                 <td className="px-3 md:px-4 py-2.5 align-middle">
-                                                    <div className="font-semibold text-ink text-sm md:text-base leading-snug break-words">{product.productName}</div>
-                                                    <div className="text-xs text-muted mt-0.5 leading-snug">
+                                                    <div className="font-semibold text-ink text-sm md:text-base leading-snug [overflow-wrap:anywhere]">{product.productName}</div>
+                                                    <div className="text-xs text-muted mt-0.5 leading-snug [overflow-wrap:anywhere]">
                                                         <span className="md:hidden">{product.packing}{product.composition ? ' · ' : ''}</span>
                                                         {product.composition}
                                                     </div>
@@ -326,7 +326,7 @@ const BrandPriceList: React.FC = () => {
                                                         )}
                                                     </td>
                                                 )}
-                                                <td className="px-3 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
+                                                <td className="px-2 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
                                                     {mrp ? <span className="font-semibold text-ink">{mrp}</span> : <span className="text-muted">On request</span>}
                                                 </td>
                                                 {canSeeTrade && (

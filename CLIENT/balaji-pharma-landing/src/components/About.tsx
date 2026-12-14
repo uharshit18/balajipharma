@@ -1,5 +1,5 @@
 import React from 'react';
-import { Button } from './Button';
+import { Link } from 'react-router-dom';
 import { Calendar, TrendingUp, Users, ShieldCheck, Truck, HeartHandshake, Quote, Play, Thermometer } from 'lucide-react';
 import { RajasthanMap } from './RajasthanMap';
 import { BrandShowcase } from './BrandShowcase';
@@ -8,14 +8,17 @@ import { SITE, Fact, factText, yearsInBusiness } from '../config/site';
 
 export const About: React.FC = () => {
     return (
-        <div className="bg-white animate-fade-in-up">
+        <div className="bg-white">
             {/* 1. Hero Section */}
             <section className="relative bg-slate-900 py-24 lg:py-32 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img
-                        src="https://images.unsplash.com/photo-1576091160550-217358c7e618?auto=format&fit=crop&q=80&w=2000"
-                        alt="Medical Warehouse"
-                        className="w-full h-full object-cover opacity-20 animate-zoom-slow"
+                        src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp"
+                        alt=""
+                        width="1200"
+                        height="800"
+                        fetchPriority="high"
+                        className="w-full h-full object-cover opacity-20"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/80 to-slate-900/40"></div>
                 </div>
@@ -92,8 +95,9 @@ export const About: React.FC = () => {
                                         src="/assets/video.mp4"
                                         title="Balaji Pharma Success Story"
                                         controls
+                                        preload="none"
                                         className="w-full h-full object-cover"
-                                        poster="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=800"
+                                        poster="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=60&w=800&fm=webp"
                                     >
                                         Your browser does not support the video tag.
                                     </video>
@@ -335,11 +339,11 @@ export const About: React.FC = () => {
                 <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Partner with Us?</h2>
                     <p className="text-white text-lg mb-10 max-w-2xl mx-auto">
-                        Join our network of over 500+ satisfied retailers and experience the difference of working with Rajasthan's premier medical supplier.
+                        Join our network of {factText(SITE.counts.retailers, 'retailer count')} retailers and experience the difference of working with Rajasthan's premier medical supplier.
                     </p>
-                    <Button variant="white" className="text-lg px-8 py-4 shadow-xl text-brandBlue hover:bg-blue-50" onClick={() => window.location.hash = '#contact'}>
+                    <Link to="/contact" className="inline-flex items-center justify-center min-h-14 px-8 rounded-control bg-white text-brandBlue text-lg font-semibold shadow-xl hover:bg-blue-50 transition-colors">
                         Contact Us Today
-                    </Button>
+                    </Link>
                 </div>
             </section>
         </div >

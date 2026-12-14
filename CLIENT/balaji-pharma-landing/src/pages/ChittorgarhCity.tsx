@@ -17,7 +17,7 @@ export const ChittorgarhCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <img src="https://images.unsplash.com/photo-1598887142487-3c8247833054?auto=format&fit=crop&q=80&w=2000" alt="Chittorgarh Fort" className="w-full h-full object-cover" />
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp" alt="Chittorgarh Fort" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
                     <span className="inline-block py-1 px-3 rounded-full bg-amber-900/50 border border-amber-500/30 text-amber-300 text-sm font-semibold mb-4">
@@ -136,7 +136,7 @@ export const ChittorgarhCity: React.FC = () => {
                             <div className="mt-10">
                                 <a
                                     href={telHref(MOBILE)}
-                                    className="inline-flex items-center justify-center px-8 py-4 bg-amber-600 text-white font-bold rounded-xl shadow-lg shadow-amber-600/30 hover:bg-amber-700 transition-all hover:-translate-y-1 hover:shadow-xl"
+                                    className="inline-flex items-center justify-center px-8 py-4 bg-amber-700 text-white font-bold rounded-xl shadow-lg shadow-amber-700/30 hover:bg-amber-800 transition-all hover:-translate-y-1 hover:shadow-xl"
                                 >
                                     Join Our Chittorgarh Network
                                 </a>

@@ -17,7 +17,7 @@ export const UdaipurCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&q=80&w=2000" alt="Udaipur City" className="w-full h-full object-cover" />
+                    <img src="https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?auto=format&fit=crop&q=50&w=1200&fm=webp" alt="Udaipur City" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
                     <span className="inline-block py-1 px-3 rounded-full bg-blue-900/50 border border-blue-500/30 text-blue-300 text-sm font-semibold mb-4">
@@ -42,7 +42,7 @@ export const UdaipurCity: React.FC = () => {
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
-                            <div className="text-3xl font-bold text-blue-600 mb-1">Standard</div>
+                            <div className="text-2xl sm:text-3xl font-bold text-blue-600 mb-1">Standard</div>
                             <div className="text-xs text-slate-500 uppercase font-bold tracking-widest">Pricing</div>
                         </div>
                         {SITE.cityStats.udaipur.retailers !== null && (

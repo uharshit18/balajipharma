@@ -1,14 +1,25 @@
 import { test, expect, Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-// Pages checked on every device class.
+// Every page type on the site, checked on every device class.
+const CITIES = ['bhilwara', 'jaipur', 'udaipur', 'jodhpur', 'kota', 'ajmer', 'chittorgarh', 'kishangarh', 'beawar', 'bundi'];
 const PAGES = [
     { name: 'home', path: '/' },
+    { name: 'about', path: '/about' },
     { name: 'catalogue', path: '/wholesale-medicines-rajasthan' },
     { name: 'brand list', path: '/wholesale-medicines/pharmaceutical-brands/abbott-price-list' },
-    { name: 'city', path: '/pharma-distributor-bhilwara' },
+    { name: 'brand list (long)', path: '/wholesale-medicines/pharmaceutical-brands/glenmark-price-list' },
+    ...CITIES.map((c) => ({ name: `city ${c}`, path: `/pharma-distributor-${c}` })),
+    { name: 'segment retailers', path: '/medical-distributor/pharmaceutical-wholesale-retailers' },
+    { name: 'segment hospitals', path: '/medical-distributor/hospital-pharmaceutical-supply' },
     { name: 'contact', path: '/contact' },
+    { name: 'compliance', path: '/compliance' },
+    { name: 'privacy', path: '/privacy-policy' },
+    { name: 'terms', path: '/terms-of-service' },
+    { name: 'returns', path: '/returns-policy' },
     { name: 'login', path: '/login' },
+    { name: 'register', path: '/register' },
+    { name: '404', path: '/wholesale-medicines/pharmaceutical-brands/abbot-price-list' },
 ];
 
 // Never send test visits to the real Google Analytics property (and do not wait on its requests).
@@ -43,7 +54,22 @@ async function measure(page: Page) {
             const r = el.getBoundingClientRect();
             if (Math.min(r.width, r.height) < 24) smallTargets.push(`${el.tagName} "${(el.textContent || el.getAttribute('aria-label') || '').trim().slice(0, 30)}" ${Math.round(r.width)}x${Math.round(r.height)}`);
         });
+        // Text cut off or spilling out of its box (buttons, chips, cards); scroll areas and the logo strip excluded.
+        const spilled: string[] = [];
+        document.querySelectorAll('main *, nav *, footer *').forEach((el) => {
+            if (!visible(el) || srOnly(el) || el.closest('[aria-hidden=true], svg, [class*="overflow-x-auto"], [class*="animate-strip"], table')) return;
+            const cs = getComputedStyle(el);
+            if (cs.overflowX === 'auto' || cs.overflowX === 'scroll' || el.tagName === 'INPUT' || el.tagName === 'IMG') return;
+            if (![...el.childNodes].some((c) => c.nodeType === 3 && c.textContent!.trim())) return;
+            if (el.scrollWidth > el.clientWidth + 2 && el.clientWidth > 0) spilled.push(`${el.tagName} "${(el.textContent || '').trim().slice(0, 30)}" ${el.scrollWidth}>${el.clientWidth}`);
+        });
+        // Images that failed to load (a dead link shows the browser's broken-image icon).
+        const brokenImages = [...document.images]
+            .filter((img) => img.complete && img.naturalWidth === 0 && img.getAttribute('src'))
+            .map((img) => img.currentSrc || img.src);
         return {
+            brokenImages,
+            spilled,
             // clientWidth, not innerWidth: phone browsers widen the layout viewport to fit content that overflows.
             overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
             smallText,
@@ -55,6 +81,8 @@ async function measure(page: Page) {
 
 for (const p of PAGES) {
     test(`${p.name}: layout, text size, tap targets, accessibility`, async ({ page }, info) => {
+        // Entrance fades off, so the contrast scan always sees finished colours (not a section mid-fade).
+        await page.emulateMedia({ reducedMotion: 'reduce' });
         await page.goto(p.path);
         await page.waitForLoadState('networkidle');
         // Scroll through once so lazy sections render, then back to the top.
@@ -67,7 +95,9 @@ for (const p of PAGES) {
         });
         await page.waitForTimeout(500); // let the navbar finish its colour change at the top of the page
         const m = await measure(page);
-        console.log(`METRIC ${JSON.stringify({ project: info.project.name, page: p.name, ...m, smallText: m.smallText.length, smallTargets: m.smallTargets.length })}`);
+        console.log(`METRIC ${JSON.stringify({ project: info.project.name, page: p.name, ...m, smallText: m.smallText.length, smallTargets: m.smallTargets.length, spilled: m.spilled.length, brokenImages: m.brokenImages.length })}`);
+        expect(m.spilled, 'no text spilling out of its box').toEqual([]);
+        expect(m.brokenImages, 'every image loads').toEqual([]);
         expect(m.overflow, 'no sideways scroll').toBeLessThanOrEqual(0);
         expect(await page.evaluate(() => window.innerWidth), 'page fits the screen width').toBeLessThanOrEqual(page.viewportSize()!.width);
         expect(m.smallText, 'no text under 12 px').toEqual([]);

@@ -23,7 +23,7 @@ export const JaipurCity: React.FC = () => {
                         initial={{ scale: 1.1 }}
                         animate={{ scale: 1 }}
                         transition={{ duration: 10, repeat: Infinity, repeatType: "reverse" }}
-                        src="https://images.unsplash.com/photo-1599661046289-e318d6d4deed?auto=format&fit=crop&q=80&w=2000"
+                        src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp"
                         alt="Jaipur City"
                         className="w-full h-full object-cover"
                     />
