@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { createClient } from '@libsql/client';
 import { currentUser, canSeeTrade } from './_auth.js';
 
@@ -11,10 +12,12 @@ const TTL_MS = 60 * 1000;
 let cache = { at: 0, body: null, parsed: null };
 
 // ?brand=<slug>: only that brand's products (codes from the committed manifest, bundled via vercel.json).
+// Paths relative to this file: on Vercel the app sits in a subfolder of the repo, so process.cwd() is not the app folder.
+const APP_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 let brandCodes = null;
 const codesFor = (slug) => {
     if (!brandCodes) {
-        const manifest = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'data', 'brands', '_manifest.json'), 'utf8'));
+        const manifest = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'data', 'brands', '_manifest.json'), 'utf8'));
         brandCodes = new Map(Object.entries(manifest.brands).map(([s, b]) => [s, b.codes || []]));
     }
     return brandCodes.get(slug);
@@ -27,7 +30,7 @@ async function loadFeed() {
         return rows[0]?.body ?? null;
     }
     // Local development: the file written by `npm run crm:import`.
-    const local = path.join(process.cwd(), 'data', 'private', 'prices.json');
+    const local = path.join(APP_DIR, 'data', 'private', 'prices.json');
     return fs.existsSync(local) ? fs.readFileSync(local, 'utf8') : null;
 }
 
