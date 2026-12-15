@@ -1,14 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { google } from 'googleapis';
-import { getAuth } from './_utils.js';
+import { createClient } from '@libsql/client';
 import { currentUser, canSeeTrade } from './_auth.js';
 
 // Trade rate + stock per CRM product code: { syncedAt, items: { [code]: [stock, rate] } }.
-// The office sync agent (scripts/crm/sync.mjs) uploads it to a PRIVATE Google Cloud Storage bucket;
-// it is never committed to the repo. Only approved, signed-in retailers (and admins) may read it.
-const BUCKET = process.env.STOCK_BUCKET || 'balaji-pharma-stock-data';
-const OBJECT = process.env.STOCK_OBJECT || 'prices.json';
+// The office sync agent (scripts/crm/sync.mjs) writes it to a PRIVATE Turso database of its own
+// (STOCK_DB_URL + STOCK_DB_TOKEN, a read-only token here); it is never committed to the repo.
+// Only approved, signed-in retailers (and admins) may read it.
 const TTL_MS = 60 * 1000;
 let cache = { at: 0, body: null, parsed: null };
 
@@ -23,13 +21,10 @@ const codesFor = (slug) => {
 };
 
 async function loadFeed() {
-    if (process.env.GOOGLE_PRIVATE_KEY && process.env.GOOGLE_CLIENT_EMAIL) {
-        const storage = google.storage({
-            version: 'v1',
-            auth: getAuth(['https://www.googleapis.com/auth/devstorage.read_only']),
-        });
-        const res = await storage.objects.get({ bucket: BUCKET, object: OBJECT, alt: 'media' }, { responseType: 'text' });
-        return typeof res.data === 'string' ? res.data : JSON.stringify(res.data);
+    if (process.env.STOCK_DB_URL && process.env.STOCK_DB_TOKEN) {
+        const db = createClient({ url: process.env.STOCK_DB_URL, authToken: process.env.STOCK_DB_TOKEN });
+        const { rows } = await db.execute('SELECT body FROM stock_feed WHERE id = 1');
+        return rows[0]?.body ?? null;
     }
     // Local development: the file written by `npm run crm:import`.
     const local = path.join(process.cwd(), 'data', 'private', 'prices.json');

@@ -4,17 +4,17 @@
 // Each run:
 //  1. reads crm.config.json and the brand manifest from GitHub (GitHub is the agent's only state)
 //  2. reads ONLY the products + stock exports from the CRM folder (never party/outstanding files)
-//  3. private feed (trade rate + stock): uploads to the private GCS bucket when it changed
+//  3. private feed (trade rate + stock): writes it to the private Turso stock database when it changed
 //  4. public brand files: commits the changed ones to GitHub in ONE commit -> Vercel redeploys
 //
 // Environment:
 //   GITHUB_TOKEN     fine-grained token, this repo only, "Contents: Read and write"   (required)
-//   GCS_KEY_FILE     service-account JSON key allowed to write the bucket           (required)
+//   STOCK_DB_URL     Turso stock database URL (libsql://balaji-stock-....turso.io)    (required)
+//   STOCK_DB_TOKEN   Turso token for that database, full access                     (required)
 //   GITHUB_REPO      default uharshit18/balajipharma
 //   GITHUB_BRANCH    default main
 //   APP_DIR          app folder inside the repo, default CLIENT/balaji-pharma-landing
 //   CRM_DIR          export folder, default source.dir from crm.config.json
-//   STOCK_BUCKET     default balaji-pharma-stock-data;  STOCK_OBJECT default prices.json
 //   DRY_RUN=1        report what would change, write nothing
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,8 +25,6 @@ const env = process.env;
 const REPO = env.GITHUB_REPO || 'uharshit18/balajipharma';
 const BRANCH = env.GITHUB_BRANCH || 'main';
 const APP_DIR = (env.APP_DIR || 'CLIENT/balaji-pharma-landing').replace(/\/+$/, '');
-const BUCKET = env.STOCK_BUCKET || 'balaji-pharma-stock-data';
-const OBJECT = env.STOCK_OBJECT || 'prices.json';
 const DRY = env.DRY_RUN === '1';
 
 const log = (msg) => console.log(`[${new Date().toISOString()}] ${msg}`);
@@ -70,41 +68,42 @@ async function commitFiles(changes, message) {
     return commit.sha;
 }
 
-// ---- Google Cloud Storage (service-account JWT, no SDK) ---------------------------------------
-async function gcsToken() {
-    if (!env.GCS_KEY_FILE) throw new Error('GCS_KEY_FILE is not set');
-    const key = JSON.parse(fs.readFileSync(env.GCS_KEY_FILE, 'utf8'));
-    const b64 = (v) => Buffer.from(typeof v === 'string' ? v : JSON.stringify(v)).toString('base64url');
-    const now = Math.floor(Date.now() / 1000);
-    const unsigned = `${b64({ alg: 'RS256', typ: 'JWT' })}.${b64({
-        iss: key.client_email,
-        scope: 'https://www.googleapis.com/auth/devstorage.read_write',
-        aud: 'https://oauth2.googleapis.com/token',
-        iat: now,
-        exp: now + 3600,
-    })}`;
-    const signature = crypto.createSign('RSA-SHA256').update(unsigned).sign(key.private_key).toString('base64url');
-    const res = await fetch('https://oauth2.googleapis.com/token', {
+// ---- Private feed: Turso (libSQL over HTTP, no SDK) -------------------------------------------
+// One row in its own database (not the retailer-accounts one): { hash, body, updated_at }.
+async function stockDb(statements) {
+    if (!env.STOCK_DB_URL || !env.STOCK_DB_TOKEN) throw new Error('STOCK_DB_URL / STOCK_DB_TOKEN are not set');
+    const url = env.STOCK_DB_URL.replace(/^libsql:\/\//, 'https://').replace(/\/+$/, '');
+    const res = await fetch(`${url}/v2/pipeline`, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: `${unsigned}.${signature}` }),
+        headers: { Authorization: `Bearer ${env.STOCK_DB_TOKEN}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            requests: [
+                ...statements.map(([sql, args = []]) => ({ type: 'execute', stmt: { sql, args: args.map((value) => ({ type: 'text', value })) } })),
+                { type: 'close' },
+            ],
+        }),
     });
-    if (!res.ok) throw new Error(`GCS token -> ${res.status} ${await res.text()}`);
-    return (await res.json()).access_token;
+    if (!res.ok) throw new Error(`Turso -> ${res.status} ${await res.text()}`);
+    const { results } = await res.json();
+    const failed = results.find((r) => r.type === 'error');
+    if (failed) throw new Error(`Turso -> ${failed.error?.message || 'error'}`);
+    return results.slice(0, statements.length).map((r) => r.response.result.rows);
 }
 
 async function uploadPrivateIfChanged(body) {
-    const md5 = crypto.createHash('md5').update(body).digest('base64');
-    const token = await gcsToken();
-    const auth = { Authorization: `Bearer ${token}` };
-    const metaRes = await fetch(`https://storage.googleapis.com/storage/v1/b/${BUCKET}/o/${encodeURIComponent(OBJECT)}`, { headers: auth });
-    if (metaRes.ok && (await metaRes.json()).md5Hash === md5) return false;
+    const hash = crypto.createHash('sha1').update(body).digest('hex');
+    const [, rows] = await stockDb([
+        ['CREATE TABLE IF NOT EXISTS stock_feed (id INTEGER PRIMARY KEY CHECK (id = 1), hash TEXT NOT NULL, body TEXT NOT NULL, updated_at TEXT NOT NULL)'],
+        ['SELECT hash FROM stock_feed WHERE id = 1'],
+    ]);
+    if (rows[0]?.[0]?.value === hash) return false;
     if (DRY) return true;
-    const up = await fetch(
-        `https://storage.googleapis.com/upload/storage/v1/b/${BUCKET}/o?uploadType=media&name=${encodeURIComponent(OBJECT)}`,
-        { method: 'POST', headers: { ...auth, 'Content-Type': 'application/json' }, body },
-    );
-    if (!up.ok) throw new Error(`GCS upload -> ${up.status} ${await up.text()}`);
+    await stockDb([
+        [
+            'INSERT INTO stock_feed (id, hash, body, updated_at) VALUES (1, ?, ?, ?) ON CONFLICT (id) DO UPDATE SET hash = excluded.hash, body = excluded.body, updated_at = excluded.updated_at',
+            [hash, body, new Date().toISOString()],
+        ],
+    ]);
     return true;
 }
 

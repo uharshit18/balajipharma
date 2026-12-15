@@ -3,14 +3,14 @@
 After this one-time setup, the website updates itself from the CRM with nobody touching it:
 
 - **Every 15 minutes during the working day**, a small program on an office computer reads the CRM export (`\\192.168.29.240\apiint\1Products.json` and `1Stocks.json`).
-- **Stock and trade rates** go to a private storage bucket, and logged-in retailers see them within about a minute.
+- **Stock and trade rates** go to a private Turso database, and logged-in retailers see them within about a minute.
 - **Product changes** (new products, MRP, pack, name) are committed to GitHub, and Vercel rebuilds the site in about a minute.
 - **Brand rules are applied every time:** only brands you allowed are shown, new companies stay hidden, and `data/brands/_import-log.md` records what was allowed and what was not.
 
 Total setup time: about 45 minutes. You need:
 - the office computer
 - your GitHub login
-- your Google Cloud login (the project that has the `balaji-pharma-stock-data` bucket)
+- your Turso login (database `balaji-stock`)
 - your Vercel login
 
 ---
@@ -23,16 +23,19 @@ The office program reads its rules (`crm.config.json`) from the **main** branch 
 
 ---
 
-## Step 1. Google Cloud: a key for the office computer (10 min)
+## Step 1. Turso: the private stock database (done 15 Dec)
 
-1. Open https://console.cloud.google.com and choose the project with the bucket `balaji-pharma-stock-data`.
-2. Go to **IAM & Admin → Service Accounts → Create service account**. Name it `office-sync`, then click **Create and continue**, then **Done** (no project roles).
-3. Open the new account, go to **Keys → Add key → Create new key → JSON**. A file downloads. Keep it safe: it gives write access to the stock bucket.
-4. Go to **Cloud Storage → Buckets → balaji-pharma-stock-data → Permissions → Grant access**:
-   - **Principal:** the `office-sync@…` email.
-   - **Role:** **Storage Object Admin**.
-5. On the same Permissions page, grant the website's existing service account (the email in Vercel's `GOOGLE_CLIENT_EMAIL`) the role **Storage Object Viewer**. This lets the website read stock.
-6. Check that the bucket is **not public**: no `allUsers` or `allAuthenticatedUsers` in its permissions.
+Stock and trade rates are kept in their own Turso database, **balaji-stock** (free plan, Mumbai). Google Cloud is no longer used: that project's free trial ended and its billing account is closed.
+
+- **Database address (not secret):** `libsql://balaji-stock-ajainoppo.aws-ap-south-1.turso.io`
+- **Two tokens** (created by you in the Turso dashboard, never stored in the repo):
+  - **Read & Write:** for the office computer (`STOCK_DB_TOKEN` in `run-sync.cmd`).
+  - **Read Only:** for the website (Vercel).
+- **Vercel → the project → Settings → Environment Variables**, for Production and Preview:
+  - `STOCK_DB_URL` = the address above (type Config)
+  - `STOCK_DB_TOKEN` = the **Read Only** token (type Secret)
+- The office program creates its one table (`stock_feed`) on its first run.
+- **Old Google Cloud bucket** `balaji-pharma-stock-data`: public access was removed on 15 Dec (it had been readable by anyone). It is no longer used.
 
 ## Step 2. GitHub: a token for the office computer (5 min)
 
@@ -49,14 +52,14 @@ The office program reads its rules (`crm.config.json`) from the **main** branch 
 Use a computer that is **switched on during business hours** and can open `\\192.168.29.240\apiint`. The CRM server itself is best.
 
 1. **Install Node.js:** go to https://nodejs.org, download the **LTS** version for Windows and install it with the default options.
-2. **Create the folder `C:\balaji-sync`** and copy these files into it:
+2. **Create the folder `C:\balaji-sync`** and copy these files into it (no key file is needed):
    - `core.mjs`, `packing.mjs` and `sync.mjs`, from `CLIENT/balaji-pharma-landing/scripts/crm/` in the repo
-   - the Google key file from Step 1, renamed to `gcs-key.json`
 3. **Create `C:\balaji-sync\run-sync.cmd`** in Notepad, with your token pasted in:
    ```bat
    @echo off
    set GITHUB_TOKEN=github_pat_PASTE_YOUR_TOKEN_HERE
-   set GCS_KEY_FILE=C:\balaji-sync\gcs-key.json
+   set STOCK_DB_URL=libsql://balaji-stock-ajainoppo.aws-ap-south-1.turso.io
+   set STOCK_DB_TOKEN=PASTE_THE_READ_AND_WRITE_TURSO_TOKEN_HERE
    set GITHUB_BRANCH=main
    node C:\balaji-sync\sync.mjs >> C:\balaji-sync\sync.log 2>&1
    ```
@@ -70,7 +73,7 @@ Use a computer that is **switched on during business hours** and can open `\\192
    - **What success looks like:** the log shows the private feed counts (with stock, with rate) and either "public catalogue unchanged" or "would commit N file(s)".
    - **"CRM export not readable yet":** the CRM was writing its files at that moment. Run the test again.
    - **"GitHub … 401":** the token is wrong.
-   - **"GCS upload … 403":** the bucket permission from Step 1.4 is missing.
+   - **"Turso -> 401":** the Turso token is wrong. Use the **Read & Write** one here.
 5. **First real run.** Close that Command Prompt so `DRY_RUN` is gone, open a new one, and run `C:\balaji-sync\run-sync.cmd`. Check the log, and check GitHub for a commit named `data(crm): update …`.
 6. **Schedule it every 15 minutes, 09:00 to 21:00, every day.** Open Command Prompt **as administrator** and run:
    ```bat

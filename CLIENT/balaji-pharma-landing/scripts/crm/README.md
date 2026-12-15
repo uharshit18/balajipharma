@@ -10,7 +10,7 @@ CRM (SWIL API, several runs a day, 10:00–19:30)
              ├─ public:  data/brands/<brand>.json  (name, pack, MRP, composition)
              │           → one commit to GitHub when something changed → Vercel redeploys
              └─ private: prices.json (trade rate + stock per product code)
-                         → private Google Cloud Storage bucket → served by /api/stock
+                         → private Turso database (balaji-stock) → served by /api/stock
 ```
 
 Trade rates and stock never go into the public repo or the static pages.
@@ -46,12 +46,11 @@ Only the `1…` set is refreshed. It is rewritten several times a day during bus
 
 ## One-time setup
 
-### 1. Google Cloud Storage (private feed)
-- The bucket `balaji-pharma-stock-data` already exists. Keep it **private**: no `allUsers` access.
-- **Office agent:** a service account with **Storage Object Admin** on this bucket only. Download its JSON key to the office machine (for example `C:\balaji-sync\gcs-key.json`). Never put it in the repo.
-- **Website (Vercel):** the service account already set in Vercel (`GOOGLE_CLIENT_EMAIL`, `GOOGLE_PRIVATE_KEY`) needs **Storage Object Viewer** on the bucket.
-- Optional Vercel env vars: `STOCK_BUCKET` (default `balaji-pharma-stock-data`), `STOCK_OBJECT` (default `prices.json`).
-- `GOOGLE_CREDENTIALS_JSON` is no longer used, because the Google Sheet build step is gone.
+### 1. Turso stock database (private feed)
+- A Turso database of its own, `balaji-stock` (not the retailer-accounts database). The office agent keeps one row in table `stock_feed` (created on its first run).
+- **Office agent:** `STOCK_DB_URL` + a **Read & Write** token as `STOCK_DB_TOKEN`.
+- **Website (Vercel):** `STOCK_DB_URL` + a **Read Only** token as `STOCK_DB_TOKEN`. `/api/stock` reads the row.
+- Google Cloud Storage is no longer used (that project's billing is closed). Its old bucket was made private on 15 Dec 2026.
 
 ### 2. GitHub token (office agent)
 GitHub → Settings → Developer settings → Fine-grained tokens → new token:
@@ -66,7 +65,8 @@ GitHub → Settings → Developer settings → Fine-grained tokens → new token
    ```bat
    @echo off
    set GITHUB_TOKEN=github_pat_xxx
-   set GCS_KEY_FILE=C:\balaji-sync\gcs-key.json
+   set STOCK_DB_URL=libsql://balaji-stock-ajainoppo.aws-ap-south-1.turso.io
+   set STOCK_DB_TOKEN=<Read & Write Turso token>
    set GITHUB_BRANCH=main
    node C:\balaji-sync\sync.mjs >> C:\balaji-sync\sync.log 2>&1
    ```
