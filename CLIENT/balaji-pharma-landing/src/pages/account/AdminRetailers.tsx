@@ -87,7 +87,7 @@ const AdminRetailers: React.FC = () => {
                                 {rows.map((r) => (
                                     <tr key={r.id}>
                                         <td className="p-3"><div className="font-semibold">{r.shopName}</div><div className="text-slate-500">{r.name}</div></td>
-                                        <td className="p-3 font-mono">{r.drugLicence}</td>
+                                        <td className="p-3 font-mono">{r.drugLicence || '—'}</td>
                                         <td className="p-3"><div>{r.phone}</div><div className="text-slate-500">{r.email}</div></td>
                                         <td className="p-3 text-slate-500">{formatDateTimeIST(r.createdAt)}</td>
                                         <td className="p-3">

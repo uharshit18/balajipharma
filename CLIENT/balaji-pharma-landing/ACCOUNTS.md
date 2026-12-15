@@ -2,7 +2,7 @@
 
 Trade rates and stock are shown only to **approved, logged-in retailers**. Everyone else sees the product, pack and MRP, plus a "Login for trade price" button.
 
-- **Registration.** Retailers sign up at `/register` with their name, shop name, drug licence number, mobile number, email and password. New accounts wait for approval, and you approve them at `/admin/retailers` after checking the drug licence.
+- **Registration.** Retailers sign up at `/register` with their name, shop name, mobile number, email and password; the drug licence number is optional. New accounts wait for approval, and you approve them at `/admin/retailers` (check the licence when one is given).
 - **Access control.** `/api/stock` serves data only to approved accounts. Everyone else gets 401 or 403, and the CDN never caches the responses.
 - **Timing.** An approval takes effect immediately. A revocation takes effect within one minute, because the session check uses a signed 60-second cookie, which keeps every page fast.
 - **Rate limiting.** Login and sign-up attempts are limited per IP address, and the limit is stored in the database.

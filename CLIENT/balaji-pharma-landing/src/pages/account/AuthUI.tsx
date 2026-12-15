@@ -39,19 +39,23 @@ export const Field: React.FC<{
     autoComplete?: string;
     hint?: string;
     minLength?: number;
-}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength }) => {
+    optional?: boolean;
+}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength, optional = false }) => {
     // Inline validation: a field is checked when the visitor leaves it, and re-checked as they fix it.
     const [problem, setProblem] = useState('');
     const check = (el: HTMLInputElement) => setProblem(el.validity.valid ? '' : el.validationMessage);
     const describedBy = [hint && `${name}-hint`, problem && `${name}-error`].filter(Boolean).join(' ') || undefined;
     return (
         <div className="mb-4">
-            <label htmlFor={name} className="block text-sm font-medium text-ink mb-1">{label}</label>
+            <label htmlFor={name} className="block text-sm font-medium text-ink mb-1">
+                {label}
+                {optional && <span className="font-normal text-muted"> (optional)</span>}
+            </label>
             <input
                 id={name}
                 name={name}
                 type={type}
-                required
+                required={!optional}
                 minLength={minLength}
                 value={value}
                 autoComplete={autoComplete}

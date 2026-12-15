@@ -23,7 +23,7 @@ export const auth = betterAuth({
     user: {
         additionalFields: {
             shopName: { type: 'string', required: true },
-            drugLicence: { type: 'string', required: true },
+            drugLicence: { type: 'string', required: false, defaultValue: '' }, // optional: retailers add it if they have it
             phone: { type: 'string', required: true },
             // Set only by an admin (input: false): new accounts wait for approval.
             approved: { type: 'boolean', required: false, input: false, defaultValue: false },

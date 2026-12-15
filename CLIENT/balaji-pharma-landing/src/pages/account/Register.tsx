@@ -36,13 +36,13 @@ const Register: React.FC = () => {
     return (
         <AuthShell title="Create a retailer account" seoTitle="Create a retailer account | Balaji Pharma" aside={<WhyLogin />}>
             <p className="text-sm text-slate-600 mb-6">
-                For licensed buyers only. We check your drug licence before trade rates and stock are shown.
+                For licensed buyers only. We approve each account before trade rates and stock are shown.
             </p>
             <form onSubmit={submit}>
                 <ErrorText message={error} />
                 <Field label="Your name" name="name" value={form.name} onChange={set('name')} autoComplete="name" />
                 <Field label="Shop / firm name" name="shopName" value={form.shopName} onChange={set('shopName')} autoComplete="organization" />
-                <Field label="Drug licence number" name="drugLicence" value={form.drugLicence} onChange={set('drugLicence')} hint="As printed on your Form 20/21 (or 20B/21B) licence." />
+                <Field label="Drug licence number" name="drugLicence" value={form.drugLicence} onChange={set('drugLicence')} hint="As printed on your Form 20/21 (or 20B/21B) licence. Add it now or later; it speeds up approval." optional />
                 <Field label="Mobile number" name="phone" type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" />
                 <Field label="Email" name="email" type="email" value={form.email} onChange={set('email')} autoComplete="email" />
                 <Field label="Password" name="password" type="password" value={form.password} onChange={set('password')} autoComplete="new-password" minLength={8} hint="At least 8 characters." />
