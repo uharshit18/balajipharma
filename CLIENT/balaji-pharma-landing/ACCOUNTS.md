@@ -1,10 +1,11 @@
 # Retailer accounts (trade rates and stock)
 
-Trade rates and stock are shown only to **approved, logged-in retailers**. Everyone else sees the product, pack and MRP, plus a "Login for trade price" button.
+Trade rates and stock are shown to **every logged-in retailer** (owner's rule, 15 Dec 2026: no approval step). Visitors who are not logged in see the product, pack and MRP, plus a "Login for trade price" button.
 
-- **Registration.** Retailers sign up at `/register` with their name, shop name, mobile number, email and password; the drug licence number is optional. New accounts wait for approval, and you approve them at `/admin/retailers` (check the licence when one is given).
-- **Access control.** `/api/stock` serves data only to approved accounts. Everyone else gets 401 or 403, and the CDN never caches the responses.
-- **Timing.** An approval takes effect immediately. A revocation takes effect within one minute, because the session check uses a signed 60-second cookie, which keeps every page fast.
+- **Registration.** Retailers sign up at `/register` with their name, shop name, mobile number, email and password; the drug licence number is optional. The mobile number must be a valid 10-digit Indian mobile (6-9 first digit; +91 or 0 in front is accepted) and the email must be well-formed. Neither is verified by an SMS or email code, which would need a paid SMS / email service.
+- **Access.** Every new account sees trade rates and stock at once. At `/admin/retailers` you can **block** an account (and unblock it later); blocking ends its sessions immediately.
+- **Access control.** `/api/stock` serves data only to logged-in accounts that are not blocked. Everyone else gets 401 or 403, and the CDN never caches the responses.
+- **Timing.** Unblocking takes effect immediately; blocking ends the account's sessions at once.
 - **Rate limiting.** Login and sign-up attempts are limited per IP address, and the limit is stored in the database.
 - **Forgotten passwords.** The login page asks the retailer to WhatsApp or call you. On `/admin/retailers`, **Reset password** sets a new temporary password and shows it to you once. Send it to the retailer, who can then change it under **My account**. There is no reset by email, because sending email would need a mail service.
 
@@ -21,13 +22,13 @@ Built with [Better Auth](https://github.com/better-auth/better-auth). The code l
 
 The tables are created automatically: every Vercel build ends with `node scripts/auth-migrate.mjs --if-configured`, which adds any missing tables or columns.
 
-### The first admin (once, after the first deploy)
-Email addresses are not verified, so an `ADMIN_EMAILS` address only gets admin rights once that account is **approved**. Without this rule, a stranger could register with your email before you do.
+### Admins
+Admin rights are never given by signing up: an account is an admin only when its email is in `ADMIN_EMAILS` **and** its `admin` column is set to `1` by hand.
 1. Register at `/register` with the email set in `ADMIN_EMAILS`.
-2. In Turso, open `balaji-pharma-auth` → **Edit Data** → table `user`. Set `approved` to `1` on your row, then save.
-3. Open `/admin/retailers`. It now works, and you approve everyone else from there.
+2. In Turso, open `balaji-pharma-auth` → **Edit Data** → **SQL console** and run `UPDATE user SET admin = 1 WHERE email = 'your-admin-email';`
+3. Log out and in again, then open `/admin/retailers`.
 
-If registration with your email says it is already taken, someone registered it before you. Delete that row in **Edit Data** and register again.
+Done on 15 Dec 2026 for balajipharmabhl@gmail.com.
 
 ## Local development
 Without `TURSO_DATABASE_URL`, everything uses a local file, `data/private/auth.db` (git-ignored). Run `npm run auth:migrate` once to create it.

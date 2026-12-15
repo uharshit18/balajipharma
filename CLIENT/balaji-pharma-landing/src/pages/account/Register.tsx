@@ -36,14 +36,14 @@ const Register: React.FC = () => {
     return (
         <AuthShell title="Create a retailer account" seoTitle="Create a retailer account | Balaji Pharma" aside={<WhyLogin />}>
             <p className="text-sm text-slate-600 mb-6">
-                For licensed buyers only. We approve each account before trade rates and stock are shown.
+                For licensed buyers only. Trade rates and live stock show as soon as your account is created.
             </p>
             <form onSubmit={submit}>
                 <ErrorText message={error} />
                 <Field label="Your name" name="name" value={form.name} onChange={set('name')} autoComplete="name" />
                 <Field label="Shop / firm name" name="shopName" value={form.shopName} onChange={set('shopName')} autoComplete="organization" />
-                <Field label="Drug licence number" name="drugLicence" value={form.drugLicence} onChange={set('drugLicence')} hint="As printed on your Form 20/21 (or 20B/21B) licence. Add it now or later; it speeds up approval." optional />
-                <Field label="Mobile number" name="phone" type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" />
+                <Field label="Drug licence number" name="drugLicence" value={form.drugLicence} onChange={set('drugLicence')} hint="As printed on your Form 20/21 (or 20B/21B) licence. Add it now or later; helps us serve you." optional />
+                <Field label="Mobile number" name="phone" type="tel" value={form.phone} onChange={set('phone')} autoComplete="tel" pattern="\s*(\+91|91|0)?\s*[6-9]\d{4}(?:\s|-)?\d{5}\s*" hint="10-digit Indian mobile number." />
                 <Field label="Email" name="email" type="email" value={form.email} onChange={set('email')} autoComplete="email" />
                 <Field label="Password" name="password" type="password" value={form.password} onChange={set('password')} autoComplete="new-password" minLength={8} hint="At least 8 characters." />
                 <SubmitButton busy={busy}>Create account</SubmitButton>

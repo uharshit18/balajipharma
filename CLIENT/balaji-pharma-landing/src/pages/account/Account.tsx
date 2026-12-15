@@ -65,18 +65,17 @@ const Account: React.FC = () => {
                     </dl>
                     {status === 'pending' ? (
                         <p className="mb-6 p-4 rounded-lg bg-amber-50 text-amber-900 text-sm">
-                            Your account is waiting for approval. We will check your drug licence, usually within one working day.
-                            Trade rates and stock appear here as soon as it is approved.
+                            Trade rates and stock are switched off for this account. Please call or WhatsApp us to switch them back on.
                         </p>
                     ) : (
                         <p className="mb-6 p-4 rounded-lg bg-emerald-50 text-emerald-900 text-sm">
-                            Approved: you can see trade rates and live stock on every{' '}
+                            You can see trade rates and live stock on every{' '}
                             <Link to="/wholesale-medicines-rajasthan" className="underline font-semibold">brand price list</Link>.
                         </p>
                     )}
                     {admin && (
                         <p className="mb-6">
-                            <Link to="/admin/retailers" className="text-brandBlue font-semibold underline">Approve retailer accounts</Link>
+                            <Link to="/admin/retailers" className="text-brandBlue font-semibold underline">Manage retailer accounts</Link>
                         </p>
                     )}
                     <ChangePassword />

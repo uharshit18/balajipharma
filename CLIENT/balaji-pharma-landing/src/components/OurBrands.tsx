@@ -94,7 +94,7 @@ const OurBrands: React.FC = () => {
                     </h1>
                     {!isSearch && (
                         <p className="text-base md:text-lg text-slate-300 mb-7 leading-relaxed">
-                            {factText(SITE.counts.brands, 'brand count')} pharmaceutical companies. Search brands, medicines or salts; approved retailers also see trade rates and live stock.
+                            {factText(SITE.counts.brands, 'brand count')} pharmaceutical companies. Search brands, medicines or salts; logged-in retailers also see trade rates and live stock.
                         </p>
                     )}
                     <form role="search" onSubmit={(e) => { e.preventDefault(); resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="relative">

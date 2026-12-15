@@ -1,6 +1,6 @@
 import { db, currentUser, isAdmin, readJson, setTemporaryPassword } from './_auth.js';
 
-// Admin only (emails in ADMIN_EMAILS): list retailer accounts, approve or revoke them.
+// Admin only (see isAdmin): list retailer accounts, block or unblock their trade access.
 //   GET  /api/retailers                          -> { retailers: [...] }
 //   POST /api/retailers  { id, approved: bool }  -> { ok: true }
 //   POST /api/retailers  { id, resetPassword: true } -> { password } (shown once, for the admin to pass on)

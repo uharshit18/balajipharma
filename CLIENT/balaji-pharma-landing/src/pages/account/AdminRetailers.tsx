@@ -71,7 +71,7 @@ const AdminRetailers: React.FC = () => {
             {!rows && !error && <p className="text-slate-500">Loading…</p>}
             {rows && (
                 <>
-                    <p className="mb-4 text-sm text-slate-600">{rows.length} accounts, {pending} waiting for approval. Check each drug licence before approving.</p>
+                    <p className="mb-4 text-sm text-slate-600">{rows.length} accounts, {pending} blocked. New accounts see trade rates and stock at once; block an account to switch that off.</p>
                     <div className="overflow-x-auto">
                         <table className="w-full text-sm text-left">
                             <thead className="bg-slate-50 text-slate-600">
@@ -97,7 +97,7 @@ const AdminRetailers: React.FC = () => {
                                                 onClick={() => setApproved(r.id, !r.approved)}
                                                 className={`h-12 px-4 rounded-lg font-semibold ${r.approved ? 'border border-slate-300 text-slate-700' : 'bg-emerald-700 text-white'}`}
                                             >
-                                                {r.approved ? 'Approved: revoke' : 'Approve'}
+                                                {r.approved ? 'Active: block' : 'Blocked: unblock'}
                                             </button>
                                             <button
                                                 type="button"

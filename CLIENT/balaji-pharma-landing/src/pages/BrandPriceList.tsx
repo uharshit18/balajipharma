@@ -242,7 +242,7 @@ const BrandPriceList: React.FC = () => {
                                 </>
                             ) : status === 'pending' ? (
                                 <Link to="/account" className="inline-flex items-center h-11 px-4 text-sm font-medium text-amber-900 bg-amber-50 rounded-full">
-                                    Account awaiting approval
+                                    Trade access paused: contact us
                                 </Link>
                             ) : (
                                 <Link

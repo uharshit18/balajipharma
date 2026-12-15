@@ -15,6 +15,23 @@ export const db = new Kysely({
     }),
 });
 
+/** Indian mobile number: 10 digits starting 6-9, optionally written with +91, 91 or 0 in front. Stored as the 10 digits. */
+export const normaliseMobile = (value) => {
+    const digits = String(value ?? '').replace(/[\s()-]/g, '').replace(/^(\+91|91|0)(?=\d{10}$)/, '');
+    return /^[6-9]\d{9}$/.test(digits) ? digits : null;
+};
+// A Standard Schema validator (the format Better Auth accepts for a field), without extra packages.
+const mobileValidator = {
+    '~standard': {
+        version: 1,
+        vendor: 'balaji-pharma',
+        validate: (value) => {
+            const mobile = normaliseMobile(value);
+            return mobile ? { value: mobile } : { issues: [{ message: 'Enter a valid 10-digit Indian mobile number.' }] };
+        },
+    },
+};
+
 export const auth = betterAuth({
     database: { db, type: 'sqlite' },
     secret: process.env.BETTER_AUTH_SECRET,
@@ -24,9 +41,11 @@ export const auth = betterAuth({
         additionalFields: {
             shopName: { type: 'string', required: true },
             drugLicence: { type: 'string', required: false, defaultValue: '' }, // optional: retailers add it if they have it
-            phone: { type: 'string', required: true },
-            // Set only by an admin (input: false): new accounts wait for approval.
-            approved: { type: 'boolean', required: false, input: false, defaultValue: false },
+            phone: { type: 'string', required: true, validator: { input: mobileValidator } },
+            // Trade rates + stock: on for every new account (owner's rule, 15 Dec 2026). An admin can switch it off (block).
+            approved: { type: 'boolean', required: false, input: false, defaultValue: true },
+            // Admin rights: set by hand in the database only, never by signing up (see ACCOUNTS.md).
+            admin: { type: 'boolean', required: false, input: false, defaultValue: false },
         },
     },
     // The session is read from a signed cookie for 60 s before going back to the database, so /api/stock
@@ -42,12 +61,13 @@ const adminEmails = () =>
 const isApproved = (user) => Boolean(user && (user.approved === true || user.approved === 1));
 
 /**
- * Admin = an ADMIN_EMAILS address on an account that is itself approved. Email addresses are not verified, so the
- * email alone is not enough: the first admin account is approved once in the Turso dashboard (see ACCOUNTS.md).
+ * Admin = an ADMIN_EMAILS address on an account whose `admin` flag was set by hand in the Turso dashboard.
+ * Every new account gets trade access, and email addresses are not verified, so neither is enough on its own.
  */
-export const isAdmin = (user) => isApproved(user) && adminEmails().includes(String(user.email).toLowerCase());
+export const isAdmin = (user) =>
+    isApproved(user) && Boolean(user.admin === true || user.admin === 1) && adminEmails().includes(String(user.email).toLowerCase());
 
-/** Approved retailers (admins are approved too) may see trade rates and stock. */
+/** Retailers whose access is not blocked (every new account) may see trade rates and stock. */
 export const canSeeTrade = (user) => isApproved(user);
 
 /** Sets a new random password for a user (admin reset), ends their sessions and returns the password once. */

@@ -13,7 +13,7 @@ export const WhyLogin: React.FC = () => (
             <li className="flex gap-3"><PackageCheck size={20} className="text-teal-400 shrink-0" aria-hidden="true" /><span><strong className="block text-white">Live stock</strong>See what is in stock before you order, updated through the day.</span></li>
             <li className="flex gap-3"><RotateCcw size={20} className="text-teal-400 shrink-0" aria-hidden="true" /><span><strong className="block text-white">Faster repeat orders</strong>Your shop details fill in, and your last order list can be repeated.</span></li>
         </ul>
-        <p className="mt-5 text-xs text-slate-400">For licensed buyers only. Accounts are approved after we check the drug licence.</p>
+        <p className="mt-5 text-xs text-slate-400">For licensed buyers only. Sign up with your mobile number and email to see trade rates and stock straight away.</p>
     </aside>
 );
 
@@ -40,7 +40,8 @@ export const Field: React.FC<{
     hint?: string;
     minLength?: number;
     optional?: boolean;
-}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength, optional = false }) => {
+    pattern?: string;
+}> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength, optional = false, pattern }) => {
     // Inline validation: a field is checked when the visitor leaves it, and re-checked as they fix it.
     const [problem, setProblem] = useState('');
     const check = (el: HTMLInputElement) => setProblem(el.validity.valid ? '' : el.validationMessage);
@@ -57,6 +58,7 @@ export const Field: React.FC<{
                 type={type}
                 required={!optional}
                 minLength={minLength}
+                pattern={pattern}
                 value={value}
                 autoComplete={autoComplete}
                 inputMode={type === 'tel' ? 'tel' : undefined}
