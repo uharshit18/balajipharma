@@ -911,7 +911,7 @@
    "code": "SVIG008",
    "name": "GYNOTOCIN INJ   5IU",
    "pack": "1 ml",
-   "mrp": null,
+   "mrp": 19.17,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

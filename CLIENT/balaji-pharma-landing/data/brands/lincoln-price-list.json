@@ -29,7 +29,7 @@
    "code": "LINCON093",
    "name": "ACYLIN-400TAB",
    "pack": "1 × 10",
-   "mrp": 143.33,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -729,7 +729,7 @@
    "code": "LINCON204",
    "name": "FETONE-XT SYP",
    "pack": "1 × 150 ml",
-   "mrp": 197.63,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1905,7 +1905,7 @@
    "code": "LINCON193",
    "name": "TRIFLAME TAB",
    "pack": "0 × 10",
-   "mrp": 228.94,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

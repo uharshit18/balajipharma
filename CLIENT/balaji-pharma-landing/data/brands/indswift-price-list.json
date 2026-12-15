@@ -15,7 +15,7 @@
    "code": "INDWUFS001",
    "name": "ACLOVIN MR",
    "pack": "1 × 10",
-   "mrp": 107.77,
+   "mrp": 118.54,
    "composition": ""
   },
   {
@@ -183,7 +183,7 @@
    "code": "INDWUFS014",
    "name": "AGIVIT-Z TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 155,
    "composition": ""
   },
   {
@@ -386,7 +386,7 @@
    "code": "INDWUFS027",
    "name": "COROXIB-TH",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 240.94,
    "composition": ""
   },
   {
@@ -1727,5 +1727,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

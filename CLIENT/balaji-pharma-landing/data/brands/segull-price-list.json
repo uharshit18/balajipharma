@@ -351,7 +351,7 @@
    "code": "SPL44",
    "name": "MUCIDAY SYP.",
    "pack": "1-100ML",
-   "mrp": null,
+   "mrp": 99,
    "composition": ""
   },
   {
@@ -471,6 +471,13 @@
    "name": "NVM-M12 INJ",
    "pack": "2 ml",
    "mrp": 22.46,
+   "composition": ""
+  },
+  {
+   "code": "SPL48",
+   "name": "OUTLET DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": 75,
    "composition": ""
   },
   {
@@ -635,5 +642,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

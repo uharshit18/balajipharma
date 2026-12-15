@@ -694,7 +694,7 @@
    "code": "CAN046",
    "name": "MHG LOTION  3ML",
    "pack": "1 × 3 ml",
-   "mrp": null,
+   "mrp": 545,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

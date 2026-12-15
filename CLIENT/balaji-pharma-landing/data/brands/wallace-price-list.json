@@ -239,7 +239,7 @@
    "code": "WP080",
    "name": "LYNX-OD TAB",
    "pack": "15 tab",
-   "mrp": 245,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -453,5 +453,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

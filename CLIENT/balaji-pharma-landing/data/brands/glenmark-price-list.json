@@ -435,7 +435,7 @@
    "code": "GLEN036",
    "name": "ASCORIL LS DROPS",
    "pack": "15 ml",
-   "mrp": 110,
+   "mrp": 96,
    "composition": ""
   },
   {
@@ -2367,7 +2367,7 @@
    "code": "GLEN01",
    "name": "NEBZMART B0.5MG",
    "pack": "1 each",
-   "mrp": 204.56,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3834,5 +3834,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }

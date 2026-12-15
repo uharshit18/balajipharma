@@ -1170,8 +1170,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 139,
-   "hash": "544ea4cdeb23bc85526ad266563a405aafabbb1d",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "930b6a43c9d60e0e9223ba4fff3c2b475a6e1a56",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -2548,8 +2548,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 547,
-   "hash": "7e70e9f2ad89b8e0e37dfb8972ce6459609f162d",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "30815a791358d7efb6ec5283858fee2acaa0ef06",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -4582,8 +4582,8 @@
   "indswift-price-list": {
    "name": "Ind-Swift Laboratories",
    "count": 246,
-   "hash": "f035f1c2b96d3ba07b2960274f81cea4786c435e",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "1840d1317d1285ae766e7cc252bd44699bec77e7",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "000IND09",
     "001IND",
@@ -5081,8 +5081,8 @@
   "ipca-price-list": {
    "name": "Ipca Laboratories",
    "count": 200,
-   "hash": "203833384dc6095f845030cc3b56368fa301586f",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "2652edc4c32668ef554ca1b8f5141522af891102",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "0012",
     "0013",
@@ -5290,8 +5290,8 @@
   "j-b-chemicals-pvt-ltd-price-list": {
    "name": "J B Chemicals Pvt Ltd",
    "count": 155,
-   "hash": "f456603b8129a6d1fb1dadf920cc855c8d471822",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "bb2a20d1bfd7be05798cef2e85ee78d67764e4ed",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "00JN",
     "13211",
@@ -5983,8 +5983,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 316,
-   "hash": "422a4271f9c35a2e6bbc98ba68d7a504a5071a23",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "f5883f5db315f6cac320fc3e7e0838a1c2cf625d",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6992,8 +6992,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "8de86d05739ff1021d574817b5b2a9530114912c",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "2097ff5a497bc607d2d6ac44992b9b2d84bc062e",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7596,8 +7596,8 @@
   "rv-lifesciences-ltd-price-list": {
    "name": "Rv Lifesciences Ltd",
    "count": 59,
-   "hash": "fb2bd2422c4679b6f3aa8b9e49be46a726bea328",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "59d297b5b93599f77445813f84ab19853bbe1def",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "001001",
     "113223",
@@ -7685,9 +7685,9 @@
   },
   "segull-price-list": {
    "name": "Segull Pharma",
-   "count": 90,
-   "hash": "baf9b5bdcd7866e0201ad15ede20b831ac1f0f40",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "count": 91,
+   "hash": "9443e9a40cf4a34b8d5dd49c3bb1d1596487ce5b",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "CNM2379",
     "SEAGL001",
@@ -7778,7 +7778,8 @@
     "SPL42",
     "SPL43",
     "SPL44",
-    "SPL45"
+    "SPL45",
+    "SPL48"
    ]
   },
   "sertec-pharmaceuticals-price-list": {
@@ -7996,8 +7997,8 @@
   "svizera-price-list": {
    "name": "Svizera Healthcare",
    "count": 200,
-   "hash": "a4afce89c498f434a32b8fdc29434cd0cc60b484",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "4baad89fdfe40a2b22895d38bb6d0c8ab45df6d8",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "SVIG",
     "SVIG001",
@@ -9093,8 +9094,8 @@
   "wallace-price-list": {
    "name": "Wallace Pharma",
    "count": 64,
-   "hash": "e7cb3c580dca75d9ddc3fa9ab21ceb03256d453a",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "92ed6df2ac10bf39ab1c670d4efea2ec74e7b856",
+   "updatedAt": "2026-12-15T14:15:03.317Z",
    "codes": [
     "WP001",
     "WP002",
@@ -9365,5 +9366,5 @@
    ]
   }
  },
- "logHash": "4f8d3e09fdf94fef2ac851e628ff67f499841654"
+ "logHash": "0f20377825c57ab9ffe1d916aae24fcb1749c61e"
 }

@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8263 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8264 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 81 companies, 1 active products hidden
 
@@ -157,7 +157,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
 | Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 54 | 53 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
-| Coman Pharma | COM | coman | 524 | 479 |
+| Coman Pharma | COM | coman | 525 | 479 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
 | Comed Pharmaceuticals | COMGA | COMED CHEMICALS ALTEZA | 49 | 49 |
 | Comed Pharmaceuticals | COMED A | COMED ARISE DIV | 7 | 7 |
@@ -275,7 +275,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Rv Lifesciences Ltd | 001 | RV LIFESCIENCES LTD | 48 | 45 |
 | Rv Lifesciences Ltd | RVLI001 | R V LIFESCIENCES | 15 | 14 |
 | Scot Derma | MEDIS | SCOT DERMA | 10 | 8 |
-| Segull Pharma | SPL | SEGULL PHARMA | 52 | 47 |
+| Segull Pharma | SPL | SEGULL PHARMA | 52 | 48 |
 | Segull Pharma | SEAGL | SEAGULL LABS PVT LTD | 44 | 43 |
 | Sertec Pharmaceuticals | SET | SERTEC PHARMACEUTICALS | 35 | 33 |
 | Shreya Life Sciences | SHREY | SHREYA LIFE SCINCES PVT LTD | 42 | 35 |

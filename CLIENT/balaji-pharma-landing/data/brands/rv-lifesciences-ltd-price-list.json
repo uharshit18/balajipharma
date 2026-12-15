@@ -337,7 +337,7 @@
    "code": "RVNJ",
    "name": "RV CEFPOD-CV DRY SYP",
    "pack": "1 × 30 ml",
-   "mrp": 102.19,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -418,5 +418,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T14:15:03.317Z"
 }
