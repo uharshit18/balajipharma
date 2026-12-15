@@ -117,6 +117,27 @@
    "composition": ""
   },
   {
+   "code": "GALCARE040",
+   "name": "GLYBEST-12 FACE SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GALCARE041",
+   "name": "GLYBEST-3 FACE SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GALCARE042",
+   "name": "GLYBEST-6 FACE SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GALCARE031",
    "name": "GLYBEST-6 LOTION",
    "pack": "1 × 50 ml",
@@ -313,10 +334,31 @@
    "composition": ""
   },
   {
+   "code": "GALCARE002",
+   "name": "TACROVIN FORTE OINT.10GM",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GALCARE018",
+   "name": "TACROVIN FORTE OINTMENT 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GALCARE028",
    "name": "TACROVIN LOTION",
    "pack": "1",
    "mrp": 271.87,
+   "composition": ""
+  },
+  {
+   "code": "GALCARE003",
+   "name": "TACROVIN OINTMENT 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -334,5 +376,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

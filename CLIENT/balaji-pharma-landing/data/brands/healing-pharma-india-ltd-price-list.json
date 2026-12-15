@@ -61,6 +61,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH605",
+   "name": "ACECLOHEAL PLUS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH362",
    "name": "ACECLOHEAL PLUS TAB",
    "pack": "1 × 15",
@@ -393,7 +400,7 @@
    "code": "24SS",
    "name": "AZEETOP 100 DT",
    "pack": "10",
-   "mrp": 70.31,
+   "mrp": 77,
    "composition": ""
   },
   {
@@ -442,6 +449,13 @@
    "code": "HEAL PH453",
    "name": "AZILSMART-80",
    "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH095",
+   "name": "b",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -526,7 +540,7 @@
    "code": "HEAL PH441",
    "name": "BETABLOCK XL-100",
    "pack": "1 × 10",
-   "mrp": 157.38,
+   "mrp": 161.17,
    "composition": ""
   },
   {
@@ -645,7 +659,7 @@
    "code": "HEAL PH277",
    "name": "BONEFINE D3 MAX",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 265,
    "composition": ""
   },
   {
@@ -848,7 +862,7 @@
    "code": "HEAL PH671",
    "name": "CARBIMARK 5 MG TAB",
    "pack": "1 × 10",
-   "mrp": 271.87,
+   "mrp": 282.24,
    "composition": ""
   },
   {
@@ -869,7 +883,7 @@
    "code": "HEAL PH253",
    "name": "CARNOTOL-250MG",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 67,
    "composition": ""
   },
   {
@@ -904,6 +918,13 @@
    "code": "VMKL6",
    "name": "CATALOUDGE",
    "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH219",
+   "name": "CCF COUGH COLD FLU SYRUP",
+   "pack": "1 × 60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -953,7 +974,7 @@
    "code": "HEAL1231",
    "name": "CEPODOL CV 325",
    "pack": "1 × 10",
-   "mrp": 351,
+   "mrp": 386,
    "composition": ""
   },
   {
@@ -968,6 +989,13 @@
    "name": "CETRIHEAL TAB",
    "pack": "1 × 10",
    "mrp": 29.6,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH574",
+   "name": "CHARJEBLE MINI CHOPER",
+   "pack": "1 × 1",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -989,6 +1017,13 @@
    "name": "CHYMOFORCE-PLUS TAB",
    "pack": "10",
    "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEALCILI",
+   "name": "CILINIHEAL-5",
+   "pack": "1 × 10",
+   "mrp": 56,
    "composition": ""
   },
   {
@@ -1198,7 +1233,7 @@
    "code": "HEAL PH652",
    "name": "COZARTAN-H",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 109.68,
    "composition": ""
   },
   {
@@ -1246,6 +1281,13 @@
   {
    "code": "HEAL PH272",
    "name": "CYPROBOOST SYP  CHOCOLATE",
+   "pack": "1 × 200 ml",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH273",
+   "name": "CYPROBOOST SYP. MANGO",
    "pack": "1 × 200 ml",
    "mrp": 195,
    "composition": ""
@@ -1352,7 +1394,7 @@
    "code": "HEAL PH653",
    "name": "DAPOFORCE-30",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 282,
    "composition": ""
   },
   {
@@ -1517,6 +1559,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH527",
+   "name": "DICLOHEAL SUPER  BUMP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH044",
    "name": "DICLOHEALSUPER  PINK  TAB",
    "pack": "1 × 10 tab",
@@ -1569,7 +1618,7 @@
    "code": "HEAL PH467",
    "name": "DULATA-20",
    "pack": "1 × 10",
-   "mrp": 90,
+   "mrp": 99,
    "composition": ""
   },
   {
@@ -1825,6 +1874,13 @@
    "composition": ""
   },
   {
+   "code": "HEALFAROS",
+   "name": "FAROSMART-300 ER",
+   "pack": "1 × 10",
+   "mrp": 835,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH406",
    "name": "FEBUTOP-40",
    "pack": "1 × 10",
@@ -1997,6 +2053,13 @@
    "name": "FOLIHEAL-5",
    "pack": "1 × 30 tab",
    "mrp": 48.5,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH268",
+   "name": "FOLLI KESH  ONION SHAMPOO",
+   "pack": "1 × 200",
+   "mrp": 399,
    "composition": ""
   },
   {
@@ -2199,7 +2262,7 @@
    "code": "HEAL PH415",
    "name": "GLYCOHEAL G-1002",
    "pack": "1 × 10",
-   "mrp": 128,
+   "mrp": 140,
    "composition": ""
   },
   {
@@ -2234,7 +2297,7 @@
    "code": "HEAL PH080",
    "name": "GLYCOHEAL TRIO -1MG TAB",
    "pack": "",
-   "mrp": 106,
+   "mrp": 116,
    "composition": ""
   },
   {
@@ -2242,6 +2305,13 @@
    "name": "GLYCOHEAL TRIO-2",
    "pack": "1 × 10",
    "mrp": 192,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH079",
+   "name": "GLYCOHEAL TRIO-2MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2378,6 +2448,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH594",
+   "name": "HEALING COLD  FLU NF TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH034",
    "name": "HEALING COLD FLU TOTAL  NF TAB",
    "pack": "1 × 10",
@@ -2448,10 +2525,24 @@
    "composition": ""
   },
   {
+   "code": "HEAL0515S",
+   "name": "HEALING ONE AID 3 INCH",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH374",
    "name": "HEALING ONE AID TAPE 2INCH",
    "pack": "1",
    "mrp": 1197,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH409",
+   "name": "HEALING ONE AID TAPE1 2 INCH",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2591,7 +2682,7 @@
    "code": "HEAL PH133",
    "name": "HEALTROXIN-50MG TAB",
    "pack": "1 × 120 tab",
-   "mrp": 132.3,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2938,10 +3029,24 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH230",
+   "name": "IGLUCOLL PWD  LAVENDERS",
+   "pack": "1 × 150 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH231",
+   "name": "IGLUCOOL PWD  COLOGNE COLL",
+   "pack": "1 × 150 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "1EQXD",
    "name": "IGURAJOINT -25",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 328,
    "composition": ""
   },
   {
@@ -3109,7 +3214,7 @@
    "code": "HEAL PH286",
    "name": "LETROHEAL-2.5MG TAB",
    "pack": "4",
-   "mrp": null,
+   "mrp": 315,
    "composition": ""
   },
   {
@@ -3417,7 +3522,7 @@
    "code": "HEALMECO",
    "name": "MECOBROOK DUOBLE B 12",
    "pack": "1 × 10",
-   "mrp": 324,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3627,7 +3732,7 @@
    "code": "HEAL PH478",
    "name": "MONTAHEAL 10 TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 189.2,
    "composition": ""
   },
   {
@@ -3810,6 +3915,13 @@
    "name": "NEUROCLEAR FORTE",
    "pack": "1 × 30 tab",
    "mrp": 60,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH697",
+   "name": "NEW TRI GLYCOHEAL FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -4131,6 +4243,13 @@
    "code": "HEAL PH278",
    "name": "PAINHEAL MR  TAB",
    "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH033",
+   "name": "PAINHEAL PLUS GOLD TAB",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -4527,6 +4646,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH573",
+   "name": "RECHARGEABLE MINI CHOPER",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEALING N150",
    "name": "RESPOFYL RETARD-150",
    "pack": "1 × 30",
@@ -4614,7 +4740,7 @@
    "code": "HEAL PH552",
    "name": "RIVASMART-20",
    "pack": "1 × 14",
-   "mrp": 556,
+   "mrp": 611,
    "composition": ""
   },
   {
@@ -4891,6 +5017,13 @@
    "composition": ""
   },
   {
+   "code": "HEA;LSITA",
+   "name": "SITASMART-GM 502",
+   "pack": "1 × 10",
+   "mrp": 165,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH624",
    "name": "SITASMART-M 50 1000",
    "pack": "1 × 15",
@@ -4933,6 +5066,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH331",
+   "name": "SOFRAHEAL CREAM 100GM",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH173",
    "name": "SOFRAHEAL CREAM 30GM",
    "pack": "1 × 30 g",
@@ -4964,7 +5104,7 @@
    "code": "HEAL PH032",
    "name": "SPASMOHEAL TAB",
    "pack": "1 × 10",
-   "mrp": 68.06,
+   "mrp": 74.86,
    "composition": ""
   },
   {
@@ -5220,17 +5360,17 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH482",
+   "name": "TELMAHEAL-CL",
+   "pack": "1 × 10",
+   "mrp": 299,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH454",
    "name": "TELMAHEAL-CT 12.5",
    "pack": "1 × 15 tab",
    "mrp": 140,
-   "composition": ""
-  },
-  {
-   "code": "HEAL PH482",
-   "name": "TELMAHEAL-CT 6.25",
-   "pack": "1 × 10",
-   "mrp": 300,
    "composition": ""
   },
   {
@@ -5251,7 +5391,7 @@
    "code": "HEAL PH417",
    "name": "TELMAHEAL-TRIO",
    "pack": "1 × 10",
-   "mrp": 206,
+   "mrp": 226.6,
    "composition": ""
   },
   {
@@ -5458,6 +5598,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL24331",
+   "name": "TOFASE 11 ER",
+   "pack": "1 × 10 tab",
+   "mrp": 599,
+   "composition": ""
+  },
+  {
    "code": "HEALING232",
    "name": "TOFASE 5",
    "pack": "1 × 10",
@@ -5587,7 +5734,7 @@
    "code": "HEAL PH287",
    "name": "TRETIHEAL 0.05  CREAM",
    "pack": "30",
-   "mrp": 273,
+   "mrp": 300,
    "composition": ""
   },
   {
@@ -5616,6 +5763,13 @@
    "name": "TRYPTICAN 25",
    "pack": "1 × 10",
    "mrp": 22,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH431",
+   "name": "TUMMYSAAF CHURAN 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -5804,7 +5958,7 @@
    "code": "HEAL PH720",
    "name": "VOGLIHEAL M",
    "pack": "1 × 10 tab",
-   "mrp": null,
+   "mrp": 40,
    "composition": ""
   },
   {
@@ -5871,6 +6025,13 @@
    "composition": ""
   },
   {
+   "code": "HEAL PH565",
+   "name": "X-HEAL MOISTURIZING CREAM",
+   "pack": "1 × 60 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH209",
    "name": "X-HEAL SOAP",
    "pack": "1 × 75 g",
@@ -5882,6 +6043,34 @@
    "name": "X-HEAL-ALOE VERA GEL",
    "pack": "1 × 100 ml",
    "mrp": 168,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH539",
+   "name": "XHEAL F W NEEM TULSI ALOVR",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "255Y",
+   "name": "XHEAL GULAB MOIST.CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH444",
+   "name": "XHEAL GULAB MOIUTURISING",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HEAL PH628",
+   "name": "XHEAL-MOIST LOTION -PEACH",
+   "pack": "1 × 100 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6004,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -208,6 +208,13 @@
    "composition": ""
   },
   {
+   "code": "IPCA019",
+   "name": "ELTOCIN SYP. 60ML",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IPCA1",
    "name": "ELTOCIN TAB.250",
    "pack": "1 × 10",
@@ -789,6 +796,13 @@
    "composition": ""
   },
   {
+   "code": "IPCA294",
+   "name": "OLFI-POD  200 200 TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "31J",
    "name": "OLFICEF TAB",
    "pack": "10",
@@ -1349,5 +1363,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

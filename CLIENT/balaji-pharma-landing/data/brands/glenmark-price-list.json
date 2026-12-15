@@ -54,6 +54,13 @@
    "composition": ""
   },
   {
+   "code": "GLEAN6",
+   "name": "AIRZ F DIGIHALER 120MDI",
+   "pack": "1 each",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMAL041",
    "name": "AIRZ FB DPI",
    "pack": "1 × 1",
@@ -267,7 +274,7 @@
    "code": "GLEN060",
    "name": "ALTACEF-500TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 553.04,
    "composition": ""
   },
   {
@@ -355,6 +362,13 @@
    "composition": ""
   },
   {
+   "code": "GLEN78",
+   "name": "ASCORIL D12 SUSPENSION",
+   "pack": "1 × 60",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN006",
    "name": "ASCORIL EXP",
    "pack": "100 ml",
@@ -407,7 +421,14 @@
    "code": "GLEN036",
    "name": "ASCORIL LS DROPS",
    "pack": "15 ml",
-   "mrp": 96,
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "5S4SS",
+   "name": "ASCORIL LS JUNIOR 100ML",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -456,6 +477,13 @@
    "code": "GLEN017",
    "name": "ASCORIL-LS SYP1",
    "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLE1",
+   "name": "ASCORIL+ EXPECORENT HONEY ROSE",
+   "pack": "1 × 120 ml",
    "mrp": null,
    "composition": ""
   },
@@ -649,6 +677,13 @@
    "composition": ""
   },
   {
+   "code": "GLAN001008",
+   "name": "BONTRESS PLUS SHAMPOO 250ML",
+   "pack": "1 × 250 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENCRI016",
    "name": "BRUXALBIM 20  SOLUTION 100ML",
    "pack": "1 × 100 ml",
@@ -831,6 +866,13 @@
    "composition": ""
   },
   {
+   "code": "GLENDR005",
+   "name": "CANDID TOTAL CREAM 20GM0",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN037",
    "name": "CANDID TV SUSP",
    "pack": "1-75ML",
@@ -936,6 +978,20 @@
    "composition": ""
   },
   {
+   "code": "GLENMC021",
+   "name": "CANDYSOFT ADVANCE CREAM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENCRI004",
+   "name": "CEFACTIV INJ 2.5GM 1 S",
+   "pack": "12.5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENIN022",
    "name": "COLLASMART A CAP",
    "pack": "1 × 10",
@@ -946,6 +1002,13 @@
    "code": "GLENIN014",
    "name": "COLLASMART CAP",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC004",
+   "name": "D ACNE FOAMING FACE WASH 60ML",
+   "pack": "1 × 60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1023,6 +1086,13 @@
    "code": "GLEN076",
    "name": "DIGIHALER SF 125",
    "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN063",
+   "name": "DIGIHALER SF 250 INHALER",
+   "pack": "1",
    "mrp": null,
    "composition": ""
   },
@@ -1195,9 +1265,30 @@
    "composition": ""
   },
   {
+   "code": "GLENDR003",
+   "name": "ELOVERA IMF CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENDR004",
+   "name": "ELOVERA IMF LOTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GRECE012",
    "name": "EPISOFT  CREAM",
    "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE025",
+   "name": "EPISOFT  OC  CLANSING GEL",
+   "pack": "1 × 125 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1335,6 +1426,13 @@
    "composition": ""
   },
   {
+   "code": "GLEMK1",
+   "name": "FABIFLU 800MG KIT PACK",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEAN136",
    "name": "FABIFLU TAB 200",
    "pack": "1 × 34",
@@ -1384,6 +1482,13 @@
    "composition": ""
   },
   {
+   "code": "GLENMAL027",
+   "name": "FLUBLOCK -AZ NASAL SPRAY",
+   "pack": "1 × 7 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMAL026",
    "name": "FLUBLOCK NASAL SPRAY",
    "pack": "1 × 120 mg",
@@ -1394,6 +1499,13 @@
    "code": "GLENGRA011",
    "name": "FLUCORT C SKIN CREAM",
    "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA004",
+   "name": "FLUCORT H SKIN CREAM 30GM",
+   "pack": "1 × 30 g",
    "mrp": null,
    "composition": ""
   },
@@ -1468,6 +1580,13 @@
    "composition": ""
   },
   {
+   "code": "GLENDR012",
+   "name": "GLENAMARK LZ -CAN 50GM SAOP",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENDR014",
    "name": "GLENAMRK LZ-CAN",
    "pack": "1 × 30 g",
@@ -1489,6 +1608,13 @@
    "composition": ""
   },
   {
+   "code": "GLENDR013",
+   "name": "GLENMARK LZ-CAN CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN048",
    "name": "GLEVO-POD TAB",
    "pack": "10",
@@ -1503,6 +1629,13 @@
    "composition": ""
   },
   {
+   "code": "GLHELTH008",
+   "name": "GLIMULIN 2MF FORTE TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLHELTH010",
    "name": "GLIMULIN 2MF TAB",
    "pack": "1 × 15",
@@ -1512,6 +1645,13 @@
   {
    "code": "GLHELTH007",
    "name": "GLIMULIN 3MF TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ015",
+   "name": "GLIMULIN MF FORTE TAB",
    "pack": "1 × 15",
    "mrp": null,
    "composition": ""
@@ -1552,6 +1692,20 @@
    "composition": ""
   },
   {
+   "code": "GRECE003",
+   "name": "HAIR 4U 2  SPRAY 60ML",
+   "pack": "1 EACH ML",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "311",
+   "name": "HAIR 4U SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENGRA025",
    "name": "HAIR 4U-F-5 SOLUTION",
    "pack": "1 × 60 ml",
@@ -1573,6 +1727,13 @@
    "composition": ""
   },
   {
+   "code": "GLENMC014",
+   "name": "HALOVATE -F OINT 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMC003",
    "name": "HALOVATE CREAM 15GMS",
    "pack": "1 × 15",
@@ -1583,6 +1744,20 @@
    "code": "GLENMZ014",
    "name": "HALOVATE CREAM 30GM",
    "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC018",
+   "name": "HALOVATE OINTMENT 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMC005",
+   "name": "HALOVATE S OINTMENT 15GM",
+   "pack": "1",
    "mrp": null,
    "composition": ""
   },
@@ -1604,7 +1779,7 @@
    "code": "D1D2",
    "name": "IMIQUAD CREAM 0.25GM",
    "pack": "10.25 g",
-   "mrp": null,
+   "mrp": 504,
    "composition": ""
   },
   {
@@ -1657,6 +1832,13 @@
    "composition": "CEFPODOXIME"
   },
   {
+   "code": "GLENMAL001",
+   "name": "KEFPOD 100ORANGE SUSP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": "CEFPODOXIME"
+  },
+  {
    "code": "GLENMAL015",
    "name": "KEFPOD 50 ORANGE SUSP",
    "pack": "1 × 30 ml",
@@ -1678,6 +1860,13 @@
    "composition": "CEFPODOXIME"
   },
   {
+   "code": "GLENDR010",
+   "name": "KIDGLO BABY CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENDR007",
    "name": "KIDGLO BATHING BAR",
    "pack": "1 × 75 g",
@@ -1696,6 +1885,13 @@
    "name": "LA SHIELD IR GEL 60GM",
    "pack": "1 × 60 g",
    "mrp": 981,
+   "composition": ""
+  },
+  {
+   "code": "GLAN001006",
+   "name": "LA SHIELD KIDS SUNSCREEN 50GM",
+   "pack": "1 × 50 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1790,6 +1986,13 @@
    "composition": ""
   },
   {
+   "code": "GRECE010",
+   "name": "LULICAN  LOTION  10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GRECE020",
    "name": "LULICAN  S CREAM",
    "pack": "1 × 15",
@@ -1814,6 +2017,13 @@
    "code": "GRECE005",
    "name": "LULICAN CREAM 30GM",
    "pack": "1 each",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GRECE019",
+   "name": "LULICAN FORE 5  LOTION",
+   "pack": "1 × 15 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1934,6 +2144,13 @@
    "name": "MILICLAV 625MG",
    "pack": "10",
    "mrp": 195.51,
+   "composition": ""
+  },
+  {
+   "code": "GLEN",
+   "name": "MILICLAV FORTE 457MG DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2112,6 +2329,13 @@
    "composition": ""
   },
   {
+   "code": "GLEN699",
+   "name": "NEBZMART IL SMARTULES",
+   "pack": "15 repsul",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENRE28",
    "name": "NEBZMART-GFB SMARTULES",
    "pack": "1 × 10",
@@ -2168,9 +2392,30 @@
    "composition": ""
   },
   {
+   "code": "GLEN236",
+   "name": "NINDANIB 150SOFT GEL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "QWDW",
+   "name": "OCTENOXA GARGLE 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN078",
    "name": "OLFIT  CAP 7S",
    "pack": "1 × 7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENIN013",
+   "name": "OLFIT NERVE SOFT G CAP",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -2325,6 +2570,20 @@
    "code": "GLENGRA008",
    "name": "ONABET SD 15ML",
    "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLCLP001",
+   "name": "ORS LIQID APPLE FLAVORE",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLCLP002",
+   "name": "ORS LIQID ORANGE FLAVOR",
+   "pack": "1",
    "mrp": null,
    "composition": ""
   },
@@ -2490,6 +2749,13 @@
    "composition": ""
   },
   {
+   "code": "ZOL C021",
+   "name": "REMOZEN-V -100 500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMAL037",
    "name": "RYALTRIS AZ 75MD",
    "pack": "1 each",
@@ -2511,9 +2777,23 @@
    "composition": ""
   },
   {
+   "code": "GLENOTC013",
+   "name": "SCALP PRO  shampo 100ml",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENOTC009",
    "name": "SCALPE LOTION",
    "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLL S",
+   "name": "SCALPE+ SHAMPOO 150ML",
+   "pack": "1 × 150 ml",
    "mrp": null,
    "composition": ""
   },
@@ -2536,6 +2816,13 @@
    "name": "SENSUR LOTION 50ML",
    "pack": "1 × 50 ml",
    "mrp": 198,
+   "composition": ""
+  },
+  {
+   "code": "GLENOTC003",
+   "name": "SENSUR OIL ROLL ON 10ML",
+   "pack": "1",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2581,6 +2868,20 @@
    "composition": ""
   },
   {
+   "code": "GLEO028",
+   "name": "SITAZIT DM ER 500 10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEO031",
+   "name": "SITAZIT DM ER 500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENSYN25",
    "name": "SITAZIT GM FORTE 1",
    "pack": "1 × 10 tab",
@@ -2588,8 +2889,22 @@
    "composition": ""
   },
   {
+   "code": "GY22002",
+   "name": "SITAZIT GM FORTE 2 TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMZ033",
    "name": "SITAZIT M ER 1000MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ031",
+   "name": "SITAZIT M ER 500MG TAB",
    "pack": "1 × 10",
    "mrp": null,
    "composition": ""
@@ -2604,6 +2919,13 @@
   {
    "code": "GLENSYN234",
    "name": "SITAZIT- M ER -500",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GELNSYN23",
+   "name": "SITAZIT-D M ER 1000 10 TAB",
    "pack": "1 × 10 tab",
    "mrp": null,
    "composition": ""
@@ -2714,6 +3036,13 @@
    "composition": ""
   },
   {
+   "code": "GRECE001",
+   "name": "TACROZ FORTE OINTMENT",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLAN001011",
    "name": "TACROZ FORTE SOLUTION 20ML",
    "pack": "1-20ML",
@@ -2749,10 +3078,24 @@
    "composition": ""
   },
   {
+   "code": "GLENDR018",
+   "name": "TAZRET-FORTE CREAM 15GM",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENCRI017",
    "name": "TEDIZ TAB 200MG",
    "pack": "1 × 6 tab",
    "mrp": 1090,
+   "composition": ""
+  },
+  {
+   "code": "ZOL C016",
+   "name": "TELMA   AM  IP TABS 30",
+   "pack": "1 × 30",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2843,7 +3186,7 @@
    "code": "GLENMZ008",
    "name": "TELMA BETA 50MG TAB",
    "pack": "1 × 10",
-   "mrp": 305.15,
+   "mrp": 320.5,
    "composition": ""
   },
   {
@@ -2885,7 +3228,7 @@
    "code": "GLEN0001",
    "name": "TELMA H  15S",
    "pack": "1 × 15",
-   "mrp": 344.53,
+   "mrp": 356.72,
    "composition": ""
   },
   {
@@ -2899,7 +3242,7 @@
    "code": "GLENMZ013",
    "name": "TELMA LN 40 TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 313.59,
    "composition": ""
   },
   {
@@ -2948,7 +3291,21 @@
    "code": "GLENMZ023",
    "name": "TELMA MCT- 25 12.5",
    "pack": "1 × 10",
-   "mrp": 161.72,
+   "mrp": 177,
+   "composition": ""
+  },
+  {
+   "code": "DQD3",
+   "name": "TELMA-ACT 40 5 12.5 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GY22003",
+   "name": "TELMA-ACT 40 5 6.25TAB",
+   "pack": "1 × 15",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2968,6 +3325,13 @@
   {
    "code": "GLENMZ027",
    "name": "TELMA-MCT 50 6.25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENMZ026",
+   "name": "TELMAHEAL MCT50 12.5 TAB",
    "pack": "1 × 10",
    "mrp": null,
    "composition": ""
@@ -3155,6 +3519,13 @@
    "composition": ""
   },
   {
+   "code": "GLENMAL029",
+   "name": "XARIYA KIDZ SUSPENSION",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEO015",
    "name": "XMET -G 1MG",
    "pack": "1 × 10",
@@ -3225,6 +3596,13 @@
    "composition": ""
   },
   {
+   "code": "ZOL C024",
+   "name": "ZITA -PIO MET 1000 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN058",
    "name": "ZITA 50TAB",
    "pack": "7",
@@ -3243,6 +3621,13 @@
    "name": "ZITA MET  20 500MG",
    "pack": "1 × 15",
    "mrp": 323.44,
+   "composition": ""
+  },
+  {
+   "code": "GLHELTH017",
+   "name": "ZITA PLUS PIO20 15 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3270,6 +3655,20 @@
    "code": "ZOL C023",
    "name": "ZITA-D TAB",
    "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLEN055",
+   "name": "ZITA-MET 50 500MG TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLENGRA018",
+   "name": "ZITA-MET PLUS 20MG 1000MG",
+   "pack": "10 × 1",
    "mrp": null,
    "composition": ""
   },
@@ -3330,5 +3729,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

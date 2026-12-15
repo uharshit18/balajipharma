@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "3004990SA",
+   "name": "6XE BUBBLE ULTRATHIN CONDOM 3 S",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CCC4",
    "name": "6XE CONDOM  LITCHI",
    "pack": "1 × 10",
@@ -19,10 +26,59 @@
    "composition": ""
   },
   {
+   "code": "X32",
+   "name": "6XE CONDOMS CHOCOLATE",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SDSCS1CV",
+   "name": "6XE DOTTED CONDOM  CHOCOLATE 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SQ",
+   "name": "6XE DOTTED CONDOM  STRAWBERRY",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "256",
+   "name": "6XE DOTTED CONDOM BANANA",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DDE25",
    "name": "6XE DOTTED CONDOMS LITCHI 3 S",
    "pack": "1 × 3",
    "mrp": 30,
+   "composition": ""
+  },
+  {
+   "code": "QX1X",
+   "name": "6XE ULTRATHIN DOTTED CANDOM 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DQXDQ",
+   "name": "6XE ULTRATHIN extratime CONDOM 10 S",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "22DQD",
+   "name": "6XE ULTRATHIN PLAIN CONDOM 3 S",
+   "pack": "1 × 3",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -124,9 +180,44 @@
    "composition": ""
   },
   {
+   "code": "545454",
+   "name": "K H COGH FREE EXP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "1212",
+   "name": "K H COUGH FREE BRO EXP.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "113223",
+   "name": "K H COUGH FREE DX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SS1S2",
    "name": "K H FREE CHECK DUO",
    "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2122",
+   "name": "K H LIFEON COTTON CREPE BANDAGE",
+   "pack": "06CM4MTR",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "2454",
+   "name": "K H LIFEON CREPE BANDAGE 8CM",
+   "pack": "1 × 84 mtr",
    "mrp": null,
    "composition": ""
   },
@@ -135,6 +226,34 @@
    "name": "K H PAIN FREE-NP TABS",
    "pack": "1 × 10",
    "mrp": 107.5,
+   "composition": ""
+  },
+  {
+   "code": "5656",
+   "name": "K H SUREON E HOT BAG GEL BOTTLE",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "13655",
+   "name": "K H SUREON HOT WATER BATTLE",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "14S54",
+   "name": "K H SUREON NEBULIZER NEO",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV325",
+   "name": "MIMUVIT LYCO SYP 210ML",
+   "pack": "1 × 210 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -155,6 +274,13 @@
    "code": "RV21",
    "name": "MOXYLAJ CV DRY SYP",
    "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RV005",
+   "name": "NASOKAY FAST RELIEF NASAL SPRAY",
+   "pack": "1 × 10 ml",
    "mrp": null,
    "composition": ""
   },
@@ -278,6 +404,13 @@
    "composition": ""
   },
   {
+   "code": "RVSVIZ2",
+   "name": "SVIZ MINTO MOUTH SPRAY COOL MINT 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "RVWOCAL",
    "name": "WOCAL K2-7 TAB",
    "pack": "1 × 10",
@@ -285,5 +418,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

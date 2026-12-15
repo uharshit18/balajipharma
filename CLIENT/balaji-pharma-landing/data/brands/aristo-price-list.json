@@ -243,9 +243,23 @@
    "composition": ""
   },
   {
+   "code": "CNM789456",
+   "name": "CLINGEN FORTE VEG TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP054",
    "name": "DAROLAC CAP",
    "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AP057",
+   "name": "DAROLAC MINT RESPULES",
+   "pack": "1 g",
    "mrp": null,
    "composition": ""
   },
@@ -337,6 +351,13 @@
    "code": "WS2",
    "name": "GABANEURON GEL 30GM",
    "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ARIST13",
+   "name": "GABANEURON NT 300 TAB",
+   "pack": "1 × 15",
    "mrp": null,
    "composition": ""
   },
@@ -558,6 +579,13 @@
    "composition": ""
   },
   {
+   "code": "ARISTO12",
+   "name": "MEGAGLIPTIN -MF FORTE Tab",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "Q",
    "name": "MEGAHEAL 50GM",
    "pack": "1 × 50 g",
@@ -652,6 +680,13 @@
    "code": "AP120",
    "name": "MONOCEF -200 TAB",
    "pack": "6 tab",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "ART 12",
+   "name": "MONOCEF -O 50 KID TAB.",
+   "pack": "10",
    "mrp": null,
    "composition": "CEFTRIAXONE"
   },
@@ -1251,5 +1286,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

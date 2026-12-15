@@ -229,10 +229,24 @@
    "composition": ""
   },
   {
+   "code": "UN19",
+   "name": "VENTIMOX-CV 228.5MG TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UN20",
    "name": "VENTIMOX-CV 625 TAB",
    "pack": "1 × 10",
    "mrp": 192.04,
+   "composition": ""
+  },
+  {
+   "code": "UNIVENTIS 5",
+   "name": "VENTIMOX-CV DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -292,5 +306,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

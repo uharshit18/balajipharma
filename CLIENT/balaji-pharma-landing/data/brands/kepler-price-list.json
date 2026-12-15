@@ -362,6 +362,13 @@
    "composition": ""
   },
   {
+   "code": "KEP SKI020",
+   "name": "GLAMBAK ULTRA GEL 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "S2Q3S2",
    "name": "GLOBESIL -GG SACHET",
    "pack": "1 × 1 g",
@@ -450,6 +457,13 @@
    "name": "KEP-X DROP",
    "pack": "15 ml",
    "mrp": 70.13,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI002",
+   "name": "KEPAMINE LOTION 100ML",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -554,6 +568,13 @@
    "code": "KPEL013",
    "name": "KEPTRON SYP",
    "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI006",
+   "name": "KIDEXO NAPPY CREAM 30GM",
+   "pack": "1 × 30 g",
    "mrp": null,
    "composition": ""
   },
@@ -782,10 +803,24 @@
    "composition": ""
   },
   {
+   "code": "KEP SKI014",
+   "name": "SHOWRIN BABY SHAMPU 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KEP SKI028",
    "name": "SKOTOS 360 SUNSCREEN GEL 50GM",
    "pack": "1 × 50 g",
    "mrp": 785,
+   "composition": ""
+  },
+  {
+   "code": "KEP SKI025",
+   "name": "SKOTOS-360 SUNSCREEN LOTION",
+   "pack": "1-50GM",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -859,6 +894,13 @@
    "composition": ""
   },
   {
+   "code": "KPEL050",
+   "name": "VEDAPRIDE-M2FORTE  TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KPEL048",
    "name": "VEDAPRIDE-M3",
    "pack": "1 × 10",
@@ -901,5 +943,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -418,6 +418,13 @@
    "composition": ""
   },
   {
+   "code": "5454",
+   "name": "ONLIPAR-M DS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "OL",
    "name": "ONVIT FORTE TAB",
    "pack": "1",
@@ -530,5 +537,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

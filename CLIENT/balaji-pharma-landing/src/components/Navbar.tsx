@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Phone, ClipboardList, Search } from 'lucide-react';
+import { X, Phone, ClipboardList, Search, LogIn, User } from 'lucide-react';
 import { openSearch } from './Search/searchEvents';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, m } from 'framer-motion';
@@ -242,13 +242,18 @@ export const Navbar: React.FC<NavbarProps> = () => {
                   <Phone className="text-brandBlue" size={20} /> {displayPhone(num)}
                 </a>
               ))}
-              <Link to={account.user ? '/account' : '/login'} onClick={() => setIsOpen(false)} className="flex items-center h-12 text-lg font-semibold text-brandBlue">
-                {account.user ? 'My account' : 'Retailer login (trade rates)'}
+              <Link
+                to={account.user ? '/account' : '/login'}
+                onClick={() => setIsOpen(false)}
+                className="mt-4 flex items-center justify-center gap-2 w-full min-h-14 px-8 rounded-control border-2 border-brandBlue bg-white hover:bg-blue-50 text-brandBlue text-lg font-semibold transition-colors"
+              >
+                {account.user ? <User size={20} aria-hidden="true" /> : <LogIn size={20} aria-hidden="true" />}
+                {account.user ? 'My account' : <span>Retailer login <span className="font-medium text-base text-slate-600">· trade rates</span></span>}
               </Link>
               <Link
                 to="/contact"
                 onClick={() => setIsOpen(false)}
-                className="mt-4 flex items-center justify-center w-full min-h-14 px-8 rounded-control bg-brandBlue hover:bg-blue-700 text-white text-lg font-semibold"
+                className="flex items-center justify-center w-full min-h-14 px-8 rounded-control bg-brandBlue hover:bg-blue-700 text-white text-lg font-semibold"
               >
                 Start Enquiry
               </Link>

@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "SET024",
+   "name": "APIDOXIM -100 DRY SYRUP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SET032",
    "name": "APIDOXIM -200TAB",
    "pack": "1 × 10",
@@ -15,6 +22,13 @@
    "code": "SET031",
    "name": "APIDOXIM DROP 10ML",
    "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SET023",
+   "name": "APIDOXIM-50 DRY SYRUP",
+   "pack": "1 × 30 ml",
    "mrp": null,
    "composition": ""
   },
@@ -222,5 +236,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

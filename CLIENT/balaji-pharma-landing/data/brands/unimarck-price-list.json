@@ -306,6 +306,13 @@
    "composition": ""
   },
   {
+   "code": "UMK100",
+   "name": "ETIMARK -ES 0.5 MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UMK093",
    "name": "ETIMARK -MD 0.50 TAB",
    "pack": "1 × 10",
@@ -414,7 +421,7 @@
    "code": "UMK090",
    "name": "KALZIN NANO",
    "pack": "5 ml",
-   "mrp": 80,
+   "mrp": 74.06,
    "composition": ""
   },
   {
@@ -478,6 +485,13 @@
    "name": "LULIYES CREAM 30GM",
    "pack": "1 × 30 g",
    "mrp": 242.81,
+   "composition": ""
+  },
+  {
+   "code": "UMK99",
+   "name": "LULIYES LOTION 1  SPRAY",
+   "pack": "1 × 30 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -568,7 +582,7 @@
    "code": "UMK095",
    "name": "NERVIC GOLD INJ",
    "pack": "1 × 2 ml",
-   "mrp": null,
+   "mrp": 28.8,
    "composition": ""
   },
   {
@@ -670,6 +684,13 @@
    "composition": ""
   },
   {
+   "code": "UNIQ12",
+   "name": "PUORAY MULTI SURFACE D SPRAY",
+   "pack": "1 × 215 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UNI1",
    "name": "PYOGIN  GUM PAINT",
    "pack": "1 × 18 g",
@@ -680,6 +701,13 @@
    "code": "UMK057",
    "name": "PYOGIN -K GEL",
    "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "UMK98",
+   "name": "PYOGIN PLUS MOUTH WASH",
+   "pack": "1 × 150 ml",
    "mrp": null,
    "composition": ""
   },
@@ -761,6 +789,13 @@
    "composition": ""
   },
   {
+   "code": "UMK96",
+   "name": "UNIMARCKS HAND SANITIGERS",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UMK083",
    "name": "UNITHROMB OINT",
    "pack": "20 g",
@@ -838,5 +873,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

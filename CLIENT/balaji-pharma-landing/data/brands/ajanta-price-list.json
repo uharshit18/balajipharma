@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "AJAM2001",
+   "name": "BIZENDIL-BR SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AJAM2002",
    "name": "MET XL 100 TAB",
    "pack": "1 × 10",
@@ -16,13 +23,6 @@
    "name": "MET XL 12.5 TAB",
    "pack": "1 × 20",
    "mrp": 109.69,
-   "composition": ""
-  },
-  {
-   "code": "CNM6567",
-   "name": "MET XL 25",
-   "pack": "1 × 10",
-   "mrp": 91.29,
    "composition": ""
   },
   {
@@ -47,5 +47,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -103,6 +103,13 @@
    "composition": ""
   },
   {
+   "code": "TORENT090",
+   "name": "CEFLOCHEM SB 1.5 GM INJ",
+   "pack": "1 × 1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "TORENT046",
    "name": "CEFLOCHEMSB 1GM",
    "pack": "1 vial",
@@ -170,6 +177,13 @@
    "name": "CORDINE LS 60ML",
    "pack": "1 × 60 ml",
    "mrp": 68.62,
+   "composition": ""
+  },
+  {
+   "code": "TORENT115",
+   "name": "CORDINE LS JUNIOR SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -498,7 +512,7 @@
    "code": "TORENT035",
    "name": "PANSPED D 40TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 102.14,
    "composition": ""
   },
   {
@@ -751,6 +765,13 @@
    "name": "TORMOXIN CLAV625 TYAB",
    "pack": "1 × 10",
    "mrp": 195.45,
+   "composition": ""
+  },
+  {
+   "code": "TORENT084",
+   "name": "TORMOXIN CLAVINJ 1.2 VIAL",
+   "pack": "1 vial",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1069,6 +1090,13 @@
    "composition": ""
   },
   {
+   "code": "TORENT075",
+   "name": "XTPARA -MF 250MG SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "TORENT083",
    "name": "XTPARA COLD   FLU TAB",
    "pack": "1 × 10 tab",
@@ -1090,5 +1118,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

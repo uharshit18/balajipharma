@@ -49,6 +49,13 @@
    "composition": ""
   },
   {
+   "code": "SWISS24039",
+   "name": "ASTHACURE-AM EXP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SWISS24037",
    "name": "BABYMOL 250 DT TAB",
    "pack": "1 × 10",
@@ -67,6 +74,13 @@
    "name": "BABYMOL-650 TAB",
    "pack": "1 × 10",
    "mrp": 21,
+   "composition": ""
+  },
+  {
+   "code": "SWISS24032",
+   "name": "BRICALINE-AM EXP. 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -273,6 +287,13 @@
    "composition": ""
   },
   {
+   "code": "SWISS24011",
+   "name": "IBULET-PLUS SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SWISS24056",
    "name": "MCIL-CV 625 TAB",
    "pack": "1 × 10",
@@ -427,5 +448,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

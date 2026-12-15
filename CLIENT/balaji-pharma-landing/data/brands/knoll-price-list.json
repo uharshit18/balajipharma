@@ -33,6 +33,13 @@
    "composition": ""
   },
   {
+   "code": "KN071",
+   "name": "BRUFEN POWER SPRAY 20GM",
+   "pack": "1 × 20 gmn",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KN003",
    "name": "BRUFEN RAPID 200",
    "pack": "1 × 10 tab",
@@ -138,5 +145,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

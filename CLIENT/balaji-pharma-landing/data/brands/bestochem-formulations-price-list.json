@@ -96,6 +96,13 @@
    "composition": ""
   },
   {
+   "code": "BCFL006",
+   "name": "BESTOFLOX OR DRY SYP.  WFI",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BCFL008",
    "name": "BESTOGESIC - MR TAB",
    "pack": "1 × 10",
@@ -628,5 +635,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

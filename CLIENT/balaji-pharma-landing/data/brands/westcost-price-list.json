@@ -334,6 +334,20 @@
    "composition": ""
   },
   {
+   "code": "WEST C",
+   "name": "KOZICLIN SKIN LIGHTING CREAM",
+   "pack": "1 × 18",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "WESTCOST56",
+   "name": "KOZICLIN SKIN SOAP 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WES DER009",
    "name": "LULIPLY CREAM 30GM",
    "pack": "",
@@ -460,6 +474,13 @@
    "composition": ""
   },
   {
+   "code": "WEST C028",
+   "name": "SALIN NASAL INHALER CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WEST C041",
    "name": "SLEEPNEED 10M",
    "pack": "1",
@@ -530,6 +551,13 @@
    "composition": ""
   },
   {
+   "code": "W23",
+   "name": "UV DERM SUNSCREEN CREAM 75GM",
+   "pack": "1 × 75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WEST C038",
    "name": "VEINEED TABLETS",
    "pack": "1 × 10",
@@ -565,6 +593,13 @@
    "composition": ""
   },
   {
+   "code": "WEST C036",
+   "name": "WETADINE-1  MOUTH SPRAY",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WEST C027",
    "name": "WETADINE-2  GARGLE",
    "pack": "1 × 100 ml",
@@ -593,5 +628,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

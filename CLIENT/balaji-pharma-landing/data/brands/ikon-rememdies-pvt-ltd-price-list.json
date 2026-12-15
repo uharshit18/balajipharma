@@ -124,6 +124,13 @@
    "composition": ""
   },
   {
+   "code": "IKON011",
+   "name": "TRAMAZIDE-SR 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IKON018",
    "name": "VERTAG 16MG TAB",
    "pack": "1 × 10",
@@ -145,5 +152,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

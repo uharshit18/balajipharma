@@ -229,6 +229,13 @@
    "composition": ""
   },
   {
+   "code": "ABHNL",
+   "name": "ASTHALIN RESPSULES 3.5ML",
+   "pack": "13.5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "COM26",
    "name": "ASTHALIN SYP",
    "pack": "100 ml",
@@ -649,6 +656,20 @@
    "composition": ""
   },
   {
+   "code": "CANE21",
+   "name": "CANESTEN POWDER 100GM",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CAN3",
+   "name": "CANESTEN-V CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "345JJ",
    "name": "CANFIX",
    "pack": "1 × 1",
@@ -827,6 +848,13 @@
    "code": "COM42",
    "name": "CIPLOX-TZ",
    "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DQFQ",
+   "name": "CIPROBID INFUSION 100ML",
+   "pack": "1 × 100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1043,6 +1071,13 @@
   {
    "code": "SGL021",
    "name": "CONTRAMAL-50Mg CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "TRAMADOL"
+  },
+  {
+   "code": "SGL019",
+   "name": "CONTRAMAL-SR-100Mg TAB.",
    "pack": "1 × 10",
    "mrp": null,
    "composition": "TRAMADOL"
@@ -1559,6 +1594,13 @@
    "composition": ""
   },
   {
+   "code": "4",
+   "name": "GALVUS MET 50 500 TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WDW2DQW",
    "name": "GARAM MASALA 1PKT",
    "pack": "1 × 1",
@@ -1618,6 +1660,13 @@
    "code": "CNN98979",
    "name": "GLUCONORM SR 500TAB",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KIYH12",
+   "name": "GLUCONORM-G2forte TAB",
+   "pack": "",
    "mrp": null,
    "composition": ""
   },
@@ -1972,9 +2021,23 @@
    "composition": ""
   },
   {
+   "code": "CNM154",
+   "name": "MEDIEX HAND SANI 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SET017",
    "name": "MEFITEK-P SYP",
    "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM23569",
+   "name": "MEGAPOSE PLUS NEW TAB",
+   "pack": "1",
    "mrp": null,
    "composition": ""
   },
@@ -1986,9 +2049,23 @@
    "composition": ""
   },
   {
+   "code": "CNM6567",
+   "name": "MET XL 25",
+   "pack": "1 × 10",
+   "mrp": 91.29,
+   "composition": ""
+  },
+  {
    "code": "CNMK256",
    "name": "METWON-R 2.5MG TAB",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM24",
+   "name": "MIT S LINCTUS CODEIN SYP",
+   "pack": "100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -2542,7 +2619,7 @@
    "code": "CNM2361",
    "name": "RELENT  TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 162.16,
    "composition": ""
   },
   {
@@ -2623,6 +2700,13 @@
    "composition": ""
   },
   {
+   "code": "S33DS2",
+   "name": "ROSUTOR GOLD 20 75",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "30049099FW",
    "name": "ROSUWON GOLD 20  CAP",
    "pack": "1 × 10",
@@ -2640,6 +2724,13 @@
    "code": "BLP008",
    "name": "SABACEF INJ",
    "pack": "vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CNM9876",
+   "name": "SAFE PLUS 5ML SYRINGE",
+   "pack": "15 ml",
    "mrp": null,
    "composition": ""
   },
@@ -2875,6 +2966,13 @@
    "composition": ""
   },
   {
+   "code": "CIL023",
+   "name": "SYNOVACE 200MG SR TAB",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CIL024",
    "name": "SYNOVACE P TAB",
    "pack": "1 × 10 tab",
@@ -2994,6 +3092,13 @@
    "composition": ""
   },
   {
+   "code": "COM32",
+   "name": "THEO-ASTHALIN FORTE TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "231JH",
    "name": "THERMOMETER DIGITAL",
    "pack": "1",
@@ -3095,7 +3200,7 @@
    "code": "CNM5693",
    "name": "ULTRANISE TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 150,
    "composition": ""
   },
   {
@@ -3162,6 +3267,13 @@
    "composition": ""
   },
   {
+   "code": "302",
+   "name": "VIZE ORS  ORANGE 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CNM134",
    "name": "VOVERAN SR -100 TAB",
    "pack": "1 × 15",
@@ -3214,6 +3326,13 @@
    "code": "ALWIK",
    "name": "WIKORYL-DS SUSPEN.",
    "pack": "60 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "COM57",
+   "name": "WONRIDE M1  FORTE TAB",
+   "pack": "10",
    "mrp": null,
    "composition": ""
   },
@@ -3281,5 +3400,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

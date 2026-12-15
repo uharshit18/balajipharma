@@ -7,6 +7,20 @@
  ],
  "products": [
   {
+   "code": "SYMM25007",
+   "name": "AMINOCRAT-7  W V 500ML",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25010",
+   "name": "AMINOCRAT-8  W V 250ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SYMM25008",
    "name": "CFORD- S 1.5GM INJ",
    "pack": "1 × 1 vial",
@@ -77,6 +91,20 @@
    "composition": ""
   },
   {
+   "code": "SYMM25011",
+   "name": "PROTOSURE HEPATIC POWDER",
+   "pack": "1 × 400 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SYMM25006",
+   "name": "PROTOSURE HP 400GM POWDER",
+   "pack": "1 × 400 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SYMM25001",
    "name": "TIGEPRO INJ.50MG",
    "pack": "1 × 1 vial",
@@ -84,5 +112,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -327,6 +327,27 @@
    "composition": ""
   },
   {
+   "code": "HMR081",
+   "name": "HOSTACYCLINE-500Mg CAP.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR087",
+   "name": "INSUMAN 25 75 OPTISET.",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR092",
+   "name": "INSUMAN 50 50 OPTISET.",
+   "pack": "1 × 3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HMR036",
    "name": "INSUMAN-25 75 INJ.",
    "pack": "10 ml",
@@ -344,6 +365,13 @@
    "code": "HMR038",
    "name": "INSUMAN-BASAL-INJ.",
    "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HMR086",
+   "name": "INSUMAN-RAPID OPTISET.",
+   "pack": "1 × 3 ml",
    "mrp": null,
    "composition": ""
   },
@@ -481,6 +509,13 @@
    "composition": ""
   },
   {
+   "code": "HMR058",
+   "name": "SOFRAMYCIN-SKIN-CREAM..",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HMR01",
    "name": "TACEHEXT INJ1000MG",
    "pack": "1 vial",
@@ -551,5 +586,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

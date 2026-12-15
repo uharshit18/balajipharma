@@ -138,6 +138,13 @@
    "composition": ""
   },
   {
+   "code": "23KLAB040",
+   "name": "GLYCOTOP -S TAB 15 TAB",
+   "pack": "1 × 15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "23KLAB025",
    "name": "OFLA  200 TAB",
    "pack": "1 × 10",
@@ -320,5 +327,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

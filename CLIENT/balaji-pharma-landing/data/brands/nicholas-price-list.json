@@ -131,6 +131,13 @@
    "composition": ""
   },
   {
+   "code": "NP458",
+   "name": "GENTICYN HC E E DROPS",
+   "pack": "5ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "NEX018",
    "name": "ISMO-10MG TAB.",
    "pack": "1 × 10",
@@ -243,6 +250,27 @@
    "composition": ""
   },
   {
+   "code": "NEX023",
+   "name": "NEO-MERCAZOLE-10MG TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX024",
+   "name": "NEO-MERCAZOLE-20MG TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "NEX022",
+   "name": "NEO-MERCAZOLE-5MG TAB.",
+   "pack": "1 × 100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "NVD001",
    "name": "NEW STEMETIL MD",
    "pack": "10",
@@ -282,6 +310,13 @@
    "name": "STEMTIL MD",
    "pack": "10",
    "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPL20",
+   "name": "SUPRADYN TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
    "composition": ""
   },
   {
@@ -334,5 +369,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

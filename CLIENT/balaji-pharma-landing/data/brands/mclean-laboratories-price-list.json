@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "MCL031",
+   "name": "ACTIVE HERBAL SANITIGERS+",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "MCL001",
    "name": "ATERLIN AX SYP",
    "pack": "100 ml",
@@ -236,5 +243,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

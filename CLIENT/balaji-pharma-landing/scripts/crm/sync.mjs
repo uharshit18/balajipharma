@@ -140,7 +140,7 @@ async function main() {
     log(`private feed (${result.stats.withStock} with stock, ${result.stats.withRate} with rate): ${uploaded ? (DRY ? 'would upload' : 'uploaded') : 'unchanged'}`);
 
     const changes = [
-        ...Object.entries(result.files).map(([name, content]) => ({ path: `${APP_DIR}/data/brands/${name}`, content: serialise(content) })),
+        ...Object.entries(result.files).map(([name, content]) => ({ path: `${APP_DIR}/data/brands/${name}`, content: content === null ? null : serialise(content) })),
         ...result.removed.map((slug) => ({ path: `${APP_DIR}/data/brands/${slug}.json`, content: null })),
     ];
     if (!changes.length) {

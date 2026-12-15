@@ -271,6 +271,13 @@
    "composition": ""
   },
   {
+   "code": "SVIG121",
+   "name": "CLIN HAND -SANITIGERS  500ML",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SVIG002",
    "name": "CLOFERT 50TAB",
    "pack": "10 tab",
@@ -726,6 +733,20 @@
    "composition": ""
   },
   {
+   "code": "SVIG127",
+   "name": "FEMARELLE 40+ REJUVENATE",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG126",
+   "name": "FEMARELLE 50+ RECHARGE CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SVIG026",
    "name": "FEMARELLE CAP",
    "pack": "1 × 15",
@@ -737,6 +758,20 @@
    "name": "FEMARELLE RECHARGE CAP",
    "pack": "1 × 15",
    "mrp": 488.43,
+   "composition": ""
+  },
+  {
+   "code": "SVIG123",
+   "name": "FEMARELLE REJUVENATE CAPS",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIG124",
+   "name": "FEMARELLE UNSTOPPABLE CAP 60",
+   "pack": "1 × 15",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -869,7 +904,7 @@
    "code": "SVIG008",
    "name": "GYNOTOCIN INJ   5IU",
    "pack": "1 ml",
-   "mrp": 19.17,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -971,6 +1006,20 @@
    "composition": ""
   },
   {
+   "code": "SVIZ136",
+   "name": "MTN-D3 SOFGEL 60000IU",
+   "pack": "4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ152",
+   "name": "MUSKEL FAS PAI N R SPRAY",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SVIZ113",
    "name": "MUSKEL GEL",
    "pack": "35 g",
@@ -1020,6 +1069,13 @@
    "composition": ""
   },
   {
+   "code": "SVIM011",
+   "name": "ORAWIN MOUTH ULCERGEL",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SVIG083",
    "name": "OVILOW TAB",
    "pack": "21",
@@ -1065,6 +1121,13 @@
    "code": "SVIG118",
    "name": "PURE-HCG 5000I.U",
    "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SVIZ128",
+   "name": "RE-FLEX 1.5GM POWDER SAC",
+   "pack": "1.5 g",
    "mrp": null,
    "composition": ""
   },
@@ -1335,5 +1398,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

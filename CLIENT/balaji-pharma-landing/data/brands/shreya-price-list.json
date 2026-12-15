@@ -173,6 +173,20 @@
    "composition": ""
   },
   {
+   "code": "SHREY002",
+   "name": "PLANOKUF NEW SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SHREY003",
+   "name": "RECOFAST PLUS NEW SYP",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SHRY05",
    "name": "RECOFAST PLUS TAB.",
    "pack": "1 × 10",
@@ -327,5 +341,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

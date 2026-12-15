@@ -71,16 +71,6 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.s
 index.sort((a, b) => a.name.localeCompare(b.name));
 fs.writeFileSync(path.join(out, 'brands', 'index.json'), JSON.stringify(index));
 
-// Active products of CRM companies without a brand page: searchable, no page link.
-const unassignedFile = path.join(src, '_unassigned.json');
-if (fs.existsSync(unassignedFile)) {
-    const companyGroup = new Map();
-    for (const p of read(unassignedFile).products) {
-        if (!companyGroup.has(p.company)) companyGroup.set(p.company, groups.push(['', p.company]) - 1);
-        products.push([companyGroup.get(p.company), p.name, p.pack, p.mrp || 0, p.composition, p.code]);
-    }
-}
-
 fs.writeFileSync(path.join(out, 'search-docs.json'), JSON.stringify({ brandCount: index.length, groups, products }));
 
 // Footer links: the 8 current brands with the most products (from the data, not hand-picked).

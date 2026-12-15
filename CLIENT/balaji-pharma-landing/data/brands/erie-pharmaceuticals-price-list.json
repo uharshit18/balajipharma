@@ -12,10 +12,17 @@
    "composition": ""
   },
   {
+   "code": "WEL23001",
+   "name": "BLOOWASH SHAMPOO 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WEL23002",
    "name": "BLOSHINE HAIR SERUM",
    "pack": "1 × 50 ml",
-   "mrp": 550,
+   "mrp": 500,
    "composition": ""
   },
   {
@@ -180,5 +187,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

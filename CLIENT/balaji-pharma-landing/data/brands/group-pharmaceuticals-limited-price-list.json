@@ -203,6 +203,20 @@
    "composition": ""
   },
   {
+   "code": "GP36",
+   "name": "PROLISER SYRUP",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP58",
+   "name": "PROMIZINK + DF POWDER",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GP72",
    "name": "PROMIZINK POWDER",
    "pack": "1 × 50 g",
@@ -245,6 +259,13 @@
    "composition": ""
   },
   {
+   "code": "GP05",
+   "name": "SCABIMIDE LOT. 100 ML",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GP06",
    "name": "SCABIMIDE LOT. 50 ML",
    "pack": "50 ml",
@@ -263,6 +284,20 @@
    "name": "SENQUEL F 50 GM PASTE",
    "pack": "50 g",
    "mrp": 145,
+   "composition": ""
+  },
+  {
+   "code": "GP46",
+   "name": "SKIN MIST CREAM 30 GM",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP57",
+   "name": "SKIN MIST CREAM 75 GM",
+   "pack": "75 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -290,6 +325,13 @@
    "code": "GP23",
    "name": "SUDIN D SYRUP 60 ML",
    "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GP19",
+   "name": "SUDIN EX SYRUP 120 ML",
+   "pack": "1 × 20 ml",
    "mrp": null,
    "composition": ""
   },
@@ -343,5 +385,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

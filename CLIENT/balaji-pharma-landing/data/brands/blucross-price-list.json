@@ -61,6 +61,13 @@
    "composition": ""
   },
   {
+   "code": "BLC93",
+   "name": "BLUCILLIN TAZO 1125 INJ",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BLC038",
    "name": "BLUDROX-250-TAB.",
    "pack": "1 × 10",
@@ -516,6 +523,13 @@
    "composition": "CEFIXIME"
   },
   {
+   "code": "BLC052",
+   "name": "EXTACEF DT 100 DT.TAB.",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": "CEFIXIME"
+  },
+  {
    "code": "BLC051",
    "name": "EXTACEF DT 50MG TAB.",
    "pack": "1 × 10",
@@ -817,6 +831,13 @@
    "composition": ""
   },
   {
+   "code": "BLUE078X",
+   "name": "MEFTAGESIC P SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BLC0116",
    "name": "MEFTAGESIC P TAB",
    "pack": "1 × 10",
@@ -849,6 +870,13 @@
    "name": "MEFTAL SPAS 60ML SYP",
    "pack": "1 × 60 ml",
    "mrp": 103,
+   "composition": ""
+  },
+  {
+   "code": "31W",
+   "name": "MEFTAL SPAS NEO DROPS",
+   "pack": "1 × 15 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1303,7 +1331,7 @@
    "code": "BLC112",
    "name": "XSTAN -H  TAB",
    "pack": "1",
-   "mrp": 87.5,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1324,7 +1352,7 @@
    "code": "BLC181",
    "name": "XSTAN-AMH TAB",
    "pack": "1 × 15",
-   "mrp": 93.75,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1342,5 +1370,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

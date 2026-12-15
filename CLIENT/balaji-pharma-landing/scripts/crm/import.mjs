@@ -44,7 +44,8 @@ const result = buildCatalog({
 fs.mkdirSync(brandsDir, { recursive: true });
 fs.mkdirSync(privateDir, { recursive: true });
 for (const [name, content] of Object.entries(result.files)) {
-    fs.writeFileSync(path.join(brandsDir, name), serialise(content));
+    if (content === null) fs.rmSync(path.join(brandsDir, name), { force: true });
+    else fs.writeFileSync(path.join(brandsDir, name), serialise(content));
 }
 for (const slug of result.removed) fs.rmSync(path.join(brandsDir, `${slug}.json`), { force: true });
 fs.writeFileSync(path.join(privateDir, 'prices.json'), JSON.stringify(result.privateData));
@@ -65,9 +66,12 @@ if (live) {
 
 const s = result.stats;
 console.log(`CRM import from ${source}${live ? ' (local snapshot refreshed)' : ''}`);
-console.log(`  products in export: ${s.products}; on brand pages: ${s.listed}; searchable without a brand page: ${s.unassignedProducts}`);
+console.log(`  products in export: ${s.products}; on brand pages: ${s.listed}`);
 console.log(`  private feed: ${s.withStock} with stock, ${s.withRate} with trade rate (data/private/prices.json)`);
 console.log(`  brands changed: ${result.changed.length ? result.changed.join(', ') : 'none'}`);
 if (result.removed.length) console.log(`  brands removed from config: ${result.removed.join(', ')}`);
-const top = result.unassigned.slice(0, 10).map((u) => `${u.name} [${u.companyCode}] ${u.count}`).join('; ');
-console.log(`  CRM companies without a brand page: ${result.unassigned.length}${top ? ` (largest: ${top})` : ''}`);
+const { allowed, blocked, pending } = result.review;
+console.log(`  allowed: ${allowed.length} companies; not allowed: ${blocked.length} (${s.blockedProducts} active products hidden)`);
+const top = pending.filter((c) => c.active).slice(0, 10).map((c) => `${c.name || '(no name)'} [${c.code}] ${c.active}`).join('; ');
+console.log(`  waiting for a decision (hidden): ${pending.length} companies, ${s.pendingProducts} active products${top ? ` - largest: ${top}` : ''}`);
+console.log('  full list: data/brands/_import-log.md');

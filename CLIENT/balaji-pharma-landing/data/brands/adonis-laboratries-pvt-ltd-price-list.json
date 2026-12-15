@@ -131,6 +131,20 @@
    "composition": ""
   },
   {
+   "code": "ADO031",
+   "name": "LA ADIS  N95 MASK WITOUT RES",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "ADO026",
+   "name": "LA ADIS INSTANT HAND SANI",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ADO015",
    "name": "LEMOAID  Tab",
    "pack": "1 × 60 ml",
@@ -180,6 +194,13 @@
    "composition": ""
   },
   {
+   "code": "ADO032",
+   "name": "SERVIL HERBAL COUGH SYP",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ADO002",
    "name": "SERVIL JUNIOR NEW",
    "pack": "1 × 60 ml",
@@ -201,5 +222,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -285,6 +285,13 @@
    "composition": ""
   },
   {
+   "code": "SEDED",
+   "name": "GLOWRIANCE VC FACEWASH 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CANIXA121",
    "name": "GREVIVE HAIR SERUM 30ML",
    "pack": "1 × 30 ml",
@@ -323,7 +330,7 @@
    "code": "FFF",
    "name": "HALONEXT LOTION 30ML",
    "pack": "1 × 30 ml",
-   "mrp": null,
+   "mrp": 290,
    "composition": ""
   },
   {
@@ -852,6 +859,13 @@
    "composition": ""
   },
   {
+   "code": "CAN123",
+   "name": "STACTIV HAIR GROWTH SERUM 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CNMKL1",
    "name": "TOFASURE -5 TAB",
    "pack": "1 × 10",
@@ -964,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -138,6 +138,13 @@
    "composition": ""
   },
   {
+   "code": "LPLP072",
+   "name": "CRESLAUR GOLD2 20 150",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LPLP070",
    "name": "CRESLAUR-10",
    "pack": "1 × 10",
@@ -170,13 +177,6 @@
    "name": "DERMAKET TAB",
    "pack": "1 × 10",
    "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "LINCON043",
-   "name": "DERMOLIN G.M CREAM",
-   "pack": "1 × 10 g",
-   "mrp": 82.9,
    "composition": ""
   },
   {
@@ -274,6 +274,13 @@
    "code": "LPLP059",
    "name": "FCAN-150MG",
    "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LPLP077",
+   "name": "FLUTISHINE NOSAL SPRAY",
+   "pack": "1 × 6 g",
    "mrp": null,
    "composition": ""
   },
@@ -586,6 +593,13 @@
    "composition": ""
   },
   {
+   "code": "LPLP002",
+   "name": "ROZMET-TRIO 500 0.2 02",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LPLP025",
    "name": "ROZMET-VG2.3",
    "pack": "1 × 10",
@@ -596,13 +610,6 @@
    "code": "LPLP003",
    "name": "ROZVOG 0.3 tab",
    "pack": "1",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "LINCON163",
-   "name": "SERTALIN CREAM 10GM",
-   "pack": "1 × 10 g",
    "mrp": null,
    "composition": ""
   },
@@ -796,5 +803,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -621,6 +621,13 @@
    "composition": ""
   },
   {
+   "code": "MERI068",
+   "name": "MERVIT-Q10 SOFTGEL CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ME00007",
    "name": "MESPAS TAB",
    "pack": "1 × 10",
@@ -761,5 +768,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -264,6 +264,13 @@
    "composition": ""
   },
   {
+   "code": "FIL46",
+   "name": "RELAXYL DA 30 GM CREAM",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL27",
    "name": "RELAXYL GEL",
    "pack": "30 g",
@@ -355,6 +362,13 @@
    "composition": ""
   },
   {
+   "code": "FIL48",
+   "name": "SURFAZ EAR DROP. 10 ML.",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL45",
    "name": "SURFAZ POWDER 30 GM.",
    "pack": "30 g",
@@ -376,6 +390,20 @@
    "composition": ""
   },
   {
+   "code": "FIL51",
+   "name": "TOPIFORT MX SOLUTION. 15 ML.",
+   "pack": "15ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "FIL50",
+   "name": "TOPIFORT SOLUTION 15 ML.",
+   "pack": "15ML.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL31",
    "name": "TUXYNE TABLET",
    "pack": "10 tab",
@@ -383,5 +411,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

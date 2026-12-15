@@ -19,6 +19,13 @@
    "composition": ""
   },
   {
+   "code": "GER03",
+   "name": "DERIPHYLLIN RET. 150M",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GER04",
    "name": "DERIPHYLLIN RET.300",
    "pack": "1 × 10",
@@ -54,5 +61,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

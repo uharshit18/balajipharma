@@ -5,31 +5,10 @@
  "aliases": [],
  "products": [
   {
-   "code": "INSFT87",
-   "name": "ACLOVIN -SP TAB",
-   "pack": "1 × 10",
-   "mrp": 142,
-   "composition": ""
-  },
-  {
    "code": "INDWUFS001",
    "name": "ACLOVIN MR",
    "pack": "1 × 10",
    "mrp": 107.77,
-   "composition": ""
-  },
-  {
-   "code": "NISF02",
-   "name": "ACLOVIN RB TAB",
-   "pack": "1 × 10",
-   "mrp": 111,
-   "composition": ""
-  },
-  {
-   "code": "INSFT10",
-   "name": "ACLOVIN TAB",
-   "pack": "1 × 10",
-   "mrp": 76.73,
    "composition": ""
   },
   {
@@ -72,13 +51,6 @@
    "name": "ACTINAC-TH FORTE 8",
    "pack": "1 × 10",
    "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "INSFT57",
-   "name": "ADELIV OIL 100ML",
-   "pack": "100 ml",
-   "mrp": 218.9,
    "composition": ""
   },
   {
@@ -208,45 +180,10 @@
    "composition": ""
   },
   {
-   "code": "INISF1",
-   "name": "CEFTOP CV 375 TAB",
-   "pack": "1 × 10",
-   "mrp": 360,
-   "composition": ""
-  },
-  {
    "code": "312A",
    "name": "CEFTOP CV 500 TAB",
    "pack": "1 × 10",
    "mrp": 822.41,
-   "composition": ""
-  },
-  {
-   "code": "3004SS",
-   "name": "CEFTOP-250",
-   "pack": "10",
-   "mrp": 335.16,
-   "composition": ""
-  },
-  {
-   "code": "INSFT89",
-   "name": "CEFTOP-500 TAB",
-   "pack": "1",
-   "mrp": 549.38,
-   "composition": ""
-  },
-  {
-   "code": "INSFT65",
-   "name": "CIROLIV DS SYP",
-   "pack": "100 ml",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "IND261",
-   "name": "CIRRHOLIV DS 200ML",
-   "pack": "1 × 200 ml",
-   "mrp": 162,
    "composition": ""
   },
   {
@@ -348,13 +285,6 @@
    "composition": ""
   },
   {
-   "code": "INSFT49",
-   "name": "FEXIDINE SUSP",
-   "pack": "60 ml",
-   "mrp": 122.52,
-   "composition": ""
-  },
-  {
    "code": "FLUCOZYDROP",
    "name": "FLUCOZY DROPS 15ML",
    "pack": "1 × 15 ml",
@@ -397,13 +327,6 @@
    "composition": ""
   },
   {
-   "code": "INIF 23",
-   "name": "INDILAC SYP",
-   "pack": "1 × 200 ml",
-   "mrp": 258.3,
-   "composition": ""
-  },
-  {
    "code": "INDSWIFTIND",
    "name": "INDILAC SYP.100ML",
    "pack": "1 × 100 ml",
@@ -436,13 +359,6 @@
    "name": "KERTIL DT",
    "pack": "1 × 10",
    "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "331",
-   "name": "LANSWIFT KID",
-   "pack": "1 × 15",
-   "mrp": 138.19,
    "composition": ""
   },
   {
@@ -565,13 +481,6 @@
    "composition": ""
   },
   {
-   "code": "INSFT62",
-   "name": "PANTORAB -DSR CAP",
-   "pack": "10",
-   "mrp": 130,
-   "composition": ""
-  },
-  {
    "code": "INS SR003",
    "name": "PANTORAB 40 INJ",
    "pack": "1 vial",
@@ -583,13 +492,6 @@
    "name": "PANTORAB-40 MG TAB",
    "pack": "10010",
    "mrp": 166.1,
-   "composition": ""
-  },
-  {
-   "code": "WEL23GP179",
-   "name": "PANTORAB-L CAP",
-   "pack": "1 × 10",
-   "mrp": 207.9,
    "composition": ""
   },
   {
@@ -607,24 +509,10 @@
    "composition": ""
   },
   {
-   "code": "INSFT51",
-   "name": "PHYTUS SYP",
-   "pack": "100 ml",
-   "mrp": 119,
-   "composition": ""
-  },
-  {
    "code": "INS SR017",
    "name": "PHYTUS SYP 60 ML",
    "pack": "1 × 60 ml",
    "mrp": 72.19,
-   "composition": ""
-  },
-  {
-   "code": "INSFT86",
-   "name": "PM CARE GOLD",
-   "pack": "1 × 6",
-   "mrp": null,
    "composition": ""
   },
   {
@@ -691,17 +579,10 @@
    "composition": ""
   },
   {
-   "code": "INSFT85",
-   "name": "PYLORAB -LCAP",
-   "pack": "1",
-   "mrp": 164,
-   "composition": ""
-  },
-  {
-   "code": "INSFT63",
-   "name": "PYLORAB DSR CAP",
-   "pack": "10",
-   "mrp": 121.88,
+   "code": "INDWUFS007",
+   "name": "PROTAWIN DHA POWDER 225GM",
+   "pack": "1 × 225 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -750,7 +631,7 @@
    "code": "INS CAR009",
    "name": "RESOCAINE-AC 20",
    "pack": "1 × 10",
-   "mrp": 188.44,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -915,20 +796,6 @@
    "composition": ""
   },
   {
-   "code": "INSFT58",
-   "name": "SWITRA 100 TAB",
-   "pack": "4",
-   "mrp": 175,
-   "composition": ""
-  },
-  {
-   "code": "INSFT52",
-   "name": "SWITRA 200 TAB",
-   "pack": "4",
-   "mrp": 235,
-   "composition": ""
-  },
-  {
    "code": "INDS001",
    "name": "SWITUS -XT SYP",
    "pack": "1 × 100 ml",
@@ -999,13 +866,6 @@
    "composition": ""
   },
   {
-   "code": "INSFT80",
-   "name": "TOPCLAV 1.2 GM",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "INDWUFS020",
    "name": "TOPCLAV 1GM TAB",
    "pack": "1010",
@@ -1013,31 +873,10 @@
    "composition": ""
   },
   {
-   "code": "INSFT54",
-   "name": "TOPCLAV 625MG TAB",
-   "pack": "6",
-   "mrp": 195.5,
-   "composition": ""
-  },
-  {
    "code": "INDTOPCL",
    "name": "TOPCLAV FORTE SYP.",
    "pack": "1 × 30 ml",
    "mrp": 143.44,
-   "composition": ""
-  },
-  {
-   "code": "INSFT60",
-   "name": "TOPCLAV SYP",
-   "pack": "30 ml",
-   "mrp": 64.88,
-   "composition": ""
-  },
-  {
-   "code": "INSFT94",
-   "name": "TOPCLAV-375 MG",
-   "pack": "1 × 10",
-   "mrp": 181.5,
    "composition": ""
   },
   {
@@ -1069,5 +908,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -71,7 +71,7 @@
    "code": "UCB003",
    "name": "ATARAX SYP",
    "pack": "100 ml",
-   "mrp": 151.07,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -180,6 +180,13 @@
    "composition": ""
   },
   {
+   "code": "DR L041",
+   "name": "ECLOSPAN M CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CNM89765",
    "name": "FLUERMA 150",
    "pack": "1 × 1",
@@ -226,6 +233,13 @@
    "name": "NAPRONICE-D 250 MG TAB",
    "pack": "1 × 10",
    "mrp": 85.07,
+   "composition": ""
+  },
+  {
+   "code": "DR L042",
+   "name": "NICETAMOL 250MG SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -376,6 +390,20 @@
    "composition": ""
   },
   {
+   "code": "DR L027",
+   "name": "PODOXIM DS 100MG 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "DR L026",
+   "name": "PODOXIM DS 50 MG SYP 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L003",
    "name": "PODOXIM-200MG TAB",
    "pack": "1010",
@@ -509,6 +537,13 @@
    "composition": ""
   },
   {
+   "code": "DR L017",
+   "name": "THROATEASY-DC SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L018",
    "name": "THROATEASY-GT SYP100ML",
    "pack": "1 × 100 ml",
@@ -569,6 +604,13 @@
    "name": "WOKADINE OINTMENT 10GM",
    "pack": "1 × 10 g",
    "mrp": 23.3,
+   "composition": ""
+  },
+  {
+   "code": "DR L038",
+   "name": "WOKADINE OINTMENT 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -663,5 +705,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

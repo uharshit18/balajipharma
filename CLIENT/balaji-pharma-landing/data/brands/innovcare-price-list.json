@@ -54,6 +54,13 @@
    "composition": ""
   },
   {
+   "code": "INV004",
+   "name": "COLLASHOT FORTE SACHET",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "INV042",
    "name": "COLLASHOT R SOLUTION",
    "pack": "1 × 25 ml",
@@ -141,7 +148,7 @@
    "code": "INV006",
    "name": "EFEM CAP",
    "pack": "10",
-   "mrp": 253.13,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -215,9 +222,65 @@
    "composition": ""
   },
   {
+   "code": "INV045",
+   "name": "INNOVACRE RICHKAL FR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF011",
+   "name": "INNOVACRE T3 ALA TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "INV002",
    "name": "INNOVCARE  S T3 CAP",
    "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF007",
+   "name": "INNOVCARE DINOPIL TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF016",
+   "name": "INNOVCARE RICHKAL BIO",
+   "pack": "1 × 10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV126",
+   "name": "INNOVCARE S  T3 PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INF018",
+   "name": "INNOVCARE S INSTACTIV GEL",
+   "pack": "1 × 30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INV029",
+   "name": "INNOVCARE S RICHKAL 500TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "INN SE001",
+   "name": "INNOVCARE s T3 MG TAB",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -310,6 +373,13 @@
    "name": "INSTACTIV SPRAY 55GM",
    "pack": "1 × 55 g",
    "mrp": 220.31,
+   "composition": ""
+  },
+  {
+   "code": "INF013",
+   "name": "INSTACTIVE FORTE",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -453,5 +523,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

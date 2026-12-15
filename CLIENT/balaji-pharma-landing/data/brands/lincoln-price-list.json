@@ -194,6 +194,13 @@
    "composition": ""
   },
   {
+   "code": "LINCON225",
+   "name": "AZILIN SUSPENSION 15ML",
+   "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON172",
    "name": "AZILIN XL 100 SUSP",
    "pack": "1 × 30 ml",
@@ -446,6 +453,13 @@
    "composition": ""
   },
   {
+   "code": "LINCON121",
+   "name": "CLOBAVATE -S OPINTMENT",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON266",
    "name": "CLOBAVATE-NM CREAM 15GM",
    "pack": "1 × 15 g",
@@ -467,6 +481,20 @@
    "composition": ""
   },
   {
+   "code": "LINCON043",
+   "name": "DERMOLIN G.M CREAM",
+   "pack": "1 × 10 g",
+   "mrp": 82.9,
+   "composition": ""
+  },
+  {
+   "code": "LINCON218",
+   "name": "DERMOLIN NM CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON044",
    "name": "DOLASAFE INJ 1ML",
    "pack": "1 × 1 ml",
@@ -476,6 +504,13 @@
   {
    "code": "LINCON078",
    "name": "DOLASAFE ROLL ON",
+   "pack": "1 × 40 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2030",
+   "name": "DOLOSAFE ROLL ON 40GM",
    "pack": "1 × 40 g",
    "mrp": null,
    "composition": ""
@@ -796,6 +831,20 @@
    "composition": ""
   },
   {
+   "code": "LINCOL2026",
+   "name": "INFITY-DS ANTI-DANDRUFF SHAMPOO",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON089",
+   "name": "INFITY-HS ANTI HAIRALL SERUM",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCOL2001",
    "name": "ISL GRANULES",
    "pack": "1 × 300 g",
@@ -922,6 +971,20 @@
    "composition": ""
   },
   {
+   "code": "LINCON158",
+   "name": "LENOCARB M PLUS SUS.200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2024",
+   "name": "LENOCARB+ SUS.200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON054",
    "name": "LINCORT TAB",
    "pack": "1 × 10",
@@ -992,9 +1055,30 @@
    "composition": ""
   },
   {
+   "code": "LINCON208",
+   "name": "MOISCLIN CLEASING LOTION",
+   "pack": "1 × 125",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON263",
+   "name": "MOISLIN MOISTURSING LOTION",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON224",
    "name": "MOMALIN-F CREM 10GM",
    "pack": "1--10GM",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON131",
+   "name": "MOXILINK  C 625 TAB LETS",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -1009,6 +1093,13 @@
    "code": "LINCON173",
    "name": "MOXILINK C DRY SYP",
    "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON045",
+   "name": "MOXILINK-C  FORTE SYP",
+   "pack": "1 × 30",
    "mrp": null,
    "composition": ""
   },
@@ -1118,6 +1209,13 @@
    "composition": ""
   },
   {
+   "code": "LINCON248",
+   "name": "NAMCOLD NASAL ADULT DROPS",
+   "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON117",
    "name": "NAMCOLD NASAL PAED DROPS",
    "pack": "1 × 10 ml",
@@ -1188,6 +1286,13 @@
    "composition": ""
   },
   {
+   "code": "LINCON081",
+   "name": "nasonase +",
+   "pack": "1 × 1 bootle",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON245",
    "name": "NASONASE SACHET",
    "pack": "1 × 15 sachet",
@@ -1255,6 +1360,13 @@
    "name": "OTOLIN EAR DROP 5 ML",
    "pack": "1 × 5 ml",
    "mrp": 127.9,
+   "composition": ""
+  },
+  {
+   "code": "LINCON240",
+   "name": "OTOLIN-CL EAR DROP 10ML",
+   "pack": "1 × 10 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1433,15 +1545,15 @@
    "composition": ""
   },
   {
-   "code": "GP36",
-   "name": "PROLISER SYRUP",
-   "pack": "200 ml",
+   "code": "LINCOL2028",
+   "name": "PROTOSOL GOLD POWDER",
+   "pack": "1 × 200 g",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "LINCOL2028",
-   "name": "PROTOSOL GOLD POWDER",
+   "code": "LINCON108",
+   "name": "PROTOSOL POWDER   CHOCOLATE FLAVOR",
    "pack": "1 × 200 g",
    "mrp": null,
    "composition": ""
@@ -1531,6 +1643,20 @@
    "composition": ""
   },
   {
+   "code": "LINCON219",
+   "name": "SALPHYLLIN LS JUN.SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON163",
+   "name": "SERTALIN CREAM 10GM",
+   "pack": "1 × 10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON164",
    "name": "SERTALIN CREAM 30GM",
    "pack": "1 × 30 g",
@@ -1559,9 +1685,23 @@
    "composition": ""
   },
   {
+   "code": "LINCON206",
+   "name": "SOLUDINE PLUS 10  LOTION 1LTR",
+   "pack": "1 × 1 L",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON015",
    "name": "SOLUDINE PLUS GARGLE",
    "pack": "1 × 50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON147",
+   "name": "SOLUDINE PLUS GARGLE 100ML",
+   "pack": "1 × 100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1570,6 +1710,13 @@
    "name": "SOLUDINE PLUS LOTION  10   100ML",
    "pack": "1 × 100 ml",
    "mrp": 103.22,
+   "composition": ""
+  },
+  {
+   "code": "LINCON137",
+   "name": "SOLUDINE SORE THROAT SPRAY 50ML",
+   "pack": "1 × 50 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1706,9 +1853,30 @@
    "composition": ""
   },
   {
+   "code": "LINCON246",
+   "name": "TIXAR COUGH SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCON095",
+   "name": "TIXCAR COUGH SYP100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON169",
    "name": "TOFLOX -OZ TAB",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "LINCOL2035",
+   "name": "TOFLOX SUSPENSION 60ML",
+   "pack": "1 × 60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1769,6 +1937,13 @@
    "composition": "CEFTRIAXONE"
   },
   {
+   "code": "LINCON041",
+   "name": "TRIXON PLUS KID TABLET",
+   "pack": "10 × 1",
+   "mrp": null,
+   "composition": "CEFTRIAXONE"
+  },
+  {
    "code": "LINCON023",
    "name": "TRIXON S 1.5GM",
    "pack": "1 vial",
@@ -1801,6 +1976,13 @@
    "name": "TRIXONE -O 200 TAB",
    "pack": "1 × 10",
    "mrp": 105.05,
+   "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "LINCON187",
+   "name": "TRIXONE -S 375 MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
    "composition": "CEFTRIAXONE"
   },
   {
@@ -2035,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

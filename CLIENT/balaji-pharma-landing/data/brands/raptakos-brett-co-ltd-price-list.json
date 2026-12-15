@@ -5,9 +5,23 @@
  "aliases": [],
  "products": [
   {
+   "code": "RPBN003",
+   "name": "NEOGADINE ELIXIR 300ML",
+   "pack": "1 × 300 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "RPBN002",
    "name": "NEOPEPTINE DROP 15ML",
    "pack": "1 × 15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "RPBN005",
+   "name": "NEOPEPTINE FORTE LIQ.60ML",
+   "pack": "1 × 60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -26,5 +40,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

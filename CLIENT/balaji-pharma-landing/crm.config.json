@@ -1,5 +1,5 @@
 {
-  "_readme": "Importer settings for the CRM export folder (Chunk 4). 'columns' maps CRM field names to the site's fields. 'brands' maps each brand page (URL slug) to the CRM company codes whose products it lists; companies not listed here are still searchable but have no brand page. Run `npm run crm:import` to see unassigned companies. Products: a brand page keeps what it already lists and automatically adds products that become active (stock, MRP or rate); companies without a brand page contribute only active products (searchable). excludeCompanies are never shown.",
+  "_readme": "Importer settings for the CRM export folder. 'columns' maps CRM field names to the site's fields. 'brands' maps each brand page (URL slug) to the CRM company codes (divisions) whose products it lists: these are ALLOWED. 'excludeCompanies' are NOT ALLOWED (brands no longer served, gifts, junk). Any other CRM company is WAITING FOR A DECISION and is not shown anywhere. Every import writes data/brands/_import-log.md with all three lists. Products of an allowed company: a brand page keeps what it already lists and automatically adds products that become active (stock, MRP or rate). The brand list follows the owner's Google Sheet (one tab per brand, 'sheetName').",
   "source": {
     "dir": "\\\\192.168.29.240\\apiint",
     "productsFile": "1Products.json",
@@ -468,8 +468,7 @@
       "name": "Indoco Remedies",
       "sheetName": "Indoco",
       "companies": [
-        "INDC",
-        "INDCH"
+        "INDC"
       ]
     },
     "indswift-price-list": {
@@ -514,7 +513,8 @@
       "name": "J B Chemicals Pvt Ltd",
       "sheetName": "J.B Chemicals Pvt Ltd",
       "companies": [
-        "UNQ"
+        "UNQ",
+        "JBCHEM"
       ]
     },
     "jagsonpal-price-list": {
@@ -1007,5 +1007,37 @@
         "ZDC"
       ]
     }
+  },
+  "productBrand": {
+    "331": "ind-price-list",
+    "3004SS": "ind-price-list",
+    "CNM6567": "coman-price-list",
+    "GLENMZ026": "glenmark-price-list",
+    "GP36": "group-pharmaceuticals-limited-price-list",
+    "IND261": "ind-price-list",
+    "INIF 23": "ind-price-list",
+    "INISF1": "ind-price-list",
+    "INSFT10": "ind-price-list",
+    "INSFT49": "ind-price-list",
+    "INSFT51": "ind-price-list",
+    "INSFT52": "ind-price-list",
+    "INSFT54": "ind-price-list",
+    "INSFT57": "ind-price-list",
+    "INSFT58": "ind-price-list",
+    "INSFT60": "ind-price-list",
+    "INSFT62": "ind-price-list",
+    "INSFT63": "ind-price-list",
+    "INSFT65": "ind-price-list",
+    "INSFT80": "ind-price-list",
+    "INSFT85": "ind-price-list",
+    "INSFT86": "ind-price-list",
+    "INSFT87": "ind-price-list",
+    "INSFT89": "ind-price-list",
+    "INSFT94": "ind-price-list",
+    "LINCON043": "lincoln-price-list",
+    "LINCON163": "lincoln-price-list",
+    "NISF02": "ind-price-list",
+    "RPL20": "nicholas-price-list",
+    "WEL23GP179": "ind-price-list"
   }
 }

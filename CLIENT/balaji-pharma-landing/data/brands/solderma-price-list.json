@@ -40,6 +40,13 @@
    "composition": ""
   },
   {
+   "code": "SOL028",
+   "name": "ACTAME F FOMAMING FACE WASH",
+   "pack": "pcs",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SOL004",
    "name": "ACTAME FACE WASH",
    "pack": "1 × 70 ml",
@@ -82,6 +89,27 @@
    "composition": ""
   },
   {
+   "code": "SOL036",
+   "name": "BLESSIVE HAND SANTIZERS",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL038",
+   "name": "BLESSIVE HAND SOLUTION 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL037",
+   "name": "BLESSIVE HAND WASH GREEN TEA",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CCT06",
    "name": "CACHCILLIN -TZ 4.5GM",
    "pack": "1",
@@ -96,8 +124,22 @@
    "composition": ""
   },
   {
+   "code": "SOL050",
+   "name": "CALA CALM CALAMINE LOTION",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CCT13",
    "name": "CALIGNO JELLY 30GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT07",
+   "name": "CAPRITAZ 1.125 GM INJ",
    "pack": "1 vial",
    "mrp": null,
    "composition": ""
@@ -320,9 +362,30 @@
    "composition": ""
   },
   {
+   "code": "SOL031",
+   "name": "PLUMP ON SPF LIP BALM",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL010",
+   "name": "PRONURIES CONDITIONER",
+   "pack": "1 × 25",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SOL011",
    "name": "PRONURIES HAIR SERUM",
    "pack": "40 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL012",
+   "name": "PRONURIES SHAMPOO 100ML",
+   "pack": "100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -355,9 +418,30 @@
    "composition": ""
   },
   {
+   "code": "SOL032",
+   "name": "SKINOPHIL GENTELE CLENASING",
+   "pack": "1 × 25 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SOL018",
    "name": "SOLCAN 150MG",
    "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL049",
+   "name": "SOLTRIMA  DUSTING POWDER",
+   "pack": "1 × 100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SOL020",
+   "name": "STAYMOIST CREAM 100GM",
+   "pack": "100 g",
    "mrp": null,
    "composition": ""
   },
@@ -390,5 +474,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

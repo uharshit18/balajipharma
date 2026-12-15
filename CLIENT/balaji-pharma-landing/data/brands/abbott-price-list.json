@@ -236,6 +236,13 @@
    "composition": ""
   },
   {
+   "code": "JYABBO1033",
+   "name": "FIGHTOX  FORTE DRY SYP",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "JYABBO1007",
    "name": "FIGHTOX -625 TTAB",
    "pack": "1 × 10",
@@ -411,13 +418,6 @@
    "composition": ""
   },
   {
-   "code": "RPL20",
-   "name": "SUPRADYN TAB",
-   "pack": "1 × 10",
-   "mrp": 75,
-   "composition": ""
-  },
-  {
    "code": "NP411",
    "name": "TOSSEX XP 100ML",
    "pack": "100ML.",
@@ -446,5 +446,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

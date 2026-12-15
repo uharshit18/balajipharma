@@ -168,6 +168,13 @@
    "composition": ""
   },
   {
+   "code": "ARINA019",
+   "name": "VALROPE CHRONO 200 TAB",
+   "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ARINA021",
    "name": "VOXINIX 50MG TAB",
    "pack": "10",
@@ -182,5 +189,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

@@ -278,6 +278,13 @@
    "composition": ""
   },
   {
+   "code": "GLD067",
+   "name": "MOIZ LMF 48 LOTION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLD052",
    "name": "MOIZ LMF-48 LOTIOIN",
    "pack": "1 × 75 ml",
@@ -404,6 +411,13 @@
    "composition": ""
   },
   {
+   "code": "GLD081",
+   "name": "SANOSAN BABY  CARE LOTION 200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLD062",
    "name": "SANOSAN BABY BATH AND SHAMPOO",
    "pack": "1 × 200 ml",
@@ -411,10 +425,31 @@
    "composition": ""
   },
   {
+   "code": "GLD064",
+   "name": "SANOSAN BABY CARE LOTION",
+   "pack": "1 × 500 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLD075",
    "name": "SANOSAN BABY CARE OIL 100ML",
    "pack": "1",
    "mrp": 436,
+   "composition": ""
+  },
+  {
+   "code": "GLD074",
+   "name": "SANOSAN BABY SUN CREAM SPF",
+   "pack": "1 × 75 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "GLD080",
+   "name": "SANSOSAN BABY CARE CREAN 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -509,5 +544,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }

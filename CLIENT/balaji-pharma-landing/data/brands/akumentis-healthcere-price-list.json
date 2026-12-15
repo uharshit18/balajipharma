@@ -47,6 +47,41 @@
    "composition": ""
   },
   {
+   "code": "AKU24030",
+   "name": "AKUMENTIS NS I.V.100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24019",
+   "name": "AKUMENTIS ORS APPLE  200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24020",
+   "name": "AKUMENTIS ORS ORANGE  200ML",
+   "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24002",
+   "name": "AKUSULIDE COLD   FLU TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24021",
+   "name": "AKUSULIDE PLUS GOLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AKU24053",
    "name": "AQVAFAST GEL 30GM",
    "pack": "1 × 30 g",
@@ -92,6 +127,13 @@
    "code": "AKU24007",
    "name": "CINAFROZ-DX SYP 60ML",
    "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24044",
+   "name": "CONCHITA 200 CAPS  BL",
+   "pack": "1 × 10 cap",
    "mrp": null,
    "composition": ""
   },
@@ -180,6 +222,13 @@
    "composition": ""
   },
   {
+   "code": "AKU24010",
+   "name": "HITONCOLD DS SYP 60ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AKU24009",
    "name": "HITONCOLD SYP 60ML",
    "pack": "1 × 60 ml",
@@ -240,6 +289,13 @@
    "name": "LACTAB-DS TAB",
    "pack": "1 × 15",
    "mrp": 81.1,
+   "composition": ""
+  },
+  {
+   "code": "AKU24050",
+   "name": "MAGICTHRO 500 TAB  BL",
+   "pack": "2013 tab",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -369,6 +425,20 @@
    "composition": ""
   },
   {
+   "code": "AKU24017",
+   "name": "POVIMAYDINE OINTMENT 20GM",
+   "pack": "1 × 20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "AKU24061",
+   "name": "RESCODYL -DX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AKU24058",
    "name": "RESCODYL SYP 100ML",
    "pack": "1 × 100 ml",
@@ -390,5 +460,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-13T17:44:21.005Z"
+ "updatedAt": "2026-12-15T06:54:45.203Z"
 }
