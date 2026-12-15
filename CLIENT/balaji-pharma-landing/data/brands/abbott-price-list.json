@@ -201,6 +201,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DIGENE MINT SYP 1*",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SGL030",
    "name": "ESGIPYRIN -SP",
    "pack": "010",
@@ -292,6 +299,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "KENACORT",
+   "pack": "40 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "N01",
    "name": "LIMCEE 500MG.",
    "pack": "10",
@@ -317,6 +331,13 @@
    "name": "LOBATE DUSTING POWDER 100GM",
    "pack": "1 × 100 g",
    "mrp": 102.09,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LOBATE-GM neo cream 1 *",
+   "pack": "20 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -390,6 +411,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "STEMETIL 1 ML",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "RPL26",
    "name": "STEMETIL 1ML INJ",
    "pack": "1 × 12",
@@ -446,5 +474,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

@@ -12,6 +12,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "MET XL 100",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AJAM2002",
    "name": "MET XL 100 TAB",
    "pack": "1 × 10",
@@ -26,10 +33,38 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "MET XL 25 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AJAM2004",
    "name": "MET XL 50 TAB",
    "pack": "1 × 10",
    "mrp": 125.53,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MET XL AM 50/5",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MET XL AM25/5",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MET XL TRIO 25",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -40,6 +75,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "MET XL TRIO 50",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AJAM2006",
    "name": "MET XL TRIO 50 TAB",
    "pack": "1 × 10",
@@ -47,5 +89,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

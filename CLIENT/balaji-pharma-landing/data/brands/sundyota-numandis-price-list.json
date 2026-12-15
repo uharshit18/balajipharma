@@ -1,0 +1,44 @@
+{
+ "slug": "sundyota-numandis-price-list",
+ "name": "Sundyota Numandis",
+ "sheetName": "Sundyota Numandis",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SUN DYO004",
+   "name": "LOROX-OD TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 179.06,
+   "composition": ""
+  },
+  {
+   "code": "RZMD2",
+   "name": "RAMCET -D TAB",
+   "pack": "1 × 10",
+   "mrp": 128.44,
+   "composition": ""
+  },
+  {
+   "code": "RMCETD",
+   "name": "RAMCET-D JR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "SUN DYO001",
+   "name": "REFLORA-R SACHET",
+   "pack": "1 sac",
+   "mrp": 41.29,
+   "composition": ""
+  },
+  {
+   "code": "SUN DYO002",
+   "name": "REMUNE-AL SACHET",
+   "pack": "1 × 1",
+   "mrp": 33.81,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

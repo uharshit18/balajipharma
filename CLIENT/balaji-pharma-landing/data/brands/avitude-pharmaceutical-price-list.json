@@ -1,0 +1,30 @@
+{
+ "slug": "avitude-pharmaceutical-price-list",
+ "name": "Avitude Pharmaceutical",
+ "sheetName": "Avitude Pharmaceutical",
+ "aliases": [],
+ "products": [
+  {
+   "code": "AVIT001",
+   "name": "AV FLORA CAP",
+   "pack": "1 × 10",
+   "mrp": 327,
+   "composition": ""
+  },
+  {
+   "code": "AVIT002",
+   "name": "AV-CEF TAB",
+   "pack": "1 × 10",
+   "mrp": 147,
+   "composition": ""
+  },
+  {
+   "code": "AVIT003",
+   "name": "AV-FLOXA TAB",
+   "pack": "1 × 10",
+   "mrp": 187,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

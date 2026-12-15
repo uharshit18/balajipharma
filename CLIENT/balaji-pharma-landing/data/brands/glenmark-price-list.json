@@ -320,6 +320,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ASCORIL 100ML 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN004",
    "name": "ASCORIL C NEW SYP",
    "pack": "1 × 120 ml",
@@ -337,6 +344,13 @@
    "code": "GLEN010",
    "name": "ASCORIL C50ML SYP",
    "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASCORIL D junier 1*",
+   "pack": "60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -439,6 +453,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ASCORIL LS SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN032",
    "name": "ASCORIL LS+SYP",
    "pack": "100 ml",
@@ -470,6 +491,27 @@
    "code": "ASCORIL123",
    "name": "ASCORIL TAB PLUS",
    "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASCORIL-D SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASCORIL-LS DROP 1*",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ASCORIL-LS JUNIOR 0",
+   "pack": "",
    "mrp": null,
    "composition": ""
   },
@@ -726,6 +768,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "CANDID B CREAM 1X",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN034",
    "name": "CANDID B CREAM 20GM",
    "pack": "20 g",
@@ -751,6 +800,13 @@
    "name": "CANDID B LOTION 30 ML",
    "pack": "1",
    "mrp": 259,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CANDID B LOTT 1X",
+   "pack": "15 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -884,6 +940,13 @@
    "name": "CANDID V GEL",
    "pack": "30 g",
    "mrp": 164.06,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CANDID V GEL 1X",
+   "pack": "30 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3106,6 +3169,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TELMA 20 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLEN038",
    "name": "TELMA 20MG TAB",
    "pack": "1 × 30",
@@ -3117,6 +3187,13 @@
    "name": "TELMA 40MG TAB",
    "pack": "1 × 30",
    "mrp": 216.72,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELMA 80 AM",
+   "pack": "1 × 15",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3162,10 +3239,31 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TELMA AM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELMA AMH 40",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENMZ002",
    "name": "TELMA AMH 40 TAB",
    "pack": "1 × 15",
    "mrp": 343.13,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELMA AMH 80",
+   "pack": "1 × 15",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3201,6 +3299,13 @@
    "name": "TELMA CT 40 6.25 TAB",
    "pack": "1 × 15",
    "mrp": 321,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELMA CT 40/6.25 0",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3729,5 +3834,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

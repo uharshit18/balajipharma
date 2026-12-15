@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "CLOBETAMIL G OINT. 1X",
+   "pack": "15 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "MPK002",
    "name": "CONCOR COR 1.25",
    "pack": "1 × 10",
@@ -24,7 +31,28 @@
    "pack": "1 × 10 cap",
    "mrp": null,
    "composition": ""
+  },
+  {
+   "code": "",
+   "name": "EVION-LC 1X",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEUROBION-FORTE INJ. 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "POLYBION A INJ 1 *",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

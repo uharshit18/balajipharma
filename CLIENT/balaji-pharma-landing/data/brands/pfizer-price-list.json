@@ -26,6 +26,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "BECOSULES SYP.120ML 1X",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PFZ-08",
    "name": "BECOSULES- CAP",
    "pack": "1 × 15",
@@ -57,6 +64,13 @@
    "code": "PFZ18",
    "name": "COREX-DX  100ML",
    "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "COREX-DX 1X",
+   "pack": "50 ml",
    "mrp": null,
    "composition": ""
   },
@@ -96,6 +110,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DOLONEX INJ 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PFZ010",
    "name": "DOLONEX INJ 2ML",
    "pack": "52 ml",
@@ -103,9 +124,37 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DOLONEX-DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FOLVITE-5MG TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GELUSIL-MPS SYP 1X",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PFZ14",
    "name": "MINIPRESS-XL 2.5MG",
    "pack": "15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUCAINE-GEL SYP 1X",
+   "pack": "200 ml",
    "mrp": null,
    "composition": ""
   },
@@ -136,7 +185,35 @@
    "pack": "1 × 4",
    "mrp": null,
    "composition": ""
+  },
+  {
+   "code": "WY004",
+   "name": "WYSOLONE 10MG",
+   "pack": "1 × 10 tab",
+   "mrp": 19.02,
+   "composition": ""
+  },
+  {
+   "code": "WY008",
+   "name": "WYSOLONE 5MG TAB",
+   "pack": "1 × 10 tab",
+   "mrp": 10.82,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "WYSOLONE-10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "WYSOLONE-5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

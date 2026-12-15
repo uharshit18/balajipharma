@@ -117,6 +117,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DEXONA INJ 2ML 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CDL01",
    "name": "DEXONA INJ.",
    "pack": "2ML.",
@@ -236,6 +243,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "NUCOXIA-MR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CADL11",
    "name": "OCID 20MG.CAP.",
    "pack": "1 × 15",
@@ -285,6 +299,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SKINLITE CREAM 1X",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "STCP",
    "name": "STpase-15LAC-ING.",
    "pack": "",
@@ -295,6 +316,13 @@
    "code": "CCDG",
    "name": "TAZOWIN INJ",
    "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "THERMOPHOB OINT. 1X",
+   "pack": "20 g",
    "mrp": null,
    "composition": ""
   },
@@ -327,5 +355,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

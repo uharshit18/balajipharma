@@ -4,9 +4,9 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 175 CRM companies/divisions, 8154 products on brand pages
-- Not allowed: 4 companies, 21 active products hidden
-- Waiting for a decision (hidden): 103 companies, 128 active products hidden
+- Allowed: 185 CRM companies/divisions, 8263 products on brand pages
+- Not allowed: 16 companies, 30 active products hidden
+- Waiting for a decision (hidden): 81 companies, 1 active products hidden
 
 "Active" = has stock, an MRP or a trade rate in the CRM.
 
@@ -16,35 +16,15 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 
 | CRM code | CRM name | Products | Active | Looks like | Examples |
 |---|---|---|---|---|---|
-| INDCH | INDOCO REMEDIES GENRIC LTD | 55 | 54 | Indoco Remedies | AGONAC-PLUS TAB; CEPOROCK-200 TAB; CEPOROCK-CV TAB; CHYMOPROVE-AP TAB; CREMACHECK PLUS SYP |
-| MAGNIX | MAGNIX HEALTHCARE PVT LTD | 10 | 10 | - | GLOYIS FACEWASH 100ML; GLOYIS SUNSCREEN 75ML; GLOYIS ULTRA CREAM 15GM; MAG-DSR; MAGLULY CREAM 50GM |
-| TREATPH | TREATMED PHARMACEUTICALS | 10 | 10 | - | BACTIMUP 10GM; DEZATREAT TAB; DUMED TAB; DUMED OINTMENT 30GM; ESOGERD CAP. |
-| ALFABIO | ALFA BIOMED INTERNATIONAL LTD. | 10 | 9 | - | ADNA-FEM TAB; ADNA-MEN TAB; HEMOID TABLET; LIGALFA TAB; HEPATOSHINE TAB |
-| MEDIS | SCOT DERMA | 10 | 8 | - | CURAGLOW TAB; ITRACOT-200 CAP; LULINOX-30 CREAM 30GM; FALLAID-F SOLUTION; RAYBEST-SPF 30 LOTION 30ML |
-| EGREG | EGREGORE HEALTHCARE | 9 | 8 | - | LIZAMONT TAB; NUMOIST LOTION; HD SOFT MOSURITERS; HD LITE SUNSCREEN 50GM; MILCIUM TAB |
-| NEWKOVE | KOVEX LIFE SCIENCES | 8 | 6 | - | MET-OVEX; CERVIFINE; KO-ENDO; KOFERT-GOLD; OXFERT-RV |
-| ROL | ROLSON PHARMACEUTICAL | 6 | 4 | - | ROLFEB 40TAB; ROLZOLID 600 TAB; PREDSON 8 MG TAB; ROLCEF 100MG TAB |
-| SALV001 | SALVUS PHARMA | 4 | 3 | - | HEPAHEAL  TAB; PLACIN SP TAB; REEBO DSR CAP |
-| AUR | AUREL BIOLIFE | 3 | 3 | - | SERMON GOLD CAP; ALTAFER-XT TAB; EFROSA-500 CAP |
-| AVIT | AVITUDE PHARMACEUTICAL PVT.LTD | 3 | 3 | - | AV FLORA CAP; AV-CEF TAB; AV-FLOXA TAB |
-| CM | COSME MEDICARE. | 27 | 2 | - | REGLAN-INJ.; REGLAN-VIAL. |
-| WY | WYETH | 22 | 2 | - | WYSOLONE 10MG; WYSOLONE 5MG TAB |
-| RAULE | RAULETTE FORMULATION | 63 | 1 | - | CALCIBON TAB |
-| OLES | OLESTRA LIFESCINCES PVT LTD. | 45 | 1 | - | QUINODAY-L500 TAB |
 | SGL | (no name) | 39 | 1 | - | ZOBID-VIAL. |
-| TRNS | TRANSEDE REMEDIES | 27 | 1 | - | SPIRON XT TAB |
-| SMXK | ZUVENTUS | 25 | 1 | - | CORTIMAX-XL SUSP.60ML |
-| AAVIGNA | AAVIGHNA HEALTHLIFE PVT LTD. | 16 | 1 | - | GV FORLIN -1 TAB |
 | 12SHS | SUPERLATIVE HEALTHCARE PVT.LTD | 132 | 0 | - | (no name) |
 | RNB | RANBAXY PHARMACEUTICALS LTD. | 114 | 0 | - | (no name) |
 | GEN | (no name) | 102 | 0 | - | (no name) |
 | GTL | GUJARAT TERCE LABORATORIES LTD | 101 | 0 | - | (no name) |
 | REX | REXCEL PHARMACEUTICALS | 62 | 0 | - | (no name) |
 | SNP | SUNRISE REMEDIES PVT LTD | 62 | 0 | - | (no name) |
-| CFL | CFL PHARMA LTD. | 52 | 0 | Fdc Pharma | (no name) |
 | STC | STANCARE PHARMA LTD. | 51 | 0 | - | (no name) |
 | SLD | SALUD CARE PVT LTD | 50 | 0 | - | (no name) |
-| COS | COSME HEALTHCARE | 49 | 0 | - | (no name) |
 | VASU | VASU ORGANICS PVT LTD | 49 | 0 | - | (no name) |
 | BLP | BLUEPHARMACHEM PVT LTD | 44 | 0 | - | (no name) |
 | UNC | (no name) | 40 | 0 | - | (no name) |
@@ -92,7 +72,6 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | YONTUS | YONTUS HEALTHCARE PVT LTD. | 13 | 0 | - | (no name) |
 | INDP | INDOPRIDE HEALTH PVT.LTD. | 12 | 0 | - | (no name) |
 | NYAL0 | NYALKARAN PHARMA PVT. LTD 2 | 12 | 0 | - | (no name) |
-| CLD | CFL LUNDBECK DIVISION | 11 | 0 | - | (no name) |
 | IGNIVA1 | IGNIVA MARETING PVT.LTD. | 11 | 0 | - | (no name) |
 | SYNT | SYNTHIKO FORMULATION PHARMA P | 11 | 0 | - | (no name) |
 | ASTER | ASTER MEDIPHARMA PVT LTD. | 10 | 0 | - | (no name) |
@@ -112,7 +91,6 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | TSD | (no name) | 2 | 0 | - | (no name) |
 | VIB | VIBCARE PHARMA | 2 | 0 | - | (no name) |
 | AXN | AXON PHARMA. | 1 | 0 | - | (no name) |
-| CFLL | COSME FARMA LABS.LTD. | 1 | 0 | - | (no name) |
 | GC | GCW ENTERPRISES | 1 | 0 | - | (no name) |
 | HMR | (no name) | 1 | 0 | - | (no name) |
 | KAN | (no name) | 1 | 0 | - | (no name) |
@@ -125,9 +103,21 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | CRM code | CRM name | Products | Active |
 |---|---|---|---|
 | GIFT | GIFT | 18 | 17 |
+| SALV001 | SALVUS PHARMA | 4 | 3 |
+| CM | COSME MEDICARE. | 27 | 2 |
 | OLDN001 | OLD N STOPPED | 4 | 2 |
 | II7I | GIFT 2 | 2 | 2 |
+| RAULE | RAULETTE FORMULATION | 63 | 1 |
+| OLES | OLESTRA LIFESCINCES PVT LTD. | 45 | 1 |
+| TRNS | TRANSEDE REMEDIES | 27 | 1 |
+| AAVIGNA | AAVIGHNA HEALTHLIFE PVT LTD. | 16 | 1 |
+| CFL | CFL PHARMA LTD. | 52 | 0 |
+| COS | COSME HEALTHCARE | 49 | 0 |
 | PILHL | HEALTHY LIFE DIV. OF PIL | 18 | 0 |
+| CLD | CFL LUNDBECK DIVISION | 11 | 0 |
+| MHLL | MARTIN AND HARRIS | 7 | 0 |
+| EBD | ELDER PHARMACEUTICAL | 2 | 0 |
+| CFLL | COSME FARMA LABS.LTD. | 1 | 0 |
 
 ## Allowed (shown on the website)
 
@@ -139,6 +129,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Adonis Laboratories Pvt Ltd | ADO | ADONIS LABORATRIES PVT LTD | 31 | 31 |
 | Ajanta Pharma | AJAM2 | AJANTA PHARMA LIMITED | 7 | 7 |
 | Akumentis Healthcare | AKU24 | AKUMENTIS HEALTHCERE | 66 | 65 |
+| Alfa Biomed International | ALFABIO | ALFA BIOMED INTERNATIONAL LTD. | 10 | 9 |
 | Alkem Laboratories | ALK | ALKEM LAB LTD | 1 | 1 |
 | Amagen India Life Sciences | AMAZ | AMAGEN INDIA LIFE SCIENCES | 18 | 18 |
 | Arinna Lifesciences Pvt Ltd | ARINA | ARINNA LIFESCIENCES PVT LTD. | 26 | 26 |
@@ -146,13 +137,14 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Aristo Pharma | ARIST | ARISTO PHARMA | 183 | 183 |
 | Assurica Life Sciences Pvt Ltd | ASS | ASSURICA LIFE SCIENCES PVT LTD | 17 | 16 |
 | Astaris Lifesciences Pvt Ltd | ASTARIS | ASTARIS LIFESCIENCES PVT LTD | 11 | 9 |
+| Aurel Biolife | AUR | AUREL BIOLIFE | 3 | 3 |
 | Aventis Pharma | ACS | AVENTIS CHANNEL SALES | 28 | 28 |
 | Aventis Pharma | APC | AVENTIS PRIMARY DIVISION. | 12 | 12 |
 | Aventis Pharma | ACC | AVENTIS CHRONIC CARE | 22 | 22 |
 | Aventis Pharma | AAD | AVENTIS ACUTE DIVISION. | 21 | 21 |
+| Avitude Pharmaceutical | AVIT | AVITUDE PHARMACEUTICAL PVT.LTD | 3 | 3 |
 | Bennet Pharmaceutical Pvt Ltd | BPL | BENNET PHARMACEUTICAL PVT.LTD | 31 | 31 |
 | Bestochem Formulations | BCFL | BESTOCHEM FORMULATIONS | 45 | 44 |
-| Bestochem Formulations | DMK | DISCOVERY MANKIND | 46 | 46 |
 | Blucross Pharma | BLC | BLUE CROSS EX | 99 | 98 |
 | Blucross Pharma | BLU | BLUE CROSS P LTD | 56 | 56 |
 | Blucross Pharma | BLUE | BLUE CROSS | 17 | 17 |
@@ -160,12 +152,12 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Cachet Pharmaceuticals | CIL | CACHET PHARMACEUTICALS PVT LTD | 79 | 79 |
 | Cachet Pharmaceuticals | CRCJ | CACHET PHARMA CEUTICAL LIFE CA | 38 | 38 |
 | Cachet Pharmaceuticals | CPIL | CACHET PHARMACEUTICALS PVT.LTD | 2 | 2 |
+| Cachet Pharmaceuticals | CCT | CACHET PHARMACEUTICAL INTIVA | 14 | 14 |
 | Cadila Pharma | CAD | CADILA PHARMA | 46 | 46 |
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
 | Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 54 | 53 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
 | Coman Pharma | COM | coman | 524 | 479 |
-| Coman Pharma | SUN DYO | SUNDYOTA NUMANDIS | 6 | 5 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
 | Comed Pharmaceuticals | COMGA | COMED CHEMICALS ALTEZA | 49 | 49 |
 | Comed Pharmaceuticals | COMED A | COMED ARISE DIV | 7 | 7 |
@@ -178,6 +170,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Dr Reddy | DR L | DR REDDY GENRIC DIV | 85 | 79 |
 | Dr Reddy | UCB | UCB INDIA LTD | 21 | 21 |
 | E Merck | MPK | MARK PARENTREL LTD | 3 | 3 |
+| Egregore Healthcare | EGREG | EGREGORE HEALTHCARE | 9 | 8 |
 | Emcure Gen Div | EMCGEN | EMCURE GEN DIV | 11 | 11 |
 | Erie Pharmaceuticals | WEL23 | ERIE PHARMACEUTICALS | 26 | 26 |
 | Fdc Pharma | FD | FDC LTD | 5 | 5 |
@@ -215,15 +208,16 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Hll Lifecare Ltd | HLL | HINDUSTAN LATEX LTD. | 45 | 44 |
 | Ignited India Pharmaceutical P | IGNITED | IGNITED INDIA PHARMACEUTICAL P | 19 | 19 |
 | Ikon Remedies Pvt Ltd | IKON | IKON REMEMDIES PVT LTD | 21 | 21 |
-| Ind Pharma Company | INSFT | IND-SWIFT LIMITED | 88 | 87 |
-| Ind Pharma Company | INDS0 | IND-SWIFT  PVT LTD | 4 | 4 |
+| Ind-Swift Laboratories | INS SR | INDSWIFT SR | 71 | 71 |
+| Ind-Swift Laboratories | INS CAR | INDSWIFT CARIDEC DIV | 42 | 42 |
+| Ind-Swift Laboratories | INDWUFS | INDSWIFT SIMS DIV | 34 | 34 |
+| Ind-Swift Laboratories | INSFT | IND-SWIFT LIMITED | 88 | 87 |
+| Ind-Swift Laboratories | INDS0 | IND-SWIFT  PVT LTD | 4 | 4 |
+| Ind-Swift Laboratories | INDS | INDSIFT  PVT LTD SI | 7 | 6 |
 | Indchemie | IND 22 | INDCHEMIE HEALTHCARE | 44 | 44 |
 | Indchemie | OR | INDCHEMIE HEALTH SPE.PVT.LTD | 68 | 68 |
 | Indoco Remedies | INDC | INDOCO REMEDIES | 28 | 28 |
-| Indswift Laboratories | INS SR | INDSWIFT SR | 71 | 71 |
-| Indswift Laboratories | INS CAR | INDSWIFT CARIDEC DIV | 42 | 42 |
-| Indswift Laboratories | INDWUFS | INDSWIFT SIMS DIV | 34 | 34 |
-| Indswift Laboratories | INDS | INDSIFT  PVT LTD SI | 7 | 6 |
+| Indoco Remedies Generic | INDCH | INDOCO REMEDIES GENRIC LTD | 55 | 54 |
 | Innovcare Pharma | INF | INNOVCARE LIFE SCINENCEFORTIU | 33 | 32 |
 | Innovcare Pharma | INN SE | INNOVCARE SERENITY DIV | 20 | 20 |
 | Innovcare Pharma | INV | INNOVECARE LIFESCIENCES PVT LT | 22 | 22 |
@@ -243,14 +237,16 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Khandelwal Laboratories | 23KLAB | KHANDELWAL LABORATORIES | 46 | 46 |
 | Klm Laboratories | KLM | KLM LABORATRIES PVT LTD | 26 | 14 |
 | Knoll Pharmaceuticals | KN | KNOLL | 20 | 20 |
+| Kovex Life Sciences | NEWKOVE | KOVEX LIFE SCIENCES | 8 | 6 |
 | Laures Pharmaceutical Pvt Ltd | LPLP | LAURES PHARMACETICAL PVT LTD | 116 | 116 |
 | Lincoln Pharma | LINCON | LINCOLN PHARMACEUTICAL LTD | 232 | 228 |
 | Lincoln Pharma | LINCOL2 | LINCOLN PHARMACEUTICAL PC | 99 | 87 |
 | Lupin Pharma | LUPI GE | LUPIN GENRICES | 6 | 1 |
+| Magnix Healthcare | MAGNIX | MAGNIX HEALTHCARE PVT LTD | 10 | 10 |
 | Mankind Pharma | MKD | MANKIND PHARMA LTD. | 66 | 64 |
+| Mankind Pharma | DMK | DISCOVERY MANKIND | 46 | 46 |
 | Mapra Pharmaceuticals | MAPRA | MAPRA PHARMACEUTICALS | 1 | 1 |
 | Martyn | MART | MARTYN NIKK PHARMA INDIA LTD | 7 | 7 |
-| Martyn | MHLL | MARTIN AND HARRIS | 7 | 7 |
 | Mclean Laboratories | MCL | MCLEAN LABORATORIES | 34 | 34 |
 | Med Manor Organics Pvt Ltd | MED | MED MANOR ORGANICS PVT LTD | 58 | 56 |
 | Med Manor Organics Pvt Ltd | MEDG | MED MANOR ORGANICS GLORIA | 35 | 35 |
@@ -266,16 +262,19 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Olcare Laboratories | OL | OLCARE  LABORATOIES | 98 | 75 |
 | Olcare Laboratories | OL CA | EVACARE DIV OLCARE PHARMA | 1 | 1 |
 | Pfizer | PFZ | PFIZER LIMITED | 19 | 19 |
+| Pfizer | WY | WYETH | 22 | 2 |
 | Pil Psychotropics India Ltd | PIL | PSYCHOTROPICS INDIA LIMITED | 40 | 40 |
+| Pil Psychotropics India Ltd | PILRC | RADICAL DIV. OF PIL | 32 | 32 |
 | Piramal Pharma | NPT | PIRAMAL HEATH CARE TRU CARE 2 | 35 | 34 |
 | Protec Pharma | PRTC | PROTEC | 2 | 2 |
-| Radical Div Of Pil | PILRC | RADICAL DIV. OF PIL | 32 | 32 |
 | Radico Remedies Bipl | RDC | RADICO REMEDIES BIPL | 29 | 29 |
 | Rapross Pharmaceuticals P Ltd | RAP | RAPROSS PHARMACEUTICALS P.LTD | 24 | 24 |
 | Raptakos Brett Co Ltd | RPBN | RAPTAKOSBRETT COLTD | 5 | 5 |
 | Research Pharma | SER | RESEARCH PHARMA | 58 | 58 |
+| Rolson Pharmaceutical | ROL | ROLSON PHARMACEUTICAL | 6 | 4 |
 | Rv Lifesciences Ltd | 001 | RV LIFESCIENCES LTD | 48 | 45 |
 | Rv Lifesciences Ltd | RVLI001 | R V LIFESCIENCES | 15 | 14 |
+| Scot Derma | MEDIS | SCOT DERMA | 10 | 8 |
 | Segull Pharma | SPL | SEGULL PHARMA | 52 | 47 |
 | Segull Pharma | SEAGL | SEAGULL LABS PVT LTD | 44 | 43 |
 | Sertec Pharmaceuticals | SET | SERTEC PHARMACEUTICALS | 35 | 33 |
@@ -284,7 +283,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Shreya Life Sciences | SHRY | SHREYA SCIENCES PVT.LTD. | 8 | 8 |
 | Solderma Pharma | SOL | SOL DERMA PHARMACEUTICALS PVT | 50 | 46 |
 | Solderma Pharma | SOL C | SOLDERMA PHARMA CORIUM DIV | 7 | 7 |
-| Solderma Pharma | CCT | CACHET PHARMACEUTICAL INTIVA | 14 | 14 |
+| Sundyota Numandis | SUN DYO | SUNDYOTA NUMANDIS | 6 | 5 |
 | Sunwin Healthcare Pvt Ltd | SWIN | SUNWIN HEALTHCARE PVT. LTD | 19 | 19 |
 | Svizera Healthcare | SVIM | SVIZERA HEATHCAREMANAV CARE | 63 | 63 |
 | Svizera Healthcare | SVIG | SVIZERA GYNK DIV. | 64 | 64 |
@@ -293,18 +292,19 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Syncom Formulations (I) Ltd. | SYMM25 | SYNCOM FORMULATIONS I LTD. | 20 | 15 |
 | T T K Pharma | TTK | T.T.K. PHARMA | 39 | 39 |
 | Tablet India | TABLETS | TABLETSINDIA LIMITED | 10 | 10 |
-| Torrent Pharma | TORENT | TORRENT PHARMA GEN DIV | 155 | 154 |
+| Torrent Generic Division | TORENT | TORRENT PHARMA GEN DIV | 155 | 154 |
+| Torrent Pharma | UNICH | UNICHEM LABORATORIES LTD. | 76 | 76 |
 | Torrent Pharma | TRNT | TORRENT PHARMACEUTICAL | 5 | 5 |
-| Torrent Pharma (Unichem) | UNICH | UNICHEM LABORATORIES LTD. | 76 | 76 |
+| Treatmed Pharmaceuticals | TREATPH | TREATMED PHARMACEUTICALS | 10 | 10 |
 | Troika Pharma | TRI | TROIKA PHARMA | 7 | 7 |
 | Unimarck Pharma | UMK | UNIMARCK PHARMA I  LTD | 124 | 124 |
 | Univentis Medicare | UNIM | UNIVENTIS MEDICARE | 43 | 43 |
 | Universal Pharmaceuticals Pvt | WEL23GP | UNIVERSAL PHARMACEUTICALS PVT. | 250 | 249 |
 | Wallace Pharma | WP | WALLACE PHARMACEUTICAL | 63 | 62 |
-| Wallace Pharma | EBD | ELDER PHARMACEUTICAL | 2 | 2 |
 | West Coast Pharma | WEST C | WESTCOST PHARMACEUTICALS | 67 | 67 |
 | West Coast Pharma | WES DER | WEST-COST PHARMA DERMA DIV | 20 | 20 |
 | West Coast Pharma | WACA21 | WEST COAST PHARMACEUTICALS | 2 | 2 |
 | Willcare Life Sciences | WILCR | WILLCARE LIFE SCIENCES | 15 | 15 |
 | Wockhardt | WOCK25 | WOCKHARDT PHARMA | 11 | 11 |
+| Zuventus Healthcare | SMXK | ZUVENTUS | 25 | 1 |
 | Zydus Cadila Healthcare | ZDC | ZYDUSCADILAHEALTHCARE | 41 | 41 |

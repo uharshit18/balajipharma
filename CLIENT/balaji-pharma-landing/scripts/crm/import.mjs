@@ -27,6 +27,7 @@ if (argSource === -1 && !live) {
 const brandsDir = path.join(APP, 'data', 'brands');
 const privateDir = path.join(APP, 'data', 'private');
 const manifestFile = path.join(brandsDir, '_manifest.json');
+const sheetFile = path.join(APP, 'data', 'sheet-products.json');
 
 const productsFile = path.join(source, config.source.productsFile);
 const stockFile = path.join(source, config.source.stockFile);
@@ -37,6 +38,7 @@ const result = buildCatalog({
     productsRows: parseExport(productsText),
     stockRows: parseExport(stockText),
     previous: fs.existsSync(manifestFile) ? JSON.parse(fs.readFileSync(manifestFile, 'utf8')) : null,
+    sheet: fs.existsSync(sheetFile) ? JSON.parse(fs.readFileSync(sheetFile, 'utf8')) : null,
     now: new Date().toISOString(),
     syncedAt: fs.statSync(stockFile).mtime.toISOString(),
 });

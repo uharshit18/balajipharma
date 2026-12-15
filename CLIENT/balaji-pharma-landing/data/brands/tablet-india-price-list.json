@@ -47,6 +47,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "BIFILAC CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "TABLETS001",
    "name": "ECOVIVA DROPS 10ML",
    "pack": "1 × 10 ml",
@@ -75,5 +82,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

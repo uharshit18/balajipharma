@@ -47,6 +47,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "AMBRODIL S SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP094",
    "name": "AMBRODIL S SYRUP",
    "pack": "100 ml",
@@ -92,6 +99,13 @@
    "code": "AP015",
    "name": "ARISTOZYME DROP",
    "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ARISTOZYME SYP 1X",
+   "pack": "200 ml",
    "mrp": null,
    "composition": ""
   },
@@ -313,6 +327,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "FLEXON SYP 100ml 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP028",
    "name": "FLEXON SYRUP",
    "pack": "60 ml",
@@ -320,10 +341,31 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "FLEXON TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP027",
    "name": "FLEXON TABLET",
    "pack": "10 tab",
    "mrp": 35.25,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FLEXON-MR",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FLEXON-SYP 1X",
+   "pack": "60 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -446,6 +488,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "GRANDEM INJ 1X",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP145",
    "name": "GRANDEM INJECTION",
    "pack": "1 ml",
@@ -453,9 +502,23 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "GRANDEM SYP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP144",
    "name": "GRANDEM SYRUP",
    "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GRANDEM-MDTAB",
+   "pack": "1 × 4",
    "mrp": null,
    "composition": ""
   },
@@ -484,6 +547,13 @@
    "code": "AP153",
    "name": "HATRIC SYRUP",
    "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "HATRIC-3 SYP 1X",
+   "pack": "60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -733,11 +803,25 @@
    "composition": "CEFTRIAXONE"
   },
   {
+   "code": "",
+   "name": "MONOCEF O 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP147",
    "name": "MONOCEF O 200 10 s",
    "pack": "10 tab",
    "mrp": null,
    "composition": "CEFTRIAXONE"
+  },
+  {
+   "code": "",
+   "name": "MONOCEF O 200MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
   },
   {
    "code": "AP016",
@@ -768,10 +852,38 @@
    "composition": "CEFTRIAXONE"
   },
   {
+   "code": "",
+   "name": "MONOCEF SB 1.",
+   "pack": "5 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONOCEF-O 50 SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONTINA FX TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AR6593",
    "name": "MONTINA L TAB",
    "pack": "1 × 10",
    "mrp": 84.37,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MONTINAL-L SYP",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -829,6 +941,13 @@
    "pack": "1 vial",
    "mrp": null,
    "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "",
+   "name": "OMNICEF-O",
+   "pack": "200 tab",
+   "mrp": null,
+   "composition": ""
   },
   {
    "code": "AP128",
@@ -1090,10 +1209,24 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SMUTH CAP 1X",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "AP095",
    "name": "SMUTH CREAM",
    "pack": "30 g",
    "mrp": 170.5,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SMUTH CREAM 1X",
+   "pack": "30 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1107,6 +1240,20 @@
    "code": "AP165",
    "name": "SMUTH SUSP.",
    "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SMUTH SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SMUTH SYP 200ML 1 *",
+   "pack": "200 ml",
    "mrp": null,
    "composition": ""
   },
@@ -1209,6 +1356,27 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TELVAS AM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELVAS BETA 50",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELVAS CT 40MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CNM6598",
    "name": "TELVAS H  40 12.5 TAB",
    "pack": "1 × 10",
@@ -1223,10 +1391,31 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TELVAS LN 40",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELVAS-3D TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "00WFWDX",
    "name": "TELVAS-BETA 25",
    "pack": "1 × 10",
    "mrp": 125,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TELVAS-H 40 TAB 1X",
+   "pack": "10 tab",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1286,5 +1475,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

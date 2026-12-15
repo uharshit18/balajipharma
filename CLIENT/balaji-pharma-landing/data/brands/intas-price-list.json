@@ -418,6 +418,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "HIFENAC-SPAS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ITS039",
    "name": "HIFENAC-SR TAB",
    "pack": "10",
@@ -1104,5 +1111,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

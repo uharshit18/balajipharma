@@ -5,6 +5,27 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "APCIL 625TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BOTROCLOT SOLUT. 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BOTROPASE INJ 1ML 1X",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "JGT03",
    "name": "BOTROPASE INJ.",
    "pack": "1ML.",
@@ -26,5 +47,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

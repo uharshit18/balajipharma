@@ -684,6 +684,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "PRACTIN 4 MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "MERI046",
    "name": "PRAL DSR CAP",
    "pack": "1 × 10",
@@ -768,5 +775,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

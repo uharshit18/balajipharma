@@ -1,0 +1,16 @@
+{
+ "slug": "zuventus-healthcare-price-list",
+ "name": "Zuventus Healthcare",
+ "sheetName": "Zuventus Healthcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "SMXK023",
+   "name": "CORTIMAX-XL SUSP.60ML",
+   "pack": "1 × 60 ml",
+   "mrp": 179.63,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

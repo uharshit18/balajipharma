@@ -5,12 +5,54 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "BUDAMATE 200 INH 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BUDAMATE 200 RC 1X",
+   "pack": "30 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LUPI GE004",
    "name": "BUDAMATE 400R C",
    "pack": "1 × 1",
    "mrp": 222.7,
    "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ODOXIL-500 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SALBAIR I CAP 1X",
+   "pack": "30 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SIGNOFLAM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SOFTOVAC POW 1X",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

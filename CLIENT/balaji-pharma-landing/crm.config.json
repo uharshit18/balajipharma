@@ -22,7 +22,19 @@
     "GIFT",
     "II7I",
     "OLDN001",
-    "PILHL"
+    "PILHL",
+    "EBD",
+    "MHLL",
+    "SALV001",
+    "TRNS",
+    "RAULE",
+    "OLES",
+    "AAVIGNA",
+    "CM",
+    "CFL",
+    "CLD",
+    "COS",
+    "CFLL"
   ],
   "brands": {
     "abbott-price-list": {
@@ -64,6 +76,12 @@
       "name": "Alembic Pharma",
       "sheetName": "ALEMBIC",
       "companies": []
+    },
+    "alfa-biomed-price-list": {
+      "name": "Alfa Biomed International",
+      "companies": [
+        "ALFABIO"
+      ]
     },
     "alkem-price-list": {
       "name": "Alkem Laboratories",
@@ -122,6 +140,12 @@
         "ASTARIS"
       ]
     },
+    "aurel-biolife-price-list": {
+      "name": "Aurel Biolife",
+      "companies": [
+        "AUR"
+      ]
+    },
     "aventis-price-list": {
       "name": "Aventis Pharma",
       "sheetName": "Aventis",
@@ -130,6 +154,12 @@
         "ACC",
         "ACS",
         "APC"
+      ]
+    },
+    "avitude-pharmaceutical-price-list": {
+      "name": "Avitude Pharmaceutical",
+      "companies": [
+        "AVIT"
       ]
     },
     "bennet-pharmaceutical-pvt-ltd-price-list": {
@@ -143,8 +173,7 @@
       "name": "Bestochem Formulations",
       "sheetName": "Bestochem Formulations",
       "companies": [
-        "BCFL",
-        "DMK"
+        "BCFL"
       ]
     },
     "biochem-price-list": {
@@ -173,7 +202,8 @@
       "companies": [
         "CIL",
         "CPIL",
-        "CRCJ"
+        "CRCJ",
+        "CCT"
       ]
     },
     "cadila-price-list": {
@@ -201,8 +231,7 @@
       "name": "Coman Pharma",
       "sheetName": "Coman",
       "companies": [
-        "COM",
-        "SUN DYO"
+        "COM"
       ]
     },
     "comed-price-list": {
@@ -282,6 +311,12 @@
         "MPK"
       ]
     },
+    "egregore-healthcare-price-list": {
+      "name": "Egregore Healthcare",
+      "companies": [
+        "EGREG"
+      ]
+    },
     "emcure-gen-div-price-list": {
       "name": "Emcure Gen Div",
       "sheetName": "Emcure Gen Div",
@@ -331,16 +366,14 @@
         "GR"
       ]
     },
-    "glaxo-price-list": {
-      "name": "Glaxo",
-      "sheetName": "GLAXO",
-      "companies": []
-    },
     "glaxosmithkline-price-list": {
       "name": "Glaxosmithkline",
       "sheetName": "Glaxosmithkline",
       "companies": [
         "GSK"
+      ],
+      "mergedSheetNames": [
+        "GLAXO"
       ]
     },
     "glenmark-price-list": {
@@ -448,14 +481,6 @@
         "IKON"
       ]
     },
-    "ind-price-list": {
-      "name": "Ind Pharma Company",
-      "sheetName": "Ind",
-      "companies": [
-        "INDS0",
-        "INSFT"
-      ]
-    },
     "indchemie-price-list": {
       "name": "Indchemie",
       "sheetName": "Indchemie",
@@ -471,14 +496,25 @@
         "INDC"
       ]
     },
+    "indoco-remedies-generic-price-list": {
+      "name": "Indoco Remedies Generic",
+      "companies": [
+        "INDCH"
+      ]
+    },
     "indswift-price-list": {
-      "name": "Indswift Laboratories",
+      "name": "Ind-Swift Laboratories",
       "sheetName": "Indswift",
       "companies": [
         "INDS",
         "INDWUFS",
         "INS CAR",
-        "INS SR"
+        "INS SR",
+        "INDS0",
+        "INSFT"
+      ],
+      "mergedSheetNames": [
+        "Ind"
       ]
     },
     "innovcare-price-list": {
@@ -592,6 +628,12 @@
         "KN"
       ]
     },
+    "kovex-life-sciences-price-list": {
+      "name": "Kovex Life Sciences",
+      "companies": [
+        "NEWKOVE"
+      ]
+    },
     "laures-pharmacetical-pvt-ltd-price-list": {
       "name": "Laures Pharmaceutical Pvt Ltd",
       "sheetName": "Laures Pharmacetical Pvt Ltd",
@@ -619,11 +661,18 @@
       "sheetName": "MACLEODS",
       "companies": []
     },
+    "magnix-healthcare-price-list": {
+      "name": "Magnix Healthcare",
+      "companies": [
+        "MAGNIX"
+      ]
+    },
     "mankind-price-list": {
       "name": "Mankind Pharma",
       "sheetName": "Mankind",
       "companies": [
-        "MKD"
+        "MKD",
+        "DMK"
       ]
     },
     "mapra-pharmaceuticals-price-list": {
@@ -637,8 +686,7 @@
       "name": "Martyn",
       "sheetName": "Martyn",
       "companies": [
-        "MART",
-        "MHLL"
+        "MART"
       ]
     },
     "mayer-price-list": {
@@ -729,17 +777,23 @@
       "name": "Pfizer",
       "sheetName": "Pfizer",
       "companies": [
-        "PFZ"
+        "PFZ",
+        "WY"
       ]
     },
     "pil-psychotropics-india-ltd-price-list": {
       "name": "Pil Psychotropics India Ltd",
       "sheetName": "Pil (Psychotropics India Ltd.)",
       "companies": [
-        "PIL"
+        "PIL",
+        "PILRC"
       ],
       "aliases": [
         "pil-psychotropics-india-ltd--price-list"
+      ],
+      "mergedSheetNames": [
+        "Radical (Div. Of Pil)",
+        "PSYCOTROPICS"
       ]
     },
     "piramal-price-list": {
@@ -754,21 +808,6 @@
       "sheetName": "Protec",
       "companies": [
         "PRTC"
-      ]
-    },
-    "psycotropics-price-list": {
-      "name": "PSYCOTROPICS",
-      "sheetName": "PSYCOTROPICS",
-      "companies": []
-    },
-    "radical-div-of-pil-price-list": {
-      "name": "Radical Div Of Pil",
-      "sheetName": "Radical (Div. Of Pil)",
-      "companies": [
-        "PILRC"
-      ],
-      "aliases": [
-        "radical-div-of-pil--price-list"
       ]
     },
     "radico-remedies-bipl-price-list": {
@@ -799,6 +838,12 @@
         "SER"
       ]
     },
+    "rolson-pharmaceutical-price-list": {
+      "name": "Rolson Pharmaceutical",
+      "companies": [
+        "ROL"
+      ]
+    },
     "rpg-life-price-list": {
       "name": "RPG LIFE",
       "sheetName": "RPG LIFE",
@@ -816,6 +861,12 @@
       "name": "Sanofi India Ltd",
       "sheetName": "SANOFI INDIA LTD",
       "companies": []
+    },
+    "scot-derma-price-list": {
+      "name": "Scot Derma",
+      "companies": [
+        "MEDIS"
+      ]
     },
     "segull-price-list": {
       "name": "Segull Pharma",
@@ -853,7 +904,6 @@
       "name": "Solderma Pharma",
       "sheetName": "Solderma",
       "companies": [
-        "CCT",
         "SOL",
         "SOL C"
       ]
@@ -862,6 +912,12 @@
       "name": "Sun Pharmaceutical",
       "sheetName": "SUN PHARMACEUTICAL",
       "companies": []
+    },
+    "sundyota-numandis-price-list": {
+      "name": "Sundyota Numandis",
+      "companies": [
+        "SUN DYO"
+      ]
     },
     "sunwin-healthcare-pvt-ltd-price-list": {
       "name": "Sunwin Healthcare Pvt Ltd",
@@ -914,18 +970,24 @@
       ]
     },
     "torrent-pharma-price-list": {
-      "name": "Torrent Pharma (Unichem)",
+      "name": "Torrent Pharma",
       "sheetName": "Torrent Pharma",
       "companies": [
-        "UNICH"
+        "UNICH",
+        "TRNT"
       ]
     },
     "torrent-price-list": {
-      "name": "Torrent Pharma",
+      "name": "Torrent Generic Division",
       "sheetName": "Torrent",
       "companies": [
-        "TORENT",
-        "TRNT"
+        "TORENT"
+      ]
+    },
+    "treatmed-pharmaceuticals-price-list": {
+      "name": "Treatmed Pharmaceuticals",
+      "companies": [
+        "TREATPH"
       ]
     },
     "troika-price-list": {
@@ -968,7 +1030,6 @@
       "name": "Wallace Pharma",
       "sheetName": "Wallace",
       "companies": [
-        "EBD",
         "WP"
       ]
     },
@@ -1000,6 +1061,12 @@
         "WOCK25"
       ]
     },
+    "zuventus-healthcare-price-list": {
+      "name": "Zuventus Healthcare",
+      "companies": [
+        "SMXK"
+      ]
+    },
     "zydus-cadila-healthcare-price-list": {
       "name": "Zydus Cadila Healthcare",
       "sheetName": "Zydus Cadila Healthcare",
@@ -1009,35 +1076,15 @@
     }
   },
   "productBrand": {
-    "331": "ind-price-list",
-    "3004SS": "ind-price-list",
     "CNM6567": "coman-price-list",
     "GLENMZ026": "glenmark-price-list",
     "GP36": "group-pharmaceuticals-limited-price-list",
-    "IND261": "ind-price-list",
-    "INIF 23": "ind-price-list",
-    "INISF1": "ind-price-list",
-    "INSFT10": "ind-price-list",
-    "INSFT49": "ind-price-list",
-    "INSFT51": "ind-price-list",
-    "INSFT52": "ind-price-list",
-    "INSFT54": "ind-price-list",
-    "INSFT57": "ind-price-list",
-    "INSFT58": "ind-price-list",
-    "INSFT60": "ind-price-list",
-    "INSFT62": "ind-price-list",
-    "INSFT63": "ind-price-list",
-    "INSFT65": "ind-price-list",
-    "INSFT80": "ind-price-list",
-    "INSFT85": "ind-price-list",
-    "INSFT86": "ind-price-list",
-    "INSFT87": "ind-price-list",
-    "INSFT89": "ind-price-list",
-    "INSFT94": "ind-price-list",
     "LINCON043": "lincoln-price-list",
     "LINCON163": "lincoln-price-list",
-    "NISF02": "ind-price-list",
-    "RPL20": "nicholas-price-list",
-    "WEL23GP179": "ind-price-list"
+    "RPL20": "nicholas-price-list"
+  },
+  "sheet": {
+    "id": "12N4UwzTV0f6s5T_4JtxRwbh9bIir5IU3DgOLepqblnk",
+    "note": "The owner's Google Sheet (one tab per brand). npm run crm:sheet refreshes data/sheet-products.json from it."
   }
 }

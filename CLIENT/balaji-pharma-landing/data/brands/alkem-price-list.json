@@ -5,12 +5,369 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "A TO Z DROP 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "A TO Z GOLD CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "A TO Z NS SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "A TO Z TAB",
+   "pack": "10 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLAVAM 375MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLAVAM 625 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLAVAM FORTE SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLAVAM-BID SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ENZOFLAM TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GEMCAL CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GEMCAL DS SG CAP 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GEMCAL PLUS CAP 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GEMCAL XT TAB 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "HEMFER SYP 1X",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "HEMFER XT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ONDEM",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ONDEM SUS. 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ONDEM-MD 4 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ONDEM-MD 8 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PAN 40 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PAN MD 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PAN MPS SYP 1X",
+   "pack": "1 × 70 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PAN-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PAN-D CAP 1X",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUMO COLD DROP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUMO COLD SYP 1X",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUMO COLD TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUMO L DROP 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUMO TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SWICH",
+   "pack": "50 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ALK001",
    "name": "TAXIM 1GM",
    "pack": "1 g",
    "mrp": null,
    "composition": "CEFOTAXIME"
+  },
+  {
+   "code": "",
+   "name": "TAXIM O 200MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TAXIM-1GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TAXIM-250 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TAXIM-500 INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TAXIM-O DROP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TAXIMAX-1500 1 V",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TOFE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TOFE-11 ER TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "UPRISE -D3 60K SYP 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "UPRISE D3 60K",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "UPRISE D3 DROP 1 *",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "UPRISE D3 SYP 100ML 1*",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "UPRISE D3 SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "URSOKEM PLUS TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "XONE",
+   "pack": "1 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "XONE 250MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "XONE 500MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCEF -CV 500 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCEF 250 TAB 1*",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCEF 500TAB 1*",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCEF CV",
+   "pack": "250 mg",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

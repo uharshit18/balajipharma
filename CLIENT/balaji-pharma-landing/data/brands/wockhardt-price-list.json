@@ -61,6 +61,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SPASMO-PROXYVON FORT1 X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "WOCK25003",
    "name": "SPASMOFIRST TAB",
    "pack": "1 × 10 tab",
@@ -82,5 +89,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

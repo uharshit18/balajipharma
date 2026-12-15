@@ -1,0 +1,79 @@
+{
+ "slug": "treatmed-pharmaceuticals-price-list",
+ "name": "Treatmed Pharmaceuticals",
+ "sheetName": "Treatmed Pharmaceuticals",
+ "aliases": [],
+ "products": [
+  {
+   "code": "TREATPH001",
+   "name": "BACTIMUP 10GM",
+   "pack": "1 × 10 g",
+   "mrp": 180,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH002",
+   "name": "DEZATREAT TAB",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH004",
+   "name": "DUMED OINTMENT 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH003",
+   "name": "DUMED TAB",
+   "pack": "1 × 10",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH005",
+   "name": "ESOGERD CAP.",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH006",
+   "name": "HEALMED TAB",
+   "pack": "1 × 10",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH007",
+   "name": "MEDNERGY TAB",
+   "pack": "1 × 10",
+   "mrp": 140,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH008",
+   "name": "PAINFIX ASP TAB",
+   "pack": "1 × 10",
+   "mrp": 120,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH009",
+   "name": "TREATBON TAB",
+   "pack": "1 × 15",
+   "mrp": 195,
+   "composition": ""
+  },
+  {
+   "code": "TREATPH010",
+   "name": "TREATJOINT",
+   "pack": "1 × 10",
+   "mrp": 340,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

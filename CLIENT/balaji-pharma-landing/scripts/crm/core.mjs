@@ -28,10 +28,11 @@ export const serialise = (obj) => (typeof obj === 'string' ? obj : `${JSON.strin
  * @param productsRows  parsed products export
  * @param stockRows     parsed stock export
  * @param previous      previous manifest ({ brands: { slug: { hash, updatedAt, ... } } }) or null
+ * @param sheet         data/sheet-products.json ({ slug: { codes, items } }) or null: the owner's sheet, always listed
  * @param now           ISO time stamped on brands whose public data changed
  * @param syncedAt      ISO time of the CRM export (stock file time), stored with private data
  */
-export function buildCatalog({ config, productsRows, stockRows, previous, now, syncedAt }) {
+export function buildCatalog({ config, productsRows, stockRows, previous, now, syncedAt, sheet = null }) {
     const col = config.columns;
     const excluded = new Set(config.excludeCompanies || []);
     const brandOf = new Map();
@@ -40,7 +41,12 @@ export function buildCatalog({ config, productsRows, stockRows, previous, now, s
     const stock = new Map(stockRows.map((r) => [String(r[col.stockCode]).trim(), num(r[col.stockQty])]));
 
     const prevBrands = previous?.brands || {};
+    // Listed for good: what the page listed before, plus every code the owner's sheet puts on it.
     const listedBefore = new Map(Object.entries(prevBrands).map(([slug, b]) => [slug, new Set(b.codes || [])]));
+    for (const [slug, s] of Object.entries(sheet || {})) {
+        const set = listedBefore.get(slug) || listedBefore.set(slug, new Set()).get(slug);
+        for (const code of s.codes) set.add(code);
+    }
 
     const groups = {}; // slug -> public products
     const companies = {}; // companyCode -> { name, total, active, withStock, listed, samples }
@@ -93,12 +99,18 @@ export function buildCatalog({ config, productsRows, stockRows, previous, now, s
             if (prevBrands[slug]) manifest.brands[slug] = prevBrands[slug];
             continue;
         }
-        const products = (groups[slug] || []).sort(byName);
+        // Sheet rows with no CRM code: listed by name, no price (skipped when the CRM already lists that name here).
+        const norm = (s) => s.toUpperCase().replace(/[^A-Z0-9]/g, '');
+        const crmNames = new Set((groups[slug] || []).map((p) => norm(p.name)));
+        const sheetOnly = (sheet?.[slug]?.items || [])
+            .filter(([name]) => !crmNames.has(norm(name)))
+            .map(([name, pack]) => ({ code: '', name, pack, mrp: null, composition: '' }));
+        const products = [...(groups[slug] || []), ...sheetOnly].sort(byName);
         const content = { slug, name: b.name, sheetName: b.sheetName || b.name, aliases: b.aliases || [], products };
         const hash = sha1(content);
         const prev = prevBrands[slug];
         const updatedAt = prev && prev.hash === hash ? prev.updatedAt : now;
-        manifest.brands[slug] = { name: b.name, count: products.length, hash, updatedAt, codes: products.map((p) => p.code).sort() };
+        manifest.brands[slug] = { name: b.name, count: products.length, hash, updatedAt, codes: products.map((p) => p.code).filter(Boolean).sort() };
         if (!prev || prev.hash !== hash) {
             changed.push(slug);
             files[`${slug}.json`] = { ...content, updatedAt };

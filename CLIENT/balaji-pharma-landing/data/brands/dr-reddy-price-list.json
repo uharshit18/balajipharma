@@ -5,6 +5,20 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "ACE-PROXYVON CR TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ACE-PROXYVON TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L014",
    "name": "ACEBROBID 100MG",
    "pack": "1 × 10",
@@ -54,10 +68,24 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ATARAX ANTI-ITCH LOT 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UCB004",
    "name": "ATARAX DROP",
    "pack": "15 ml",
    "mrp": 95.12,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ATARAX DROP 1X",
+   "pack": "15 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -71,6 +99,27 @@
    "code": "UCB003",
    "name": "ATARAX SYP",
    "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ATARAX SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ATARAX-10MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ATARAX-25 MG TAB",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -96,6 +145,20 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "BROZEDEX SF 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "BROZEDEX SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L044",
    "name": "CEFIWOK-100 DT",
    "pack": "1 × 10",
@@ -117,10 +180,38 @@
    "composition": "CEFIXIME"
   },
   {
+   "code": "",
+   "name": "CHEERIO GEL PASTE 1X",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L043",
    "name": "CIPROLET N 500 TAB",
    "pack": "1 × 10",
    "mrp": 44.63,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLAMP-SYP 1 *",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLOHEX ADS 80ML 1 *",
+   "pack": "80 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CLOHEX-m/w 1X",
+   "pack": "1 × 50 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -148,6 +239,20 @@
    "code": "UCB018",
    "name": "DILIGAN TAB",
    "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DOLOGEL CT 1X",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DOLOGEL LIQU. 1X",
+   "pack": "15 g",
    "mrp": null,
    "composition": ""
   },
@@ -187,6 +292,20 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ECONORM CAP",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ECONORM POW 1X",
+   "pack": "765 mg",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CNM89765",
    "name": "FLUERMA 150",
    "pack": "1 × 1",
@@ -208,6 +327,20 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "KETOROL INJ. 1X",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KETOROL-DT",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L024",
    "name": "LEVORAC-500MG TAB",
    "pack": "1 × 10",
@@ -215,9 +348,58 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "LIBOTRYP TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LIBOTRYP-DS",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "METROHEX PLUS GEL 1 *",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UCB006",
    "name": "MISTABRON INJ",
    "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MOREASE TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUOUT SYP 1 *",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUOUT XL 1 *",
+   "pack": "238 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MUOUT+ 1 *",
+   "pack": "1 × 19 g",
    "mrp": null,
    "composition": ""
   },
@@ -274,6 +456,13 @@
    "code": "DR L006",
    "name": "NISE -AP TAB",
    "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NISE 100 TAB",
+   "pack": "1 × 15",
    "mrp": null,
    "composition": ""
   },
@@ -355,6 +544,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "OMEZ DSR+",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L036",
    "name": "OMEZ FAST REGULAR",
    "pack": "15 g",
@@ -372,6 +568,20 @@
    "code": "DR L053",
    "name": "OMEZ LAX L SYP 200ML",
    "pack": "1 × 200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMEZ-20 CAP",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OMEZ-INSTA 1X",
+   "pack": "5 g",
    "mrp": null,
    "composition": ""
   },
@@ -446,6 +656,27 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "RAZO D CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "RAZO-20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "RAZO-L 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L015",
    "name": "REBALANZ ORS APPLE",
    "pack": "1 × 200",
@@ -481,6 +712,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "RESWAS SYP 1X",
+   "pack": "1 × 20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DRLRIF",
    "name": "RIFNIMX-200",
    "pack": "1 × 10",
@@ -488,10 +726,73 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SENQUAL-F FAST RELIE 1 *",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SENQUAL-F NEW 1 *",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GP11",
    "name": "SENQUEL F 100 GM PASTE",
    "pack": "100 g",
    "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SENQUEL F 50GM 1X",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SENQUEL-AD M/W 100ML 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SENQUEL-AD M/W 200ML 1X",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "STOLIN 1 *",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "STOLIN GUM P. 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "STOLIN R ACTIVE 1 *",
+   "pack": "70 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "STOLIN R ACTIVE 120g 1 *",
+   "pack": "1 × 20 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -565,6 +866,27 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TRYPTOMER-10 MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "TRYPTOMER-25 MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VANTEJ PASTE 50GM 1X",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "DR L022",
    "name": "VELOCIT TEST DEVICE",
    "pack": "1 one",
@@ -614,6 +936,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "XYZAL M SYP 1*",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "UCB014",
    "name": "XYZAL SYP",
    "pack": "60 ml",
@@ -624,6 +953,20 @@
    "code": "UCB013",
    "name": "XYZAL TAB",
    "pack": "10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "XYZAL-5mg TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "XYZAL-M TAB 1 *",
+   "pack": "15 tab",
    "mrp": null,
    "composition": ""
   },
@@ -642,10 +985,24 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ZEDEX SF 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "ZDD",
    "name": "ZEDEX SYP 100ML",
    "pack": "1 × 100 ml",
    "mrp": 197.48,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZEDEX SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -705,5 +1062,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

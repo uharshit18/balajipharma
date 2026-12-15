@@ -362,6 +362,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DICLOTAL 3ML 1X",
+   "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BLC87",
    "name": "DICLOTAL AQ INJ",
    "pack": "1 ml",
@@ -401,6 +408,13 @@
    "name": "DICLOTAL SPAS INJ 2ML",
    "pack": "1 × 2 ml",
    "mrp": 20,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DICLOTAL-AQ-INJ. 0",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -880,6 +894,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "MEFTAL SPAS SUSP 1 *",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BLC057",
    "name": "MEFTAL SPAS SYP",
    "pack": "1 × 30 ml",
@@ -1265,6 +1286,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "TUSQ-DX SYP 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "BLC023",
    "name": "TUSQ-DX-SYP.",
    "pack": "1 × 100 ml",
@@ -1370,5 +1398,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

@@ -6,7 +6,7 @@ Prepared for the owner's decision. Two independent reviews checked this work: a 
 - **How products are matched:** by **CRM product code**. The sheet has a ProductCode column, so each coded row points at one exact CRM product. 7,736 rows have a code, and every one exists in the CRM. 481 rows have no code.
 - **"Active"** means the CRM has stock, an MRP or a trade rate for the product.
 
-## What changed on the website (already done, not pushed)
+## What changed on the website (first round, before your decisions)
 
 1. **Only allowed companies are shown.** Before, 18 CRM companies that are not in your sheet were searchable on the site (74 products: Magnix, Treatmed, Wyeth and others in List 2b). They are now hidden until you decide.
 2. **Every coded product in your sheet is on its brand page.**
@@ -22,62 +22,30 @@ Prepared for the owner's decision. Two independent reviews checked this work: a 
    - **Waiting for a decision**: any other company, e.g. a new one in the CRM. It is hidden and listed in the log with example products and, when its name starts like a brand you serve, the brand it probably belongs to ("Looks like").
    The office sync agent commits that log with the data, so you can read it on GitHub after each update.
 
-## Decisions I need from you
+## Your decisions (15 Dec 2026) - applied
 
-**D1. New companies (List 2b): add as new brands, or not served?** Our pharma analyst classed these 14 as independent companies: Magnix, Treatmed, Alfa Biomed, Egregore, Scot Derma, Kovex, Rolson, Salvus, Avitude, Aurel Biolife, Transede, Raulette, Olestra, Aavighna. For each one you add, I create a new brand page.
-
-**D2. Companies the analyst says belong to brands you already have:**
-- Wyeth (Wysolone, Ovral) → **Pfizer** (Wyeth India merged into Pfizer in 2014)
-- Zuventus → **Emcure** (an Emcure subsidiary)
-- Cosme Medicare → a new brand, together with the other Cosme/CFL codes
-- the nameless code SGL → not served
-
-**D3. Indoco Remedies Generic (55 products, 54 in stock): show under Indoco, make it a new brand, or not served?** It is hidden now. The other divisions in List 2a stay merged, because each is the company named by its sheet tab or a clear division of it.
-- **Tablets India:** the name matches your TABLET-INDIA tab, but its 10 products (Astymin, Ecoviva) differ from the one product in the tab (Bifilac).
-- **Lupin Genrices:** matches only 1 of the 7 rows in your LUPIN tab.
-
-Tell me if either of these is wrong.
-
-**D4. Groupings in your own sheet that look wrong.** Apart from Sundyota (4 in stock), none of these products has stock or a price today. They are still listed, without a price, on these pages:
-
-| Division | Your sheet puts it under | Analyst says |
+| Question | Your answer | What the site does now |
 |---|---|---|
-| Discovery Mankind (46 products) | Bestochem | Mankind |
-| Elder Pharmaceutical (2) | Wallace | Torrent (Elder's brands went to Torrent in 2014) |
-| Martin and Harris (7) | Martyn | an unrelated company (look-alike name) |
-| Cachet Pharmaceutical Intiva (14) | Solderma | Cachet |
-| Sundyota Numandis (6, 4 in stock) | Coman | an independent company |
+| Wyeth | Under Pfizer | Wyeth's active products are on the Pfizer page |
+| Zuventus | Own brand | New page: Zuventus Healthcare |
+| Indoco Remedies Generic | Own brand | New page: Indoco Remedies Generic (54 products) |
+| Sheet products with no CRM code | Show by name, no price | 318 listed by name (329 uncoded rows; 11 already appear under the same name from the CRM). MRP shows "On request"; logged-in retailers see "Ask for availability" |
+| Discovery Mankind | Under Mankind | Moved from Bestochem to Mankind |
+| Elder Pharmaceutical | Not Torrent; hide | Hidden (not allowed) |
+| Cachet Intiva | Division of Cachet | Moved from Solderma to Cachet |
+| Martin & Harris | Hide | Hidden (not allowed) |
+| Sundyota Numandis | New brand | New page: Sundyota Numandis (moved out of Coman) |
+| New brands you serve | Magnix, Treatmed, Alfa Biomed, Egregore, Scot Derma, Kovex, Rolson, Avitude, Aurel Biolife | A new page for each |
+| Not served | Salvus, Transede, Raulette, Olestra, Aavighna, Cosme (all Cosme/CFL codes) | Hidden (not allowed) |
+| Torrent | Two groups: Torrent Pharma and Torrent Generic Division | "Torrent" tab page renamed **Torrent Generic Division** (CRM: Torrent Pharma Gen Div). "Torrent Pharma" tab page renamed **Torrent Pharma** (Unichem + Torrent Pharmaceutical) |
+| J.B Chemicals | Two groups, keep both | Unchanged: J B Chemicals Pvt Ltd and J B Chemicals |
+| Duplicate pages | Merge the others | **PIL** = PIL + Radical + Psycotropics; **Ind-Swift Laboratories** = Ind + Indswift; **GlaxoSmithKline** = GSK + Glaxo. The old addresses redirect (301) to the merged page |
 
-The analyst also noted that many "coman" products (Blumox, Tusq, Extacef) are Blue Cross brands, so please confirm "Coman" is a company you serve as its own brand.
+**Result:** 140 brand pages (132 - 4 merged + 12 new). 81 CRM companies wait for a decision; they are hidden and only one (a nameless code, SGL) has any activity. All of them are listed in `data/brands/_import-log.md`.
 
-**D5. Sheet products with no CRM code: show them?**
-- **What they are:** 324 rows in brands the CRM still carries have no ProductCode in your sheet. The site cannot link them to a CRM product, so they are **not on the website**.
-- **Where they are:**
+**New brands show only products with stock, an MRP or a rate.** For example, Zuventus shows 1 of its 25 CRM products. More appear automatically as they become active.
 
-| Brand | Rows with no code | Rows in the tab | Products on the site |
-|---|---|---|---|
-| Alkem | 51 | 53 | 1 |
-| Dr Reddy | 51 | 134 | 100 |
-| KLM | 41 | 41 | 14 |
-| FDC | 32 | 37 | 5 |
-| Aristo | 29 | 216 | 183 |
-| Glenmark | 15 | 538 | 475 |
-| Indoco | 11 | 41 | 28 |
-| Pfizer | 9 | 30 | 19 |
-
-- **Why they are missing:** our data engineer matched only 68 of them to a CRM product by name, so most look discontinued.
-- **Option a:** list them by name with the sheet's MRP and an "ask for availability" note, as the old site did. I recommend this for brands where the CRM has almost nothing, such as Alkem and FDC.
-- **Option b:** leave them off, since your billing system no longer carries them.
-- **Option c:** your team adds the codes in the sheet, and I re-run the import.
-
-**D6. Optional, later: duplicate brand pages for one parent company.** Examples:
-- Torrent + Torrent Pharma (Unichem)
-- J.B Chemicals ×2
-- PIL + Radical + Psycotropics
-- Ind + Indswift
-- Glaxo + GlaxoSmithKline
-
-Merging them keeps both URLs (the old one redirects). Tell me if you want it.
+**Keeping the sheet as the reference:** `npm run crm:sheet` re-reads your Google Sheet into `data/sheet-products.json`. Every CRM update then keeps those products on their pages. Run it after you change the sheet, for example after adding missing product codes.
 
 ## List 1 - Brands in the sheet (132) and the CRM divisions under each
 

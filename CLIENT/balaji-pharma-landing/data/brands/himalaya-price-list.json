@@ -40,6 +40,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "CYSTONE FORTE TAB",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HML073",
    "name": "CYSTONE SYP.",
    "pack": "100 ml",
@@ -71,6 +78,13 @@
    "code": "HML051",
    "name": "DIAREX TAB.",
    "pack": "30TAB.",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "EVECARE SYP 1X",
+   "pack": "200 ml",
    "mrp": null,
    "composition": ""
   },
@@ -159,6 +173,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "KOFLET 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HML043",
    "name": "KOFLET LOZ.TAB.",
    "pack": "1 × 10",
@@ -180,6 +201,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "LIV 52",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "HML059",
    "name": "LIV 52 DS SYP 200ML",
    "pack": "",
@@ -190,6 +218,13 @@
    "code": "HML142",
    "name": "LIV 52 SYP 100ML",
    "pack": "100",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LIV-52 100ML 1X",
+   "pack": "100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -274,6 +309,13 @@
    "code": "HML038",
    "name": "OPTHACARE-DROPS.",
    "pack": "1 × 10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PILEX FORT OINT 0",
+   "pack": "",
    "mrp": null,
    "composition": ""
   },
@@ -390,5 +432,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

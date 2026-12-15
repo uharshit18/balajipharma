@@ -61,6 +61,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DEXORANGE-CAP",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL10",
    "name": "DIAVIT CAPSULE",
    "pack": "10 cap",
@@ -180,6 +187,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "GRILINCTUS BM EXP. 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL03",
    "name": "GRILINCTUS BM SYRUP",
    "pack": "100 ml",
@@ -190,6 +204,13 @@
    "code": "FIL25",
    "name": "GRILINCTUS BM TABLET",
    "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "GRILINCTUS DX SYP 1 *",
+   "pack": "100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -348,6 +369,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SORBILINE 100 ML 1X",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FIL02",
    "name": "SORBILINE SYRUP",
    "pack": "200 ml",
@@ -411,5 +439,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

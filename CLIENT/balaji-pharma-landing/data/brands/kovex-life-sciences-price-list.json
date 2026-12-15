@@ -1,0 +1,51 @@
+{
+ "slug": "kovex-life-sciences-price-list",
+ "name": "Kovex Life Sciences",
+ "sheetName": "Kovex Life Sciences",
+ "aliases": [],
+ "products": [
+  {
+   "code": "NEWKOVE002",
+   "name": "CERVIFINE",
+   "pack": "1 × 10",
+   "mrp": 360,
+   "composition": ""
+  },
+  {
+   "code": "NEWKOVE003",
+   "name": "KO-ENDO",
+   "pack": "1 × 10",
+   "mrp": 250,
+   "composition": ""
+  },
+  {
+   "code": "NEWKOVE004",
+   "name": "KOFERT-GOLD",
+   "pack": "1 × 10",
+   "mrp": 110,
+   "composition": ""
+  },
+  {
+   "code": "NEWKOVE001",
+   "name": "MET-OVEX",
+   "pack": "1 × 10",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
+   "code": "NEWKOVE007",
+   "name": "MIFIBRO-25",
+   "pack": "1 × 10",
+   "mrp": 515.63,
+   "composition": ""
+  },
+  {
+   "code": "NEWKOVE006",
+   "name": "OXFERT-RV",
+   "pack": "1 × 10",
+   "mrp": 780,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

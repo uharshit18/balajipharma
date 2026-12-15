@@ -317,7 +317,9 @@ const BrandPriceList: React.FC = () => {
                                                 <td className="px-3 md:px-4 py-2.5 align-middle hidden md:table-cell text-sm text-muted whitespace-nowrap">{product.packing}</td>
                                                 {canSeeTrade && (
                                                     <td className="px-3 md:px-4 py-2.5 align-middle">
-                                                        {!feed ? (
+                                                        {!product.productCode && !view?.legacy ? (
+                                                            <span className="text-xs text-muted">Ask for availability</span>
+                                                        ) : !feed ? (
                                                             <span className="text-sm text-slate-400">—</span>
                                                         ) : (
                                                             <span className={`inline-block text-xs px-2 py-1 rounded-control font-medium whitespace-nowrap ${out ? 'bg-red-50 text-red-700' : 'bg-teal-50 text-teal-800'}`}>

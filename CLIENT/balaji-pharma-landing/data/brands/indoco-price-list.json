@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "ATM 200 SYP 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "INDCM01",
    "name": "ATM XL 200SYP",
    "pack": "1 × 30 ml",
@@ -61,6 +68,20 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "CITAL SF SYP 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CYCLOPAM DROP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IND01",
    "name": "CYCLOPAM DROPS",
    "pack": "1 × 10 ml",
@@ -79,6 +100,13 @@
    "name": "CYCLOPAM SYP 60ML",
    "pack": "1 × 30",
    "mrp": 101.5,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CYCLOPAM SYP. 1X",
+   "pack": "30 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -110,9 +138,23 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "FEBREX PLUS DROP 1X",
+   "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "INDC003",
    "name": "FEBREX PLUS DROPS",
    "pack": "15 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FEBREX PLUS DS SYP 1X",
+   "pack": "60 ml",
    "mrp": null,
    "composition": ""
   },
@@ -121,6 +163,13 @@
    "name": "FEBREX PLUS SYP",
    "pack": "60 ml",
    "mrp": 115.5,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FEBREX-PLUS SYP 1X",
+   "pack": "60 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -173,6 +222,27 @@
    "composition": "CEFPODOXIME"
   },
   {
+   "code": "",
+   "name": "OXIPOD 100 D. SYP 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OXIPOD 50 SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OXIPOD DROPS 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "INDCV",
    "name": "SEVELATUM-400 TAB",
    "pack": "1 × 10",
@@ -201,5 +271,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "CCT002",
+   "name": "ATB INJ 25MG",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CIL128",
    "name": "CACEF CV 100MG SYP",
    "pack": "30 ml",
@@ -47,9 +54,23 @@
    "composition": "CEFPODOXIME"
   },
   {
+   "code": "CCT06",
+   "name": "CACHCILLIN -TZ 4.5GM",
+   "pack": "1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CIL133",
    "name": "CACHLAX POWDER",
    "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT05",
+   "name": "CACHPAR IV",
+   "pack": "1 × 100 ml",
    "mrp": null,
    "composition": ""
   },
@@ -71,6 +92,34 @@
    "code": "CIL015",
    "name": "CADBE TABLET  FOOD",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT13",
+   "name": "CALIGNO JELLY 30GM",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT07",
+   "name": "CAPRITAZ 1.125 GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT08",
+   "name": "CAPRITAZ 2.25 GM INJ",
+   "pack": "1 ial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT04",
+   "name": "CAPRITAZ 4.5 GM INJ",
+   "pack": "1 vial",
    "mrp": null,
    "composition": ""
   },
@@ -124,6 +173,20 @@
    "composition": ""
   },
   {
+   "code": "CCT14",
+   "name": "CLAVACE 625MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT09",
+   "name": "CLAVCE 1.2 GM INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "CIL175",
    "name": "COMBILOX-CV 625MG",
    "pack": "1 × 10",
@@ -155,6 +218,13 @@
    "code": "CIL108",
    "name": "CRYSTACAL SYP",
    "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT001",
+   "name": "DIANORA INJ",
+   "pack": "2 ml",
    "mrp": null,
    "composition": ""
   },
@@ -191,6 +261,20 @@
    "name": "EMITINO TAB",
    "pack": "1 × 6 tab",
    "mrp": 55.15,
+   "composition": ""
+  },
+  {
+   "code": "CCT11",
+   "name": "EMITIVA 4ML INJ",
+   "pack": "1 vial",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "CCT10",
+   "name": "EMITIVA INJ 2ML",
+   "pack": "1 vial",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -254,6 +338,13 @@
    "name": "I-UP SUSP.",
    "pack": "1 × 200 ml",
    "mrp": 192,
+   "composition": ""
+  },
+  {
+   "code": "CCT003",
+   "name": "INTIFOL INJ",
+   "pack": "20 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -380,6 +471,13 @@
    "name": "LYSOFLAM TAB",
    "pack": "10 × 10",
    "mrp": 172,
+   "composition": ""
+  },
+  {
+   "code": "CCT12",
+   "name": "MERITOVA 125MG INJ",
+   "pack": "1 vial",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -838,5 +936,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

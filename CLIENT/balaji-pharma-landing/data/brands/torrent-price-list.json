@@ -1,6 +1,6 @@
 {
  "slug": "torrent-price-list",
- "name": "Torrent Pharma",
+ "name": "Torrent Generic Division",
  "sheetName": "Torrent",
  "aliases": [],
  "products": [
@@ -229,13 +229,6 @@
    "composition": ""
   },
   {
-   "code": "TRNT5",
-   "name": "DEPLATT CV CAP",
-   "pack": "1 × 10 cap",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "TORENT006",
    "name": "DICLOGESIC GEL",
    "pack": "1 × 30 g",
@@ -268,20 +261,6 @@
    "name": "DOMSTAL-RD  CAP",
    "pack": "1 × 15 cap",
    "mrp": 116.39,
-   "composition": ""
-  },
-  {
-   "code": "TRNT",
-   "name": "DROXYL-250 TAB.",
-   "pack": "1 × 10",
-   "mrp": 58.87,
-   "composition": ""
-  },
-  {
-   "code": "TRNT1",
-   "name": "DROXYL-500 TAB.",
-   "pack": "1 × 10",
-   "mrp": null,
    "composition": ""
   },
   {
@@ -383,6 +362,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "LEVAZEO TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "TORENT128",
    "name": "LEZYNCET M SUSU 30ML",
    "pack": "1 × 30 ml",
@@ -394,6 +380,27 @@
    "name": "LOFECTION LB CAP",
    "pack": "1 × 10",
    "mrp": 110.63,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LOSAR-25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LOSAR-50",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LOSAR-A",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -436,6 +443,20 @@
    "name": "MUCOVISC TAB",
    "pack": "1 × 10",
    "mrp": 298.55,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEXPRO RD 20",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEXPRO RD 40",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -499,13 +520,6 @@
    "name": "OFLOXIBACT OZ TAB",
    "pack": "1 × 10",
    "mrp": 161.73,
-   "composition": ""
-  },
-  {
-   "code": "TRNT4",
-   "name": "OLSAR 10 TAB",
-   "pack": "1",
-   "mrp": null,
    "composition": ""
   },
   {
@@ -614,9 +628,16 @@
    "composition": ""
   },
   {
-   "code": "TRNT2",
-   "name": "RANITIN INJ. 2 ML",
-   "pack": "2 ml",
+   "code": "",
+   "name": "SHELCAL HD TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SHELCAL-500",
+   "pack": "1 × 15",
    "mrp": null,
    "composition": ""
   },
@@ -1118,5 +1139,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

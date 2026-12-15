@@ -1,0 +1,79 @@
+{
+ "slug": "magnix-healthcare-price-list",
+ "name": "Magnix Healthcare",
+ "sheetName": "Magnix Healthcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "MAGNIX001",
+   "name": "GLOYIS FACEWASH 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 399,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX002",
+   "name": "GLOYIS SUNSCREEN 75ML",
+   "pack": "1 × 75 ml",
+   "mrp": 499,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX003",
+   "name": "GLOYIS ULTRA CREAM 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 399,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX010",
+   "name": "GLOYIS-TX TAB",
+   "pack": "1 × 10",
+   "mrp": 249,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX004",
+   "name": "MAG-DSR",
+   "pack": "1 × 10",
+   "mrp": 120.96,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX005",
+   "name": "MAGLULY CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX006",
+   "name": "MAGNITRA-200",
+   "pack": "1 × 10",
+   "mrp": 225,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX007",
+   "name": "MAGNIX HC TAB",
+   "pack": "1 × 10",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX008",
+   "name": "NIXOWIN LB",
+   "pack": "1 × 10",
+   "mrp": 128,
+   "composition": ""
+  },
+  {
+   "code": "MAGNIX009",
+   "name": "URTINIX TABS",
+   "pack": "1 × 10",
+   "mrp": 130,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

@@ -11,6 +11,7 @@
     "crm:sync": "node scripts/crm/sync.mjs",
     "test:crm": "node --test scripts/crm/",
     "crm:snapshot": "node scripts/crm/snapshot.mjs",
+    "crm:sheet": "node scripts/crm/sheet-products.mjs",
     "auth:migrate": "node scripts/auth-migrate.mjs",
     "test:ui": "playwright test",
     "serve:dist": "node scripts/serve-dist.mjs",

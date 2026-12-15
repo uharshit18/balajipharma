@@ -1,0 +1,65 @@
+{
+ "slug": "egregore-healthcare-price-list",
+ "name": "Egregore Healthcare",
+ "sheetName": "Egregore Healthcare",
+ "aliases": [],
+ "products": [
+  {
+   "code": "EGREG008",
+   "name": "HD LITE CLEANSER 75ML",
+   "pack": "1 × 75 ml",
+   "mrp": 375,
+   "composition": ""
+  },
+  {
+   "code": "EGREG005",
+   "name": "HD LITE SUNSCREEN 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 690,
+   "composition": ""
+  },
+  {
+   "code": "EGREG004",
+   "name": "HD SOFT MOSURITERS",
+   "pack": "1 × 50 g",
+   "mrp": 378.17,
+   "composition": ""
+  },
+  {
+   "code": "EGREG001",
+   "name": "LIZAMONT TAB",
+   "pack": "1 × 10",
+   "mrp": 135,
+   "composition": ""
+  },
+  {
+   "code": "EGREG007",
+   "name": "LIZARET-20TAB",
+   "pack": "1 × 10",
+   "mrp": 240,
+   "composition": ""
+  },
+  {
+   "code": "EGREG009",
+   "name": "MILCIUM -ACTIVE TAB",
+   "pack": "1 × 15",
+   "mrp": 359,
+   "composition": ""
+  },
+  {
+   "code": "EGREG006",
+   "name": "MILCIUM TAB",
+   "pack": "1-10",
+   "mrp": 52.5,
+   "composition": ""
+  },
+  {
+   "code": "EGREG002",
+   "name": "NUMOIST LOTION",
+   "pack": "1 × 100 g",
+   "mrp": 260,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

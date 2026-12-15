@@ -35,6 +35,48 @@
    "composition": ""
   },
   {
+   "code": "PIL46",
+   "name": "ALZEX 0.25 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "PIL47",
+   "name": "ALZEX 0.5 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "PIL51",
+   "name": "ALZEX FORTE TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "PIL50",
+   "name": "ALZEX PLUS TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "PIL48",
+   "name": "ALZEX SR 0.5 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
+   "code": "PIL49",
+   "name": "ALZEX SR 1 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": "ALPRAZOLAM"
+  },
+  {
    "code": "PIL29",
    "name": "BAKNIL TAB",
    "pack": "10 tab",
@@ -49,8 +91,78 @@
    "composition": ""
   },
   {
+   "code": "PIL52",
+   "name": "CETRIM LOTION",
+   "pack": "80 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL53",
+   "name": "CETRIM SOAP",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PIL30",
    "name": "CINADIL SR TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL55",
+   "name": "CTZ PLUS TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL54",
+   "name": "CTZ TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL56",
+   "name": "DANDRUFF PLUS LOTION",
+   "pack": "60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL04",
+   "name": "DELSONE 10 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL58",
+   "name": "DELSONE 20 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL59",
+   "name": "DELSONE 30 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL60",
+   "name": "DELSONE 40 TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL57",
+   "name": "DELSONE 5 TAB",
    "pack": "10 tab",
    "mrp": null,
    "composition": ""
@@ -70,9 +182,44 @@
    "composition": ""
   },
   {
+   "code": "PIL61",
+   "name": "DERMOSOL SOAP",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL63",
+   "name": "DEXODIL SR TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL62",
+   "name": "DEXODIL TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PIL33",
    "name": "DIABEVIT CAPSULE",
    "pack": "15 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL64",
+   "name": "ENDOCIN SR CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL65",
+   "name": "FIBROPIL POWDER",
+   "pack": "75 g",
    "mrp": null,
    "composition": ""
   },
@@ -147,6 +294,27 @@
    "composition": ""
   },
   {
+   "code": "PIL66",
+   "name": "MOBIJOINT TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL67",
+   "name": "MULTIZAC CAP",
+   "pack": "10 cap",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL68",
+   "name": "NIMODEX TABLET",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PIL41",
    "name": "ORTHODEX FORTE TAB",
    "pack": "10 tab",
@@ -182,6 +350,13 @@
    "composition": ""
   },
   {
+   "code": "PIL69",
+   "name": "PENTAPIL D TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PIL3",
    "name": "PILCEF SB 1.5 GM",
    "pack": "1 vial",
@@ -199,6 +374,20 @@
    "code": "PIL062",
    "name": "RADIMETIN 625 TAB",
    "pack": "6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL70",
+   "name": "SCABEST LOTION",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL06",
+   "name": "SCABEST SOAP",
+   "pack": "75 g",
    "mrp": null,
    "composition": ""
   },
@@ -224,6 +413,34 @@
    "composition": ""
   },
   {
+   "code": "PIL71",
+   "name": "SKINVIT TABLET",
+   "pack": "15 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL72",
+   "name": "SUN SHEILD-15 LOTION",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL73",
+   "name": "TARSYL LOTION",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL74",
+   "name": "TOPSPAS TAB",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "PIL670",
    "name": "VOLFLAM 1ML INJ",
    "pack": "1 ml",
@@ -234,6 +451,13 @@
    "code": "PIL061",
    "name": "VOLFLAM INJ",
    "pack": "3 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "PIL75",
+   "name": "VOLFLAM MR TAB",
+   "pack": "10 tab",
    "mrp": null,
    "composition": ""
   },
@@ -287,5 +511,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

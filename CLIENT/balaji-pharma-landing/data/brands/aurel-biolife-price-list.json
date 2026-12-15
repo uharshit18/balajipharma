@@ -1,0 +1,30 @@
+{
+ "slug": "aurel-biolife-price-list",
+ "name": "Aurel Biolife",
+ "sheetName": "Aurel Biolife",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ALTFER",
+   "name": "ALTAFER-XT TAB",
+   "pack": "1 × 10",
+   "mrp": 86.25,
+   "composition": ""
+  },
+  {
+   "code": "AUR001",
+   "name": "EFROSA-500 CAP",
+   "pack": "1 × 10",
+   "mrp": 126.56,
+   "composition": ""
+  },
+  {
+   "code": "SERMIN NEW",
+   "name": "SERMON GOLD CAP",
+   "pack": "1 × 10",
+   "mrp": 155.72,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

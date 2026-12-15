@@ -12,10 +12,45 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "DESOSOFT CREAM 1 *",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "DESOSOFT LOTION",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "EBERFINE CREAM 1 *",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "EKRAN AQUA GEL",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM001",
    "name": "EKRAN AQUA GEL 50GM",
    "pack": "1 × 50 g",
    "mrp": 410,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "EKRAN LOTION 1 *",
+   "pack": "50 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -26,10 +61,66 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "HBSALIC OINT",
+   "pack": "1 × 20",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "HERPIVAL 1000 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "HERPIVAL-500 TAB",
+   "pack": "1 × 3",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KENZ CREAM 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KENZ TAB 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KLM FX-",
+   "pack": "1 × 80 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KLM KLIN AHA FACE WA 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM020",
    "name": "KLMITE CREAM",
    "pack": "1 defa",
    "mrp": 116.44,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KLMITE CREAM 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -40,10 +131,31 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "KLMKLIN F/W 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM004",
    "name": "KOJITIN EMULGEL",
    "pack": "1 × 1",
    "mrp": 315,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "KOJITIN EMULGEL 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "LULIZOL CREAM 30GM 1*",
+   "pack": "30 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -54,10 +166,45 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "MFSONE CREAM 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM025",
    "name": "NADITREAT CREAM 10GM",
    "pack": "1 × 10 g",
    "mrp": 135.94,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NADITRET PLUS CREAM 1 *",
+   "pack": "10 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NERVILIFT NT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEVLON CREAM 1 *",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEVLON CREAM 50GM 1 *",
+   "pack": "50 g",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -68,10 +215,31 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "NEVLON lotion 1 *",
+   "pack": "100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM007",
    "name": "NEVLON MAX CREAM",
    "pack": "1",
    "mrp": 332.81,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEVLON MAX CREAM 150 1 *",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NEVSOFT CLEANSING 0",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -82,10 +250,66 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "NIOCLEAN AD GEL 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOCLEAN GEL 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOFINE TAB 0",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOSALIC 3 lotion 1 *",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOSALIC-",
+   "pack": "6 oint",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOSOL F CREAM 20GM 1 *",
+   "pack": "20 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "NIOSOL-F CREAM 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM009",
    "name": "ONITRAZ CAP",
    "pack": "1 × 10",
    "mrp": 173.25,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ONITRAZ CAP 0",
+   "pack": "",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -96,12 +320,68 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "SEBOZIT GEL 30gm 1 *",
+   "pack": "30 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SOFIDEW CREAM 1 *",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KLM023",
    "name": "SUDIF CREAM",
    "pack": "1 defa",
    "mrp": 102.7,
    "composition": ""
+  },
+  {
+   "code": "",
+   "name": "SUDIF CREAM 1 *DEFAU",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZORITRAZ 100 CAP",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZYDIP C LOTION 50ML 1 *",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZYDIP LOTION 100ML 1 *",
+   "pack": "80 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZYDIP LOTION 50ML 1 *",
+   "pack": "50 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZYDIP-C LOTIO 1 *",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

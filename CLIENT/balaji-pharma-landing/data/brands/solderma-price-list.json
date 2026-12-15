@@ -75,13 +75,6 @@
    "composition": ""
   },
   {
-   "code": "CCT002",
-   "name": "ATB INJ 25MG",
-   "pack": "1 ml",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "SOL013",
    "name": "AZISOL 250MG TAB",
    "pack": "6",
@@ -110,20 +103,6 @@
    "composition": ""
   },
   {
-   "code": "CCT06",
-   "name": "CACHCILLIN -TZ 4.5GM",
-   "pack": "1",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT05",
-   "name": "CACHPAR IV",
-   "pack": "1 × 100 ml",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "SOL050",
    "name": "CALA CALM CALAMINE LOTION",
    "pack": "1 × 70 ml",
@@ -131,72 +110,9 @@
    "composition": ""
   },
   {
-   "code": "CCT13",
-   "name": "CALIGNO JELLY 30GM",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT07",
-   "name": "CAPRITAZ 1.125 GM INJ",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT08",
-   "name": "CAPRITAZ 2.25 GM INJ",
-   "pack": "1 ial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT04",
-   "name": "CAPRITAZ 4.5 GM INJ",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT14",
-   "name": "CLAVACE 625MG",
-   "pack": "1 × 10",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT09",
-   "name": "CLAVCE 1.2 GM INJ",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "SOL042",
    "name": "DANDEL PLUS SHAMPOO",
    "pack": "1 × 100 g",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT001",
-   "name": "DIANORA INJ",
-   "pack": "2 ml",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT11",
-   "name": "EMITIVA 4ML INJ",
-   "pack": "1 vial",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT10",
-   "name": "EMITIVA INJ 2ML",
-   "pack": "1 vial",
    "mrp": null,
    "composition": ""
   },
@@ -246,13 +162,6 @@
    "code": "SOL014",
    "name": "HYSCAB SOAP",
    "pack": "1",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT003",
-   "name": "INTIFOL INJ",
-   "pack": "20 ml",
    "mrp": null,
    "composition": ""
   },
@@ -323,13 +232,6 @@
    "code": "SOL017",
    "name": "MELASOL CREAM",
    "pack": "15 g",
-   "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "CCT12",
-   "name": "MERITOVA 125MG INJ",
-   "pack": "1 vial",
    "mrp": null,
    "composition": ""
   },
@@ -474,5 +376,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

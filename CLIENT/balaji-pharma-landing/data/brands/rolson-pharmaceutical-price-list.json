@@ -1,0 +1,37 @@
+{
+ "slug": "rolson-pharmaceutical-price-list",
+ "name": "Rolson Pharmaceutical",
+ "sheetName": "Rolson Pharmaceutical",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ROL003",
+   "name": "PREDSON 8 MG TAB",
+   "pack": "1 × 10",
+   "mrp": 75,
+   "composition": ""
+  },
+  {
+   "code": "ROL004",
+   "name": "ROLCEF 100MG TAB",
+   "pack": "1 × 10",
+   "mrp": 90,
+   "composition": ""
+  },
+  {
+   "code": "ROL001",
+   "name": "ROLFEB 40TAB",
+   "pack": "1 × 14",
+   "mrp": 140.6,
+   "composition": ""
+  },
+  {
+   "code": "ROL002",
+   "name": "ROLZOLID 600 TAB",
+   "pack": "1 × 10",
+   "mrp": 381,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

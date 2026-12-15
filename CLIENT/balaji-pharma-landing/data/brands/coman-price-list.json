@@ -1951,13 +1951,6 @@
    "composition": ""
   },
   {
-   "code": "SUN DYO004",
-   "name": "LOROX-OD TAB",
-   "pack": "1 × 10 tab",
-   "mrp": 179.06,
-   "composition": ""
-  },
-  {
    "code": "CNMLP36",
    "name": "LOX VISCOUS 2 100ML",
    "pack": "1 × 100 ml",
@@ -2553,20 +2546,6 @@
    "composition": ""
   },
   {
-   "code": "RZMD2",
-   "name": "RAMCET -D TAB",
-   "pack": "1 × 10",
-   "mrp": 128.44,
-   "composition": ""
-  },
-  {
-   "code": "RMCETD",
-   "name": "RAMCET-D JR",
-   "pack": "1 × 10",
-   "mrp": null,
-   "composition": ""
-  },
-  {
    "code": "COM07",
    "name": "RAMISTAR 2.5MG",
    "pack": "10",
@@ -2609,13 +2588,6 @@
    "composition": ""
   },
   {
-   "code": "SUN DYO001",
-   "name": "REFLORA-R SACHET",
-   "pack": "1 sac",
-   "mrp": 41.29,
-   "composition": ""
-  },
-  {
    "code": "CNM2361",
    "name": "RELENT  TAB",
    "pack": "1 × 15",
@@ -2627,13 +2599,6 @@
    "name": "REMIWIN INJ",
    "pack": "1 vial",
    "mrp": null,
-   "composition": ""
-  },
-  {
-   "code": "SUN DYO002",
-   "name": "REMUNE-AL SACHET",
-   "pack": "1 × 1",
-   "mrp": 33.81,
    "composition": ""
   },
   {
@@ -3400,5 +3365,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

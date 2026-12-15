@@ -39,7 +39,9 @@ Only the `1…` set is refreshed. It is rewritten several times a day during bus
 - `excludeCompanies` are never shown (gift items, retired groups, and divisions you chose to leave off).
 - Brands with `"companies": []` are no longer in the CRM. Their page keeps the last-known product names and shows "contact us for availability".
 
-`npm run crm:import` (on any machine that can see the share, or from `data/crm-snapshot/` when it can't) updates `data/brands/` locally and lists the CRM companies without a brand page.
+`npm run crm:import` (on any machine that can see the share, or from `data/crm-snapshot/` when it can't) updates `data/brands/` locally and writes `data/brands/_import-log.md`: which CRM companies are allowed, not allowed, or waiting for a decision (hidden).
+
+`npm run crm:sheet` re-reads the owner's Google Sheet into `data/sheet-products.json`, the base list every import keeps on the brand pages. Run it after the sheet changes.
 
 ## One-time setup
 

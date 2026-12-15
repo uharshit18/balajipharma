@@ -124,6 +124,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "METADEC-50 INJ. 1X",
+   "pack": "1 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "JP016",
    "name": "METADEC-50Mg INJ.",
    "pack": "1 × 1 ml",
@@ -159,5 +166,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

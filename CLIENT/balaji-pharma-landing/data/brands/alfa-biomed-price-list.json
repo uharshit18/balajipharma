@@ -1,0 +1,72 @@
+{
+ "slug": "alfa-biomed-price-list",
+ "name": "Alfa Biomed International",
+ "sheetName": "Alfa Biomed International",
+ "aliases": [],
+ "products": [
+  {
+   "code": "ALFABIO001",
+   "name": "ADNA-FEM TAB",
+   "pack": "1 × 10",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO002",
+   "name": "ADNA-MEN TAB",
+   "pack": "1 × 10",
+   "mrp": 210,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO008",
+   "name": "ALFAOVA TAB",
+   "pack": "1 × 10",
+   "mrp": 725,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO007",
+   "name": "HEMOID CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 220,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO003",
+   "name": "HEMOID TABLET",
+   "pack": "1 × 10",
+   "mrp": 650,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO006",
+   "name": "HEPATOSHINE TAB",
+   "pack": "1 × 10",
+   "mrp": 290,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO010",
+   "name": "LCMC TABLETS",
+   "pack": "1 × 10",
+   "mrp": 340,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO005",
+   "name": "LIGALFA TAB",
+   "pack": "1 × 10",
+   "mrp": 499,
+   "composition": ""
+  },
+  {
+   "code": "ALFABIO009",
+   "name": "OAMOVE TAB",
+   "pack": "1 × 10",
+   "mrp": 910,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

@@ -9,6 +9,7 @@ const PAGES = [
     { name: 'catalogue', path: '/wholesale-medicines-rajasthan' },
     { name: 'brand list', path: '/wholesale-medicines/pharmaceutical-brands/abbott-price-list' },
     { name: 'brand list (long)', path: '/wholesale-medicines/pharmaceutical-brands/glenmark-price-list' },
+    { name: 'brand list (sheet items)', path: '/wholesale-medicines/pharmaceutical-brands/alkem-price-list' },
     ...CITIES.map((c) => ({ name: `city ${c}`, path: `/pharma-distributor-${c}` })),
     { name: 'segment retailers', path: '/medical-distributor/pharmaceutical-wholesale-retailers' },
     { name: 'segment hospitals', path: '/medical-distributor/hospital-pharmaceutical-supply' },

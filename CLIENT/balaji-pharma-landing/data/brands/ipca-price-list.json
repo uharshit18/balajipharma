@@ -887,10 +887,24 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "PERINORM 20 ML 1*",
+   "pack": "20 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IPCA08",
    "name": "PERINORM AMP.",
    "pack": "1X2ML.",
    "mrp": 5.75,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PERINORM AMP.2ML 1X",
+   "pack": "2 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1251,9 +1265,23 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "VINICOR AM 25/5 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IPCA0141",
    "name": "VINICOR-AM50 5",
    "pack": "7",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VINICOR-XL 25TAB",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -1300,6 +1328,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "ZERODOL 100MG",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "IPCA069",
    "name": "ZERODOL MR TAB",
    "pack": "1 × 10",
@@ -1317,6 +1352,13 @@
    "code": "2D1DW",
    "name": "ZERODOL TC",
    "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZERODOL TH 8",
+   "pack": "1 × 5",
    "mrp": null,
    "composition": ""
   },
@@ -1363,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

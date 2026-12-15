@@ -63,6 +63,15 @@ test('productBrand places one product on another brand page than its division', 
     assert.deepEqual(moved.files['alpha-price-list.json'].products.map((p) => p.code), ['A001']);
 });
 
+test('the sheet keeps its products listed: dormant coded ones, and uncoded rows by name', () => {
+    const sheet = { 'alpha-price-list': { codes: ['A003'], items: [['OLD ITEM', '1 × 10'], ['product a001', '']] } };
+    const r = buildCatalog({ config, productsRows: products, stockRows: stock, previous: null, now: 'T1', syncedAt: 'T0', sheet });
+    const listed = r.files['alpha-price-list.json'].products;
+    assert.deepEqual(listed.map((p) => p.code), ['', 'A001', 'A002', 'A003'], 'dormant A003 listed; uncoded row added; name already in CRM skipped');
+    assert.deepEqual(listed[0], { code: '', name: 'OLD ITEM', pack: '1 × 10', mrp: null, composition: '' });
+    assert.ok(!r.manifest.brands['alpha-price-list'].codes.includes(''));
+});
+
 test('the old searchable-without-a-page file is removed once', () => {
     const r = run(products, { brands: {}, unassigned: { count: 1, hash: 'x', updatedAt: 'T0' } }, 'T1');
     assert.equal(r.files['_unassigned.json'], null);

@@ -113,6 +113,7 @@ async function main() {
     const config = await readRepoJson('crm.config.json');
     if (!config) throw new Error(`crm.config.json not found in ${REPO}@${BRANCH}/${APP_DIR}`);
     const previous = await readRepoJson('data/brands/_manifest.json');
+    const sheet = await readRepoJson('data/sheet-products.json');
 
     const dir = env.CRM_DIR || config.source.dir;
     const productsFile = path.join(dir, config.source.productsFile);
@@ -132,6 +133,7 @@ async function main() {
         productsRows,
         stockRows,
         previous,
+        sheet,
         now: new Date().toISOString(),
         syncedAt: fs.statSync(stockFile).mtime.toISOString(),
     });

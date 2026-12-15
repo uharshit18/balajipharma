@@ -9,6 +9,31 @@
     },
     "redirects": [
         {
+            "source": "/wholesale-medicines/pharmaceutical-brands/radical-div-of-pil-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/pil-psychotropics-india-ltd-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/radical-div-of-pil--price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/pil-psychotropics-india-ltd-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/psycotropics-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/pil-psychotropics-india-ltd-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/ind-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/indswift-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/glaxo-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/glaxosmithkline-price-list",
+            "statusCode": 301
+        },
+        {
             "source": "/:path*",
             "has": [
                 {

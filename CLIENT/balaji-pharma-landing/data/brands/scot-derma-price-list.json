@@ -1,0 +1,65 @@
+{
+ "slug": "scot-derma-price-list",
+ "name": "Scot Derma",
+ "sheetName": "Scot Derma",
+ "aliases": [],
+ "products": [
+  {
+   "code": "CURAGLOWTAB",
+   "name": "CURAGLOW TAB",
+   "pack": "1 × 10",
+   "mrp": 370,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS009",
+   "name": "CUREENCLAV 625 TAB",
+   "pack": "1 × 10",
+   "mrp": 199.5,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS007",
+   "name": "DOXYGON-LB CAP",
+   "pack": "1 × 10",
+   "mrp": 116,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS004",
+   "name": "FALLAID-F SOLUTION",
+   "pack": "1 × 60 ml",
+   "mrp": 561,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS001",
+   "name": "ITRACOT-200 CAP",
+   "pack": "1 × 10",
+   "mrp": 236,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS002",
+   "name": "LULINOX-30 CREAM 30GM",
+   "pack": "1 × 30 g",
+   "mrp": 276,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS005",
+   "name": "RAYBEST-SPF 30 LOTION 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 285,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS008",
+   "name": "SOFTICA-E CAP",
+   "pack": "1 × 10",
+   "mrp": 149,
+   "composition": ""
+  }
+ ],
+ "updatedAt": "2026-12-15T07:59:09.559Z"
+}

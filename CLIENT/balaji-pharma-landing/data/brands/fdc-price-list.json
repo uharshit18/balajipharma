@@ -5,9 +5,128 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "1-AL-5MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMODEP-5 TAB",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMODEP-AT TAB",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "AMODEP-TM 1",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "CINZAN-25",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "COTARYL CREAM 1X",
+   "pack": "50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ELECTRAL POW.",
+   "pack": "1 × 21",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ENERZAL ORANGE POW. 1X",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "FLEMICLAV 375 TAB",
+   "pack": "1 × 6",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MYCODERM C POW 1X",
+   "pack": "75 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "MYCODERM POW 1X",
+   "pack": "100 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OCUVIR-400 TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OCUVIR-800 TAB",
+   "pack": "1 × 5",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "OTEK-AC E/DROP 1X",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FD005",
    "name": "SIMYL-MCT OIL 100ML",
    "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VITCOFOL C INJ 1 V.",
+   "pack": "",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VITCOFOL CAP",
+   "pack": "1 × 30",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VITCOFOL DROP 1 X",
+   "pack": "15 ml",
    "mrp": null,
    "composition": ""
   },
@@ -26,10 +145,24 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "VITCOFOL SYP 1X",
+   "pack": "200 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "FD002",
    "name": "VITCOFOL VIAL",
    "pack": "10 ml",
    "mrp": 108.9,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "VITCOFOL-10ML INJ 1X",
+   "pack": "10 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -38,7 +171,98 @@
    "pack": "",
    "mrp": 21.65,
    "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI O 100 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-100 SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-100DT TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-200MG TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-50 DRY SYP 1X",
+   "pack": "30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-50DT TAB 1X",
+   "pack": "10 tab",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-LBX 200",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZIFI-O TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCON 150 TAB",
+   "pack": "1 × 1",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCON 200 TAB",
+   "pack": "1 × 2",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOCON 50 TAB",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOXAN D DROP 1X",
+   "pack": "10 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "",
+   "name": "ZOXAN E/DROP 1X",
+   "pack": "5 ml",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

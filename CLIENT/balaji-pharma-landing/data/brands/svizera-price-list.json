@@ -670,6 +670,13 @@
    "composition": ""
   },
   {
+   "code": "",
+   "name": "FEBRINIL INJ 1X",
+   "pack": "2 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SVIZ134",
    "name": "FEBRINIL IV 100ML",
    "pack": "vial",
@@ -1398,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }

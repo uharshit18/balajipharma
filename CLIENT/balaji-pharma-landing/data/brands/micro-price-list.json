@@ -5,6 +5,13 @@
  "aliases": [],
  "products": [
   {
+   "code": "",
+   "name": "AMLONG 10 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "MIC011",
    "name": "DOLO -650",
    "pack": "1 × 10",
@@ -101,7 +108,14 @@
    "pack": "1-3PCS",
    "mrp": 50,
    "composition": ""
+  },
+  {
+   "code": "",
+   "name": "PETRIL BETA 20 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-15T07:59:09.559Z"
 }
