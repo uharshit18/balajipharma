@@ -33,10 +33,11 @@ Only the `1…` set is refreshed. It is rewritten several times a day during bus
 
 ## Brands, divisions and products (`crm.config.json`)
 
-- `brands` maps each brand page (URL slug) to the CRM company codes (divisions) it combines. For example, Glenmark combines 19 CRM divisions. The mapping was rebuilt from the old Google Sheet, so every existing brand URL keeps working.
-- A brand page keeps every product it already lists and **adds a product automatically once it is active** in the CRM (has stock, an MRP or a trade rate).
-- CRM companies with no brand page: their active products are searchable, but they have no page. To give one a page, add a brand entry with its company code.
-- `excludeCompanies` are never shown (gift items, retired groups, and divisions you chose to leave off).
+- `brands` maps each brand page (URL slug) to the CRM company codes (divisions) it combines: these are **allowed**. For example, Glenmark combines 19 CRM divisions. The mapping follows the owner's Google Sheet (see BRANDS-REVIEW.md at the repo root).
+- A brand page lists every product the owner's sheet puts on it (`data/sheet-products.json`, uncoded rows by name) and **adds a product automatically once it is active** in the CRM (has stock, an MRP or a trade rate).
+- `productBrand` places single products on the page the sheet files them under, when that differs from their division's page.
+- `excludeCompanies` are **not allowed**, so they are never shown (gift items, retired groups, and brands you do not serve).
+- Any other CRM company is **waiting for a decision**: it is hidden until you add it to a brand or to `excludeCompanies`.
 - Brands with `"companies": []` are no longer in the CRM. Their page keeps the last-known product names and shows "contact us for availability".
 
 `npm run crm:import` (on any machine that can see the share, or from `data/crm-snapshot/` when it can't) updates `data/brands/` locally and writes `data/brands/_import-log.md`: which CRM companies are allowed, not allowed, or waiting for a decision (hidden).
