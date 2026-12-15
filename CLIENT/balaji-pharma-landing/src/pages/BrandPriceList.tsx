@@ -22,10 +22,14 @@ const FEW_PRODUCTS = 5;
 type SortKey = 'name' | 'mrp';
 type Sort = { key: SortKey; dir: 'asc' | 'desc' } | null;
 
+// Order of groups, whatever the sort: in stock (known only to logged-in retailers), then priced, then "On request".
+const tier = (p: SearchProduct) => (Number(p.stock) > 0 ? 0 : Number(p.mrp) > 0 ? 1 : 2);
+
 const sortProducts = (list: SearchProduct[], sort: Sort) => {
-    if (!sort) return list;
-    const dir = sort.dir === 'asc' ? 1 : -1;
+    const dir = sort?.dir === 'asc' ? 1 : -1;
     return [...list].sort((a, b) => {
+        const t = tier(a) - tier(b);
+        if (t || !sort) return t; // stable sort: within a group, keep the list's A-Z order
         if (sort.key === 'name') return a.productName.localeCompare(b.productName) * dir;
         // Products without an MRP always go last.
         const am = Number(a.mrp) || 0;
