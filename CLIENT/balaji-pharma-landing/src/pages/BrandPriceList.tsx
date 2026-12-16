@@ -44,7 +44,7 @@ const SortHeader: React.FC<{ label: string; k: SortKey; sort: Sort; onSort: (k: 
     const Icon = !active ? ArrowUpDown : sort?.dir === 'asc' ? ArrowUp : ArrowDown;
     return (
         <th scope="col" aria-sort={active ? (sort?.dir === 'asc' ? 'ascending' : 'descending') : 'none'} className={`p-0 font-semibold text-muted uppercase text-xs tracking-wide ${className}`}>
-            <button type="button" onClick={() => onSort(k)} className={`inline-flex items-center gap-1 w-full min-h-11 px-3 md:px-4 uppercase tracking-wide hover:text-ink ${right ? 'justify-end' : ''}`}>
+            <button type="button" onClick={() => onSort(k)} className={`inline-flex items-center gap-1 w-full min-h-11 px-2 md:px-4 uppercase tracking-wide hover:text-ink ${right ? 'justify-end' : ''}`}>
                 {label} <Icon size={14} aria-hidden="true" className={active ? 'text-brandBlue' : 'text-slate-400'} />
             </button>
         </th>
@@ -136,7 +136,7 @@ const BrandPriceList: React.FC = () => {
 
     // 12 brands have two working URLs ("...-ltd-price-list" and "...-ltd--price-list"); both point to the main one.
     const canonicalPath = `/wholesale-medicines/pharmaceutical-brands/${view?.slug || slug.replace(/-*price-list$/, '').replace(/^-+|-+$/g, '') + '-price-list'}`;
-    const th = 'px-3 md:px-4 py-3 font-semibold text-muted uppercase text-xs tracking-wide';
+    const th = 'px-2 md:px-4 py-3 font-semibold text-muted uppercase text-xs tracking-wide';
 
     return (
         <div className="min-h-screen bg-surface-alt pb-20">
@@ -271,16 +271,18 @@ const BrandPriceList: React.FC = () => {
                     )}
 
                     {/* Table: sticky column headers on larger screens; on phones the pack shows under the name */}
-                    <div className="overflow-x-auto md:overflow-visible">
+                    <div className="relative overflow-x-auto md:overflow-visible">{/* relative: keeps the sr-only header text inside this scroll box, so a wide (logged-in) table never widens the page */}
                         <table className="w-full text-left border-collapse">
                             <caption className="sr-only">{brandName} price list</caption>
                             <thead className="md:sticky md:top-[8.25rem] z-10 bg-surface-alt">
                                 <tr className="border-b border-line">
                                     <SortHeader label="Product" k="name" sort={sort} onSort={onSort} className="w-[46%]" />
                                     <th scope="col" className={`${th} hidden md:table-cell w-[14%]`}>Pack</th>
-                                    {canSeeTrade && <th scope="col" className={`${th} w-[10%]`}>Stock</th>}
+                                    {canSeeTrade && <th scope="col" className={`${th} hidden md:table-cell w-[10%]`}>Stock</th>}
                                     <SortHeader label="MRP" k="mrp" sort={sort} onSort={onSort} right className="text-right w-[14%]" />
-                                    {canSeeTrade && <th scope="col" className={`${th} text-right text-brandBlue w-[12%]`}>Net rate</th>}
+                                    {canSeeTrade && (
+                                        <th scope="col" className={`${th} hidden md:table-cell text-right text-brandBlue w-[12%]`}>Net rate</th>
+                                    )}
                                     <th scope="col" className={`${th} text-right w-[16%]`} data-print="hide">
                                         <span className="sr-only">Order</span>
                                     </th>
@@ -309,38 +311,43 @@ const BrandPriceList: React.FC = () => {
                                         const mrp = formatINR(product.mrp);
                                         const rate = formatINR(product.saleRate);
                                         const out = !product.stock || product.stock === '0';
+                                        // Phones show the stock under the product name (no Stock column), so the logged-in table fits the screen.
+                                        const stock = !product.productCode && !view?.legacy ? (
+                                            <span className="text-xs text-muted">Ask for availability</span>
+                                        ) : !feed ? (
+                                            <span className="text-sm text-slate-400">—</span>
+                                        ) : (
+                                            <span className={`inline-block text-xs px-2 py-1 rounded-control font-medium whitespace-nowrap ${out ? 'bg-red-50 text-red-700' : 'bg-teal-50 text-teal-800'}`}>
+                                                {out ? 'Out of stock' : `${product.stock} in stock`}
+                                            </span>
+                                        );
                                         return (
                                             <tr key={product.productCode || product.productName} className="hover:bg-brandLight/60 transition-colors">
-                                                <td className="px-3 md:px-4 py-2.5 align-middle">
+                                                <td className="px-2 md:px-4 py-2.5 align-middle">
                                                     <div className="font-semibold text-ink text-sm md:text-base leading-snug [overflow-wrap:anywhere]">{product.productName}</div>
                                                     <div className="text-xs text-muted mt-0.5 leading-snug [overflow-wrap:anywhere]">
                                                         <span className="md:hidden">{product.packing}{product.composition ? ' · ' : ''}</span>
                                                         {product.composition}
                                                     </div>
+                                                    {canSeeTrade && <div className="md:hidden mt-1">{stock}</div>}
                                                 </td>
                                                 <td className="px-3 md:px-4 py-2.5 align-middle hidden md:table-cell text-sm text-muted whitespace-nowrap">{product.packing}</td>
-                                                {canSeeTrade && (
-                                                    <td className="px-3 md:px-4 py-2.5 align-middle">
-                                                        {!product.productCode && !view?.legacy ? (
-                                                            <span className="text-xs text-muted">Ask for availability</span>
-                                                        ) : !feed ? (
-                                                            <span className="text-sm text-slate-400">—</span>
-                                                        ) : (
-                                                            <span className={`inline-block text-xs px-2 py-1 rounded-control font-medium whitespace-nowrap ${out ? 'bg-red-50 text-red-700' : 'bg-teal-50 text-teal-800'}`}>
-                                                                {out ? 'Out of stock' : `${product.stock} in stock`}
-                                                            </span>
-                                                        )}
-                                                    </td>
-                                                )}
-                                                <td className="px-2 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
+                                                {canSeeTrade && <td className="px-3 md:px-4 py-2.5 align-middle hidden md:table-cell">{stock}</td>}
+                                                <td className="px-1.5 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
                                                     {mrp ? <span className="font-semibold text-ink">{mrp}</span> : <span className="text-muted">On request</span>}
+                                                    {/* Phones: the trade rate sits under the MRP (no separate column), so the row fits the screen. */}
+                                                    {canSeeTrade && (
+                                                        <div className="md:hidden mt-0.5 text-xs font-bold text-teal-800" data-trade-rate>
+                                                            Rate {rate || '—'}
+                                                        </div>
+                                                    )}
                                                 </td>
                                                 {canSeeTrade && (
-                                                    <td className="px-3 md:px-4 py-2.5 align-middle text-right text-sm md:text-base font-bold text-teal-800 tabular-nums whitespace-nowrap">
+                                                    <td className="px-2 md:px-4 py-2.5 align-middle text-right text-sm md:text-base font-bold text-teal-800 tabular-nums whitespace-nowrap hidden md:table-cell" data-trade-rate>
                                                         {rate || <span className="font-normal text-muted">—</span>}
                                                     </td>
                                                 )}
-                                                <td className="pl-1 pr-2 md:px-4 py-2 align-middle text-right" data-print="hide">
+                                                <td className="pl-1 pr-1.5 md:px-4 py-2 align-middle text-right" data-print="hide">
                                                     <QtyStepper product={product} />
                                                 </td>
                                             </tr>

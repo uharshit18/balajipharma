@@ -7,7 +7,7 @@ export default async function handler(req, res) {
         const user = await currentUser(req, res, true);
         if (!user) return res.status(200).json({ user: null, canSeeTrade: false, admin: false });
         return res.status(200).json({
-            user: { name: user.name, email: user.email, shopName: user.shopName, approved: Boolean(user.approved) },
+            user: { name: user.name, email: user.email, shopName: user.shopName, phone: user.phone || '', drugLicence: user.drugLicence || '', approved: Boolean(user.approved) },
             canSeeTrade: canSeeTrade(user),
             admin: isAdmin(user),
         });

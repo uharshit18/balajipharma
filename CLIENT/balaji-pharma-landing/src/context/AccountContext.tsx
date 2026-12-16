@@ -8,6 +8,8 @@ export interface AccountUser {
     name: string;
     email: string;
     shopName: string;
+    phone?: string;
+    drugLicence?: string;
     approved: boolean;
 }
 interface AccountState {

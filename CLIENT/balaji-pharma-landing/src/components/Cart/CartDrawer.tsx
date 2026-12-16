@@ -75,10 +75,14 @@ export const CartDrawer: React.FC = () => {
         }
     }, [licence, phone]);
 
-    // A logged-in retailer's shop name fills the field when it is empty.
+    // A logged-in retailer's shop name, mobile and licence fill the fields when they are empty.
     useEffect(() => {
-        if (isCartOpen && !partyName && user?.shopName) setPartyName(user.shopName);
-    }, [isCartOpen, partyName, user, setPartyName]);
+        if (!isCartOpen || !user) return;
+        if (!partyName && user.shopName) setPartyName(user.shopName);
+        if (!phone && user.phone) setPhone(user.phone);
+        if (!licence && user.drugLicence) setLicence(user.drugLicence);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [isCartOpen, user]);
 
     // Close on click outside and on Escape; move focus into the dialog when it opens.
     useEffect(() => {
@@ -108,23 +112,23 @@ export const CartDrawer: React.FC = () => {
     const orderText = (ref: string) =>
         `*ORDER LIST ${ref}*
 *Shop:* ${partyName.trim()}
-*Drug licence:* ${licence.trim()}
-${phone.trim() ? `*Mobile:* ${phone.trim()}\n` : ''}------------------------
+${licence.trim() ? `*Drug licence:* ${licence.trim()}\n` : ''}*Mobile:* ${phone.trim()}
+------------------------
 ${items.map((i) => `• ${i.productName} (${i.packing}) - *Qty: ${i.quantity}*`).join('\n')}
 ------------------------
 *Items:* ${items.length}, *Total qty:* ${cartTotal}
 
 Please confirm availability and dispatch.`;
 
-    const check = (needPhone: boolean) => {
+    // Shop name and mobile are required (owner's rule); the drug licence is optional.
+    const check = () => {
         if (!partyName.trim()) return 'Please enter your shop / hospital name.';
-        if (!licence.trim()) return 'Please enter your drug licence number.';
-        if (needPhone && !/^\+?[0-9 ]{10,15}$/.test(phone.trim())) return 'Please enter your mobile number so we can confirm the order.';
+        if (!/^\+?[0-9 ]{10,15}$/.test(phone.trim())) return 'Please enter your mobile number so we can confirm the order.';
         return '';
     };
 
     const send = async (method: 'whatsapp' | 'email') => {
-        const problem = check(method === 'email');
+        const problem = check();
         setError(problem);
         if (problem || items.length === 0) return;
         const ref = newRef();
@@ -290,11 +294,11 @@ Please confirm availability and dispatch.`;
                                         </div>
                                         <div className="grid grid-cols-2 gap-3">
                                             <div>
-                                                <label htmlFor="order-licence" className={label}>Drug licence no. <span className="text-red-700">*</span></label>
+                                                <label htmlFor="order-licence" className={label}>Drug licence no. <span className="font-normal normal-case text-slate-500">(optional)</span></label>
                                                 <input id="order-licence" type="text" className={field} value={licence} onChange={(e) => setLicence(e.target.value)} />
                                             </div>
                                             <div>
-                                                <label htmlFor="order-phone" className={label}>Mobile</label>
+                                                <label htmlFor="order-phone" className={label}>Mobile <span className="text-red-700">*</span></label>
                                                 <input id="order-phone" type="tel" autoComplete="tel" inputMode="tel" className={field} value={phone} onChange={(e) => setPhone(e.target.value)} />
                                             </div>
                                         </div>
@@ -310,7 +314,7 @@ Please confirm availability and dispatch.`;
                                         </Button>
                                         <Button fullWidth size="lg" variant="outline" onClick={() => send('email')} disabled={sending} className="flex items-center justify-center gap-2">
                                             <Mail size={18} aria-hidden="true" />
-                                            {sending ? 'Sending…' : 'Send as enquiry (needs mobile)'}
+                                            {sending ? 'Sending…' : 'Send as enquiry'}
                                         </Button>
                                     </div>
                                 )}

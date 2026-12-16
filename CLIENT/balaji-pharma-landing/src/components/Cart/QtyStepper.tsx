@@ -49,7 +49,7 @@ export const QtyStepper: React.FC<{ product: SearchProduct; className?: string }
                 onKeyDown={(e) => e.key === 'Enter' && (e.target as HTMLInputElement).blur()}
                 onFocus={(e) => e.target.select()}
                 aria-label={`Quantity of ${product.productName}`}
-                className="w-10 h-11 bg-transparent text-center text-sm font-bold text-ink tabular-nums outline-none"
+                className="w-8 sm:w-10 h-11 bg-transparent text-center text-sm font-bold text-ink tabular-nums outline-none"
             />
             <button type="button" onClick={() => updateQuantity(product.productName, 1)} aria-label={`One more ${product.productName}`} className={btn}>
                 <Plus size={16} aria-hidden="true" />

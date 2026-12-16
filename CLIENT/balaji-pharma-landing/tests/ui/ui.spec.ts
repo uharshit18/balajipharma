@@ -162,7 +162,7 @@ test('search, add two medicines, open the order list and send', async ({ page })
     await expect(dialog).toBeVisible();
     await expect(dialog.getByText('2 items selected')).toBeVisible();
     await dialog.getByLabel(/Shop \/ hospital name/).fill('Test Medical Store');
-    await dialog.getByLabel(/Drug licence no/).fill('TEST-20B-1');
+    await dialog.getByLabel(/^Mobile/).fill('98765 43210'); // shop name + mobile are required; the licence is optional
     await dialog.getByRole('button', { name: 'Send on WhatsApp' }).click();
     await expect(dialog.getByText('Order list ready in WhatsApp')).toBeVisible();
     const opened = await page.evaluate(() => (window as unknown as { __opened: string[] }).__opened);
@@ -188,4 +188,26 @@ test('Ctrl+K opens the medicine search', async ({ page }) => {
     await expect(dialog.getByRole('button', { name: /Glenmark/ }).first()).toBeVisible({ timeout: 15_000 });
     await page.keyboard.press('Escape');
     await expect(dialog).toHaveCount(0);
+});
+
+test('logged in, a brand price list still fits the phone width', async ({ page }) => {
+    test.skip(!isPhone(page), 'the extra trade columns scroll inside the table on phones');
+    const stamp = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+    await page.goto('/');
+    const ok = await page.evaluate(async (stamp) => {
+        const r = await fetch('/api/auth/sign-up/email', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ name: 'Width Test', shopName: 'Width Test Medicos', phone: '9876543210', email: `width-${stamp}@example.test`, password: `Wt-${stamp}` }),
+        });
+        localStorage.setItem('bp_signed_in', '1'); // what the login form does: the site then checks the session on load
+        return r.ok;
+    }, stamp);
+    expect(ok, 'test retailer signed up').toBeTruthy();
+    await page.goto('/wholesale-medicines/pharmaceutical-brands/glenmark-price-list');
+    // Phones: stock under the product name, trade rate under the MRP (no extra columns).
+    await expect(page.locator('[data-trade-rate]:visible').first()).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText(/ in stock$|^Out of stock$/).first()).toBeVisible();
+    const { scrollW, clientW } = await page.evaluate(() => ({ scrollW: document.documentElement.scrollWidth, clientW: document.documentElement.clientWidth }));
+    expect(scrollW, 'no sideways scrolling with the trade columns').toBeLessThanOrEqual(clientW);
 });
