@@ -5,7 +5,11 @@ import { CheckCircle2 } from 'lucide-react';
 type Toast = { id: number; message: string; action?: { label: string; onClick: () => void } };
 
 const listeners = new Set<(t: Toast) => void>();
+const clearers = new Set<() => void>();
 let nextId = 1;
+
+/** Removes every toast at once (e.g. when the order list opens, so they don't cover it). */
+export const dismissToasts = () => clearers.forEach((c) => c());
 
 export const toast = (message: string, action?: Toast['action']) => {
     const t = { id: nextId++, message, action };
@@ -21,9 +25,12 @@ export const Toaster: React.FC = () => {
             setToasts((prev) => [...prev.slice(-1), t]);
             setTimeout(() => setToasts((prev) => prev.filter((x) => x.id !== t.id)), SHOW_MS);
         };
+        const clear = () => setToasts([]);
         listeners.add(add);
+        clearers.add(clear);
         return () => {
             listeners.delete(add);
+            clearers.delete(clear);
         };
     }, []);
 

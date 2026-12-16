@@ -6,6 +6,7 @@ import { useCart } from '../../context/CartContext';
 import { useAccount } from '../../context/AccountContext';
 import { CartItem } from './CartItem';
 import { Button } from '../UI/Button';
+import { dismissToasts } from '../UI/Toaster';
 import { SITE, openWhatsApp, telHref, displayPhone, MOBILE, formatDateTimeIST } from '../../config/site';
 import type { CartItem as CartItemType } from '../../context/CartContext';
 import { EMAILJS_CONFIG } from '../../constants';
@@ -52,6 +53,7 @@ export const CartDrawer: React.FC = () => {
     const [expanded, setExpanded] = useState(false);
     useEffect(() => {
         if (!isCartOpen) return;
+        dismissToasts(); // "Added …" confirmations would cover the order list
         setLastOrder(readLastOrder());
         setExpanded(items.length > 2);
         // eslint-disable-next-line react-hooks/exhaustive-deps
