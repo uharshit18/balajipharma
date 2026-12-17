@@ -99,7 +99,7 @@
    "code": "SGL029",
    "name": "ESGIPYRIN-TAB.",
    "pack": "1 × 10",
-   "mrp": 160.75,
+   "mrp": 146.14,
    "composition": ""
   },
   {
@@ -169,7 +169,7 @@
    "code": "NSP01",
    "name": "KENACORT INL.40",
    "pack": "1ML.",
-   "mrp": 233.26,
+   "mrp": 212.06,
    "composition": ""
   },
   {
@@ -369,5 +369,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-17T10:00:05.030Z"
 }

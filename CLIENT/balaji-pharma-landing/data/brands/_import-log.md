@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8266 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8269 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 81 companies, 1 active products hidden
 
@@ -274,7 +274,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Rolson Pharmaceutical | ROL | ROLSON PHARMACEUTICAL | 6 | 4 |
 | Rv Lifesciences Ltd | 001 | RV LIFESCIENCES LTD | 48 | 45 |
 | Rv Lifesciences Ltd | RVLI001 | R V LIFESCIENCES | 15 | 14 |
-| Scot Derma | MEDIS | SCOT DERMA | 10 | 8 |
+| Scot Derma | MEDIS | SCOT DERMA | 11 | 11 |
 | Segull Pharma | SPL | SEGULL PHARMA | 52 | 48 |
 | Segull Pharma | SEAGL | SEAGULL LABS PVT LTD | 44 | 43 |
 | Sertec Pharmaceuticals | SET | SERTEC PHARMACEUTICALS | 35 | 33 |

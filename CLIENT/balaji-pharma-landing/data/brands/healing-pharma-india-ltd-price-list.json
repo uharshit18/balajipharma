@@ -393,7 +393,7 @@
    "code": "HEAL PH579",
    "name": "AZACAN-50",
    "pack": "1 × 10",
-   "mrp": 121.06,
+   "mrp": 120,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-17T10:00:05.030Z"
 }

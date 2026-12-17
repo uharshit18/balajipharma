@@ -589,7 +589,7 @@
    "code": "CAN0962",
    "name": "LOGIHAIR MEN TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 240,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-17T10:00:05.030Z"
 }

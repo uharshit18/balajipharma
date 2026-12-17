@@ -47,6 +47,13 @@
    "composition": ""
   },
   {
+   "code": "MEDIS003",
+   "name": "NICOT SERUM 30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 599,
+   "composition": ""
+  },
+  {
    "code": "MEDIS005",
    "name": "RAYBEST-SPF 30 LOTION 30ML",
    "pack": "1 × 30 ml",
@@ -59,7 +66,21 @@
    "pack": "1 × 10",
    "mrp": 149,
    "composition": ""
+  },
+  {
+   "code": "MEDIS006",
+   "name": "VITCE FACE WASH 150ML",
+   "pack": "1 × 150 L",
+   "mrp": 368,
+   "composition": ""
+  },
+  {
+   "code": "MEDIS010",
+   "name": "VITCE-15 FACE SERUM",
+   "pack": "1 × 15 ml",
+   "mrp": 475,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-17T10:00:05.030Z"
 }

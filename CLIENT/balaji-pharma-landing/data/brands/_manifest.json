@@ -1171,8 +1171,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 139,
-   "hash": "2b730ac0f8758011038c1eed0da559b7ae2b51ff",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "0854c2beefc7ac5ffe1e8fd1f2e0f25be7376517",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -3296,8 +3296,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 884,
-   "hash": "461ea58a09192d90b7992901a2de68386f07507b",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "fb8c0d321945884fd48b1c9a22dced8199b84f14",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     ".",
     "0049F",
@@ -4486,8 +4486,8 @@
   "indoco-price-list": {
    "name": "Indoco Remedies",
    "count": 38,
-   "hash": "e37bee6a32f26195a5d57694a773726392f67e11",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "d712869751d8534619b319257a58172bcefe0b03",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     "CNMKL6",
     "CNML1",
@@ -7119,8 +7119,8 @@
   "nicholas-price-list": {
    "name": "Nicholas Pharma",
    "count": 52,
-   "hash": "53d2d60bc86ef9ccfd7c363939f165c2f71d5935",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "283c5fd3c622828d7a08dfd3025197a594e903bf",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     "NCD001",
     "NEX004",
@@ -7671,18 +7671,21 @@
   },
   "scot-derma-price-list": {
    "name": "Scot Derma",
-   "count": 8,
-   "hash": "bb94987df7ea19067d7784f9622937b0ea4e068a",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "count": 11,
+   "hash": "53a12911d3de76074c5b67b0ed58b3cf935497f9",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     "CURAGLOWTAB",
     "MEDIS001",
     "MEDIS002",
+    "MEDIS003",
     "MEDIS004",
     "MEDIS005",
+    "MEDIS006",
     "MEDIS007",
     "MEDIS008",
-    "MEDIS009"
+    "MEDIS009",
+    "MEDIS010"
    ]
   },
   "segull-price-list": {
@@ -8206,8 +8209,8 @@
   "swiss-medicare-pvt-ltd-price-list": {
    "name": "Swiss Medicare Pvt Ltd",
    "count": 63,
-   "hash": "fd4312253e110353e1626588f691b7b4ad5c0fe8",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "3202f4dbbd984e9cece4d4b0cc60cf339c4926c3",
+   "updatedAt": "2026-12-17T10:00:05.030Z",
    "codes": [
     "SWISS24001",
     "SWISS24002",
@@ -9368,5 +9371,5 @@
    ]
   }
  },
- "logHash": "6ad81b77dfab18f9d916d84c6331b538ebe421ec"
+ "logHash": "a2f3e354d4de555a474fcf1b6b50a3cd435f6717"
 }
