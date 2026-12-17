@@ -64,7 +64,7 @@
    "code": "LINCON264",
    "name": "ALLYTE AP GEL 15GM",
    "pack": "1 × 15 g",
-   "mrp": 128.44,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -330,7 +330,7 @@
    "code": "LINCON272",
    "name": "CALBONE SUSPENSION 200ML",
    "pack": "1 × 200 ml",
-   "mrp": 157.78,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1555,7 +1555,7 @@
    "code": "LINCON108",
    "name": "PROTOSOL POWDER   CHOCOLATE FLAVOR",
    "pack": "1 × 200 g",
-   "mrp": null,
+   "mrp": 399.8,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8264 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8266 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 81 companies, 1 active products hidden
 
@@ -129,7 +129,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Adonis Laboratories Pvt Ltd | ADO | ADONIS LABORATRIES PVT LTD | 31 | 31 |
 | Ajanta Pharma | AJAM2 | AJANTA PHARMA LIMITED | 7 | 7 |
 | Akumentis Healthcare | AKU24 | AKUMENTIS HEALTHCERE | 66 | 65 |
-| Alfa Biomed International | ALFABIO | ALFA BIOMED INTERNATIONAL LTD. | 10 | 9 |
+| Alfa Biomed International | ALFABIO | ALFA BIOMED INTERNATIONAL LTD. | 10 | 10 |
 | Alkem Laboratories | ALK | ALKEM LAB LTD | 1 | 1 |
 | Amagen India Life Sciences | AMAZ | AMAGEN INDIA LIFE SCIENCES | 18 | 18 |
 | Arinna Lifesciences Pvt Ltd | ARINA | ARINNA LIFESCIENCES PVT LTD. | 26 | 26 |
@@ -157,7 +157,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
 | Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 54 | 53 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
-| Coman Pharma | COM | coman | 525 | 479 |
+| Coman Pharma | COM | coman | 526 | 479 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
 | Comed Pharmaceuticals | COMGA | COMED CHEMICALS ALTEZA | 49 | 49 |
 | Comed Pharmaceuticals | COMED A | COMED ARISE DIV | 7 | 7 |
@@ -172,7 +172,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | E Merck | MPK | MARK PARENTREL LTD | 3 | 3 |
 | Egregore Healthcare | EGREG | EGREGORE HEALTHCARE | 9 | 8 |
 | Emcure Gen Div | EMCGEN | EMCURE GEN DIV | 11 | 11 |
-| Erie Pharmaceuticals | WEL23 | ERIE PHARMACEUTICALS | 26 | 26 |
+| Erie Pharmaceuticals | WEL23 | ERIE PHARMACEUTICALS | 27 | 27 |
 | Fdc Pharma | FD | FDC LTD | 5 | 5 |
 | Fluford India | FLR | FLUFORD INDIA | 5 | 5 |
 | Franco Pharma | FIL | FRANCO INDIA LIMITED | 58 | 58 |

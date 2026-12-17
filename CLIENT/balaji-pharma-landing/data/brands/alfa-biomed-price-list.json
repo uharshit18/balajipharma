@@ -26,6 +26,13 @@
    "composition": ""
   },
   {
+   "code": "ALFABIO004",
+   "name": "CANNAACTIVE OIL",
+   "pack": "1 × 1",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
    "code": "ALFABIO007",
    "name": "HEMOID CREAM 30GM",
    "pack": "1 × 30 g",
@@ -68,5 +75,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

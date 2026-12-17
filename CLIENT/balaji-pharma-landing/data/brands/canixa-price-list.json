@@ -778,7 +778,7 @@
    "code": "CAN022",
    "name": "NIXIPER LOTION 5",
    "pack": "100 ml",
-   "mrp": 104,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

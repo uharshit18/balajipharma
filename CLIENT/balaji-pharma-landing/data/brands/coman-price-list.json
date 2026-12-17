@@ -2276,7 +2276,7 @@
    "code": "COM12123",
    "name": "OMNACORTIL 20 TAB",
    "pack": "1 × 10",
-   "mrp": 25.77,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3365,5 +3365,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

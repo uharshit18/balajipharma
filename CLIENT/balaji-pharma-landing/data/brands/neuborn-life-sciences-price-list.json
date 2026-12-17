@@ -64,7 +64,7 @@
    "code": "NEUBLFS011",
    "name": "ASTHABORN -NS",
    "pack": "14 ML REP",
-   "mrp": null,
+   "mrp": 145,
    "composition": ""
   },
   {
@@ -148,7 +148,7 @@
    "code": "NEUBLFS034",
    "name": "CALCIBORN-D3 DROP",
    "pack": "1 × 30 ml",
-   "mrp": 110,
+   "mrp": 112,
    "composition": ""
   },
   {
@@ -358,7 +358,7 @@
    "code": "NEUBLFS053",
    "name": "MYXPOL-C",
    "pack": "15 ml",
-   "mrp": 84.38,
+   "mrp": 92,
    "composition": ""
   },
   {
@@ -824,5 +824,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

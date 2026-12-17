@@ -57,7 +57,7 @@
    "code": "ZDC22",
    "name": "CIPLOX  DROPS",
    "pack": "5 ml",
-   "mrp": 16.58,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -292,5 +292,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

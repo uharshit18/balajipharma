@@ -213,13 +213,14 @@
   },
   "alfa-biomed-price-list": {
    "name": "Alfa Biomed International",
-   "count": 9,
-   "hash": "3535b90478054ec5fbf35558eceab9d22ae6c91b",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "count": 10,
+   "hash": "d6685a47e7e7d0745a6a93d0d1fd0a8ecdd470a7",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "ALFABIO001",
     "ALFABIO002",
     "ALFABIO003",
+    "ALFABIO004",
     "ALFABIO005",
     "ALFABIO006",
     "ALFABIO007",
@@ -322,8 +323,8 @@
   "aristo-price-list": {
    "name": "Aristo Pharma",
    "count": 210,
-   "hash": "80944febf1ad2ffef0e3a2be8ae9850645937239",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "fb71115872f4f0f461ccd9114361478705065c50",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "00WFWDX",
     "2SS2",
@@ -1170,8 +1171,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 139,
-   "hash": "930b6a43c9d60e0e9223ba4fff3c2b475a6e1a56",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "2b730ac0f8758011038c1eed0da559b7ae2b51ff",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1324,8 +1325,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 480,
-   "hash": "2f59c5c122481adf156d2f9e85dd8a6b81f2f4a5",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "915806573f057dcaeaf51335b0ba6d96c6c16c9e",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "00",
     "000D",
@@ -2282,9 +2283,9 @@
   },
   "erie-pharmaceuticals-price-list": {
    "name": "Erie Pharmaceuticals",
-   "count": 26,
-   "hash": "1cc21c2dd231e5d46de4c8b211b10af60e9cd9b0",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "count": 27,
+   "hash": "4679e1895441b98557aa633374c4ebff9652bc97",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "EERE",
     "EREAK",
@@ -2292,6 +2293,7 @@
     "EREFOL",
     "EREFOOT",
     "EREG",
+    "EREHYD",
     "EREX",
     "ERIE12",
     "ERIEBLOS",
@@ -2409,8 +2411,8 @@
   "galcare-pharmaceutical-pvt-ltd-price-list": {
    "name": "Galcare Pharmaceutical Pvt Ltd",
    "count": 53,
-   "hash": "688d96da204dd75e5d8eee89ac92b081f08cf7a6",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "f750fda39413b149f43f6ceec480e906b301b2b6",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "GALCARE001",
     "GALCARE002",
@@ -2548,8 +2550,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 547,
-   "hash": "30815a791358d7efb6ec5283858fee2acaa0ef06",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "16e32e210c4c7c70a3860e0e5752d2892401489a",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -3294,8 +3296,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 884,
-   "hash": "b46d207d4be2d5905481128c094bc555aa68cc47",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "461ea58a09192d90b7992901a2de68386f07507b",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     ".",
     "0049F",
@@ -5601,8 +5603,8 @@
   "kepler-price-list": {
    "name": "Kepler Pharma",
    "count": 134,
-   "hash": "493c0ce1c40e2c10e0b80dfe7c2e527e27c7f584",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "b64e4251fe526ae793706e912d430a8661c3eedf",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "121S125S",
     "23KAP23",
@@ -5983,8 +5985,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 316,
-   "hash": "f5883f5db315f6cac320fc3e7e0838a1c2cf625d",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "9276716cb36e9e598e77e5749b09e364e07c2093",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6992,8 +6994,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "2097ff5a497bc607d2d6ac44992b9b2d84bc062e",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "872363432f97a771682ac6969755e462415cec6d",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7686,8 +7688,8 @@
   "segull-price-list": {
    "name": "Segull Pharma",
    "count": 91,
-   "hash": "9443e9a40cf4a34b8d5dd49c3bb1d1596487ce5b",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "946d2f31a8ff52e436d3ef16d77f8fe6946c4d17",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "CNM2379",
     "SEAGL001",
@@ -9094,8 +9096,8 @@
   "wallace-price-list": {
    "name": "Wallace Pharma",
    "count": 64,
-   "hash": "92ed6df2ac10bf39ab1c670d4efea2ec74e7b856",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "e011553452ee4ae13da608da5b638960f9238771",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "WP001",
     "WP002",
@@ -9319,8 +9321,8 @@
   "zydus-cadila-healthcare-price-list": {
    "name": "Zydus Cadila Healthcare",
    "count": 41,
-   "hash": "9278f9824fd6ffd15a7301f1ce15a7d11f155e76",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "4dd3f83dd88e2065fb118ae76a3ac2861a76930a",
+   "updatedAt": "2026-12-17T06:42:00.166Z",
    "codes": [
     "CAD015",
     "CDA07",
@@ -9366,5 +9368,5 @@
    ]
   }
  },
- "logHash": "0f20377825c57ab9ffe1d916aae24fcb1749c61e"
+ "logHash": "6ad81b77dfab18f9d916d84c6331b538ebe421ec"
 }

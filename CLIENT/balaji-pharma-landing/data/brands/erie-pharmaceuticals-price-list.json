@@ -89,6 +89,13 @@
    "composition": ""
   },
   {
+   "code": "EREHYD",
+   "name": "HYDRUZA 5IN1 CREAM 50GM",
+   "pack": "1 × 50 g",
+   "mrp": 600,
+   "composition": ""
+  },
+  {
    "code": "EREX",
    "name": "HYDRUZA AD CREAM 100GM",
    "pack": "1 × 100 g",
@@ -187,5 +194,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

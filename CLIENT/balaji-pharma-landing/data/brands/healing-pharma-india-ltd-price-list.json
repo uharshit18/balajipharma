@@ -239,7 +239,7 @@
    "code": "HEAL PH634",
    "name": "AMOXYHEAL CV DDS SYP",
    "pack": "1 × 30 ml",
-   "mrp": 130,
+   "mrp": 130.31,
    "composition": ""
   },
   {
@@ -1009,7 +1009,7 @@
    "code": "HEAL PH071",
    "name": "CHYMOFORCE FORTE TAB",
    "pack": "1 × 20",
-   "mrp": 436,
+   "mrp": 397.5,
    "composition": ""
   },
   {
@@ -3837,7 +3837,7 @@
    "code": "HEAL PH356",
    "name": "MUPIHEAL- F ONINTMENT",
    "pack": "10 g",
-   "mrp": 200,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3956,7 +3956,7 @@
    "code": "1EEDEDE",
    "name": "NINBROSIS 100MG",
    "pack": "1",
-   "mrp": 307.13,
+   "mrp": 823,
    "composition": ""
   },
   {
@@ -4509,7 +4509,7 @@
    "code": "HEAL PH549",
    "name": "PREGARICA-75",
    "pack": "1 × 10",
-   "mrp": 136,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -5776,7 +5776,7 @@
    "code": "ULM1200",
    "name": "ULCERAZINE 1200",
    "pack": "1 × 15",
-   "mrp": 541,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }

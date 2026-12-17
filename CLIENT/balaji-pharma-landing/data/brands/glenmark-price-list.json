@@ -435,7 +435,7 @@
    "code": "GLEN036",
    "name": "ASCORIL LS DROPS",
    "pack": "15 ml",
-   "mrp": 96,
+   "mrp": 110,
    "composition": ""
   },
   {
@@ -1100,7 +1100,7 @@
    "code": "GRECE026",
    "name": "DERIVA BPO FORTE GEL",
    "pack": "1 × 20 g",
-   "mrp": null,
+   "mrp": 708.5,
    "composition": ""
   },
   {
@@ -3834,5 +3834,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-17T06:42:00.166Z"
 }
