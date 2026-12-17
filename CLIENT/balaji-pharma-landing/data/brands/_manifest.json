@@ -2550,8 +2550,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 547,
-   "hash": "16e32e210c4c7c70a3860e0e5752d2892401489a",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "1c80dadfd1bd0749a042c7daa0c04c1961c39b71",
+   "updatedAt": "2026-12-17T11:00:03.732Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -5292,8 +5292,8 @@
   "j-b-chemicals-pvt-ltd-price-list": {
    "name": "J B Chemicals Pvt Ltd",
    "count": 155,
-   "hash": "bb2a20d1bfd7be05798cef2e85ee78d67764e4ed",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "563d98a37a86ee1d8a82703abe399e7692c053fb",
+   "updatedAt": "2026-12-17T11:00:03.732Z",
    "codes": [
     "00JN",
     "13211",

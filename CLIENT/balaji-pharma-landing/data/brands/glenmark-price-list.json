@@ -3277,7 +3277,7 @@
    "code": "GLENMZ009",
    "name": "TELMA BETA 25 TAB",
    "pack": "1 × 10",
-   "mrp": 238.13,
+   "mrp": 260.5,
    "composition": ""
   },
   {
@@ -3529,7 +3529,7 @@
    "code": "GLENIN033",
    "name": "ULTRAHEAL TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 341.5,
    "composition": ""
   },
   {
@@ -3834,5 +3834,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-17T11:00:03.732Z"
 }

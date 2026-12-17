@@ -22,7 +22,7 @@
    "code": "31256",
    "name": "ASLINCTUS LS 100ML",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 123.35,
    "composition": ""
   },
   {
@@ -316,7 +316,7 @@
    "code": "UNQ04",
    "name": "DICLORAN-A TAB.",
    "pack": "1 × 10",
-   "mrp": 83.9,
+   "mrp": 92.25,
    "composition": ""
   },
   {
@@ -631,7 +631,7 @@
    "code": "UNQ2365",
    "name": "MOVIZ  3D TAB",
    "pack": "1 × 10",
-   "mrp": 151.07,
+   "mrp": 182.6,
    "composition": ""
   },
   {
@@ -785,7 +785,7 @@
    "code": "UNQ045",
    "name": "OF  SUSP 100MG 60ML",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 126.74,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-17T11:00:03.732Z"
 }
