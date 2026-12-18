@@ -617,7 +617,7 @@
    "code": "DR L003",
    "name": "PODOXIM-200MG TAB",
    "pack": "1010",
-   "mrp": 177.84,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1062,5 +1062,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-18T07:24:04.088Z"
 }

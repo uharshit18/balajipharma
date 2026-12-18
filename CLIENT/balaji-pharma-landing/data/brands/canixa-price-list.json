@@ -288,7 +288,7 @@
    "code": "SEDED",
    "name": "GLOWRIANCE VC FACEWASH 100ML",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 370,
    "composition": ""
   },
   {
@@ -407,7 +407,7 @@
    "code": "CAN041",
    "name": "ITIN 12 TAB",
    "pack": "1 × 2 tab",
-   "mrp": 59.06,
+   "mrp": 59,
    "composition": ""
   },
   {
@@ -701,7 +701,7 @@
    "code": "CANMHG",
    "name": "MHG LOTION 6ML",
    "pack": "1 × 1",
-   "mrp": null,
+   "mrp": 965,
    "composition": ""
   },
   {
@@ -778,7 +778,7 @@
    "code": "CAN022",
    "name": "NIXIPER LOTION 5",
    "pack": "100 ml",
-   "mrp": null,
+   "mrp": 104,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T10:00:05.030Z"
+ "updatedAt": "2026-12-18T07:24:04.088Z"
 }

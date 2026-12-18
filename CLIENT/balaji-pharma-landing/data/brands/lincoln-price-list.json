@@ -1296,7 +1296,7 @@
    "code": "LINCON245",
    "name": "NASONASE SACHET",
    "pack": "1 × 15 sachet",
-   "mrp": 20.29,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T04:54:04.710Z"
+ "updatedAt": "2026-12-18T07:24:04.088Z"
 }

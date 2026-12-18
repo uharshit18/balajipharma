@@ -1171,8 +1171,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 139,
-   "hash": "0854c2beefc7ac5ffe1e8fd1f2e0f25be7376517",
-   "updatedAt": "2026-12-17T10:00:05.030Z",
+   "hash": "09f2c2730e0467a7b9294bb1aa73540268404357",
+   "updatedAt": "2026-12-18T07:24:04.088Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -2123,8 +2123,8 @@
   "dr-reddy-price-list": {
    "name": "Dr Reddy",
    "count": 151,
-   "hash": "71cd60a3b27e87e088afe77d748dfd8fa109db17",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "f5dda4ed5065b715fbff4d01ef096f1fd37fb7a1",
+   "updatedAt": "2026-12-18T07:24:04.088Z",
    "codes": [
     "300",
     "32DWDC",
@@ -5985,8 +5985,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 316,
-   "hash": "7c1d0d3977f741a7f4650a1bd5894295d4d41c65",
-   "updatedAt": "2026-12-18T04:54:04.710Z",
+   "hash": "a5d8ff48c6c493bbf20f77f045d2bb2fa3035c10",
+   "updatedAt": "2026-12-18T07:24:04.088Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -8457,8 +8457,8 @@
   "torrent-price-list": {
    "name": "Torrent Generic Division",
    "count": 162,
-   "hash": "e6e31011fa3169fc68bcf101cdace8b34cf6006e",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "db5bdced54ca1e7b1fe1cf6c872993e56b2da46f",
+   "updatedAt": "2026-12-18T07:24:04.088Z",
    "codes": [
     "DMK020",
     "GTL076",
@@ -8652,8 +8652,8 @@
   "unimarck-price-list": {
    "name": "Unimarck Pharma",
    "count": 125,
-   "hash": "f13b2d24d3f0d38ed95f0d3cca14afb226aa0c10",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "5dc9c07dea69b8307cd1938be948a9f9d0acb737",
+   "updatedAt": "2026-12-18T07:24:04.088Z",
    "codes": [
     "21WEL23",
     "3UMK",

@@ -232,7 +232,7 @@
    "code": "TORENT006",
    "name": "DICLOGESIC GEL",
    "pack": "1 × 30 g",
-   "mrp": 136.4,
+   "mrp": 149.95,
    "composition": ""
   },
   {
@@ -302,7 +302,7 @@
    "code": "UNCM42",
    "name": "ETOXIB 90 TAB",
    "pack": "1 × 10 tab",
-   "mrp": 206.25,
+   "mrp": 226.75,
    "composition": ""
   },
   {
@@ -379,7 +379,7 @@
    "code": "TORENT043",
    "name": "LOFECTION LB CAP",
    "pack": "1 × 10",
-   "mrp": 110.63,
+   "mrp": 133.59,
    "composition": ""
   },
   {
@@ -442,7 +442,7 @@
    "code": "TORENT120",
    "name": "MUCOVISC TAB",
    "pack": "1 × 10",
-   "mrp": 298.55,
+   "mrp": 328.26,
    "composition": ""
   },
   {
@@ -1139,5 +1139,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-18T07:24:04.088Z"
 }
