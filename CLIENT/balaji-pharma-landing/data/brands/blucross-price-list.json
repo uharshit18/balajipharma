@@ -792,7 +792,7 @@
    "code": "BLC251",
    "name": "LIPONORM-ASP CAPS",
    "pack": "1 × 15",
-   "mrp": 50.5,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1398,5 +1398,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-18T04:54:04.710Z"
 }

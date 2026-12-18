@@ -1555,7 +1555,7 @@
    "code": "LINCON108",
    "name": "PROTOSOL POWDER   CHOCOLATE FLAVOR",
    "pack": "1 × 200 g",
-   "mrp": 399.8,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-18T04:54:04.710Z"
 }
