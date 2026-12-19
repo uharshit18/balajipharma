@@ -57,7 +57,7 @@
    "code": "GER 01",
    "name": "DULCOFLAX TAB",
    "pack": "1 × 10",
-   "mrp": 18.71,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -68,5 +68,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

@@ -274,7 +274,7 @@
    "code": "CADL12",
    "name": "OXALGIN DP TAB.",
    "pack": "1 × 20",
-   "mrp": 203.64,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -337,7 +337,7 @@
    "code": "CADL06",
    "name": "THROMBOPHOB OINT.",
    "pack": "1 × 30 g",
-   "mrp": null,
+   "mrp": 236.8,
    "composition": ""
   },
   {
@@ -355,5 +355,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

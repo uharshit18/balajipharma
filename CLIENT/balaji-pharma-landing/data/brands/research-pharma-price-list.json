@@ -92,7 +92,7 @@
    "code": "SER035",
    "name": "LYCOZ CREAM 30gm",
    "pack": "1 × 30 g",
-   "mrp": 280,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -365,7 +365,7 @@
    "code": "SNP024",
    "name": "RESIPRO POW.",
    "pack": "200 g",
-   "mrp": 280,
+   "mrp": 270,
    "composition": ""
   },
   {
@@ -411,5 +411,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

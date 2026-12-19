@@ -463,7 +463,7 @@
    "code": "CMD01",
    "name": "DOLOMED-IBU TAB",
    "pack": "1 × 10",
-   "mrp": 17.95,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

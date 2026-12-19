@@ -1590,7 +1590,7 @@
    "code": "LINCON085",
    "name": "RYNO AZ NASAL SPRAY",
    "pack": "1",
-   "mrp": 517.1,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T07:24:04.088Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

@@ -103,6 +103,13 @@
    "composition": ""
   },
   {
+   "code": "CANIXCAXX",
+   "name": "CURLZMIN TAB",
+   "pack": "1 × 10",
+   "mrp": 155,
+   "composition": ""
+  },
+  {
    "code": "CANIXA",
    "name": "CURLZMIN-AT 2  LATION 60ML",
    "pack": "1 × 60 ml",
@@ -978,5 +985,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T07:24:04.088Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

@@ -232,7 +232,7 @@
    "code": "MEK012",
    "name": "CRIZOL-SP TAB",
    "pack": "1 × 1.0",
-   "mrp": 110,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

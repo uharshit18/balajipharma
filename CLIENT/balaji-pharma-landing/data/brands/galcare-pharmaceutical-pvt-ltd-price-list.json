@@ -246,14 +246,14 @@
    "code": "GALCARE021",
    "name": "PRUTRAX SR 25",
    "pack": "1 × 10",
-   "mrp": 57.19,
+   "mrp": 74,
    "composition": ""
   },
   {
    "code": "GALCARE022",
    "name": "PRUTRAX SR 50",
    "pack": "1 × 10",
-   "mrp": 73.13,
+   "mrp": 107,
    "composition": ""
   },
   {
@@ -376,5 +376,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

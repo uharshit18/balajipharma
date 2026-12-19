@@ -477,7 +477,7 @@
    "code": "NEUBLFS017",
    "name": "NEUGUT -S SACHET",
    "pack": "1 × 1 g",
-   "mrp": 39.38,
+   "mrp": 43,
    "composition": ""
   },
   {
@@ -708,7 +708,7 @@
    "code": "NEUBLFS055",
    "name": "VOTRIZ COLD -AF SYP 60ML",
    "pack": "1-60ML",
-   "mrp": 84.37,
+   "mrp": 90,
    "composition": ""
   },
   {
@@ -743,7 +743,7 @@
    "code": "NEUBLFS035",
    "name": "VOTRIZ-COLD 60ML",
    "pack": "1 × 60 ml",
-   "mrp": 80,
+   "mrp": 90,
    "composition": ""
   },
   {
@@ -824,5 +824,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

@@ -4,9 +4,9 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8269 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8272 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
-- Waiting for a decision (hidden): 81 companies, 1 active products hidden
+- Waiting for a decision (hidden): 82 companies, 4 active products hidden
 
 "Active" = has stock, an MRP or a trade rate in the CRM.
 
@@ -16,6 +16,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 
 | CRM code | CRM name | Products | Active | Looks like | Examples |
 |---|---|---|---|---|---|
+| LAB | LA PRISTINE BIOCEUTICALS PVT.L | 3 | 3 | - | SUNBLESS-OC AQUA GEL 50GM; MELANO-TX CREAM PG3; MELANO-TX HQ 2 ULTRA 15GM |
 | SGL | (no name) | 39 | 1 | - | ZOBID-VIAL. |
 | 12SHS | SUPERLATIVE HEALTHCARE PVT.LTD | 132 | 0 | - | (no name) |
 | RNB | RANBAXY PHARMACEUTICALS LTD. | 114 | 0 | - | (no name) |
@@ -155,7 +156,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Cachet Pharmaceuticals | CCT | CACHET PHARMACEUTICAL INTIVA | 14 | 14 |
 | Cadila Pharma | CAD | CADILA PHARMA | 46 | 46 |
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
-| Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 54 | 53 |
+| Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 55 | 54 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
 | Coman Pharma | COM | coman | 526 | 479 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
@@ -182,7 +183,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Glenmark Pharma | GLEN | GLENMARK PHARMACEUTICAL MAGEST | 107 | 107 |
 | Glenmark Pharma | GLENMAL | GLENMARK RESPICARE | 58 | 58 |
 | Glenmark Pharma | GLEN0 | GLENMARK  SYNERG | 43 | 42 |
-| Glenmark Pharma | GLENRE | GLENMARK RESPIRATORY | 32 | 32 |
+| Glenmark Pharma | GLENRE | GLENMARK RESPIRATORY | 33 | 32 |
 | Glenmark Pharma | GLENIN | GLENMNARK INTRGRACE | 55 | 54 |
 | Glenmark Pharma | GRECE | GLENAMRK GRACWEEL SPL | 35 | 31 |
 | Glenmark Pharma | GLENGRA | GLENMARK GRACEWELL | 43 | 43 |
@@ -289,7 +290,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Svizera Healthcare | SVIG | SVIZERA GYNK DIV. | 64 | 64 |
 | Svizera Healthcare | SVIZ | SVIZERA HEALTH CARE | 72 | 72 |
 | Swiss Medicare Pvt Ltd | SWISS24 | SWISS MEDICARE PVT.LTD. | 64 | 63 |
-| Syncom Formulations (I) Ltd. | SYMM25 | SYNCOM FORMULATIONS I LTD. | 20 | 15 |
+| Syncom Formulations (I) Ltd. | SYMM25 | SYNCOM FORMULATIONS I LTD. | 20 | 17 |
 | T T K Pharma | TTK | T.T.K. PHARMA | 39 | 39 |
 | Tablet India | TABLETS | TABLETSINDIA LIMITED | 10 | 10 |
 | Torrent Generic Division | TORENT | TORRENT PHARMA GEN DIV | 155 | 154 |

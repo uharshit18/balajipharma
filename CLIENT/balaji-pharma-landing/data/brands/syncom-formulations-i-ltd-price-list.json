@@ -63,6 +63,13 @@
    "composition": ""
   },
   {
+   "code": "SYMM25020",
+   "name": "PENSYN INJECTION1.2 GM",
+   "pack": "1 × 20 vial",
+   "mrp": 150,
+   "composition": ""
+  },
+  {
    "code": "SYMM25014",
    "name": "PIRITAZ 4.5GM INJ",
    "pack": "1 × 1 vial",
@@ -105,6 +112,13 @@
    "composition": ""
   },
   {
+   "code": "SYMM25018",
+   "name": "PROTOSURE VANILLA  4000GM",
+   "pack": "1 × 400 g",
+   "mrp": 730.55,
+   "composition": ""
+  },
+  {
    "code": "SYMM25001",
    "name": "TIGEPRO INJ.50MG",
    "pack": "1 × 1 vial",
@@ -112,5 +126,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-19T05:06:11.920Z"
 }

@@ -323,8 +323,8 @@
   "aristo-price-list": {
    "name": "Aristo Pharma",
    "count": 210,
-   "hash": "fb71115872f4f0f461ccd9114361478705065c50",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "d0faea8c3e7b7b0a44ae3413d01f86ba04972ef4",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "00WFWDX",
     "2SS2",
@@ -1117,8 +1117,8 @@
   "cadila-price-list": {
    "name": "Cadila Pharma",
    "count": 50,
-   "hash": "b2321741ad9bbb3545cef178f2a3e168f7d17ce7",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "4e73434f66c048f6b34aba191e3f03c81e647676",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "BNMLK",
     "CAD75",
@@ -1170,9 +1170,9 @@
   },
   "canixa-price-list": {
    "name": "Canixa Pharma",
-   "count": 139,
-   "hash": "09f2c2730e0467a7b9294bb1aa73540268404357",
-   "updatedAt": "2026-12-18T07:24:04.088Z",
+   "count": 140,
+   "hash": "d9e51660e8de23dea5a60356ff5a08c2cf31308e",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1291,6 +1291,7 @@
     "CANIXA3009",
     "CANIXANEW",
     "CANIXAS2",
+    "CANIXCAXX",
     "CANMHG",
     "CANS2SHMP",
     "CJFJW",
@@ -1813,8 +1814,8 @@
   "comed-price-list": {
    "name": "Comed Pharmaceuticals",
    "count": 139,
-   "hash": "0ea4c02c64106be8ac91639b24df79da8a19aa30",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "936e29fdd7f167098072dc9b21002d2847d65bbd",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "13",
     "22",
@@ -2411,8 +2412,8 @@
   "galcare-pharmaceutical-pvt-ltd-price-list": {
    "name": "Galcare Pharmaceutical Pvt Ltd",
    "count": 53,
-   "hash": "f750fda39413b149f43f6ceec480e906b301b2b6",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "5ddaf91356c354aceef4f6ea1544cd64f7bbf3bf",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "GALCARE001",
     "GALCARE002",
@@ -2472,8 +2473,8 @@
   "german-price-list": {
    "name": "German Pharma",
    "count": 9,
-   "hash": "f4501ac09e8d01ca69afa5d3f27ac64f21956ca4",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "eadd53c80e92af004efd018b33acde007982d899",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "GER 01",
     "GER010",
@@ -5985,8 +5986,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 316,
-   "hash": "a5d8ff48c6c493bbf20f77f045d2bb2fa3035c10",
-   "updatedAt": "2026-12-18T07:24:04.088Z",
+   "hash": "8170dcfd55dccc5558a6125b313dc7510af2ece2",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6492,8 +6493,8 @@
   "mclean-laboratories-price-list": {
    "name": "Mclean Laboratories",
    "count": 34,
-   "hash": "5e61a805d015c6af00c3a0ddd6648e6c3cbf308a",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "135f762886711ed0327cf8c8c08a755a73c34170",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "MCL001",
     "MCL002",
@@ -6643,8 +6644,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 155,
-   "hash": "d38edd5b18f161105749712e86c21492e958bd54",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "1403bc82c00f3bb090c52cd719f76099d7ebf12f",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -6994,8 +6995,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "872363432f97a771682ac6969755e462415cec6d",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "c87f58a37137ce0d2ca81e139715bdd043ad3fd3",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7513,8 +7514,8 @@
   "research-pharma-price-list": {
    "name": "Research Pharma",
    "count": 58,
-   "hash": "4418a812bc52cfb4ce9fe44f5e1a6957cdf9b85f",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "0f6f62a7448ca0abecf7ddc299fe312548cd36ff",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "ACCU005",
     "ACCU018",
@@ -8279,9 +8280,9 @@
   },
   "syncom-formulations-i-ltd-price-list": {
    "name": "Syncom Formulations (I) Ltd.",
-   "count": 15,
-   "hash": "b22adfcebb0fd1fe54dd6189260662a3e830fc32",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "count": 17,
+   "hash": "5a8d2132c6d56c06ebabad6c275cef283503589f",
+   "updatedAt": "2026-12-19T05:06:11.920Z",
    "codes": [
     "SYMM25001",
     "SYMM25002",
@@ -8297,7 +8298,9 @@
     "SYMM25012",
     "SYMM25013",
     "SYMM25014",
-    "SYMM25017"
+    "SYMM25017",
+    "SYMM25018",
+    "SYMM25020"
    ]
   },
   "t-t-k-pharma-price-list": {
@@ -9371,5 +9374,5 @@
    ]
   }
  },
- "logHash": "a2f3e354d4de555a474fcf1b6b50a3cd435f6717"
+ "logHash": "775dcbe689d9e718bd4aa1e8c86d77bca460061d"
 }
