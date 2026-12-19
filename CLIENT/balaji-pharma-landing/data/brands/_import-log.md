@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8273 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8274 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 82 companies, 4 active products hidden
 
@@ -234,7 +234,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Kenrox Healthcare Pvt Ltd | KENROX | KENROX HEALTHCARE PVT. LTD | 6 | 6 |
 | Kepler Pharma | KPEL | KEPLER HEALTHCARE PVT LTD. | 67 | 67 |
 | Kepler Pharma | KEP OPA | KEPLER HEALTHCARE OPEL | 36 | 36 |
-| Kepler Pharma | KEP SKI | KEPLER SKIN INFINITY HEATH CAR | 34 | 31 |
+| Kepler Pharma | KEP SKI | KEPLER SKIN INFINITY HEATH CAR | 34 | 32 |
 | Khandelwal Laboratories | 23KLAB | KHANDELWAL LABORATORIES | 46 | 46 |
 | Klm Laboratories | KLM | KLM LABORATRIES PVT LTD | 26 | 14 |
 | Knoll Pharmaceuticals | KN | KNOLL | 20 | 20 |

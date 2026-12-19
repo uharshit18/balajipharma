@@ -5604,9 +5604,9 @@
   },
   "kepler-price-list": {
    "name": "Kepler Pharma",
-   "count": 134,
-   "hash": "b64e4251fe526ae793706e912d430a8661c3eedf",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "count": 135,
+   "hash": "eb63d9dcfe33a2805963553603727cf3a5bd319f",
+   "updatedAt": "2026-12-19T14:36:10.033Z",
    "codes": [
     "121S125S",
     "23KAP23",
@@ -5658,6 +5658,7 @@
     "KEP SKI024",
     "KEP SKI025",
     "KEP SKI028",
+    "KEP SKI029",
     "KEP236",
     "KEP237",
     "KEP369",
@@ -9375,5 +9376,5 @@
    ]
   }
  },
- "logHash": "57b283bea274b4e07014d29b604d3f020ea0b80c"
+ "logHash": "2b147832c1ca78a67b59f41c6fac8e5c1486624d"
 }

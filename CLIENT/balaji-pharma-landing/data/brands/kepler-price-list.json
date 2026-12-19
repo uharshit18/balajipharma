@@ -649,6 +649,13 @@
    "composition": ""
   },
   {
+   "code": "KEP SKI029",
+   "name": "MOISER FM GEL",
+   "pack": "1 × 50 g",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "KEP SKI023",
    "name": "MOISER LOTION 250ML",
    "pack": "1 × 250 ml",
@@ -943,5 +950,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-19T14:36:10.033Z"
 }
