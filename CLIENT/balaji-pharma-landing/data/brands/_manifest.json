@@ -514,8 +514,8 @@
   "assurica-life-sciences-pvt-ltd-price-list": {
    "name": "Assurica Life Sciences Pvt Ltd",
    "count": 16,
-   "hash": "45147e2135f9c8f722334ccd2aa74cb9cda88125",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "aa675406bbf0bc3b197cc7982bf7fe6ba474ca9d",
+   "updatedAt": "2026-12-19T08:51:09.764Z",
    "codes": [
     "ASS001",
     "ASS002",
@@ -1170,9 +1170,9 @@
   },
   "canixa-price-list": {
    "name": "Canixa Pharma",
-   "count": 140,
-   "hash": "d9e51660e8de23dea5a60356ff5a08c2cf31308e",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "count": 141,
+   "hash": "84ca7ff38bd0e112654d1ca6c7ac7f8316c82921",
+   "updatedAt": "2026-12-19T08:51:09.764Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1289,6 +1289,7 @@
     "CANIXA3007",
     "CANIXA3008",
     "CANIXA3009",
+    "CANIXALOGIH",
     "CANIXANEW",
     "CANIXAS2",
     "CANIXCAXX",
@@ -2551,8 +2552,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 547,
-   "hash": "43cdd336a78acbcfd5a555d803271f3bd1875e46",
-   "updatedAt": "2026-12-18T04:54:04.710Z",
+   "hash": "d05ea470c75eb55de7627bfd0634b0e3a5fa9c2c",
+   "updatedAt": "2026-12-19T08:51:09.764Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -5084,8 +5085,8 @@
   "ipca-price-list": {
    "name": "Ipca Laboratories",
    "count": 200,
-   "hash": "2652edc4c32668ef554ca1b8f5141522af891102",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "3accb5515f03aad8a9754480f576777c422ffe95",
+   "updatedAt": "2026-12-19T08:51:09.764Z",
    "codes": [
     "0012",
     "0013",
@@ -6493,8 +6494,8 @@
   "mclean-laboratories-price-list": {
    "name": "Mclean Laboratories",
    "count": 34,
-   "hash": "135f762886711ed0327cf8c8c08a755a73c34170",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "hash": "68d9bc6198fca125d1aa6090aa7531ac3f8a5fa2",
+   "updatedAt": "2026-12-19T08:51:09.764Z",
    "codes": [
     "MCL001",
     "MCL002",
@@ -9374,5 +9375,5 @@
    ]
   }
  },
- "logHash": "775dcbe689d9e718bd4aa1e8c86d77bca460061d"
+ "logHash": "57b283bea274b4e07014d29b604d3f020ea0b80c"
 }

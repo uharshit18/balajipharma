@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8272 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8273 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 82 companies, 4 active products hidden
 
@@ -156,7 +156,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Cachet Pharmaceuticals | CCT | CACHET PHARMACEUTICAL INTIVA | 14 | 14 |
 | Cadila Pharma | CAD | CADILA PHARMA | 46 | 46 |
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
-| Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 55 | 54 |
+| Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 56 | 55 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
 | Coman Pharma | COM | coman | 526 | 479 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |

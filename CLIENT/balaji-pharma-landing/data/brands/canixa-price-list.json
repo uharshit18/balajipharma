@@ -600,6 +600,13 @@
    "composition": ""
   },
   {
+   "code": "CANIXALOGIH",
+   "name": "LOGIHAIR SERUM 126ML",
+   "pack": "1 × 126 ml",
+   "mrp": 1250,
+   "composition": ""
+  },
+  {
    "code": "CAN0923",
    "name": "LOGIHAIR WOMEN TAB",
    "pack": "1 × 10",
@@ -985,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T05:06:11.920Z"
+ "updatedAt": "2026-12-19T08:51:09.764Z"
 }
