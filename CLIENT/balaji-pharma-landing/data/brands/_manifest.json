@@ -2551,9 +2551,9 @@
   },
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
-   "count": 547,
-   "hash": "d05ea470c75eb55de7627bfd0634b0e3a5fa9c2c",
-   "updatedAt": "2026-12-19T08:51:09.764Z",
+   "count": 548,
+   "hash": "01c407d2726c50888152fb9d35bbcafd52e3a6ba",
+   "updatedAt": "2026-12-19T14:51:10.044Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -2750,6 +2750,7 @@
     "GLENDR023",
     "GLENDR024",
     "GLENDR025",
+    "GLENGFBMEDI",
     "GLENGRA001",
     "GLENGRA002",
     "GLENGRA003",
@@ -9376,5 +9377,5 @@
    ]
   }
  },
- "logHash": "2b147832c1ca78a67b59f41c6fac8e5c1486624d"
+ "logHash": "1ca372aeb1ab1d99a1d26519c5df23b773083463"
 }
