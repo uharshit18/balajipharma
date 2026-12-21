@@ -1107,14 +1107,14 @@
    "code": "IPCA068",
    "name": "SOLVIN COLD DROPS",
    "pack": "1 × 15 ml",
-   "mrp": 80.48,
+   "mrp": 88.5,
    "composition": ""
   },
   {
    "code": "IPCA95",
    "name": "SOLVIN COLD DS SYP",
    "pack": "60 ml",
-   "mrp": null,
+   "mrp": 113.85,
    "composition": ""
   },
   {
@@ -1177,7 +1177,7 @@
    "code": "IPCA16",
    "name": "SOLVIN-COLD TAB",
    "pack": "1 × 10",
-   "mrp": 74.5,
+   "mrp": 69.94,
    "composition": ""
   },
   {
@@ -1366,14 +1366,14 @@
    "code": "IPCA61",
    "name": "ZERODOL-CR TAB.",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 109,
    "composition": ""
   },
   {
    "code": "IPCA07",
    "name": "ZERODOL-P TAB.",
    "pack": "1 × 10",
-   "mrp": 75.94,
+   "mrp": 81,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T08:51:09.764Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }

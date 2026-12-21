@@ -183,7 +183,7 @@
    "code": "26666.",
    "name": "AMLOVAS 5MG TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 40.25,
    "composition": ""
   },
   {
@@ -1149,7 +1149,7 @@
    "code": "CNML23698",
    "name": "CYRA TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 30,
    "composition": ""
   },
   {
@@ -3372,5 +3372,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T07:38:29.999Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }

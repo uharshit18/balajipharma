@@ -421,7 +421,7 @@
    "code": "GLD062",
    "name": "SANOSAN BABY BATH AND SHAMPOO",
    "pack": "1 × 200 ml",
-   "mrp": 650,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -544,5 +544,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }

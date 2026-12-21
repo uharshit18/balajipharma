@@ -99,7 +99,7 @@
    "code": "CANIXANEW",
    "name": "CURLZFIN TAB",
    "pack": "1 × 10",
-   "mrp": 88,
+   "mrp": 96,
    "composition": ""
   },
   {
@@ -197,7 +197,7 @@
    "code": "00CANIXA",
    "name": "DUTAVERSE TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 185,
    "composition": ""
   },
   {
@@ -876,7 +876,7 @@
    "code": "CAN123",
    "name": "STACTIV HAIR GROWTH SERUM 60ML",
    "pack": "1 × 60 ml",
-   "mrp": null,
+   "mrp": 1600,
    "composition": ""
   },
   {
@@ -992,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T08:51:09.764Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }

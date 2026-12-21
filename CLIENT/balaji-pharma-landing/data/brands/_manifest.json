@@ -323,8 +323,8 @@
   "aristo-price-list": {
    "name": "Aristo Pharma",
    "count": 210,
-   "hash": "d0faea8c3e7b7b0a44ae3413d01f86ba04972ef4",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "hash": "80944febf1ad2ffef0e3a2be8ae9850645937239",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "00WFWDX",
     "2SS2",
@@ -566,8 +566,8 @@
   "aventis-price-list": {
    "name": "Aventis Pharma",
    "count": 83,
-   "hash": "3f89f03524a6362abaed1f172c22ab68031a1ad6",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "9ba49f6c0d2741da2d1640f4d15aa7fcb9e5ec46",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "AAD001",
     "AAD002",
@@ -1171,8 +1171,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "84ca7ff38bd0e112654d1ca6c7ac7f8316c82921",
-   "updatedAt": "2026-12-19T08:51:09.764Z",
+   "hash": "cf209925c3f1f034877b5a6db90c0b60ee5d3091",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1327,8 +1327,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 481,
-   "hash": "b7dcf9e76396b929fde1e9fc5facd3e230e4f9f1",
-   "updatedAt": "2026-12-21T07:38:29.999Z",
+   "hash": "ccee40e2d0baa86246747df122fd6288eb720136",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "00",
     "000D",
@@ -3094,8 +3094,8 @@
   "glowderma-lab-pvt-ltd-price-list": {
    "name": "Glowderma Lab Pvt Ltd",
    "count": 77,
-   "hash": "3803679eb627b83c99d89fcd8dfd2656c6158a9b",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "7eef0cbbe1cc5ba3bd671fe83b8c03aa92ae06fa",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "GLD001",
     "GLD002",
@@ -3300,8 +3300,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 884,
-   "hash": "8bf0eedc0633d0b7629a425edd64061f6db4c9e4",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "fcfaf8484bbb552c0b6556665e8fd38c9cea85f4",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     ".",
     "0049F",
@@ -4588,8 +4588,8 @@
   "indswift-price-list": {
    "name": "Ind-Swift Laboratories",
    "count": 246,
-   "hash": "07129247dec1daccafa0ccbf3dd5b22efe480206",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "2f804dccbb4b43733c828112e93441eb1cc5fa45",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "000IND09",
     "001IND",
@@ -5087,8 +5087,8 @@
   "ipca-price-list": {
    "name": "Ipca Laboratories",
    "count": 200,
-   "hash": "3accb5515f03aad8a9754480f576777c422ffe95",
-   "updatedAt": "2026-12-19T08:51:09.764Z",
+   "hash": "60738388381eea037374f5710197b88fc875ea5f",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "0012",
     "0013",
@@ -7518,8 +7518,8 @@
   "research-pharma-price-list": {
    "name": "Research Pharma",
    "count": 58,
-   "hash": "0f6f62a7448ca0abecf7ddc299fe312548cd36ff",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "hash": "ef19c5eea161109d11fc5b737f68ccd0bb8f2471",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "ACCU005",
     "ACCU018",
@@ -8214,8 +8214,8 @@
   "swiss-medicare-pvt-ltd-price-list": {
    "name": "Swiss Medicare Pvt Ltd",
    "count": 63,
-   "hash": "3202f4dbbd984e9cece4d4b0cc60cf339c4926c3",
-   "updatedAt": "2026-12-17T10:00:05.030Z",
+   "hash": "b663920f356b76c1523373e17a905d01f9f53555",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "SWISS24001",
     "SWISS24002",
@@ -9106,8 +9106,8 @@
   "wallace-price-list": {
    "name": "Wallace Pharma",
    "count": 64,
-   "hash": "e011553452ee4ae13da608da5b638960f9238771",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "hash": "92ed6df2ac10bf39ab1c670d4efea2ec74e7b856",
+   "updatedAt": "2026-12-21T12:53:29.912Z",
    "codes": [
     "WP001",
     "WP002",
@@ -9378,5 +9378,5 @@
    ]
   }
  },
- "logHash": "442806930ba9969f608ff4a42f2da06422649a58"
+ "logHash": "c09bab362130875692979f3b9badbd890e6fa395"
 }

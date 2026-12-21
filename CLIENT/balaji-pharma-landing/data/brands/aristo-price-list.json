@@ -57,7 +57,7 @@
    "code": "AP094",
    "name": "AMBRODIL S SYRUP",
    "pack": "100 ml",
-   "mrp": 36.56,
+   "mrp": 40,
    "composition": ""
   },
   {
@@ -540,7 +540,7 @@
    "code": "AP157",
    "name": "HATRIC 3 SYRUP",
    "pack": "60 ml",
-   "mrp": null,
+   "mrp": 37.75,
    "composition": ""
   },
   {
@@ -1475,5 +1475,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T05:06:11.920Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }

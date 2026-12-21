@@ -393,7 +393,7 @@
    "code": "HEAL PH579",
    "name": "AZACAN-50",
    "pack": "1 × 10",
-   "mrp": 120,
+   "mrp": 121.06,
    "composition": ""
   },
   {
@@ -1366,7 +1366,7 @@
    "code": "HEAL PH661",
    "name": "DAPASMART TRIO 500",
    "pack": "1 × 10",
-   "mrp": 186,
+   "mrp": 204,
    "composition": ""
   },
   {
@@ -1380,7 +1380,7 @@
    "code": "HEAL PH455",
    "name": "DAPASMART- M 10 500",
    "pack": "1 × 10",
-   "mrp": 106,
+   "mrp": 116,
    "composition": ""
   },
   {
@@ -4264,7 +4264,7 @@
    "code": "HHE2",
    "name": "PANCREZYME HP 25000",
    "pack": "1 × 10 tab",
-   "mrp": 679.69,
+   "mrp": 725,
    "composition": ""
   },
   {
@@ -4943,7 +4943,7 @@
    "code": "HEAL PH190",
    "name": "SERTAFINE -100 TAB",
    "pack": "1 × 10",
-   "mrp": 99.38,
+   "mrp": 99,
    "composition": ""
   },
   {
@@ -5832,7 +5832,7 @@
    "code": "HEAL PH177",
    "name": "URSODEC-300MG TAB",
    "pack": "1 × 15",
-   "mrp": 553,
+   "mrp": 608,
    "composition": ""
   },
   {
@@ -5944,7 +5944,7 @@
    "code": "HEAL PH724",
    "name": "VILDASMRAT-TRIO",
    "pack": "1 × 10 tab",
-   "mrp": 154.69,
+   "mrp": 154,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T05:08:34.564Z"
+ "updatedAt": "2026-12-21T12:53:29.912Z"
 }
