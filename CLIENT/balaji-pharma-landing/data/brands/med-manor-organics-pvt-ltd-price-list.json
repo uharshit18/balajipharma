@@ -99,7 +99,7 @@
    "code": "MED25",
    "name": "DOXAL PLUS TAB",
    "pack": "1 × 10",
-   "mrp": 72.19,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -642,5 +642,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T04:54:04.710Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

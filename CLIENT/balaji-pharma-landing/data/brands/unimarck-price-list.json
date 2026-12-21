@@ -505,7 +505,7 @@
    "code": "UMK4243",
    "name": "MELANORM 500-SR",
    "pack": "1 × 10",
-   "mrp": 250,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -880,5 +880,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T07:24:04.088Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

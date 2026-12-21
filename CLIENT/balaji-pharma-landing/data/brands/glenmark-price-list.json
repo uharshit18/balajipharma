@@ -2402,7 +2402,7 @@
    "code": "GLENGFBMEDI",
    "name": "NEBZMART-GFB MDI",
    "pack": "1 × 1",
-   "mrp": null,
+   "mrp": 920.63,
    "composition": ""
   },
   {
@@ -2850,7 +2850,7 @@
    "code": "GLENOTC013",
    "name": "SCALP PRO  shampo 100ml",
    "pack": "1 × 50 ml",
-   "mrp": null,
+   "mrp": 199,
    "composition": ""
   },
   {
@@ -2871,7 +2871,7 @@
    "code": "GLENOTC007",
    "name": "SCALPE+ SHAMPOO 75ML",
    "pack": "1 × 75 ml",
-   "mrp": null,
+   "mrp": 344.4,
    "composition": ""
   },
   {
@@ -3284,7 +3284,7 @@
    "code": "GLENMZ009",
    "name": "TELMA BETA 25 TAB",
    "pack": "1 × 10",
-   "mrp": 238.13,
+   "mrp": 260.5,
    "composition": ""
   },
   {
@@ -3841,5 +3841,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T14:51:10.044Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

@@ -176,7 +176,7 @@
    "code": "INDCH040",
    "name": "ETORIPOWER-90",
    "pack": "1 × 10",
-   "mrp": 117,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -383,5 +383,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

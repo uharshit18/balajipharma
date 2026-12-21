@@ -1051,7 +1051,7 @@
    "code": "INSF239",
    "name": "POPCAL -K 2 TAB",
    "pack": "1 × 10",
-   "mrp": 168.75,
+   "mrp": 204.19,
    "composition": ""
   },
   {
@@ -1727,5 +1727,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T14:15:03.317Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

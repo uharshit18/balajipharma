@@ -561,7 +561,7 @@
    "code": "UNQ2369",
    "name": "METROGYL M  OINT",
    "pack": "1 × 5 g",
-   "mrp": 156.99,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T11:00:03.732Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

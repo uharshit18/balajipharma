@@ -498,7 +498,7 @@
    "code": "DPL057",
    "name": "XYMOTRIP TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 169.63,
    "composition": ""
   },
   {
@@ -516,5 +516,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }

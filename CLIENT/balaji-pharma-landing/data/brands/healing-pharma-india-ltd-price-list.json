@@ -1380,7 +1380,7 @@
    "code": "HEAL PH455",
    "name": "DAPASMART- M 10 500",
    "pack": "1 × 10",
-   "mrp": 116,
+   "mrp": 106,
    "composition": ""
   },
   {
@@ -5188,7 +5188,7 @@
    "code": "HEAL PH551",
    "name": "SUPER HEALTUSS 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 151,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T04:54:04.710Z"
+ "updatedAt": "2026-12-21T05:08:34.564Z"
 }
