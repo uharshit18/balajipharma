@@ -3022,6 +3022,13 @@
    "composition": ""
   },
   {
+   "code": "TELMIKNI",
+   "name": "TELMIKIND -40MG TAB",
+   "pack": "1 × 15",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "TELX",
    "name": "TELSAR- H",
    "pack": "1 × 10",
@@ -3365,5 +3372,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-21T07:38:29.999Z"
 }

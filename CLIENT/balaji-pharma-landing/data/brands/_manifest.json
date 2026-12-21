@@ -1326,9 +1326,9 @@
   },
   "coman-price-list": {
    "name": "Coman Pharma",
-   "count": 480,
-   "hash": "915806573f057dcaeaf51335b0ba6d96c6c16c9e",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "count": 481,
+   "hash": "b7dcf9e76396b929fde1e9fc5facd3e230e4f9f1",
+   "updatedAt": "2026-12-21T07:38:29.999Z",
    "codes": [
     "00",
     "000D",
@@ -1788,6 +1788,7 @@
     "SVIZ135",
     "SVIZ139",
     "SVIZ144",
+    "TELMIKNI",
     "TELX",
     "TP",
     "TSM23",
@@ -9377,5 +9378,5 @@
    ]
   }
  },
- "logHash": "1ca372aeb1ab1d99a1d26519c5df23b773083463"
+ "logHash": "442806930ba9969f608ff4a42f2da06422649a58"
 }
