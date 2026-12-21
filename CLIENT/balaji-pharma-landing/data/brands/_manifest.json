@@ -3,8 +3,8 @@
   "abbott-price-list": {
    "name": "Abbott Pharma",
    "count": 67,
-   "hash": "fa582a81ec02bc7de8e06cfb1876110864a65ea3",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "f58c88ffb66573136fc38ea04984078720e1cbb5",
+   "updatedAt": "2026-12-21T13:23:29.975Z",
    "codes": [
     "JYABBO1001",
     "JYABBO1002",
@@ -7184,8 +7184,8 @@
   "olcare-laboratoies-price-list": {
    "name": "Olcare Laboratories",
    "count": 76,
-   "hash": "cfbf1868858b15e4a232e15520e59e45b69bc5bb",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "0c7d4e471b51b2aa830c51ef6ba03c388cd431a3",
+   "updatedAt": "2026-12-21T13:23:29.975Z",
    "codes": [
     "004OLL",
     "0OLE",
