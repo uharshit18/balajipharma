@@ -2252,8 +2252,8 @@
   "egregore-healthcare-price-list": {
    "name": "Egregore Healthcare",
    "count": 8,
-   "hash": "32b061701cf8799d47691b900e632fc7234e445f",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "764aaa7d9f397110ecbcac371a050e86b4e05379",
+   "updatedAt": "2026-12-22T06:47:07.797Z",
    "codes": [
     "EGREG001",
     "EGREG002",
@@ -3094,8 +3094,8 @@
   "glowderma-lab-pvt-ltd-price-list": {
    "name": "Glowderma Lab Pvt Ltd",
    "count": 77,
-   "hash": "7eef0cbbe1cc5ba3bd671fe83b8c03aa92ae06fa",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "fc3a186764d3dd3cd502152312ee8e84056cb1f5",
+   "updatedAt": "2026-12-22T06:47:07.797Z",
    "codes": [
     "GLD001",
     "GLD002",
@@ -6999,8 +6999,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "c87f58a37137ce0d2ca81e139715bdd043ad3fd3",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "hash": "931c98122f70a0d336faa6e0c92350075e82c3fd",
+   "updatedAt": "2026-12-22T06:47:07.797Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
