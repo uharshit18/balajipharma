@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8276 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8278 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -308,5 +308,5 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | West Coast Pharma | WACA21 | WEST COAST PHARMACEUTICALS | 2 | 2 |
 | Willcare Life Sciences | WILCR | WILLCARE LIFE SCIENCES | 15 | 15 |
 | Wockhardt | WOCK25 | WOCKHARDT PHARMA | 11 | 11 |
-| Zuventus Healthcare | SMXK | ZUVENTUS | 25 | 1 |
+| Zuventus Healthcare | SMXK | ZUVENTUS | 25 | 3 |
 | Zydus Cadila Healthcare | ZDC | ZYDUSCADILAHEALTHCARE | 41 | 41 |

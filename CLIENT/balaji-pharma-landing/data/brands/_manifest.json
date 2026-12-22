@@ -9321,10 +9321,12 @@
   },
   "zuventus-healthcare-price-list": {
    "name": "Zuventus Healthcare",
-   "count": 1,
-   "hash": "5972afd58da927337a7097137f714b77eacfedba",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "count": 3,
+   "hash": "8540cc6acfa29bf210803c6d51810bbea7f1bba6",
+   "updatedAt": "2026-12-22T08:32:07.829Z",
    "codes": [
+    "SMXK002",
+    "SMXK010",
     "SMXK023"
    ]
   },
@@ -9378,5 +9380,5 @@
    ]
   }
  },
- "logHash": "c09bab362130875692979f3b9badbd890e6fa395"
+ "logHash": "7325a0ccfe0d1104e5ca043b9cefd4bc7b1a5dca"
 }

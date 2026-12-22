@@ -5,12 +5,26 @@
  "aliases": [],
  "products": [
   {
+   "code": "SMXK002",
+   "name": "CORTIMAX SUSP.30ML",
+   "pack": "1 × 30 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "SMXK023",
    "name": "CORTIMAX-XL SUSP.60ML",
    "pack": "1 × 60 ml",
    "mrp": 179.63,
    "composition": ""
+  },
+  {
+   "code": "SMXK010",
+   "name": "URSOMAX 300 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-22T08:32:07.829Z"
 }
