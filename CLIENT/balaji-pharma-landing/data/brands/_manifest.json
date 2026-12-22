@@ -1171,8 +1171,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "cf209925c3f1f034877b5a6db90c0b60ee5d3091",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "80ef535c9c35807d297725cc686b4b228a98abbe",
+   "updatedAt": "2026-12-22T05:02:07.779Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -3300,8 +3300,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 884,
-   "hash": "fcfaf8484bbb552c0b6556665e8fd38c9cea85f4",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "edf12cc4fc4c1d6d2806c3bd35e1a385a072d794",
+   "updatedAt": "2026-12-22T05:02:07.779Z",
    "codes": [
     ".",
     "0049F",

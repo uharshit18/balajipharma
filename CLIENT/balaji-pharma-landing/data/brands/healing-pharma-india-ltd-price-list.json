@@ -2752,7 +2752,7 @@
    "code": "HEAL PH683",
    "name": "HEALTUSS LS SYP 60ML",
    "pack": "1 × 60 ml",
-   "mrp": 60,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T12:53:29.912Z"
+ "updatedAt": "2026-12-22T05:02:07.779Z"
 }
