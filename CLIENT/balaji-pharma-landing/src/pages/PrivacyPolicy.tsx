@@ -28,6 +28,10 @@ export const PrivacyPolicy: React.FC = () => {
                 that keeps you signed in; it is used for nothing else.
             </p>
             <p>
+                If you log in with Google or Facebook, they give us your name, email address and profile picture link, which we use
+                only for your account here. We never see your Google or Facebook password and cannot post for you.
+            </p>
+            <p>
                 Enquiry forms are delivered to us by email through EmailJS. If you choose WhatsApp, your message goes through
                 WhatsApp and is also subject to WhatsApp's own terms. We do not take card or bank payments on this website.
             </p>

@@ -30,7 +30,7 @@ export const Navbar: React.FC<NavbarProps> = () => {
 
   // Pages where the navbar should always look "scrolled" (white bg, dark text)
   // because they don't have a dark hero section.
-  const WHITE_BG_PAGES = ['/contact', '/compliance', '/terms-of-service', '/privacy-policy', '/returns-policy', '/login', '/register', '/forgot-password', '/reset-password', '/account', '/admin/retailers'];
+  const WHITE_BG_PAGES = ['/contact', '/compliance', '/terms-of-service', '/privacy-policy', '/returns-policy', '/login', '/register', '/welcome', '/forgot-password', '/reset-password', '/account', '/admin/retailers'];
   const isWhiteBgPage = WHITE_BG_PAGES.includes(currentPath);
 
   // Force scrolled appearance if it's a white page, OR if actually scrolled, OR if menu is open

@@ -44,12 +44,12 @@ const AdminRetailers: React.FC = () => {
 
     // Forgotten password: set a new temporary one and show it once, to pass on by WhatsApp or phone.
     const resetPassword = async (r: Retailer) => {
-        if (!window.confirm(`Set a new temporary password for ${r.shopName}? Their current password stops working.`)) return;
+        if (!window.confirm(`Set a new temporary password for ${r.shopName || r.name}? Their current password stops working.`)) return;
         setBusyId(r.id);
         const res = await fetch('/api/retailers', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: r.id, resetPassword: true }) });
         setBusyId('');
         if (!res.ok) return setError('Could not reset the password. Please try again.');
-        setTempPassword({ shop: r.shopName, password: (await res.json()).password });
+        setTempPassword({ shop: r.shopName || r.name, password: (await res.json()).password });
     };
 
     const pending = rows?.filter((r) => !r.approved).length ?? 0;
@@ -86,9 +86,9 @@ const AdminRetailers: React.FC = () => {
                             <tbody className="divide-y divide-slate-100">
                                 {rows.map((r) => (
                                     <tr key={r.id}>
-                                        <td className="p-3"><div className="font-semibold">{r.shopName}</div><div className="text-slate-500">{r.name}</div></td>
+                                        <td className="p-3"><div className="font-semibold">{r.shopName || '—'}</div><div className="text-slate-500">{r.name}</div></td>
                                         <td className="p-3 font-mono">{r.drugLicence || '—'}</td>
-                                        <td className="p-3"><div>{r.phone}</div><div className="text-slate-500">{r.email}</div></td>
+                                        <td className="p-3"><div>{r.phone || '—'}</div><div className="text-slate-500">{r.email}</div></td>
                                         <td className="p-3 text-slate-500">{formatDateTimeIST(r.createdAt)}</td>
                                         <td className="p-3">
                                             <button

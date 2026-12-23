@@ -4,6 +4,9 @@ import SEOHead from '../../components/SEOHead';
 
 // Shared building blocks for the retailer account pages (login, register, account, admin).
 
+// Indian mobile: 10 digits starting 6-9, with or without +91 / 0 (same rule as api/_auth.js)
+export const MOBILE_PATTERN = String.raw`\s*(\+91|91|0)?\s*[6-9]\d{4}(?:\s|-)?\d{5}\s*`;
+
 // "Why log in" panel shown beside the login and register forms.
 export const WhyLogin: React.FC = () => (
     <aside aria-label="Why log in" className="rounded-card bg-surface-dark text-white p-6 md:p-8">

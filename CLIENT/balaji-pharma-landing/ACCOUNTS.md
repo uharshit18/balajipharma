@@ -7,6 +7,7 @@ Trade rates and stock are shown to **every logged-in retailer** (owner's rule, 1
 - **Access control.** `/api/stock` serves data only to logged-in accounts that are not blocked. Everyone else gets 401 or 403, and the CDN never caches the responses.
 - **Timing.** Unblocking takes effect immediately; blocking ends the account's sessions at once.
 - **Rate limiting.** Login and sign-up attempts are limited per IP address, and the limit is stored in the database.
+- **Login with Google / Facebook.** Each button shows once its two env vars below are set and the site is redeployed. A first login opens `/welcome`, which asks for the pharmacy name, drug licence and mobile number, all optional. If the email already has a password account, the retailer must log in with the password, or reset it once by email; after that the Google button works for that account too (Facebook does not, as it does not confirm emails).
 - **Forgotten passwords.** The login page links to `/forgot-password`: the retailer enters their email and gets a link to `/reset-password`. The link works once, expires in 1 hour and logs the account out everywhere. Emails go out from the shop's Gmail (`api/_mail.js`), at most 3 an hour per account. Without the two `GMAIL_…` env vars below, the page asks the retailer to WhatsApp or call instead. For a retailer who has lost their email, **Reset password** on `/admin/retailers` still sets a temporary password and shows it to you once.
 
 Built with [Better Auth](https://github.com/better-auth/better-auth). The code lives in `api/_auth.js`, `api/auth/[...all].js`, `api/me.js` and `api/retailers.js`. The database is [Turso](https://turso.tech) (SQLite-compatible), and the Vercel functions run in Mumbai (`bom1`, set in `vercel.json`) next to it.
@@ -21,6 +22,8 @@ Built with [Better Auth](https://github.com/better-auth/better-auth). The code l
 | Vercel env (type **Secret**) | `BETTER_AUTH_SECRET`: a long random string | done |
 | Vercel env | `GMAIL_USER`: the Gmail address that sends password reset emails | **to do** |
 | Vercel env (type **Secret**) | `GMAIL_APP_PASSWORD`: a Google App password for that address (Google Account → Security → 2-Step Verification → App passwords) | **to do** |
+| Vercel env | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` (Secret): Google Cloud → Google Auth Platform → Clients; redirect address `https://www.balaji-pharma.in/api/auth/callback/google` | **to do** |
+| Vercel env | `FACEBOOK_CLIENT_ID`, `FACEBOOK_CLIENT_SECRET` (Secret): Meta for Developers app; redirect address `https://www.balaji-pharma.in/api/auth/callback/facebook` | **to do** |
 
 The tables are created automatically: every Vercel build ends with `node scripts/auth-migrate.mjs --if-configured`, which adds any missing tables or columns.
 

@@ -60,9 +60,12 @@ const Account: React.FC = () => {
                 <>
                     <dl className="text-sm space-y-1 mb-6">
                         <div><dt className="inline font-semibold">Name: </dt><dd className="inline">{user.name}</dd></div>
-                        <div><dt className="inline font-semibold">Shop: </dt><dd className="inline">{user.shopName}</dd></div>
+                        <div><dt className="inline font-semibold">Shop: </dt><dd className="inline">{user.shopName || 'not added yet'}</dd></div>
                         <div><dt className="inline font-semibold">Email: </dt><dd className="inline">{user.email}</dd></div>
                     </dl>
+                    <p className="mb-6 text-sm">
+                        <Link to="/welcome" className="text-brandBlue font-semibold underline">{user.shopName ? 'Edit pharmacy details' : 'Add pharmacy details'}</Link>
+                    </p>
                     {status === 'pending' ? (
                         <p className="mb-6 p-4 rounded-lg bg-amber-50 text-amber-900 text-sm">
                             Trade rates and stock are switched off for this account. Please call or WhatsApp us to switch them back on.
@@ -78,7 +81,7 @@ const Account: React.FC = () => {
                             <Link to="/admin/retailers" className="text-brandBlue font-semibold underline">Manage retailer accounts</Link>
                         </p>
                     )}
-                    <ChangePassword />
+                    {user.hasPassword && <ChangePassword />}
                     <button
                         type="button"
                         onClick={async () => { await signOut(); navigate('/'); }}

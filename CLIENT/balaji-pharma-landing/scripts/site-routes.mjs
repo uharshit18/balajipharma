@@ -24,7 +24,7 @@ export const SEGMENT_PAGES = ['pharmaceutical-wholesale-retailers', 'hospital-ph
     .map((segment) => `/medical-distributor/${segment}`);
 
 /** Retailer account pages: pre-rendered (so they load as files) but noindex and not in the sitemap. */
-export const ACCOUNT_PAGES = ['/login', '/register', '/forgot-password', '/reset-password', '/account', '/admin/retailers'];
+export const ACCOUNT_PAGES = ['/login', '/register', '/welcome', '/forgot-password', '/reset-password', '/account', '/admin/retailers'];
 
 /** Same slug rule as the sitemap has always used (leading/trailing hyphens stripped). */
 export const brandSlug = (name) =>

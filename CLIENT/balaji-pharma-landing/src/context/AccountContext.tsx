@@ -11,6 +11,8 @@ export interface AccountUser {
     phone?: string;
     drugLicence?: string;
     approved: boolean;
+    /** false for accounts made with Google or Facebook */
+    hasPassword: boolean;
 }
 interface AccountState {
     status: AccountStatus;
@@ -35,6 +37,15 @@ export async function post(path: string, body: unknown) {
         const data = await res.json().catch(() => null);
         throw new Error(data?.message || data?.error || 'Something went wrong. Please try again.');
     }
+    return res.json();
+}
+
+/** Sends the visitor to Google or Facebook; a new account comes back to /welcome, a known one straight to `next`. */
+export async function startSocialLogin(provider: 'google' | 'facebook', next: string) {
+    const q = `next=${encodeURIComponent(next)}`;
+    const { url } = await post('/api/auth/sign-in/social', { provider, callbackURL: next, newUserCallbackURL: `/welcome?${q}`, errorCallbackURL: `/login?${q}` });
+    localStorage.setItem(FLAG, '1'); // the page they come back to then checks the session
+    window.location.assign(url);
 }
 
 export const AccountProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {

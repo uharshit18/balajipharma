@@ -34,6 +34,7 @@ const NotFound = React.lazy(() => import('./pages/NotFound'));
 const Login = React.lazy(() => import('./pages/account/Login'));
 const ForgotPassword = React.lazy(() => import('./pages/account/ForgotPassword'));
 const ResetPassword = React.lazy(() => import('./pages/account/ResetPassword'));
+const Welcome = React.lazy(() => import('./pages/account/Welcome'));
 const Register = React.lazy(() => import('./pages/account/Register'));
 const Account = React.lazy(() => import('./pages/account/Account'));
 const AdminRetailers = React.lazy(() => import('./pages/account/AdminRetailers'));
@@ -91,6 +92,7 @@ const AppRoutes: React.FC = () => {
                     <Route path="/login" element={<PageTransition><Login /></PageTransition>} />
                     <Route path="/forgot-password" element={<PageTransition><ForgotPassword /></PageTransition>} />
                     <Route path="/reset-password" element={<PageTransition><ResetPassword /></PageTransition>} />
+                    <Route path="/welcome" element={<PageTransition><Welcome /></PageTransition>} />
                     <Route path="/register" element={<PageTransition><Register /></PageTransition>} />
                     <Route path="/account" element={<PageTransition><Account /></PageTransition>} />
                     <Route path="/admin/retailers" element={<PageTransition><AdminRetailers /></PageTransition>} />

@@ -24,6 +24,7 @@ const PAGES = [
     { name: 'login', path: '/login' },
     { name: 'register', path: '/register' },
     { name: 'forgot password', path: '/forgot-password' },
+    { name: 'pharmacy details', path: '/welcome' },
     { name: 'reset password', path: '/reset-password' },
     { name: 'brand list (prices hidden)', path: '/wholesale-medicines/pharmaceutical-brands/healing-pharma-india-ltd-price-list' },
     { name: '404', path: '/wholesale-medicines/pharmaceutical-brands/abbot-price-list' },
@@ -255,6 +256,36 @@ test('home shows the Google rating bar and the footer lists only the chosen bran
     await expect(bar.getByRole('link', { name: '31 reviews on Google Maps' })).toHaveAttribute('href', 'https://maps.google.com/?cid=1');
     const brandLinks = page.locator('footer a[href*="/pharmaceutical-brands/"]');
     expect(await brandLinks.evaluateAll((els) => els.map((a) => a.getAttribute('href')!.split('/').pop()))).toEqual(site.footerBrands);
+});
+
+test('Google and Facebook buttons lead to the provider, and a refusal is explained', async ({ page }) => {
+    await page.route(/accounts\.google\.com|www\.facebook\.com/, (r) => r.fulfill({ contentType: 'text/html', body: '<h1>provider</h1>' }));
+    for (const path of ['/login', '/register']) {
+        await page.goto(path);
+        const buttons = page.getByRole('button', { name: /^Continue with (Google|Facebook)$/ });
+        test.skip((await buttons.count()) === 0, 'no Google / Facebook keys on this server');
+        const label = await buttons.first().innerText();
+        await buttons.first().click();
+        await page.waitForURL(label.includes('Google') ? /accounts\.google\.com/ : /facebook\.com/);
+        expect(decodeURIComponent(page.url())).toMatch(/\/api\/auth\/callback\/(google|facebook)/);
+    }
+    await page.goto('/login?next=%2Faccount&error=account_not_linked');
+    await expect(page.getByRole('alert').filter({ hasText: 'already has an account here' })).toBeVisible();
+});
+
+test('pharmacy details after a first login: can be skipped or saved', async ({ page }) => {
+    await signUp(page, 'welcome');
+    await page.goto('/welcome?next=%2Faccount');
+    await page.getByRole('button', { name: 'Skip for now' }).click();
+    await page.waitForURL('**/account');
+    await page.getByRole('link', { name: 'Edit pharmacy details' }).click();
+    const shop = page.getByLabel(/Pharmacy \/ shop name/);
+    await expect(shop).toHaveValue('Width Test Medicos');
+    await shop.fill('Renamed Medicos');
+    await page.getByRole('button', { name: 'Save' }).click();
+    await page.waitForURL((u) => u.pathname !== '/welcome');
+    await page.goto('/account');
+    await expect(page.getByText('Renamed Medicos')).toBeVisible();
 });
 
 test('forgot password: ask for a link, and an old link is explained', async ({ page }) => {

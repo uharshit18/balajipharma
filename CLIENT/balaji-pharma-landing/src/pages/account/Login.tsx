@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAccount } from '../../context/AccountContext';
 import { AuthShell, WhyLogin, Field, SubmitButton, ErrorText, safeNext } from './AuthUI';
+import { SocialLogin } from './SocialLogin';
 
 const Login: React.FC = () => {
     const { signIn } = useAccount();
@@ -29,6 +30,7 @@ const Login: React.FC = () => {
     return (
         <AuthShell title="Retailer login" seoTitle="Retailer login | Balaji Pharma" aside={<WhyLogin />}>
             <p className="text-sm text-slate-600 mb-6">Approved retailers can see trade rates and live stock.</p>
+            <SocialLogin />
             <form onSubmit={submit} noValidate={false}>
                 <ErrorText message={error} />
                 <Field label="Email" name="email" type="email" value={email} onChange={setEmail} autoComplete="email" />
