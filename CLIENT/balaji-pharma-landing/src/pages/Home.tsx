@@ -2,6 +2,7 @@ import React, { useEffect, Suspense } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Hero, HERO_BG, HERO_BG_SRCSET, HERO_BG_SIZES } from '../components/Hero';
+import { GoogleReviewsBar } from '../components/GoogleReviewsBar';
 import { BrandShowcase } from '../components/BrandShowcase';
 import { HowItWorks } from '../components/HowItWorks';
 import SEOHead from '../components/SEOHead';
@@ -73,6 +74,7 @@ const Home: React.FC = () => {
             {/* Six sections (Chunk 10): hero with search, brands, how ordering works, why us, coverage, contact.
                 The corporate profile and licence cards live on /about and /compliance. */}
             <Hero />
+            <GoogleReviewsBar />
             <BrandShowcase />
             <HowItWorks />
 

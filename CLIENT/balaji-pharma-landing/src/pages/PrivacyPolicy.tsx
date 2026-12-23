@@ -60,13 +60,14 @@ export const PrivacyPolicy: React.FC = () => {
             <H2>4. Sharing</H2>
             <p>
                 We do not sell or rent your information. We share it only with services that run this website (Vercel for hosting,
-                EmailJS for email delivery), and with authorities when the law requires it.
+                EmailJS and Gmail for email delivery), and with authorities when the law requires it.
             </p>
 
             <H2>5. How long we keep it</H2>
             <p>
-                We keep enquiry and order records for <Fact value={p.dataRetentionPeriod} label="retention period" />, or longer
-                where the law requires.
+                We keep enquiry and order records{' '}
+                {p.dataRetentionPeriod === null ? 'only as long as we need them for the uses above' : <>for <Fact value={p.dataRetentionPeriod} label="retention period" /></>},
+                or longer where the law requires.
             </p>
 
             <H2>6. Your choices</H2>

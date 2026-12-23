@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { BadgeIndianRupee, PackageCheck, RotateCcw } from 'lucide-react';
 import SEOHead from '../../components/SEOHead';
 
@@ -44,6 +44,12 @@ export const Field: React.FC<{
 }> = ({ label, name, type = 'text', value, onChange, autoComplete, hint, minLength, optional = false, pattern }) => {
     // Inline validation: a field is checked when the visitor leaves it, and re-checked as they fix it.
     const [problem, setProblem] = useState('');
+    // Text typed or autofilled before the page's scripts loaded: take it over instead of losing it.
+    const input = useRef<HTMLInputElement>(null);
+    useEffect(() => {
+        if (input.current?.value) onChange(input.current.value);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
     const check = (el: HTMLInputElement) => setProblem(el.validity.valid ? '' : el.validationMessage);
     const describedBy = [hint && `${name}-hint`, problem && `${name}-error`].filter(Boolean).join(' ') || undefined;
     return (
@@ -53,6 +59,7 @@ export const Field: React.FC<{
                 {optional && <span className="font-normal text-muted"> (optional)</span>}
             </label>
             <input
+                ref={input}
                 id={name}
                 name={name}
                 type={type}
@@ -77,11 +84,17 @@ export const Field: React.FC<{
     );
 };
 
-export const SubmitButton: React.FC<{ busy: boolean; children: React.ReactNode }> = ({ busy, children }) => (
-    <button type="submit" disabled={busy} className="w-full h-12 rounded-control bg-brandBlue hover:bg-blue-700 text-white font-semibold disabled:opacity-60">
-        {busy ? 'Please wait…' : children}
-    </button>
-);
+export const SubmitButton: React.FC<{ busy: boolean; children: React.ReactNode }> = ({ busy, children }) => {
+    // Off until the page's scripts have loaded: before that the browser would send the form itself and put what was
+    // typed, password included, in the page address.
+    const [ready, setReady] = useState(false);
+    useEffect(() => setReady(true), []);
+    return (
+        <button type="submit" disabled={busy || !ready} className={`w-full h-12 rounded-control bg-brandBlue hover:bg-blue-700 text-white font-semibold ${busy ? 'opacity-60' : ''}`}>
+            {busy ? 'Please wait…' : children}
+        </button>
+    );
+};
 
 export const ErrorText: React.FC<{ message: string }> = ({ message }) =>
     message ? <p role="alert" className="mb-4 text-sm text-red-600">{message}</p> : null;

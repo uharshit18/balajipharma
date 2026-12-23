@@ -37,7 +37,7 @@ export const BrandShowcase: React.FC = () => {
     { name: "Cipla", slug: "cipla-price-list", logo: "/brands/cipla.png" },
     { name: "Mankind", slug: "mankind-price-list", logo: "/brands/mankind_pharma.png" },
     { name: "Zydus", slug: "zydus-cadila-healthcare-price-list", logo: "/brands/zydus_cadila_healthcare.png" },
-    { name: "Torrent", slug: "torrent-price-list", logo: "/brands/torrent_pharma.png" },
+    { name: "Torrent", slug: "torrent-pharma-price-list", logo: "/brands/torrent_pharma.png" },
     { name: "Glenmark", slug: "glenmark-price-list", logo: "/brands/glenmark_pharma.png" },
     { name: "Abbott", slug: "abbott-price-list", logo: "/brands/abbott_pharma.png" },
     { name: "GSK", slug: "glaxosmithkline-price-list", logo: "/brands/glaxosmithkline.jpg" },

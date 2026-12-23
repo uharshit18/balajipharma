@@ -29,7 +29,7 @@ interface AccountContextType extends AccountState {
 const FLAG = 'bp_signed_in';
 const AccountContext = createContext<AccountContextType | undefined>(undefined);
 
-async function post(path: string, body: unknown) {
+export async function post(path: string, body: unknown) {
     const res = await fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
     if (!res.ok) {
         const data = await res.json().catch(() => null);

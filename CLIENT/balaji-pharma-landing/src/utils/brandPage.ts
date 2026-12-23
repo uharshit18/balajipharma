@@ -15,11 +15,13 @@ export interface BrandView {
     updatedAt: string;
     /** Brand no longer in the CRM: last-known product names, no prices */
     legacy: boolean;
+    /** Prices kept off the website: no MRP or rate columns */
+    hidePrices: boolean;
     /** Unique copy for this brand (paragraphs); empty until the owner writes it */
     about: string[];
 }
 
-const seoFor = (name: string, products: SearchProduct[]) => {
+const seoFor = (name: string, products: SearchProduct[], hidePrices: boolean) => {
     const topProducts = products.slice(0, 6);
     const productNames = topProducts.map((p) => p.productName).join(', ');
     const cities = ['Jaipur', 'Jodhpur', 'Udaipur', 'Kota', 'Bikaner', 'Ajmer', 'Bhilwara', 'Alwar', 'Sikar', 'Pali'];
@@ -28,7 +30,7 @@ const seoFor = (name: string, products: SearchProduct[]) => {
     cities.forEach((city) => roles.forEach((role) => keywordPermutations.push(`${name} ${role} in ${city}`)));
     topProducts.forEach((p) => keywordPermutations.push(`${p.productName} wholesale price`));
     return {
-        seoDescription: `${name} wholesale stockist in Bhilwara, Rajasthan, supplying Jaipur, Jodhpur, Udaipur and Kota. Price list with MRP for ${productNames}.`,
+        seoDescription: `${name} wholesale stockist in Bhilwara, Rajasthan, supplying Jaipur, Jodhpur, Udaipur and Kota. ${hidePrices ? 'Product list' : 'Price list with MRP'} for ${productNames}.`,
         seoKeywords: `${keywordPermutations.slice(0, 40).join(', ')}, ${name} price list rajasthan, wholesale medicine supplier`,
     };
 };
@@ -52,7 +54,8 @@ export function brandViewFromFile(file: BrandFile): BrandView {
         products,
         updatedAt: file.updatedAt,
         legacy: Boolean(file.legacy),
+        hidePrices: Boolean(file.hidePrices),
         about: file.about || [],
-        ...seoFor(file.name, products),
+        ...seoFor(file.name, products, Boolean(file.hidePrices)),
     };
 }

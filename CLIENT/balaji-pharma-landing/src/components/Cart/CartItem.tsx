@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Plus, Minus, Trash2 } from 'lucide-react';
 import { useCart, CartItem as CartItemType } from '../../context/CartContext';
 import { formatINR } from '../../utils/format';
+import { pricesHidden } from '../../config/site';
 
 interface CartItemProps {
     item: CartItemType;
@@ -59,7 +60,7 @@ export const CartItem: React.FC<CartItemProps> = ({ item }) => {
 
                 <div className="flex items-center justify-between">
                     <div className="font-semibold text-slate-700 text-sm">
-                        {formatINR(item.saleRate) || (formatINR(item.mrp) ? `MRP ${formatINR(item.mrp)}` : 'Rate on request')}
+                        {(!pricesHidden(item.brandSlug) && (formatINR(item.saleRate) || (formatINR(item.mrp) && `MRP ${formatINR(item.mrp)}`))) || 'Rate on request'}
                     </div>
 
                     <div className="flex items-center gap-2 bg-slate-50 rounded-lg p-1 border border-slate-200">

@@ -2,9 +2,9 @@
 //   public/data/brands/<slug>.json  one brand, only the columns its page shows (also written for alias slugs)
 //   public/data/brands/index.json   brand list for the brand index page, routes and sitemap
 //   public/data/search-docs.json    compact search documents; the browser builds a MiniSearch index from them on first focus
-//   src/config/topBrands.json       the brands with the most products, for the footer links
+//   src/config/topBrands.json       the owner's footer brands (site.config.json footerBrands), with their names
 //   content/brands/STATUS.md        which brands still need their 150-300 words of copy (content/brands/<slug>.md)
-// No trade rates or stock here: those come from /api/stock.
+// No trade rates or stock here: those come from /api/stock. Brands in site.config.json hidePricesFor get no MRP either.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,6 +14,8 @@ const src = path.join(APP, 'data', 'brands');
 const out = path.join(APP, 'public', 'data');
 const read = (file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const logoMap = read(path.join(APP, 'src', 'data', 'logoMap.json'));
+const site = read(path.join(APP, 'site.config.json'));
+const hidePrices = new Set(site.hidePricesFor);
 
 // Brand copy: plain text, paragraphs separated by a blank line; lines starting with # are notes and are skipped.
 const COPY_DIR = path.join(APP, 'content', 'brands');
@@ -37,6 +39,8 @@ const logoFor = (b) => {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'brands'), { recursive: true });
 
+const mrpOf = (b, p) => (hidePrices.has(b.slug) ? 0 : p.mrp || 0);
+
 const index = [];
 // Search documents: groups = [slug, name] (brands, then companies without a page); products = [groupIdx, name, pack, mrp, composition, code]
 const groups = [];
@@ -51,7 +55,8 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.s
         logo: logoFor(b),
         updatedAt: b.updatedAt,
         ...(b.legacy ? { legacy: true } : {}),
-        products: b.products.map((p) => [p.code, p.name, p.pack, p.mrp || 0, p.composition]),
+        ...(hidePrices.has(b.slug) ? { hidePrices: true } : {}),
+        products: b.products.map((p) => [p.code, p.name, p.pack, mrpOf(b, p), p.composition]),
         ...(copy?.paragraphs.length ? { about: copy.paragraphs } : {}),
     };
     const body = JSON.stringify(compact);
@@ -66,19 +71,20 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.s
         ...(b.aliases?.length ? { aliases: b.aliases } : {}),
     });
     const g = groups.push([b.slug, b.name]) - 1;
-    for (const p of b.products) products.push([g, p.name, p.pack, p.mrp || 0, p.composition, p.code]);
+    for (const p of b.products) products.push([g, p.name, p.pack, mrpOf(b, p), p.composition, p.code]);
 }
 index.sort((a, b) => a.name.localeCompare(b.name));
 fs.writeFileSync(path.join(out, 'brands', 'index.json'), JSON.stringify(index));
 
 fs.writeFileSync(path.join(out, 'search-docs.json'), JSON.stringify({ brandCount: index.length, groups, products }));
 
-// Footer links: the 8 current brands with the most products (from the data, not hand-picked).
-const topBrands = index
-    .filter((b) => !b.legacy)
-    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
-    .slice(0, 8)
-    .map(({ slug, name }) => ({ slug, name }));
+// A misspelt slug must stop the build: it would publish prices the owner wants hidden, or a dead footer link.
+const bySlug = new Map(index.map((b) => [b.slug, b]));
+for (const key of ['hidePricesFor', 'footerBrands'])
+    for (const slug of site[key]) if (!bySlug.has(slug)) throw new Error(`site.config.json ${key}: no brand page "${slug}"`);
+
+// Footer links: the owner's list, in the owner's order.
+const topBrands = site.footerBrands.map((slug) => ({ slug, name: bySlug.get(slug).name }));
 fs.writeFileSync(path.join(APP, 'src', 'config', 'topBrands.json'), JSON.stringify(topBrands, null, 2) + '\n');
 
 // Brand copy report: missing copy is flagged here, never filled with generated text.

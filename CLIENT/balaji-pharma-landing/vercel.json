@@ -4,7 +4,10 @@
     "regions": ["bom1"],
     "functions": {
         "api/stock.js": {
-            "includeFiles": "data/brands/_manifest.json"
+            "includeFiles": "{data/brands/_manifest.json,site.config.json}"
+        },
+        "api/google-rating.js": {
+            "includeFiles": "site.config.json"
         }
     },
     "redirects": [
@@ -31,6 +34,81 @@
         {
             "source": "/wholesale-medicines/pharmaceutical-brands/glaxo-price-list",
             "destination": "/wholesale-medicines/pharmaceutical-brands/glaxosmithkline-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/sun-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/sun-pharmaceutical-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/canixa-lifesciences-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/canixa-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/cachet-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/cachet-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/ind-swift-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/indswift-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/gsk-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/glaxosmithkline-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/blue-cross-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/blucross-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/zydus-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/zydus-cadila-healthcare-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/kenmed-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/kenmed-pharma-pvt-ltd-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/healing-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/healing-pharma-india-ltd-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/kepler-healthcare-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/kepler-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/unimarck-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/unimarck-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/dr-reddy-s-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/dr-reddy-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/indchemie-health-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/indchemie-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/lincoln-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/lincoln-price-list",
+            "statusCode": 301
+        },
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/west-coast-pharma-price-list",
+            "destination": "/wholesale-medicines/pharmaceutical-brands/westcost-price-list",
             "statusCode": 301
         },
         {

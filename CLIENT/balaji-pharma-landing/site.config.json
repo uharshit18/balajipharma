@@ -15,8 +15,8 @@
     "country": "IN"
   },
   "geo": {
-    "latitude": "25.3475",
-    "longitude": "74.6408"
+    "latitude": "25.3434355",
+    "longitude": "74.6411146"
   },
   "openingHours": {
     "days": [
@@ -90,7 +90,10 @@
     "https://linkedin.com/company/balajipharma"
   ],
   "claims": {
-    "googleRating": "4.8",
+    "_googleRating": "Shown until the live figure arrives from /api/google-rating (needs GOOGLE_PLACES_API_KEY). Read from the Google Maps listing on 23 Dec 2026.",
+    "googleRating": "5.0",
+    "googleReviewCount": "26",
+    "googlePlaceId": "ChIJvYmNUTXCaDkR9YbBNj1C3u0",
     "teamSize": "50+",
     "annualTurnover": null
   },
@@ -117,13 +120,30 @@
   },
   "hosting": "Vercel",
   "gateTradePricesBehindLogin": "yes",
+  "_hidePricesFor": "Brand pages (slugs) with no prices anywhere on the website: no MRP and no trade rate, logged in or not. Names, packs and stock still show.",
+  "hidePricesFor": [
+    "healing-pharma-india-ltd-price-list",
+    "torrent-price-list",
+    "dr-reddy-price-list"
+  ],
+  "_footerBrands": "Top Brands in the footer, in this order (slugs from crm.config.json).",
+  "footerBrands": [
+    "glenmark-price-list",
+    "mankind-price-list",
+    "blucross-price-list",
+    "abbott-price-list",
+    "torrent-pharma-price-list",
+    "zydus-cadila-healthcare-price-list",
+    "intas-price-list",
+    "ipca-price-list"
+  ],
   "policies": {
     "grievanceOfficerName": "The Proprietor, Balaji Pharma",
-    "dataRetentionPeriod": "",
+    "dataRetentionPeriod": null,
     "returnWindow": "2 days",
     "expiryReturnTerms": "Expiry returns are accepted when the manufacturer accepts them; a credit note is issued after the company settles.",
-    "nonReturnableItems": "",
-    "creditNoteTimeline": "",
+    "nonReturnableItems": null,
+    "creditNoteTimeline": null,
     "paymentTerms": "New accounts pay cash; credit is offered to approved regular retailers.",
     "jurisdictionCity": null
   },

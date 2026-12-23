@@ -55,6 +55,8 @@ export interface BrandFile {
   logo: string | null;
   updatedAt: string;
   legacy?: boolean;
+  /** Prices kept off the website (site.config.json hidePricesFor) */
+  hidePrices?: boolean;
   /** [code, name, pack, mrp (0 = none), composition] */
   products: [string, string, string, number, string][];
   /** Owner-written copy about this brand (content/brands/<slug>.md), one string per paragraph */

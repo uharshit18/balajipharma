@@ -26,16 +26,20 @@ export const ReturnsPolicy: React.FC = () => {
             <H2>2. Expiry and near-expiry stock</H2>
             <p><Fact value={p.expiryReturnTerms} label="expiry / near-expiry return terms" /></p>
 
-            <H2>3. Items we cannot take back</H2>
-            <p><Fact value={p.nonReturnableItems} label="non-returnable items (e.g. cold-chain goods, broken seals)" /></p>
+            {p.nonReturnableItems !== null && (
+                <>
+                    <H2>3. Items we cannot take back</H2>
+                    <p><Fact value={p.nonReturnableItems} label="non-returnable items (e.g. cold-chain goods, broken seals)" /></p>
+                </>
+            )}
 
-            <H2>4. Credit notes</H2>
+            <H2>{p.nonReturnableItems === null ? 3 : 4}. Credit notes</H2>
             <p>
-                Approved returns are settled by a credit note against your account within{' '}
-                <Fact value={p.creditNoteTimeline} label="credit note timeline" />.
+                Approved returns are settled by a credit note against your account
+                {p.creditNoteTimeline !== null && <> within <Fact value={p.creditNoteTimeline} label="credit note timeline" /></>}.
             </p>
 
-            <H2>5. How to request a return</H2>
+            <H2>{p.nonReturnableItems === null ? 4 : 5}. How to request a return</H2>
             <p>Contact us with your invoice number and the items concerned:</p>
             <BusinessDetailsBlock />
         </LegalPage>

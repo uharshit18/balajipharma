@@ -9,11 +9,13 @@ import { currentUser, canSeeTrade } from './_auth.js';
 // (STOCK_DB_URL + STOCK_DB_TOKEN, a read-only token here); it is never committed to the repo.
 // Only approved, signed-in retailers (and admins) may read it.
 const TTL_MS = 60 * 1000;
-let cache = { at: 0, body: null, parsed: null };
+let cache = { at: 0, feed: null };
 
 // ?brand=<slug>: only that brand's products (codes from the committed manifest, bundled via vercel.json).
 // Paths relative to this file: on Vercel the app sits in a subfolder of the repo, so process.cwd() is not the app folder.
 const APP_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+// Brands whose prices are kept off the website (site.config.json): stock only, no rate, for every account.
+const HIDE_PRICES_FOR = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'site.config.json'), 'utf8')).hidePricesFor;
 let brandCodes = null;
 const codesFor = (slug) => {
     if (!brandCodes) {
@@ -22,6 +24,12 @@ const codesFor = (slug) => {
     }
     return brandCodes.get(slug);
 };
+
+function withoutHiddenRates(feed) {
+    for (const slug of HIDE_PRICES_FOR)
+        for (const code of codesFor(slug)) if (feed.items[code]) feed.items[code] = [feed.items[code][0], null];
+    return feed;
+}
 
 async function loadFeed() {
     if (process.env.STOCK_DB_URL && process.env.STOCK_DB_TOKEN) {
@@ -44,20 +52,19 @@ export default async function handler(req, res) {
         if (!canSeeTrade(user)) user = await currentUser(req, res, true); // just approved? check the database
         if (!user) return res.status(401).json({ error: 'Login required' });
         if (!canSeeTrade(user)) return res.status(403).json({ error: 'Account awaiting approval' });
-        if (!cache.body || Date.now() - cache.at > TTL_MS) {
+        if (!cache.feed || Date.now() - cache.at > TTL_MS) {
             const body = await loadFeed();
             if (!body) return res.status(503).json({ error: 'Stock feed not configured' });
-            cache = { at: Date.now(), body, parsed: null };
+            cache = { at: Date.now(), feed: withoutHiddenRates(JSON.parse(body)) };
         }
         res.setHeader('Content-Type', 'application/json; charset=utf-8');
         const brand = typeof req.query?.brand === 'string' ? req.query.brand : '';
-        if (!brand) return res.status(200).send(cache.body);
+        if (!brand) return res.status(200).send(JSON.stringify(cache.feed));
         const codes = codesFor(brand);
         if (!codes) return res.status(404).json({ error: 'Unknown brand' });
-        cache.parsed ||= JSON.parse(cache.body);
         const items = {};
-        for (const code of codes) if (cache.parsed.items[code]) items[code] = cache.parsed.items[code];
-        return res.status(200).send(JSON.stringify({ syncedAt: cache.parsed.syncedAt, items }));
+        for (const code of codes) if (cache.feed.items[code]) items[code] = cache.feed.items[code];
+        return res.status(200).send(JSON.stringify({ syncedAt: cache.feed.syncedAt, items }));
     } catch (err) {
         console.error('[api/stock] feed error', err?.message || err);
         return res.status(502).json({ error: 'Stock feed unavailable' });

@@ -29,7 +29,8 @@ function App() {
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-3 focus:rounded-control focus:bg-white focus:text-ink focus:shadow-overlay font-semibold">
         Skip to main content
       </a>
-      <Analytics />
+      {/* The reset page's address holds a one-time token: it is never sent to analytics. */}
+      <Analytics beforeSend={(event) => (event.url.includes('/reset-password') ? null : event)} />
       <SchemaMarkup schema={orgSchema} />
       <ScrollToTop />
       {/* Navbar now handles navigation via Links */}

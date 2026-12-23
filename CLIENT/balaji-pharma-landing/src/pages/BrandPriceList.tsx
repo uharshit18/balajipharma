@@ -128,7 +128,8 @@ const BrandPriceList: React.FC = () => {
     const visibleProducts = paginate ? filteredProducts.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE) : filteredProducts;
     const lastUpdated = [view?.updatedAt, feed?.syncedAt].filter(Boolean).sort().pop() || '';
     const loading = !view && !error;
-    const columns = canSeeTrade ? 6 : 4;
+    const hidePrices = Boolean(view?.hidePrices); // owner's choice: no MRP or rate on this brand's page
+    const columns = (canSeeTrade ? 6 : 4) - (hidePrices ? (canSeeTrade ? 2 : 1) : 0);
     const onSort = (k: SortKey) => setSort((s) => (s?.key !== k ? { key: k, dir: 'asc' } : s.dir === 'asc' ? { key: k, dir: 'desc' } : null));
 
     // Mistyped or removed brand URL: the real 404 page (the server already answers these with status 404).
@@ -151,6 +152,7 @@ const BrandPriceList: React.FC = () => {
                 ]}
                 // Built from the public catalogue only: the trade rate and stock never go into schema or HTML.
                 // ItemList of the products on the first page of the table; offers carry the MRP only.
+                // Without an MRP it is a plain name: Google rejects a Product that has no offer.
                 schema={view ? JSON.stringify({
                     "@context": "https://schema.org",
                     "@type": "ItemList",
@@ -159,20 +161,20 @@ const BrandPriceList: React.FC = () => {
                     "itemListElement": view.products.slice(0, PAGE_SIZE).map((product, i) => ({
                         "@type": "ListItem",
                         "position": i + 1,
-                        "item": {
-                            "@type": "Product",
-                            "name": product.productName,
-                            ...(product.packing ? { "size": product.packing } : {}),
-                            "brand": { "@type": "Brand", "name": brandName },
-                            ...(product.mrp ? {
+                        ...(product.mrp ? {
+                            "item": {
+                                "@type": "Product",
+                                "name": product.productName,
+                                ...(product.packing ? { "size": product.packing } : {}),
+                                "brand": { "@type": "Brand", "name": brandName },
                                 "offers": {
                                     "@type": "Offer",
                                     "priceCurrency": "INR",
                                     "price": product.mrp,
                                     "seller": { "@type": "Organization", "name": SITE.name }
                                 }
-                            } : {})
-                        }
+                            }
+                        } : { "name": product.productName })
                     }))
                 }) : undefined}
             />
@@ -249,7 +251,7 @@ const BrandPriceList: React.FC = () => {
                                     to={`/login?next=${encodeURIComponent(location.pathname)}`}
                                     className="inline-flex items-center gap-2 h-11 px-4 text-sm font-semibold text-white bg-brandBlue hover:bg-blue-700 rounded-control"
                                 >
-                                    <Lock size={16} aria-hidden="true" /> Login for trade price
+                                    <Lock size={16} aria-hidden="true" /> {hidePrices ? 'Login for live stock' : 'Login for trade price'}
                                 </Link>
                             )}
                         </div>
@@ -258,6 +260,15 @@ const BrandPriceList: React.FC = () => {
                     {view?.legacy && (
                         <p className="px-4 py-3 bg-amber-50 border-b border-amber-100 text-sm text-amber-900">
                             These {brandName} products are from our earlier list and are not in our current stock system. Please contact us for availability and rates.
+                        </p>
+                    )}
+                    {hidePrices && (
+                        <p className="px-4 py-3 bg-brandLight border-b border-blue-100 text-sm text-blue-950">
+                            {brandName} rates are given on request. Add what you need to your order list, or{' '}
+                            <a href={waLink(`Hi Balaji Pharma, please share your rates for ${brandName} products.`)} target="_blank" rel="noreferrer" className="font-semibold underline">
+                                ask for rates on WhatsApp
+                            </a>
+                            .
                         </p>
                     )}
                     {view && !view.legacy && view.products.length < FEW_PRODUCTS && (
@@ -279,8 +290,8 @@ const BrandPriceList: React.FC = () => {
                                     <SortHeader label="Product" k="name" sort={sort} onSort={onSort} className="w-[46%]" />
                                     <th scope="col" className={`${th} hidden md:table-cell w-[14%]`}>Pack</th>
                                     {canSeeTrade && <th scope="col" className={`${th} hidden md:table-cell w-[10%]`}>Stock</th>}
-                                    <SortHeader label="MRP" k="mrp" sort={sort} onSort={onSort} right className="text-right w-[14%]" />
-                                    {canSeeTrade && (
+                                    {!hidePrices && <SortHeader label="MRP" k="mrp" sort={sort} onSort={onSort} right className="text-right w-[14%]" />}
+                                    {canSeeTrade && !hidePrices && (
                                         <th scope="col" className={`${th} hidden md:table-cell text-right text-brandBlue w-[12%]`}>Net rate</th>
                                     )}
                                     <th scope="col" className={`${th} text-right w-[16%]`} data-print="hide">
@@ -333,16 +344,18 @@ const BrandPriceList: React.FC = () => {
                                                 </td>
                                                 <td className="px-3 md:px-4 py-2.5 align-middle hidden md:table-cell text-sm text-muted whitespace-nowrap">{product.packing}</td>
                                                 {canSeeTrade && <td className="px-3 md:px-4 py-2.5 align-middle hidden md:table-cell">{stock}</td>}
-                                                <td className="px-1.5 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
-                                                    {mrp ? <span className="font-semibold text-ink">{mrp}</span> : <span className="text-muted">On request</span>}
-                                                    {/* Phones: the trade rate sits under the MRP (no separate column), so the row fits the screen. */}
-                                                    {canSeeTrade && (
-                                                        <div className="md:hidden mt-0.5 text-xs font-bold text-teal-800" data-trade-rate>
-                                                            Rate {rate || '—'}
-                                                        </div>
-                                                    )}
-                                                </td>
-                                                {canSeeTrade && (
+                                                {!hidePrices && (
+                                                    <td className="px-1.5 md:px-4 py-2.5 align-middle text-right text-sm tabular-nums whitespace-nowrap">
+                                                        {mrp ? <span className="font-semibold text-ink">{mrp}</span> : <span className="text-muted">On request</span>}
+                                                        {/* Phones: the trade rate sits under the MRP (no separate column), so the row fits the screen. */}
+                                                        {canSeeTrade && (
+                                                            <div className="md:hidden mt-0.5 text-xs font-bold text-teal-800" data-trade-rate>
+                                                                Rate {rate || '—'}
+                                                            </div>
+                                                        )}
+                                                    </td>
+                                                )}
+                                                {canSeeTrade && !hidePrices && (
                                                     <td className="px-2 md:px-4 py-2.5 align-middle text-right text-sm md:text-base font-bold text-teal-800 tabular-nums whitespace-nowrap hidden md:table-cell" data-trade-rate>
                                                         {rate || <span className="font-normal text-muted">—</span>}
                                                     </td>

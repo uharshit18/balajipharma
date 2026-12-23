@@ -3,6 +3,7 @@ import { betterAuth } from 'better-auth';
 import { fromNodeHeaders } from 'better-auth/node';
 import { Kysely } from 'kysely';
 import { LibsqlDialect } from '@libsql/kysely-libsql';
+import { MAIL_READY, sendResetEmail } from './_mail.js';
 
 // Retailer accounts (Better Auth). Production database: Turso (TURSO_DATABASE_URL + TURSO_AUTH_TOKEN).
 // Local development: a SQLite file under data/private/ (git-ignored). All secrets come from env vars:
@@ -32,11 +33,34 @@ const mobileValidator = {
     },
 };
 
+const MAX_RESET_EMAILS_PER_HOUR = 3; // per account, so nobody can flood an inbox or use up the Gmail allowance
+
+/** Emails the link to /reset-password. The token goes after "#", so it never reaches server logs. */
+async function sendResetPassword({ user, token }) {
+    // Reset tokens live for 1 hour, so the unexpired ones (this one included) are the last hour's requests.
+    const recent = await db
+        .selectFrom('verification')
+        .select('id')
+        .where('value', '=', user.id)
+        .where('identifier', 'like', 'reset-password:%')
+        .where('expiresAt', '>', new Date().toISOString())
+        .execute();
+    if (recent.length > MAX_RESET_EMAILS_PER_HOUR) return;
+    await sendResetEmail(user.email, `${process.env.BETTER_AUTH_URL}/reset-password#token=${token}`);
+}
+
 export const auth = betterAuth({
     database: { db, type: 'sqlite' },
     secret: process.env.BETTER_AUTH_SECRET,
     baseURL: process.env.BETTER_AUTH_URL,
-    emailAndPassword: { enabled: true, minPasswordLength: 8, autoSignIn: true },
+    emailAndPassword: {
+        enabled: true,
+        minPasswordLength: 8,
+        autoSignIn: true,
+        ...(MAIL_READY ? { sendResetPassword } : {}),
+        resetPasswordTokenExpiresIn: 3600,
+        revokeSessionsOnPasswordReset: true,
+    },
     user: {
         additionalFields: {
             shopName: { type: 'string', required: true },

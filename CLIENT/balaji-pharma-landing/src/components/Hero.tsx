@@ -1,11 +1,10 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, MessageCircle, ShieldCheck, Star, CalendarRange, Package, FileBadge, Clock, CheckCircle2 } from 'lucide-react';
+import { Search, MessageCircle, ShieldCheck, CalendarRange, Package, FileBadge, Clock, CheckCircle2 } from 'lucide-react';
 import { SITE, Fact, waLink, formatDate, yearsInBusiness } from '../config/site';
 
-const REVIEWS_URL = 'https://share.google/tScfngwy6qG28r6lN';
 // Background warehouse photo (same image, 20% opacity and gradients as before Chunk 10). Home.tsx preloads it.
-export const HERO_BG = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&fm=webp';
+export const HERO_BG = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=30&fm=webp';
 export const HERO_BG_SRCSET = `${HERO_BG}&w=400 400w, ${HERO_BG}&w=800 800w, ${HERO_BG}&w=1200 1200w`;
 export const HERO_BG_SIZES = '(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1200px';
 
@@ -91,12 +90,6 @@ export const Hero: React.FC = () => {
                         >
                             <MessageCircle size={20} aria-hidden="true" /> Order on WhatsApp
                         </a>
-                        {SITE.claims.googleRating && (
-                            <a href={REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 min-h-11 text-sm text-slate-300 hover:text-white">
-                                <Star size={16} className="fill-amber-400 text-amber-400" aria-hidden="true" />
-                                <span className="font-semibold text-white">{SITE.claims.googleRating}</span> on Google reviews
-                            </a>
-                        )}
                     </div>
 
                     <ul className="mt-6 md:mt-8 grid sm:grid-cols-3 gap-3 text-sm text-slate-300 max-w-2xl">

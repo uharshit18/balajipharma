@@ -1,5 +1,8 @@
 import { test, expect, Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
+import fs from 'node:fs';
+
+const site = JSON.parse(fs.readFileSync('site.config.json', 'utf8')) as { hidePricesFor: string[]; footerBrands: string[] };
 
 // Every page type on the site, checked on every device class.
 const CITIES = ['bhilwara', 'jaipur', 'udaipur', 'jodhpur', 'kota', 'ajmer', 'chittorgarh', 'kishangarh', 'beawar', 'bundi'];
@@ -20,6 +23,9 @@ const PAGES = [
     { name: 'returns', path: '/returns-policy' },
     { name: 'login', path: '/login' },
     { name: 'register', path: '/register' },
+    { name: 'forgot password', path: '/forgot-password' },
+    { name: 'reset password', path: '/reset-password' },
+    { name: 'brand list (prices hidden)', path: '/wholesale-medicines/pharmaceutical-brands/healing-pharma-india-ltd-price-list' },
     { name: '404', path: '/wholesale-medicines/pharmaceutical-brands/abbot-price-list' },
 ];
 
@@ -190,24 +196,95 @@ test('Ctrl+K opens the medicine search', async ({ page }) => {
     await expect(dialog).toHaveCount(0);
 });
 
-test('logged in, a brand price list still fits the phone width', async ({ page }) => {
-    test.skip(!isPhone(page), 'the extra trade columns scroll inside the table on phones');
+// Creates a throwaway retailer and leaves the page logged in.
+async function signUp(page: Page, tag: string) {
     const stamp = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
     await page.goto('/');
-    const ok = await page.evaluate(async (stamp) => {
+    const ok = await page.evaluate(async ({ stamp, tag }) => {
         const r = await fetch('/api/auth/sign-up/email', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ name: 'Width Test', shopName: 'Width Test Medicos', phone: '9876543210', email: `width-${stamp}@example.test`, password: `Wt-${stamp}` }),
+            body: JSON.stringify({ name: 'Width Test', shopName: 'Width Test Medicos', phone: '9876543210', email: `${tag}-${stamp}@example.test`, password: `Wt-${stamp}` }),
         });
         localStorage.setItem('bp_signed_in', '1'); // what the login form does: the site then checks the session on load
         return r.ok;
-    }, stamp);
+    }, { stamp, tag });
     expect(ok, 'test retailer signed up').toBeTruthy();
+}
+
+test('logged in, a brand price list still fits the phone width', async ({ page }) => {
+    test.skip(!isPhone(page), 'the extra trade columns scroll inside the table on phones');
+    await signUp(page, 'width');
     await page.goto('/wholesale-medicines/pharmaceutical-brands/glenmark-price-list');
     // Phones: stock under the product name, trade rate under the MRP (no extra columns).
     await expect(page.locator('[data-trade-rate]:visible').first()).toBeVisible({ timeout: 15_000 });
     await expect(page.getByText(/ in stock$|^Out of stock$/).first()).toBeVisible();
     const { scrollW, clientW } = await page.evaluate(() => ({ scrollW: document.documentElement.scrollWidth, clientW: document.documentElement.clientWidth }));
     expect(scrollW, 'no sideways scrolling with the trade columns').toBeLessThanOrEqual(clientW);
+});
+
+// Owner's rule (23 Dec 2026): no prices on the website for the brands in site.config.json hidePricesFor.
+test('brands with hidden prices show no price, logged in or not', async ({ page }) => {
+    for (const slug of site.hidePricesFor) {
+        await page.goto(`/wholesale-medicines/pharmaceutical-brands/${slug}`);
+        await expect(page.getByRole('table')).toBeVisible();
+        await expect(page.locator('main')).not.toContainText(/₹|MRP|trade price/i);
+    }
+    // A list saved before the rule still holds the old price: it must not show either.
+    await page.addInitScript((brandSlug) => {
+        localStorage.setItem('cart_items', JSON.stringify([{ productCode: 'X', productName: 'Old item', packing: '10', brandName: 'Healing Pharma', brandSlug, mrp: 123, saleRate: 45, quantity: 1 }]));
+    }, site.hidePricesFor[0]);
+    await signUp(page, 'hidden');
+    for (const slug of site.hidePricesFor) {
+        await page.goto(`/wholesale-medicines/pharmaceutical-brands/${slug}`);
+        await expect(page.getByText(/ in stock$|^Out of stock$/).filter({ visible: true }).first()).toBeVisible({ timeout: 15_000 });
+        await expect(page.locator('main')).not.toContainText(/₹|MRP|trade price/i);
+        await expect(page.locator('[data-trade-rate]')).toHaveCount(0);
+    }
+    await page.getByRole('button', { name: /^Order list/ }).filter({ visible: true }).first().click();
+    const dialog = page.getByRole('dialog', { name: 'Your order list' });
+    await expect(dialog.getByText('Old item')).toBeVisible();
+    await expect(dialog).not.toContainText('₹');
+});
+
+test('home shows the Google rating bar and the footer lists only the chosen brands', async ({ page }) => {
+    await page.route('**/api/google-rating', (route) => route.fulfill({ json: { rating: 4.9, count: 31, url: 'https://maps.google.com/?cid=1' } }));
+    await page.goto('/');
+    const bar = page.getByRole('region', { name: 'Google rating' });
+    await expect(bar.getByRole('img', { name: 'Rated 4.9 out of 5 on Google' })).toBeVisible();
+    await expect(bar.getByRole('link', { name: '31 reviews on Google Maps' })).toHaveAttribute('href', 'https://maps.google.com/?cid=1');
+    const brandLinks = page.locator('footer a[href*="/pharmaceutical-brands/"]');
+    expect(await brandLinks.evaluateAll((els) => els.map((a) => a.getAttribute('href')!.split('/').pop()))).toEqual(site.footerBrands);
+});
+
+test('forgot password: ask for a link, and an old link is explained', async ({ page }) => {
+    await page.route('**/api/auth/request-password-reset', (route) => route.fulfill({ json: { status: true } }));
+    await page.goto('/login');
+    await page.getByRole('link', { name: 'Forgot your password?' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Forgot your password?' })).toBeVisible(); // the login form has an Email field too
+    await page.getByLabel('Email').fill('someone@example.test');
+    await page.getByRole('button', { name: 'Send reset link' }).click();
+    await expect(page.getByRole('status').filter({ hasText: 'someone@example.test' })).toBeVisible();
+
+    await page.route('**/api/auth/reset-password', (route) => route.fulfill({ status: 400, json: { message: 'Invalid token' } }));
+    await page.goto('/reset-password#token=old');
+    await page.getByLabel('New password').fill('A-new-password');
+    await page.getByRole('button', { name: 'Save new password' }).click();
+    await expect(page.getByRole('alert')).toContainText('expired or was already used');
+});
+
+test('login on a slow connection: an early press never puts the password in the address', async ({ page }) => {
+    await page.route(/\/assets\/.*\.js/, async (route) => {
+        await new Promise((r) => setTimeout(r, 1500));
+        await route.continue();
+    });
+    await page.route('**/api/auth/sign-in/email', (route) => route.fulfill({ status: 401, json: { message: 'Invalid email or password' } }));
+    await page.goto('/login', { waitUntil: 'commit' });
+    await page.getByLabel('Email').fill('someone@example.test');
+    await page.getByLabel('Password').fill('Typed-early-1');
+    await page.getByLabel('Password').press('Enter');
+    const sent = page.waitForRequest('**/api/auth/sign-in/email');
+    await page.getByRole('button', { name: 'Log in' }).click(); // waits until the button works
+    expect((await sent).postDataJSON()).toEqual({ email: 'someone@example.test', password: 'Typed-early-1' });
+    expect(page.url()).not.toContain('?');
 });

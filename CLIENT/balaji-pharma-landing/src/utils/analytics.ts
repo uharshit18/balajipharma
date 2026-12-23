@@ -48,7 +48,8 @@ export function startAnalytics() {
         { capture: true },
     );
 
-    if (!MEASUREMENT_ID) return;
+    // The reset page's address holds a one-time token, and Google Analytics sends page addresses.
+    if (!MEASUREMENT_ID || window.location.pathname === '/reset-password') return;
     gtag('js', new Date());
     gtag('config', MEASUREMENT_ID);
     const load = () => {
