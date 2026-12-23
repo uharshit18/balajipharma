@@ -2,7 +2,7 @@ import { test, expect, Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import fs from 'node:fs';
 
-const site = JSON.parse(fs.readFileSync('site.config.json', 'utf8')) as { hidePricesFor: string[]; footerBrands: string[] };
+const site = JSON.parse(fs.readFileSync('site.config.json', 'utf8')) as { hideRatesFor: string[]; footerBrands: string[] };
 
 // Every page type on the site, checked on every device class.
 const CITIES = ['bhilwara', 'jaipur', 'udaipur', 'jodhpur', 'kota', 'ajmer', 'chittorgarh', 'kishangarh', 'beawar', 'bundi'];
@@ -26,7 +26,7 @@ const PAGES = [
     { name: 'forgot password', path: '/forgot-password' },
     { name: 'pharmacy details', path: '/welcome' },
     { name: 'reset password', path: '/reset-password' },
-    { name: 'brand list (prices hidden)', path: '/wholesale-medicines/pharmaceutical-brands/healing-pharma-india-ltd-price-list' },
+    { name: 'brand list (rates hidden)', path: '/wholesale-medicines/pharmaceutical-brands/healing-pharma-india-ltd-price-list' },
     { name: '404', path: '/wholesale-medicines/pharmaceutical-brands/abbot-price-list' },
 ];
 
@@ -224,28 +224,30 @@ test('logged in, a brand price list still fits the phone width', async ({ page }
     expect(scrollW, 'no sideways scrolling with the trade columns').toBeLessThanOrEqual(clientW);
 });
 
-// Owner's rule (23 Dec 2026): no prices on the website for the brands in site.config.json hidePricesFor.
-test('brands with hidden prices show no price, logged in or not', async ({ page }) => {
-    for (const slug of site.hidePricesFor) {
+// Owner's rule (23 Dec 2026): the brands in site.config.json hideRatesFor show MRP and stock, never the trade rate.
+test('brands with hidden trade rates show MRP and stock only, logged in or not', async ({ page }) => {
+    for (const slug of site.hideRatesFor) {
         await page.goto(`/wholesale-medicines/pharmaceutical-brands/${slug}`);
-        await expect(page.getByRole('table')).toBeVisible();
-        await expect(page.locator('main')).not.toContainText(/₹|MRP|trade price/i);
+        await expect(page.getByRole('table')).toContainText('₹');
+        await expect(page.getByRole('link', { name: 'Login for live stock' })).toBeVisible();
     }
-    // A list saved before the rule still holds the old price: it must not show either.
+    // A list saved before the rule still holds the old trade rate: it must not show either.
     await page.addInitScript((brandSlug) => {
         localStorage.setItem('cart_items', JSON.stringify([{ productCode: 'X', productName: 'Old item', packing: '10', brandName: 'Healing Pharma', brandSlug, mrp: 123, saleRate: 45, quantity: 1 }]));
-    }, site.hidePricesFor[0]);
+    }, site.hideRatesFor[0]);
     await signUp(page, 'hidden');
-    for (const slug of site.hidePricesFor) {
+    for (const slug of site.hideRatesFor) {
         await page.goto(`/wholesale-medicines/pharmaceutical-brands/${slug}`);
         await expect(page.getByText(/ in stock$|^Out of stock$/).filter({ visible: true }).first()).toBeVisible({ timeout: 15_000 });
-        await expect(page.locator('main')).not.toContainText(/₹|MRP|trade price/i);
+        await expect(page.getByRole('table')).toContainText('₹');
+        await expect(page.getByRole('columnheader', { name: 'Net rate' })).toHaveCount(0);
         await expect(page.locator('[data-trade-rate]')).toHaveCount(0);
     }
     await page.getByRole('button', { name: /^Order list/ }).filter({ visible: true }).first().click();
     const dialog = page.getByRole('dialog', { name: 'Your order list' });
     await expect(dialog.getByText('Old item')).toBeVisible();
-    await expect(dialog).not.toContainText('₹');
+    await expect(dialog).toContainText('MRP ₹123');
+    await expect(dialog).not.toContainText('₹45');
 });
 
 test('home shows the Google rating bar and the footer lists only the chosen brands', async ({ page }) => {

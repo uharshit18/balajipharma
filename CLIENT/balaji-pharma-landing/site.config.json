@@ -120,11 +120,13 @@
   },
   "hosting": "Vercel",
   "gateTradePricesBehindLogin": "yes",
-  "_hidePricesFor": "Brand pages (slugs) with no prices anywhere on the website: no MRP and no trade rate, logged in or not. Names, packs and stock still show.",
-  "hidePricesFor": [
+  "_hideRatesFor": "Brand pages (slugs) whose trade rate is never shown, logged in or not. MRP and (after login) stock still show.",
+  "hideRatesFor": [
     "healing-pharma-india-ltd-price-list",
     "torrent-price-list",
-    "dr-reddy-price-list"
+    "dr-reddy-price-list",
+    "emcure-gen-div-price-list",
+    "indoco-remedies-generic-price-list"
   ],
   "_footerBrands": "Top Brands in the footer, in this order (slugs from crm.config.json).",
   "footerBrands": [

@@ -63,8 +63,8 @@ export const formatDate = (iso: string | null | undefined) => {
   return m ? `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}` : iso;
 };
 
-/** Brands whose prices are kept off the website (site.config.json hidePricesFor). */
-export const pricesHidden = (brandSlug: string) => SITE.hidePricesFor.includes(brandSlug);
+/** Brands whose trade rate is kept off the website (site.config.json hideRatesFor). */
+export const ratesHidden = (brandSlug: string) => SITE.hideRatesFor.includes(brandSlug);
 
 /** tel: link in E.164, or a "#todo" anchor when the number is not set. */
 export const telHref = (e164: string) => (e164 ? `tel:${e164}` : '#todo-phone');

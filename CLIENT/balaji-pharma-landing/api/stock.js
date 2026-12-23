@@ -14,8 +14,8 @@ let cache = { at: 0, feed: null };
 // ?brand=<slug>: only that brand's products (codes from the committed manifest, bundled via vercel.json).
 // Paths relative to this file: on Vercel the app sits in a subfolder of the repo, so process.cwd() is not the app folder.
 const APP_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-// Brands whose prices are kept off the website (site.config.json): stock only, no rate, for every account.
-const HIDE_PRICES_FOR = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'site.config.json'), 'utf8')).hidePricesFor;
+// Brands whose trade rate is kept off the website (site.config.json): stock only, no rate, for every account.
+const HIDE_RATES_FOR = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'site.config.json'), 'utf8')).hideRatesFor;
 let brandCodes = null;
 const codesFor = (slug) => {
     if (!brandCodes) {
@@ -26,7 +26,7 @@ const codesFor = (slug) => {
 };
 
 function withoutHiddenRates(feed) {
-    for (const slug of HIDE_PRICES_FOR)
+    for (const slug of HIDE_RATES_FOR)
         for (const code of codesFor(slug)) if (feed.items[code]) feed.items[code] = [feed.items[code][0], null];
     return feed;
 }
