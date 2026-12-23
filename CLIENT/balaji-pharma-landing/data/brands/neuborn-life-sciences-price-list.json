@@ -302,7 +302,7 @@
    "code": "NEUBLFS005",
    "name": "MF-P SYP",
    "pack": "1 × 60 ml",
-   "mrp": 78,
+   "mrp": 75,
    "composition": ""
   },
   {
@@ -589,7 +589,7 @@
    "code": "NEUBLFS082",
    "name": "POLYGERMINA GG DUO SACHET",
    "pack": "1-10",
-   "mrp": 52,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -824,5 +824,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-22T06:47:07.797Z"
+ "updatedAt": "2026-12-23T04:53:21.513Z"
 }

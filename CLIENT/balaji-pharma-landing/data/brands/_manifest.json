@@ -766,8 +766,8 @@
   "blucross-price-list": {
    "name": "Blucross Pharma",
    "count": 199,
-   "hash": "dcf829ae6fc330a6dfb0354c332a5f5ca4f9e77a",
-   "updatedAt": "2026-12-18T04:54:04.710Z",
+   "hash": "3de5a34efeb76bc3ca356724ac9bfc5acd5d795d",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "13BLUL",
     "1J  MK1",
@@ -1327,8 +1327,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 481,
-   "hash": "ccee40e2d0baa86246747df122fd6288eb720136",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "69900189218bca432ecc8dab391eae905b33dfd2",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "00",
     "000D",
@@ -2024,8 +2024,8 @@
   "dakshinamurti-pharma-pvt-ltd-price-list": {
    "name": "Dakshinamurti Pharma Pvt Ltd",
    "count": 73,
-   "hash": "b833d117e57f5e0aa351ef4af81cec3d4b9579e1",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "151852b842393a197e755d5cd2ce0a6b5ec8b8f5",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "DPL001",
     "DPL002",
@@ -2286,9 +2286,9 @@
   },
   "erie-pharmaceuticals-price-list": {
    "name": "Erie Pharmaceuticals",
-   "count": 27,
-   "hash": "4679e1895441b98557aa633374c4ebff9652bc97",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "count": 28,
+   "hash": "21be8fe036863831b6c4999856ece8b06557d12b",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "EERE",
     "EREAK",
@@ -2297,6 +2297,7 @@
     "EREFOOT",
     "EREG",
     "EREHYD",
+    "EREI",
     "EREX",
     "ERIE12",
     "ERIEBLOS",
@@ -2553,8 +2554,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 548,
-   "hash": "8f4f42f1fb21997eb425a02fc72b067f9720fa56",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "e129c5dde34744a028c36d2076099bd62e4c6509",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -3300,8 +3301,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 884,
-   "hash": "edf12cc4fc4c1d6d2806c3bd35e1a385a072d794",
-   "updatedAt": "2026-12-22T05:02:07.779Z",
+   "hash": "192d738b21f619599731f0e5a9121a0258c4d703",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     ".",
     "0049F",
@@ -6638,8 +6639,8 @@
   "medely-price-list": {
    "name": "MEDELY",
    "count": 4,
-   "hash": "02287e371082c97548aabf43dcb1a91a6d87517f",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "1e0922338868d4bc3b33ff1be13ad5ca49c39139",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "MDL070",
     "MED1"
@@ -6648,8 +6649,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 155,
-   "hash": "1403bc82c00f3bb090c52cd719f76099d7ebf12f",
-   "updatedAt": "2026-12-19T05:06:11.920Z",
+   "hash": "48e39182eb83645f97f6a245829bef2226b2887e",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -6999,8 +7000,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "931c98122f70a0d336faa6e0c92350075e82c3fd",
-   "updatedAt": "2026-12-22T06:47:07.797Z",
+   "hash": "a7d8bc289862f084bbab8febb9bdb57dd1d99899",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7184,8 +7185,8 @@
   "olcare-laboratoies-price-list": {
    "name": "Olcare Laboratories",
    "count": 76,
-   "hash": "0c7d4e471b51b2aa830c51ef6ba03c388cd431a3",
-   "updatedAt": "2026-12-21T13:23:29.975Z",
+   "hash": "772ac1284e9a031f10d3661960cd2656c8daf480",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "004OLL",
     "0OLE",
@@ -7836,8 +7837,8 @@
   "shreya-price-list": {
    "name": "Shreya Life Sciences",
    "count": 48,
-   "hash": "37859072af7db64229fd064a077a485bf8c49686",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "ef684e58f64655fdc2a1b9321a258d5b05217b42",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "625SHRE",
     "CNM23653",
@@ -8659,8 +8660,8 @@
   "unimarck-price-list": {
    "name": "Unimarck Pharma",
    "count": 125,
-   "hash": "2e3bb22b41c475de1bd7b72c163c8a0ea3433ad9",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "b1384d7588b0c398b0c764874712ac71e4030471",
+   "updatedAt": "2026-12-23T04:53:21.513Z",
    "codes": [
     "21WEL23",
     "3UMK",
@@ -9380,5 +9381,5 @@
    ]
   }
  },
- "logHash": "7325a0ccfe0d1104e5ca043b9cefd4bc7b1a5dca"
+ "logHash": "cf53f1e02d024a1231a789a4a7bca09fe60707f4"
 }

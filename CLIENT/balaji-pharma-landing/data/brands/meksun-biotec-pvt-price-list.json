@@ -428,7 +428,7 @@
    "code": "MEK037",
    "name": "GENSIPRO PLUS POWDER",
    "pack": "1 × 200 g",
-   "mrp": 350,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -554,7 +554,7 @@
    "code": "MEK088",
    "name": "LAMVER 800 TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 332,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T05:06:11.920Z"
+ "updatedAt": "2026-12-23T04:53:21.513Z"
 }

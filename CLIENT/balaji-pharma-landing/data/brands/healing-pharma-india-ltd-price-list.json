@@ -435,7 +435,7 @@
    "code": "HEAL PH568",
    "name": "AZELAX 20GM",
    "pack": "1 × 20 g",
-   "mrp": null,
+   "mrp": 293,
    "composition": ""
   },
   {
@@ -1009,7 +1009,7 @@
    "code": "HEAL PH071",
    "name": "CHYMOFORCE FORTE TAB",
    "pack": "1 × 20",
-   "mrp": 397.5,
+   "mrp": 436,
    "composition": ""
   },
   {
@@ -2444,7 +2444,7 @@
    "code": "HEAL PH019",
    "name": "HEALING COLD   FLU DS SYP",
    "pack": "1 × 60 ml",
-   "mrp": 82,
+   "mrp": 90,
    "composition": ""
   },
   {
@@ -3190,13 +3190,6 @@
    "composition": ""
   },
   {
-   "code": "HEAL2349",
-   "name": "LARABROOK 10",
-   "pack": "1 × 10",
-   "mrp": 129,
-   "composition": ""
-  },
-  {
    "code": "HEAL PH194",
    "name": "LEFUHEAL -20TAB",
    "pack": "1 × 10",
@@ -3418,6 +3411,13 @@
    "name": "LIVERHEAL 52",
    "pack": "1 × 10",
    "mrp": 167.81,
+   "composition": ""
+  },
+  {
+   "code": "HEAL2349",
+   "name": "LORABROOK 10",
+   "pack": "1 × 10",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -5188,7 +5188,7 @@
    "code": "HEAL PH551",
    "name": "SUPER HEALTUSS 100ML",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 151,
    "composition": ""
   },
   {
@@ -6193,5 +6193,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-22T05:02:07.779Z"
+ "updatedAt": "2026-12-23T04:53:21.513Z"
 }

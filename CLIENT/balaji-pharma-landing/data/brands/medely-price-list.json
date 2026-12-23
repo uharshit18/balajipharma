@@ -15,7 +15,7 @@
    "code": "MED1",
    "name": "O2-H TAB.",
    "pack": "10",
-   "mrp": 133.6,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -33,5 +33,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-23T04:53:21.513Z"
 }

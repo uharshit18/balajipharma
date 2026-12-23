@@ -1373,7 +1373,7 @@
    "code": "ILL",
    "name": "ELECTRAL 21.8 GM",
    "pack": "1 × 1",
-   "mrp": 23.2,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2045,7 +2045,7 @@
    "code": "CNM6567",
    "name": "MET XL 25",
    "pack": "1 × 10",
-   "mrp": 91.29,
+   "mrp": 90.71,
    "composition": ""
   },
   {
@@ -3372,5 +3372,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T12:53:29.912Z"
+ "updatedAt": "2026-12-23T04:53:21.513Z"
 }
