@@ -155,7 +155,7 @@
    "code": "2A23A2",
    "name": "BLUMOX-CA  FORTE DRY SYP",
    "pack": "1 × 30 ml",
-   "mrp": 131.25,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -338,6 +338,13 @@
    "name": "CILNIBLU-10TB",
    "pack": "1 × 15",
    "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "BLULIF004",
+   "name": "CILNIBLU-T TAB",
+   "pack": "1 × 15",
+   "mrp": 81,
    "composition": ""
   },
   {
@@ -792,7 +799,7 @@
    "code": "BLC251",
    "name": "LIPONORM-ASP CAPS",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 50.5,
    "composition": ""
   },
   {
@@ -1359,7 +1366,7 @@
    "code": "BLC112",
    "name": "XSTAN -H  TAB",
    "pack": "1",
-   "mrp": null,
+   "mrp": 87.5,
    "composition": ""
   },
   {
@@ -1380,7 +1387,7 @@
    "code": "BLC181",
    "name": "XSTAN-AMH TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 103,
    "composition": ""
   },
   {
@@ -1398,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-23T04:53:21.513Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

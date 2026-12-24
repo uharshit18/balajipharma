@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8279 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8289 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -149,8 +149,8 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Bestochem Formulations | BCFL | BESTOCHEM FORMULATIONS | 45 | 44 |
 | Blucross Pharma | BLC | BLUE CROSS EX | 99 | 98 |
 | Blucross Pharma | BLU | BLUE CROSS P LTD | 56 | 56 |
+| Blucross Pharma | BLULIF | BLU CROSS LIFE SCIENCIS | 28 | 25 |
 | Blucross Pharma | BLUE | BLUE CROSS | 17 | 17 |
-| Blucross Pharma | BLULIF | BLU CROSS LIFE SCIENCIS | 28 | 24 |
 | Cachet Pharmaceuticals | CIL | CACHET PHARMACEUTICALS PVT LTD | 79 | 79 |
 | Cachet Pharmaceuticals | CRCJ | CACHET PHARMA CEUTICAL LIFE CA | 38 | 38 |
 | Cachet Pharmaceuticals | CPIL | CACHET PHARMACEUTICALS PVT.LTD | 2 | 2 |
@@ -169,7 +169,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Cytus Healthcare | CYTS088 | CYTUS HEALTHCARE | 11 | 11 |
 | Dakshinamurti Pharma Pvt Ltd | DPL | DAKSHINAMURTI PHARMA PVT LTD | 73 | 73 |
 | Demorbus India Pvt Ltd | DIPL21 | DEMORBUSINDIAPVT.LTD. | 13 | 13 |
-| Dr Reddy | DR L | DR REDDY GENRIC DIV | 85 | 79 |
+| Dr Reddy | DR L | DR REDDY GENRIC DIV | 90 | 86 |
 | Dr Reddy | UCB | UCB INDIA LTD | 21 | 21 |
 | E Merck | MPK | MARK PARENTREL LTD | 3 | 3 |
 | Egregore Healthcare | EGREG | EGREGORE HEALTHCARE | 9 | 8 |
@@ -205,10 +205,10 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Group Pharmaceuticals Limited | GP | GROUP PHARMACEUTICALS LIMITED. | 52 | 52 |
 | Group Pharmaceuticals Limited | DR | (no name) | 14 | 1 |
 | Hbl Lifesciences | HBLL001 | HBL LIFESCIENCES    S | 19 | 19 |
-| Healing Pharma India Ltd | HEAL PH | HEALING PHARMA INDIA LTD | 894 | 885 |
+| Healing Pharma India Ltd | HEAL PH | HEALING PHARMA INDIA LTD | 896 | 886 |
 | Himalaya | HML | HIMALAYA DRUG COMPANY | 55 | 55 |
 | Hll Lifecare Ltd | HLL | HINDUSTAN LATEX LTD. | 45 | 44 |
-| Ignited India Pharmaceutical P | IGNITED | IGNITED INDIA PHARMACEUTICAL P | 19 | 19 |
+| Ignited India Pharmaceutical P | IGNITED | IGNITED INDIA PHARMACEUTICAL P | 20 | 20 |
 | Ikon Remedies Pvt Ltd | IKON | IKON REMEMDIES PVT LTD | 21 | 21 |
 | Ind-Swift Laboratories | INS SR | INDSWIFT SR | 71 | 71 |
 | Ind-Swift Laboratories | INS CAR | INDSWIFT CARIDEC DIV | 42 | 42 |

@@ -295,7 +295,7 @@
    "code": "INV025",
    "name": "INNOVCARE T3D3 CAP",
    "pack": "15",
-   "mrp": 370.31,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -523,5 +523,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

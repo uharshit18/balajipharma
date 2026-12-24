@@ -271,6 +271,13 @@
    "composition": ""
   },
   {
+   "code": "DRLNANO SHOT",
+   "name": "DR EXCEL D3 NANO SHOTS",
+   "pack": "15 ml",
+   "mrp": 271.4,
+   "composition": ""
+  },
+  {
    "code": "DR L007",
    "name": "ECLOSPAN 15GM CREAM",
    "pack": "1 × 15 g",
@@ -320,6 +327,27 @@
    "composition": ""
   },
   {
+   "code": "DRLGABA",
+   "name": "GABAVILE-100",
+   "pack": "1 × 10",
+   "mrp": 105,
+   "composition": ""
+  },
+  {
+   "code": "DRLG300",
+   "name": "GABAVILE-300 TAB",
+   "pack": "1 × 10",
+   "mrp": 230,
+   "composition": ""
+  },
+  {
+   "code": "DRLGNT",
+   "name": "GABAVILE-NT TAB",
+   "pack": "1 × 10",
+   "mrp": 125,
+   "composition": ""
+  },
+  {
    "code": "IBUN",
    "name": "IBUCLIN SPAS TAB",
    "pack": "1 × 10",
@@ -344,7 +372,7 @@
    "code": "DR L024",
    "name": "LEVORAC-500MG TAB",
    "pack": "1 × 10",
-   "mrp": 93.95,
+   "mrp": 94.44,
    "composition": ""
   },
   {
@@ -415,6 +443,13 @@
    "name": "NAPRONICE-D 250 MG TAB",
    "pack": "1 × 10",
    "mrp": 85.07,
+   "composition": ""
+  },
+  {
+   "code": "DRLNIS",
+   "name": "NAPRONICE-D 500",
+   "pack": "1 × 10",
+   "mrp": 137.24,
    "composition": ""
   },
   {
@@ -646,6 +681,20 @@
    "name": "PRACTIN-4 MG TAB",
    "pack": "1 × 10",
    "mrp": 48.46,
+   "composition": ""
+  },
+  {
+   "code": "DRL25",
+   "name": "PREGISCO-75 CAP",
+   "pack": "1 × 10",
+   "mrp": 190,
+   "composition": ""
+  },
+  {
+   "code": "DRLPRENT",
+   "name": "PREGISCO-NT",
+   "pack": "1 × 10",
+   "mrp": 313.75,
    "composition": ""
   },
   {
@@ -1062,5 +1111,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-18T07:24:04.088Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

@@ -85,7 +85,7 @@
    "code": "CANIXA001",
    "name": "CURIZMOIST LOTION 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 434,
+   "mrp": 475,
    "composition": ""
   },
   {
@@ -477,7 +477,7 @@
    "code": "CAN011",
    "name": "LAMIFIN TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 212,
    "composition": ""
   },
   {
@@ -610,7 +610,7 @@
    "code": "CAN0923",
    "name": "LOGIHAIR WOMEN TAB",
    "pack": "1 × 10",
-   "mrp": 240,
+   "mrp": 222,
    "composition": ""
   },
   {
@@ -645,7 +645,7 @@
    "code": "CAN232",
    "name": "LOZISOFT-PG CREAM 10GM",
    "pack": "1 × 10 g",
-   "mrp": 328,
+   "mrp": 360,
    "composition": ""
   },
   {
@@ -687,7 +687,7 @@
    "code": "CAN23",
    "name": "LULICLINZ CREAM 30GM",
    "pack": "1 × 30 g",
-   "mrp": null,
+   "mrp": 185,
    "composition": ""
   },
   {
@@ -992,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-22T05:02:07.779Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

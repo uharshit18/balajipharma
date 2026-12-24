@@ -71,7 +71,7 @@
    "code": "IGNITED012",
    "name": "IGD3 NANO SHOT 5ML",
    "pack": "15 ml",
-   "mrp": 77.34,
+   "mrp": 85,
    "composition": ""
   },
   {
@@ -117,6 +117,13 @@
    "composition": ""
   },
   {
+   "code": "IGNITED020",
+   "name": "ROLOCRAMP-LC TAB",
+   "pack": "1 × 10",
+   "mrp": 280,
+   "composition": ""
+  },
+  {
    "code": "IGNITED005",
    "name": "TENDORICH",
    "pack": "1 × 10",
@@ -138,5 +145,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

@@ -876,7 +876,7 @@
    "code": "INDWUFS005",
    "name": "NEUROSWIFT INJ 1ML",
    "pack": "1 × 1 ml",
-   "mrp": 109.69,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1727,5 +1727,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T12:53:29.912Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

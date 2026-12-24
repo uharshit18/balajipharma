@@ -120,8 +120,8 @@
   "ajanta-price-list": {
    "name": "Ajanta Pharma",
    "count": 12,
-   "hash": "efc7d5b49ee26d05528af68540f0ef9d46ce6505",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "f358740aceda80f307b8fff4666538c7df0b33ca",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "AJAM2001",
     "AJAM2002",
@@ -765,9 +765,9 @@
   },
   "blucross-price-list": {
    "name": "Blucross Pharma",
-   "count": 199,
-   "hash": "3de5a34efeb76bc3ca356724ac9bfc5acd5d795d",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "count": 200,
+   "hash": "033bdd0d9d489e217beef06077aeff685d34479e",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "13BLUL",
     "1J  MK1",
@@ -952,6 +952,7 @@
     "BLUE2",
     "BLUECROOS",
     "BLULIF001",
+    "BLULIF004",
     "BLULIF005",
     "BLULIF007",
     "CNM236781",
@@ -1171,8 +1172,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "80ef535c9c35807d297725cc686b4b228a98abbe",
-   "updatedAt": "2026-12-22T05:02:07.779Z",
+   "hash": "797bf41f3acf20917aea483c4d23e82c5ddf2a1a",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -2125,9 +2126,9 @@
   },
   "dr-reddy-price-list": {
    "name": "Dr Reddy",
-   "count": 151,
-   "hash": "f5dda4ed5065b715fbff4d01ef096f1fd37fb7a1",
-   "updatedAt": "2026-12-18T07:24:04.088Z",
+   "count": 158,
+   "hash": "7c5db2eeb5086760c4e192219399411c5b9f6ff2",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "300",
     "32DWDC",
@@ -2192,14 +2193,21 @@
     "DRL",
     "DRL123",
     "DRL2232",
+    "DRL25",
     "DRL787",
     "DRL88",
     "DRLDF6",
     "DRLDS",
+    "DRLG300",
+    "DRLGABA",
+    "DRLGNT",
+    "DRLNANO SHOT",
     "DRLNAP",
     "DRLNEW",
     "DRLNIMF",
+    "DRLNIS",
     "DRLONC",
+    "DRLPRENT",
     "DRLRIF",
     "DRLSU",
     "FCWFC",
@@ -2287,8 +2295,8 @@
   "erie-pharmaceuticals-price-list": {
    "name": "Erie Pharmaceuticals",
    "count": 28,
-   "hash": "21be8fe036863831b6c4999856ece8b06557d12b",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "hash": "b5de28afe0518b3678a786c4ea27888da1490347",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "EERE",
     "EREAK",
@@ -3300,9 +3308,9 @@
   },
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
-   "count": 884,
-   "hash": "192d738b21f619599731f0e5a9121a0258c4d703",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "count": 885,
+   "hash": "ee089c2ec648bb4e8fa651b89d427e2b420c17b4",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     ".",
     "0049F",
@@ -4063,6 +4071,7 @@
     "HEALAZEE",
     "HEALAZEE200",
     "HEALBEM",
+    "HEALBEN32",
     "HEALBETA50",
     "HEALBROOK",
     "HEALCARBNI5",
@@ -4314,9 +4323,9 @@
   },
   "ignited-india-pharmaceutical-p-price-list": {
    "name": "Ignited India Pharmaceutical P",
-   "count": 19,
-   "hash": "581c8d9c8eb6c0fdde9d41ad645bd6b6c01ba226",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "count": 20,
+   "hash": "2ec272da477d163bb77f24e9660d941656e306d3",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "IGNITED001",
     "IGNITED002",
@@ -4336,7 +4345,8 @@
     "IGNITED016",
     "IGNITED017",
     "IGNITED018",
-    "IGNITED019"
+    "IGNITED019",
+    "IGNITED020"
    ]
   },
   "ikon-rememdies-pvt-ltd-price-list": {
@@ -4371,8 +4381,8 @@
   "indchemie-price-list": {
    "name": "Indchemie",
    "count": 112,
-   "hash": "96e9ab70549d95703c417ff0399495208ba580a7",
-   "updatedAt": "2026-12-12T13:17:40.697Z",
+   "hash": "0140a19318246e816b943a271a3d9fbe3f325eee",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "21Q",
     "222SS",
@@ -4589,8 +4599,8 @@
   "indswift-price-list": {
    "name": "Ind-Swift Laboratories",
    "count": 246,
-   "hash": "2f804dccbb4b43733c828112e93441eb1cc5fa45",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "31655e587d7a19e24aa23ad41bbe50029f0588f6",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "000IND09",
     "001IND",
@@ -4841,8 +4851,8 @@
   "innovcare-price-list": {
    "name": "Innovcare Pharma",
    "count": 74,
-   "hash": "a153c12a2f282ccd93630839b1018b1c6000e0cd",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "8b1be7164b0a1fbe96b2346bc092486fa5cd1a53",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "2111123",
     "64564",
@@ -5297,8 +5307,8 @@
   "j-b-chemicals-pvt-ltd-price-list": {
    "name": "J B Chemicals Pvt Ltd",
    "count": 155,
-   "hash": "f12bae7231db43730d66bf7fe1a3c57778b6a22a",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "hash": "334536ed3d858f7b2e5dcff1173998f51ae29b41",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "00JN",
     "13211",
@@ -6649,8 +6659,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 155,
-   "hash": "48e39182eb83645f97f6a245829bef2226b2887e",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "hash": "c6effd8a3be5ed2399746fcfaaea662445a20dd8",
+   "updatedAt": "2026-12-24T04:49:39.695Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -9381,5 +9391,5 @@
    ]
   }
  },
- "logHash": "cf53f1e02d024a1231a789a4a7bca09fe60707f4"
+ "logHash": "1e028ee2de27ec3a19f52b61579e69c1a6a038f0"
 }

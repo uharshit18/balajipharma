@@ -141,7 +141,7 @@
    "code": "INDCM077",
    "name": "COMPLEVIT GOLD",
    "pack": "10 cap",
-   "mrp": null,
+   "mrp": 274,
    "composition": ""
   },
   {
@@ -505,7 +505,7 @@
    "code": "IND 22010",
    "name": "NORVENT-ACE TAB.",
    "pack": "1 × 10 tab",
-   "mrp": null,
+   "mrp": 180,
    "composition": ""
   },
   {
@@ -789,5 +789,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-12T13:17:40.697Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

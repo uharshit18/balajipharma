@@ -530,6 +530,13 @@
    "composition": ""
   },
   {
+   "code": "HEALBEN32",
+   "name": "BENZO AD -2.5  GEL",
+   "pack": "1 × 15 g",
+   "mrp": 399,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH269",
    "name": "BETABLOCK XL  AM",
    "pack": "1",
@@ -3347,7 +3354,7 @@
    "code": "HEAL PH146",
    "name": "LIPIDATOR GOLD 20MG",
    "pack": "10 tab",
-   "mrp": 80,
+   "mrp": 73,
    "composition": ""
   },
   {
@@ -5405,7 +5412,7 @@
    "code": "TELMIHEAL",
    "name": "TELMIBROOK -20",
    "pack": "1 × 10",
-   "mrp": 62.69,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6193,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-23T04:53:21.513Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

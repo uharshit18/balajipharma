@@ -190,7 +190,7 @@
    "code": "UMK102",
    "name": "CILACAR T TAB",
    "pack": "1 × 14",
-   "mrp": 292.31,
+   "mrp": 265.87,
    "composition": ""
   },
   {
@@ -540,7 +540,7 @@
    "code": "UNQ91",
    "name": "METROGYL ER TAB",
    "pack": "1 × 15",
-   "mrp": 127.77,
+   "mrp": 140.5,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T05:08:34.564Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }

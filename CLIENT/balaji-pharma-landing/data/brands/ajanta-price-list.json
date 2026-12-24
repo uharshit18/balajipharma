@@ -29,7 +29,7 @@
    "code": "AJAM2003",
    "name": "MET XL 12.5 TAB",
    "pack": "1 × 20",
-   "mrp": 109.69,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -89,5 +89,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-24T04:49:39.695Z"
 }
