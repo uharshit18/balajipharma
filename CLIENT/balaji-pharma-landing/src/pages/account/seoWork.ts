@@ -1,6 +1,7 @@
 // SEO work done on the site, shown in the log on /admin/seo next to what Google did. Add a line for each new piece
 // of SEO work, with the date it went live.
 export const SEO_WORK: { date: string; text: string }[] = [
+    { date: '2026-12-24', text: 'Asked Google to read 10 pages first: Bhilwara, Ajmer, Kota, Udaipur, Jodhpur, Bundi, Chittorgarh, Kishangarh, Contact and hospital supply' },
     { date: '2026-12-24', text: 'Sitemap sent to Google again (160 pages); this SEO page added' },
     { date: '2026-12-23', text: 'Footer links to the big brands; Google rating shown on the homepage' },
     { date: '2026-12-16', text: 'Price lists fixed on phones' },
