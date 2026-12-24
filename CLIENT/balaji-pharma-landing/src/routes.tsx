@@ -38,6 +38,7 @@ const Welcome = React.lazy(() => import('./pages/account/Welcome'));
 const Register = React.lazy(() => import('./pages/account/Register'));
 const Account = React.lazy(() => import('./pages/account/Account'));
 const AdminRetailers = React.lazy(() => import('./pages/account/AdminRetailers'));
+const AdminSeo = React.lazy(() => import('./pages/account/AdminSeo'));
 
 const AppRoutes: React.FC = () => {
     const location = useLocation();
@@ -96,6 +97,7 @@ const AppRoutes: React.FC = () => {
                     <Route path="/register" element={<PageTransition><Register /></PageTransition>} />
                     <Route path="/account" element={<PageTransition><Account /></PageTransition>} />
                     <Route path="/admin/retailers" element={<PageTransition><AdminRetailers /></PageTransition>} />
+                    <Route path="/admin/seo" element={<PageTransition><AdminSeo /></PageTransition>} />
 
                     {/* Unknown URLs: real 404 page (Vercel serves dist/404.html with status 404) */}
                     <Route path="*" element={<PageTransition><NotFound /></PageTransition>} />

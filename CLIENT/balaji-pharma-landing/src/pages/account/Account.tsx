@@ -79,6 +79,8 @@ const Account: React.FC = () => {
                     {admin && (
                         <p className="mb-6">
                             <Link to="/admin/retailers" className="text-brandBlue font-semibold underline">Manage retailer accounts</Link>
+                            <br />
+                            <Link to="/admin/seo" className="inline-block mt-3 text-brandBlue font-semibold underline">SEO progress and log</Link>
                         </p>
                     )}
                     {user.hasPassword && <ChangePassword />}

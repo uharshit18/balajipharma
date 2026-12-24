@@ -8,8 +8,18 @@
         },
         "api/google-rating.js": {
             "includeFiles": "site.config.json"
+        },
+        "api/seo-sync.js": {
+            "includeFiles": "site.config.json",
+            "maxDuration": 120
         }
     },
+    "crons": [
+        {
+            "path": "/api/seo-sync",
+            "schedule": "30 1 * * *"
+        }
+    ],
     "redirects": [
         {
             "source": "/wholesale-medicines/pharmaceutical-brands/radical-div-of-pil-price-list",

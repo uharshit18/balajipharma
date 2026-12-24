@@ -290,6 +290,31 @@ test('pharmacy details after a first login: can be skipped or saved', async ({ p
     await expect(page.getByText('Renamed Medicos')).toBeVisible();
 });
 
+test('the SEO page shows progress and the log, and its tables fit the screen', async ({ page }) => {
+    const day = (n: number) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+    const today = new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+    const days = Array.from({ length: 120 }, (_, i) => ({ date: day(122 - i), clicks: i >= 92 ? 2 : 1, impressions: 70, position: 8 }));
+    await page.route('**/api/seo', (route) => route.fulfill({ json: {
+        days,
+        latest: { date: today, at: new Date().toISOString(), searches: [['wholesale medicine market in jaipur', 1, 1360, 11.1, 12.4]], sitemap: { lastRead: null, errors: 0 }, inspectError: '' },
+        history: [{ date: today, indexed: 56, total: 160 }],
+        notIndexed: [{ path: '/wholesale-medicines/pharmaceutical-brands/galcare-pharmaceutical-pvt-ltd-price-list', state: 'URL is unknown to Google', crawledAt: null }],
+        events: [{ date: today, text: '7 pages now in Google: duphar, e merck' }],
+        error: '',
+        account: '',
+    } }));
+    await page.goto('/admin/seo');
+    await expect(page.getByText('56 of 160')).toBeVisible();
+    await expect(page.getByText('from 28', { exact: false }).first()).toBeVisible(); // 56 clicks, 28 before
+    await expect(page.getByText('7 pages now in Google: duphar, e merck')).toBeVisible();
+    await expect(page.getByText('Google has not found it yet')).toBeVisible();
+    const cutOff = await page.locator('main table, #root table').evaluateAll((ts) => ts.filter((t) => t.parentElement!.scrollWidth > t.parentElement!.clientWidth + 1).length);
+    expect(cutOff).toBe(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+    expect(axe.violations.map((v) => `${v.id}: ${v.nodes[0].target}`)).toEqual([]);
+});
+
 test('forgot password: ask for a link, and an old link is explained', async ({ page }) => {
     await page.route('**/api/auth/request-password-reset', (route) => route.fulfill({ json: { status: true } }));
     await page.goto('/login');
