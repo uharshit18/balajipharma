@@ -36,7 +36,7 @@ Admin rights are never given by signing up: an account is an admin only when its
 Done on 15 Dec 2026 for balajipharmabhl@gmail.com.
 
 ## SEO progress and log (`/admin/seo`)
-Admins see clicks, times shown, position and pages in Google there, with a dated log. `api/seo-sync.js` collects the figures from Google Search Console once a day (cron job in `vercel.json`, between 6:30 and 7:30 am IST, and also when the page is opened and today's figures are missing) and keeps them in the accounts database, so they outlast Google's 16 months.
+Admins see clicks, times shown, position and pages in Google there, with a dated log. `api/_seo-sync.js` collects the figures from Google Search Console once a day (cron job in `vercel.json`, between 6:30 and 7:30 am IST, and also when the page is opened and today's figures are missing) and keeps them in the accounts database, so they outlast Google's 16 months.
 
 - **Access.** It uses the service account in `GOOGLE_CLIENT_EMAIL` + `GOOGLE_PRIVATE_KEY`. The "Google Search Console API" must be enabled in that account's Google Cloud project, and its email added under Search Console → Settings → Users and permissions. If anything is missing, the page shows Google's answer and the account used.
 - **Log of work done.** Add a line to `src/pages/account/seoWork.ts` for each new piece of SEO work.

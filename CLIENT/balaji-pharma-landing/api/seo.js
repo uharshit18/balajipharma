@@ -1,7 +1,9 @@
 import { db, currentUser, isAdmin } from './_auth.js';
 
-// Admin only: everything /admin/seo shows, as stored by api/seo-sync.js.
+// GET /api/seo          admin only: everything /admin/seo shows, as stored by the daily run
+// GET /api/seo?sync=1   the daily run itself (_seo-sync.js). Kept in one function: Vercel's free plan allows 12 files in api/.
 export default async function handler(req, res) {
+    if (req.query?.sync) return (await import('./_seo-sync.js')).default(req, res);
     res.setHeader('Cache-Control', 'private, no-store');
     try {
         let user = await currentUser(req, res);

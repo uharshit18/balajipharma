@@ -150,13 +150,13 @@ export default async function handler(req, res) {
         try {
             error = await collect(today);
         } catch (err) {
-            console.error('[api/seo-sync]', err?.message || err);
+            console.error('[api/seo sync]', err?.message || err);
             error = String(err?.message || err).slice(0, 500);
         }
         await db.updateTable('seo_state').set({ error }).where('id', '=', 1).execute();
         return res.status(200).json({ ok: !error });
     } catch (err) {
-        console.error('[api/seo-sync]', err?.message || err);
+        console.error('[api/seo sync]', err?.message || err);
         return res.status(500).json({ error: 'Request failed' });
     }
 }

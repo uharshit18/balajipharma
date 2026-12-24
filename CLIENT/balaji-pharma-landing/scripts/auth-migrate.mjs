@@ -15,7 +15,7 @@ const { toBeCreated, toBeAdded, runMigrations } = await getMigrations(auth.optio
 console.log(`auth:migrate: ${toBeCreated.length} table(s) to create, ${toBeAdded.length} to update`);
 await runMigrations();
 
-// SEO log (api/seo-sync.js writes it, /admin/seo shows it)
+// SEO log (api/_seo-sync.js writes it, /admin/seo shows it)
 const table = (name) => db.schema.createTable(name).ifNotExists();
 await table('seo_daily').addColumn('date', 'text', (c) => c.primaryKey()).addColumn('clicks', 'integer').addColumn('impressions', 'integer').addColumn('position', 'real').execute();
 await table('seo_snapshot').addColumn('date', 'text', (c) => c.primaryKey()).addColumn('indexed', 'integer').addColumn('total', 'integer').addColumn('body', 'text').execute();

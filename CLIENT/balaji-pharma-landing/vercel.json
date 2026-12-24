@@ -9,14 +9,14 @@
         "api/google-rating.js": {
             "includeFiles": "site.config.json"
         },
-        "api/seo-sync.js": {
+        "api/seo.js": {
             "includeFiles": "site.config.json",
             "maxDuration": 120
         }
     },
     "crons": [
         {
-            "path": "/api/seo-sync",
+            "path": "/api/seo?sync=1",
             "schedule": "30 1 * * *"
         }
     ],

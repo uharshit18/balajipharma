@@ -220,7 +220,7 @@ const Report: React.FC<{ data: SeoData }> = ({ data }) => {
     );
 };
 
-// Owner-only page: progress in Google Search, from the daily log kept by api/seo-sync.js.
+// Owner-only page: progress in Google Search, from the daily log kept by api/_seo-sync.js.
 const AdminSeo: React.FC = () => {
     const [data, setData] = useState<SeoData | null>(null);
     const [error, setError] = useState('');
@@ -241,7 +241,7 @@ const AdminSeo: React.FC = () => {
             const body = await load();
             if (!body || (body.latest?.date === todayIST() && !body.latest.inspectError)) return;
             setSyncing(true); // today's figures are not in yet: collect them now
-            await fetch('/api/seo-sync').catch(() => null);
+            await fetch('/api/seo?sync=1').catch(() => null);
             await load();
             setSyncing(false);
         })();
