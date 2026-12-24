@@ -13,6 +13,8 @@ interface SeoData {
         searches: [query: string, clicks: number, impressions: number, position: number, before: number | null][];
         sitemap: { lastRead: string | null; errors: number } | null;
         inspectError: string;
+        /** Pages in the sitemap that were never checked yet; the count of pages in Google waits for them. */
+        unchecked: number;
     } | null;
     history: { date: string; indexed: number; total: number | null }[];
     notIndexed: { path: string; state: string; crawledAt: string | null }[];
@@ -150,7 +152,7 @@ const Report: React.FC<{ data: SeoData }> = ({ data }) => {
                 <Tile label="Times shown in Google" value={num(now.impressions)}><Change diff={now.impressions - before.impressions} text={`from ${num(before.impressions)}`} /></Tile>
                 <Tile label="Average position" value={now.position.toFixed(1)}><Change diff={Number((now.position - before.position).toFixed(1))} lowerIsBetter text={`from ${before.position.toFixed(1)} (1 is the top)`} /></Tile>
                 <Tile label="Pages in Google" value={listed ? `${listed.indexed}${listed.total ? ` of ${listed.total}` : ''}` : '—'}>
-                    {listed ? <Change diff={listed.indexed - listedBefore.indexed} text={`from ${listedBefore.indexed} on ${formatDate(listedBefore.date)}`} /> : <span className="text-muted">Not checked yet</span>}
+                    {listed ? <Change diff={listed.indexed - listedBefore.indexed} text={`from ${listedBefore.indexed} on ${formatDate(listedBefore.date)}`} /> : <span className="text-muted">{latest?.unchecked ? `Still checking, ${latest.unchecked} pages to go` : 'Not checked yet'}</span>}
                 </Tile>
             </div>
 
@@ -239,7 +241,7 @@ const AdminSeo: React.FC = () => {
     useEffect(() => {
         (async () => {
             const body = await load();
-            if (!body || (body.latest?.date === todayIST() && !body.latest.inspectError)) return;
+            if (!body || (body.latest?.date === todayIST() && !body.latest.inspectError && body.latest.unchecked === 0)) return;
             setSyncing(true); // today's figures are not in yet: collect them now
             await fetch('/api/seo?sync=1').catch(() => null);
             await load();

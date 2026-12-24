@@ -11,8 +11,8 @@ const PROPERTY = `${siteUrl}/`;
 const PROPERTY_API = `https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(PROPERTY)}`;
 const INSPECT_API = 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect';
 const RETRY_MS = 10 * 60 * 1000;
-const INSPECT_BUDGET_MS = 70 * 1000; // pages not reached in this time come first the next day
-const INSPECT_AT_ONCE = 8;
+const INSPECT_BUDGET_MS = 100 * 1000; // pages not reached in this time come first in the next run
+const INSPECT_AT_ONCE = 20; // Google takes about 7 s per page and allows 600 a minute
 const HISTORY_DAYS = 480; // Google keeps 16 months
 
 const addDays = (day, n) => new Date(Date.parse(day) + n * 864e5).toISOString().slice(0, 10);
@@ -105,10 +105,12 @@ async function collect(today) {
     const [searches, sitemap, inspected] = await Promise.all([
         upTo ? topSearches(token, upTo) : [],
         google(token, `${PROPERTY_API}/sitemaps/${encodeURIComponent(`${siteUrl}/sitemap.xml`)}`).catch(() => null), // 404 when never submitted
-        inspectPages(token).catch((err) => ({ added: [], dropped: [], total: null, error: err.message })),
+        inspectPages(token).catch((err) => ({ added: [], dropped: [], total: 0, error: err.message })),
     ]);
-    const { n } = await db.selectFrom('seo_pages').select((eb) => eb.fn.sum('indexed').as('n')).executeTakeFirst();
-    const indexed = n === null ? null : Number(n);
+    const { n, checked } = await db.selectFrom('seo_pages').select((eb) => [eb.fn.sum('indexed').as('n'), eb.fn.countAll().as('checked')]).executeTakeFirst();
+    // No count until every page was checked once: a part count would later look like progress.
+    const unchecked = Math.max(0, inspected.total - Number(checked));
+    const indexed = inspected.total && !unchecked ? Number(n) : null;
     const before = await db.selectFrom('seo_snapshot').selectAll().where('date', '<', today).orderBy('date', 'desc').limit(1).executeTakeFirst();
     const lastRead = sitemap?.lastDownloaded || null;
 
@@ -123,6 +125,7 @@ async function collect(today) {
         searches,
         sitemap: sitemap && { lastRead, errors: Number(sitemap.errors || 0) },
         inspectError: inspected.error,
+        unchecked,
     });
     const row = { indexed, total: inspected.total, body };
     await db.insertInto('seo_snapshot').values({ date: today, ...row }).onConflict((oc) => oc.column('date').doUpdateSet(row)).execute();
@@ -134,7 +137,8 @@ export default async function handler(req, res) {
     try {
         const today = todayIST();
         const snapshot = await db.selectFrom('seo_snapshot').select('body').where('date', '=', today).executeTakeFirst();
-        if (snapshot && !JSON.parse(snapshot.body).inspectError) return res.status(200).json({ ok: true });
+        const saved = snapshot && JSON.parse(snapshot.body);
+        if (saved && !saved.inspectError && saved.unchecked === 0) return res.status(200).json({ ok: true });
 
         // One run at a time: only the request that moves attemptAt forward goes on.
         const attemptAt = new Date().toISOString();

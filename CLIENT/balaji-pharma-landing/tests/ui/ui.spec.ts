@@ -296,7 +296,7 @@ test('the SEO page shows progress and the log, and its tables fit the screen', a
     const days = Array.from({ length: 120 }, (_, i) => ({ date: day(122 - i), clicks: i >= 92 ? 2 : 1, impressions: 70, position: 8 }));
     await page.route('**/api/seo', (route) => route.fulfill({ json: {
         days,
-        latest: { date: today, at: new Date().toISOString(), searches: [['wholesale medicine market in jaipur', 1, 1360, 11.1, 12.4]], sitemap: { lastRead: null, errors: 0 }, inspectError: '' },
+        latest: { date: today, at: new Date().toISOString(), searches: [['wholesale medicine market in jaipur', 1, 1360, 11.1, 12.4]], sitemap: { lastRead: null, errors: 0 }, inspectError: '', unchecked: 0 },
         history: [{ date: today, indexed: 56, total: 160 }],
         notIndexed: [{ path: '/wholesale-medicines/pharmaceutical-brands/galcare-pharmaceutical-pvt-ltd-price-list', state: 'URL is unknown to Google', crawledAt: null }],
         events: [{ date: today, text: '7 pages now in Google: duphar, e merck' }],
