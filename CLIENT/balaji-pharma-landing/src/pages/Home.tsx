@@ -7,11 +7,13 @@ import { BrandShowcase } from '../components/BrandShowcase';
 import { HowItWorks } from '../components/HowItWorks';
 import SEOHead from '../components/SEOHead';
 import { SITE, absoluteUrl } from '../config/site';
+import { LoadErrorBoundary } from '../components/LoadErrorBoundary';
+import { lazyPage } from '../utils/load';
 
 // Lazy Load Below-the-Fold Components
-const Features = React.lazy(() => import('../components/Features').then(module => ({ default: module.Features })));
-const Testimonials = React.lazy(() => import('../components/Testimonials').then(module => ({ default: module.Testimonials })));
-const CoverageArea = React.lazy(() => import('../components/CoverageArea').then(module => ({ default: module.CoverageArea })));
+const Features = lazyPage(() => import('../components/Features').then(module => ({ default: module.Features })));
+const Testimonials = lazyPage(() => import('../components/Testimonials').then(module => ({ default: module.Testimonials })));
+const CoverageArea = lazyPage(() => import('../components/CoverageArea').then(module => ({ default: module.CoverageArea })));
 
 const SuspenseFallback = () => <div className="h-40 w-full bg-surface-alt"></div>;
 
@@ -79,18 +81,24 @@ const Home: React.FC = () => {
             <HowItWorks />
 
             <div id="network">
-                <Suspense fallback={<SuspenseFallback />}>
-                    <Features />
-                </Suspense>
+                <LoadErrorBoundary fallback={null}>
+                    <Suspense fallback={<SuspenseFallback />}>
+                        <Features />
+                    </Suspense>
+                </LoadErrorBoundary>
             </div>
 
-            <Suspense fallback={<SuspenseFallback />}>
-                <CoverageArea />
-            </Suspense>
+            <LoadErrorBoundary fallback={null}>
+                <Suspense fallback={<SuspenseFallback />}>
+                    <CoverageArea />
+                </Suspense>
+            </LoadErrorBoundary>
 
-            <Suspense fallback={<SuspenseFallback />}>
-                <Testimonials />
-            </Suspense>
+            <LoadErrorBoundary fallback={null}>
+                <Suspense fallback={<SuspenseFallback />}>
+                    <Testimonials />
+                </Suspense>
+            </LoadErrorBoundary>
         </div>
     );
 };

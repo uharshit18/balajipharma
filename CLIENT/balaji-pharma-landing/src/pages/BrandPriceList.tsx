@@ -8,6 +8,7 @@ import { brandViewFromFile, BrandView } from '../utils/brandPage';
 import { loadStock, applyStock, StockFeed } from '../utils/stockFeed';
 import { useAccount } from '../context/AccountContext';
 import { QtyStepper } from '../components/Cart/QtyStepper';
+import { fetchJson, openFromServer } from '../utils/load';
 import { formatINR } from '../utils/format';
 import NotFound from './NotFound';
 import type { BrandFile, SearchProduct } from '../types';
@@ -84,17 +85,15 @@ const BrandPriceList: React.FC = () => {
         setView(null);
         setError('');
         setMissing(false);
-        fetch(`/data/brands/${encodeURIComponent(slug)}.json`)
-            .then((res) => {
-                if (res.status === 404) {
-                    if (!cancelled) setMissing(true);
-                    return null;
-                }
-                if (!res.ok) throw new Error('Could not load the price list. Please try again.');
-                return res.json() as Promise<BrandFile>;
+        fetchJson<BrandFile>(`/data/brands/${encodeURIComponent(slug)}.json`)
+            .then((file) => {
+                if (cancelled) return;
+                if (file) setView(brandViewFromFile(file));
+                else setMissing(true);
             })
-            .then((file) => file && !cancelled && setView(brandViewFromFile(file)))
-            .catch((err) => !cancelled && setError(err.message));
+            .catch(() => {
+                if (!cancelled && !openFromServer()) setError('Could not load the price list.');
+            });
         return () => {
             cancelled = true;
         };
@@ -315,7 +314,8 @@ const BrandPriceList: React.FC = () => {
                                 ) : error ? (
                                     <tr>
                                         <td colSpan={columns} className="p-12 text-center text-danger font-medium">
-                                            {error}
+                                            <p className="mb-3">{error}</p>
+                                            <button type="button" onClick={() => window.location.reload()} className="min-h-12 px-6 rounded-control bg-ink text-white font-semibold">Try again</button>
                                         </td>
                                     </tr>
                                 ) : visibleProducts.length > 0 ? (

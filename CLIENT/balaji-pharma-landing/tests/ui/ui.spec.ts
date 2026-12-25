@@ -184,6 +184,39 @@ test('a mistyped brand URL shows the 404 page with status 404', async ({ page })
     await expect(page.getByRole('table')).toHaveCount(0);
 });
 
+// A tap on a brand must open its page even when a background download fails: a page file replaced by a newer
+// release (404), a weak signal, or the host's browser check (403). Before, the whole site went blank.
+for (const [what, files, status] of [
+    ['the page file is gone after a release', /assets\/BrandPriceList-.*\.js/, 404],
+    ['the host refuses background files', /\/(assets|data)\/.*\.(js|json)$/, 403],
+    ['the price data cannot be fetched', /data\/brands\/.*\.json/, 0],
+] as const) {
+    test(`a brand opens although ${what}`, async ({ page }) => {
+        await page.goto('/wholesale-medicines-rajasthan');
+        await page.waitForLoadState('load');
+        let fromServer = false;
+        page.on('request', (r) => { if (r.isNavigationRequest() && r.frame() === page.mainFrame()) fromServer = true; });
+        await page.route(files, (route) => (fromServer ? route.continue() : status ? route.fulfill({ status, body: '' }) : route.abort()));
+        await page.locator('main a[href$="/cipla-price-list"]').first().click();
+        await expect(page.getByRole('heading', { level: 1, name: /^Cipla/ })).toBeVisible({ timeout: 15_000 });
+        await expect(page.locator('main tbody tr:not([aria-hidden])').first()).toBeVisible();
+    });
+}
+
+test('a page that cannot load says so and does not reload for ever', async ({ page }) => {
+    await page.goto('/contact');
+    await page.waitForLoadState('networkidle');
+    let reloads = 0;
+    page.on('request', (r) => { if (r.isNavigationRequest() && r.frame() === page.mainFrame()) reloads++; });
+    await page.route(/assets\/About-.*\.js/, (route) => route.abort());
+    await page.locator('footer a[href="/about"]').first().click();
+    await expect(page.getByRole('button', { name: 'Try again' })).toBeVisible({ timeout: 15_000 });
+    await page.waitForTimeout(1500);
+    expect(reloads).toBe(1);
+    await page.locator('footer a[href="/privacy-policy"]').click();
+    await expect(page.getByRole('heading', { level: 1, name: /Privacy/ })).toBeVisible();
+});
+
 test('Ctrl+K opens the medicine search', async ({ page }) => {
     test.skip(isPhone(page), 'keyboard shortcut is for keyboards');
     await page.goto('/');

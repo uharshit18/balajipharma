@@ -15,7 +15,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Wholesale Medicines for Retail Chemists',
                     target: 'Retailers',
-                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=2074",
+                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp",
                     desc: `Maximize your pharmacy margins with Balaji Pharma. We are the preferred wholesale partner for ${SITE.counts.retailers ? `${SITE.counts.retailers} ` : ''}retail chemists in Rajasthan, offering a complete range of ethical and generic medicines.`,
                     stats: [
                         { label: "Margins", value: "Best in Market", icon: <Activity className="w-5 h-5 text-green-400" /> },
@@ -34,7 +34,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Pharmaceutical Supply for Hospitals',
                     target: 'Hospitals',
-                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=80&w=2070",
+                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp",
                     desc: 'Reliable bulk medicine supply for hospitals and nursing homes across Rajasthan. We ensure steady availability of critical care, surgicals, and general medicines at special institutional rates.',
                     stats: [
                         { label: "Availability", value: "99.9%", icon: <CheckCircle2 className="w-5 h-5 text-green-400" /> },

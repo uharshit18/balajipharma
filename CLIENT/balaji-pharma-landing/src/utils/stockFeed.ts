@@ -1,4 +1,5 @@
 import type { SearchProduct } from '../types';
+import { fetchJson } from './load';
 
 // Trade rate + stock from /api/stock (the private CRM feed). Chunk 6 will require login for it.
 // { syncedAt, items: { [productCode]: [stock, rate | null] } }
@@ -15,10 +16,10 @@ export function loadStock(brandSlug?: string): Promise<StockFeed> {
     const key = brandSlug || '*';
     let request = requests.get(key);
     if (!request) {
-        request = fetch(`${API_BASE_URL}/api/stock${brandSlug ? `?brand=${encodeURIComponent(brandSlug)}` : ''}`)
-            .then((res) => {
-                if (!res.ok) throw new Error(`stock feed returned ${res.status}`);
-                return res.json() as Promise<StockFeed>;
+        request = fetchJson<StockFeed>(`${API_BASE_URL}/api/stock${brandSlug ? `?brand=${encodeURIComponent(brandSlug)}` : ''}`, 15_000)
+            .then((feed) => {
+                if (!feed) throw new Error('stock feed not found');
+                return feed;
             })
             .catch((err) => {
                 requests.delete(key); // allow a retry later

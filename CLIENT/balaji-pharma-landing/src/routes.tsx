@@ -1,47 +1,56 @@
-import React, { Suspense, useRef } from 'react';
+import React, { Suspense, useEffect, useRef } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import PageTransition from './components/PageTransition';
 import LoadingSpinner from './components/UI/LoadingSpinner';
+import { LoadErrorBoundary } from './components/LoadErrorBoundary';
 import { usePageData } from './context/PageData';
+import { lazyPage } from './utils/load';
 
 // Lazy Load Pages to reduce initial bundle size
-const Home = React.lazy(() => import('./pages/Home'));
-const WholesaleRajasthan = React.lazy(() => import('./pages/WholesaleRajasthan'));
-const BrandPriceList = React.lazy(() => import('./pages/BrandPriceList'));
-const About = React.lazy(() => import('./pages/About'));
-const Contact = React.lazy(() => import('./pages/Contact'));
-const CityPage = React.lazy(() => import('./pages/CityPage'));
+const Home = lazyPage(() => import('./pages/Home'));
+const loadBrandIndex = () => import('./pages/WholesaleRajasthan');
+const WholesaleRajasthan = lazyPage(loadBrandIndex);
+const loadBrandPage = () => import('./pages/BrandPriceList');
+const BrandPriceList = lazyPage(loadBrandPage);
+const About = lazyPage(() => import('./pages/About'));
+const Contact = lazyPage(() => import('./pages/Contact'));
+const CityPage = lazyPage(() => import('./pages/CityPage'));
 
 // Lazy Load City & Segment Pages
-const BhilwaraCity = React.lazy(() => import('./pages/BhilwaraCity').then(module => ({ default: module.BhilwaraCity })));
-const JaipurCity = React.lazy(() => import('./pages/JaipurCity').then(module => ({ default: module.JaipurCity })));
-const ChittorgarhCity = React.lazy(() => import('./pages/ChittorgarhCity').then(module => ({ default: module.ChittorgarhCity })));
-const AjmerCity = React.lazy(() => import('./pages/AjmerCity').then(module => ({ default: module.AjmerCity })));
-const UdaipurCity = React.lazy(() => import('./pages/UdaipurCity').then(module => ({ default: module.UdaipurCity })));
-const JodhpurCity = React.lazy(() => import('./pages/JodhpurCity').then(module => ({ default: module.JodhpurCity })));
-const KotaCity = React.lazy(() => import('./pages/KotaCity').then(module => ({ default: module.KotaCity })));
-const KishangarhCity = React.lazy(() => import('./pages/KishangarhCity').then(module => ({ default: module.KishangarhCity })));
-const BeawarCity = React.lazy(() => import('./pages/BeawarCity').then(module => ({ default: module.BeawarCity })));
-const BundiCity = React.lazy(() => import('./pages/BundiCity').then(module => ({ default: module.BundiCity })));
+const BhilwaraCity = lazyPage(() => import('./pages/BhilwaraCity').then(module => ({ default: module.BhilwaraCity })));
+const JaipurCity = lazyPage(() => import('./pages/JaipurCity').then(module => ({ default: module.JaipurCity })));
+const ChittorgarhCity = lazyPage(() => import('./pages/ChittorgarhCity').then(module => ({ default: module.ChittorgarhCity })));
+const AjmerCity = lazyPage(() => import('./pages/AjmerCity').then(module => ({ default: module.AjmerCity })));
+const UdaipurCity = lazyPage(() => import('./pages/UdaipurCity').then(module => ({ default: module.UdaipurCity })));
+const JodhpurCity = lazyPage(() => import('./pages/JodhpurCity').then(module => ({ default: module.JodhpurCity })));
+const KotaCity = lazyPage(() => import('./pages/KotaCity').then(module => ({ default: module.KotaCity })));
+const KishangarhCity = lazyPage(() => import('./pages/KishangarhCity').then(module => ({ default: module.KishangarhCity })));
+const BeawarCity = lazyPage(() => import('./pages/BeawarCity').then(module => ({ default: module.BeawarCity })));
+const BundiCity = lazyPage(() => import('./pages/BundiCity').then(module => ({ default: module.BundiCity })));
 
-const CustomerSegmentPage = React.lazy(() => import('./pages/CustomerSegmentPage'));
-const PrivacyPolicy = React.lazy(() => import('./pages/PrivacyPolicy'));
-const TermsOfService = React.lazy(() => import('./pages/TermsOfService'));
-const Compliance = React.lazy(() => import('./pages/Compliance'));
-const ReturnsPolicy = React.lazy(() => import('./pages/ReturnsPolicy'));
-const NotFound = React.lazy(() => import('./pages/NotFound'));
-const Login = React.lazy(() => import('./pages/account/Login'));
-const ForgotPassword = React.lazy(() => import('./pages/account/ForgotPassword'));
-const ResetPassword = React.lazy(() => import('./pages/account/ResetPassword'));
-const Welcome = React.lazy(() => import('./pages/account/Welcome'));
-const Register = React.lazy(() => import('./pages/account/Register'));
-const Account = React.lazy(() => import('./pages/account/Account'));
-const AdminRetailers = React.lazy(() => import('./pages/account/AdminRetailers'));
-const AdminSeo = React.lazy(() => import('./pages/account/AdminSeo'));
+const CustomerSegmentPage = lazyPage(() => import('./pages/CustomerSegmentPage'));
+const PrivacyPolicy = lazyPage(() => import('./pages/PrivacyPolicy'));
+const TermsOfService = lazyPage(() => import('./pages/TermsOfService'));
+const Compliance = lazyPage(() => import('./pages/Compliance'));
+const ReturnsPolicy = lazyPage(() => import('./pages/ReturnsPolicy'));
+const NotFound = lazyPage(() => import('./pages/NotFound'));
+const Login = lazyPage(() => import('./pages/account/Login'));
+const ForgotPassword = lazyPage(() => import('./pages/account/ForgotPassword'));
+const ResetPassword = lazyPage(() => import('./pages/account/ResetPassword'));
+const Welcome = lazyPage(() => import('./pages/account/Welcome'));
+const Register = lazyPage(() => import('./pages/account/Register'));
+const Account = lazyPage(() => import('./pages/account/Account'));
+const AdminRetailers = lazyPage(() => import('./pages/account/AdminRetailers'));
+const AdminSeo = lazyPage(() => import('./pages/account/AdminSeo'));
 
 const AppRoutes: React.FC = () => {
     const location = useLocation();
+    // Fetch the two most opened pages' scripts (about 10 KB) once this page has settled, so a tap opens them at once.
+    useEffect(() => {
+        const timer = setTimeout(() => [loadBrandPage, loadBrandIndex].forEach((load) => load().catch(() => {})), 2500);
+        return () => clearTimeout(timer);
+    }, []);
     // The pre-rendered 404 page is served for every unknown URL, including mistyped brand URLs that match a
     // route pattern. Keep showing the 404 page for that first URL instead of the brand template.
     const { notFound } = usePageData();
@@ -54,6 +63,7 @@ const AppRoutes: React.FC = () => {
         );
     }
     return (
+        <LoadErrorBoundary resetKey={location.pathname}>
         <Suspense fallback={<LoadingSpinner />}>
             {/* initial={false}: the first page shows straight from the pre-rendered HTML (no fade-in from invisible);
                 page transitions still animate when navigating inside the site. */}
@@ -104,6 +114,7 @@ const AppRoutes: React.FC = () => {
                 </Routes>
             </AnimatePresence>
         </Suspense>
+        </LoadErrorBoundary>
     );
 };
 

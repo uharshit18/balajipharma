@@ -1,6 +1,7 @@
 import MiniSearch from 'minisearch';
 import options from '../config/searchIndex.json';
 import type { SearchProduct } from '../types';
+import { fetchJson } from './load';
 
 // Typo-tolerant search over brands, products and compositions (MiniSearch).
 // Nothing loads until the first search box focus: then /data/search-docs.json (~100 KB gzipped)
@@ -35,9 +36,8 @@ let ready: Promise<{ mini: MiniSearch<Doc>; data: SearchDocsFile }> | null = nul
 export function loadSearchIndex() {
     if (!ready) {
         ready = (async () => {
-            const res = await fetch('/data/search-docs.json');
-            if (!res.ok) throw new Error(`search documents returned ${res.status}`);
-            const data: SearchDocsFile = await res.json();
+            const data = await fetchJson<SearchDocsFile>('/data/search-docs.json', 30_000);
+            if (!data) throw new Error('search documents not found');
             const mini = new MiniSearch<Doc>({
                 idField: options.idField,
                 fields: options.fields,

@@ -6,6 +6,7 @@ import { usePageData } from "../context/PageData";
 import { SITE, factText, openWhatsApp } from "../config/site";
 import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
 import { loadStock, applyStock } from "../utils/stockFeed";
+import { fetchJson, openFromServer } from "../utils/load";
 import { formatINR } from "../utils/format";
 import { track } from "../utils/analytics";
 import { QtyStepper } from "./Cart/QtyStepper";
@@ -37,7 +38,10 @@ const OurBrands: React.FC = () => {
     // Client-side navigation to this page: load the brand list (small) if it was not pre-rendered in.
     useEffect(() => {
         if (allBrands.length) return;
-        fetch('/data/brands/index.json').then((r) => r.json()).then(setAllBrands).catch(() => setAllBrands([]));
+        fetchJson<BrandSummary[]>('/data/brands/index.json').then((list) => setAllBrands(list || [])).catch((err) => {
+            // Hand the error to LoadErrorBoundary ("Try again") instead of showing an empty brand grid.
+            if (!openFromServer()) setAllBrands(() => { throw err; });
+        });
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
