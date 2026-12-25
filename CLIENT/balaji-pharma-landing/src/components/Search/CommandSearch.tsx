@@ -2,12 +2,14 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, X, Building2, Clock, ArrowRight } from 'lucide-react';
 import { loadSearchIndex, searchCatalog, CatalogResults } from '../../utils/catalogSearch';
-import { formatINR } from '../../utils/format';
 import { track } from '../../utils/analytics';
 import { QtyStepper } from '../Cart/QtyStepper';
+import { TradeInfo, useTradeResults } from './TradeInfo';
+import type { SearchProduct } from '../../types';
 
 // Global medicine search: a full-screen sheet on phones, a centred dialog on larger screens.
 // Keyboard: up/down to move, Enter to open, Esc to close. Results are grouped into brands and products.
+const NO_PRODUCTS: SearchProduct[] = [];
 const RECENT_KEY = 'recent_searches';
 const DELAY_MS = 200;
 const brandUrl = (slug: string, q?: string) => `/wholesale-medicines/pharmaceutical-brands/${slug}${q ? `?q=${encodeURIComponent(q)}` : ''}`;
@@ -89,7 +91,7 @@ const CommandSearch: React.FC<{ onClose: () => void }> = ({ onClose }) => {
 
     const q = query.trim();
     const brands = results?.brands.filter((b) => b.slug).slice(0, 6) || [];
-    const products = results?.products || [];
+    const { products, stockLoaded } = useTradeResults(results?.products || NO_PRODUCTS);
 
     // Keyboard-navigable options, in display order.
     const options: Option[] = useMemo(() => {
@@ -241,15 +243,14 @@ const CommandSearch: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                 index++;
                                 const i = index;
                                 const opt = options[i];
-                                const mrp = formatINR(p.mrp);
                                 return (
                                     <div key={opt.id} id={`cmd-${opt.id}`} className={optionClass(i)} onMouseEnter={() => setActive(i)}>
-                                        <button type="button" onClick={() => choose(opt)} className="flex-1 min-w-0 text-left min-h-11" aria-label={`${p.productName}, ${p.brandName}: open price list`}>
+                                        <button type="button" onClick={() => choose(opt)} className="flex-1 min-w-0 text-left min-h-11">
                                             <span className="block text-sm font-semibold text-ink truncate">{p.productName}</span>
-                                            <span className="block text-xs text-muted truncate">
+                                            <span className="block text-xs text-muted truncate mb-1">
                                                 {p.brandName} · {p.packing}
-                                                {mrp ? ` · MRP ${mrp}` : ''}
                                             </span>
+                                            <TradeInfo product={p} stockLoaded={stockLoaded} />
                                         </button>
                                         <QtyStepper product={p} />
                                     </div>

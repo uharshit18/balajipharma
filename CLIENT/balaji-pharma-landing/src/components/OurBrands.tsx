@@ -5,11 +5,10 @@ import { useAccount } from "../context/AccountContext";
 import { usePageData } from "../context/PageData";
 import { SITE, factText, openWhatsApp } from "../config/site";
 import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
-import { loadStock, applyStock } from "../utils/stockFeed";
 import { fetchJson, openFromServer } from "../utils/load";
-import { formatINR } from "../utils/format";
 import { track } from "../utils/analytics";
 import { QtyStepper } from "./Cart/QtyStepper";
+import { TradeInfo, useTradeResults } from "./Search/TradeInfo";
 import type { BrandSummary, SearchProduct } from "../types";
 
 const SEARCH_DELAY_MS = 250;
@@ -29,7 +28,9 @@ const OurBrands: React.FC = () => {
     // A-Z filter for the brand grid ("#" = names that do not start with a letter).
     const [letter, setLetter] = useState<string | null>(null);
     const [brandHits, setBrandHits] = useState<BrandHit[] | null>(null);
-    const [productHits, setProductHits] = useState<SearchProduct[]>([]);
+    const [foundProducts, setProductHits] = useState<SearchProduct[]>([]);
+    // Trade rates + stock for the results: approved, logged-in retailers only.
+    const { products: productHits, stockLoaded } = useTradeResults(foundProducts);
     const [searching, setSearching] = useState(false);
     const [searchError, setSearchError] = useState('');
     const { canSeeTrade } = useAccount();
@@ -64,8 +65,6 @@ const OurBrands: React.FC = () => {
                 setProductHits(res.products);
                 setSearchError('');
                 track('search', { search_term: q, results: res.products.length + res.brands.length });
-                // Trade rates + stock for the results: approved, logged-in retailers only.
-                if (canSeeTrade) loadStock().then((feed) => !cancelled && setProductHits(applyStock(res.products, feed))).catch(() => {});
             } catch {
                 if (!cancelled) setSearchError('Search is unavailable right now. Please try again.');
             } finally {
@@ -76,7 +75,7 @@ const OurBrands: React.FC = () => {
             cancelled = true;
             clearTimeout(timer);
         };
-    }, [searchQuery, canSeeTrade]);
+    }, [searchQuery]);
 
     const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
     const initialOf = (name: string) => (/^[a-z]/i.test(name) ? name[0].toUpperCase() : '#');
@@ -164,8 +163,6 @@ const OurBrands: React.FC = () => {
                         ) : productHits.length > 0 ? (
                             <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
                                 {productHits.map((product, idx) => {
-                                    const mrp = formatINR(product.mrp);
-                                    const rate = formatINR(product.saleRate);
                                     return (
                                         <li key={`${product.productCode}-${idx}`} className="flex flex-col rounded-card border border-line bg-white p-4 shadow-rest">
                                             <div className="flex items-start justify-between gap-3 mb-1">
@@ -179,21 +176,12 @@ const OurBrands: React.FC = () => {
                                                 )}
                                             </div>
                                             {product.composition && <p className="text-xs text-muted mb-2 line-clamp-2">{product.composition}</p>}
-                                            <div className="mt-auto pt-3 flex items-center gap-3">
+                                            <div className="mt-auto pt-2"><TradeInfo product={product} stockLoaded={stockLoaded} /></div>
+                                            <div className="pt-3 flex items-center gap-3">
                                                 <span className="inline-flex items-center gap-1 text-sm text-muted">
                                                     <Pill size={14} aria-hidden="true" /> {product.packing}
                                                 </span>
-                                                <span className="ml-auto text-right text-sm tabular-nums">
-                                                    {canSeeTrade && rate ? (
-                                                        <>
-                                                            <span className="font-bold text-teal-800">{rate}</span>
-                                                            {mrp && <span className="block text-xs text-muted">MRP {mrp}</span>}
-                                                        </>
-                                                    ) : (
-                                                        <span className="font-semibold text-ink">{mrp ? `MRP ${mrp}` : <span className="font-normal text-muted">MRP on request</span>}</span>
-                                                    )}
-                                                </span>
-                                                <QtyStepper product={product} />
+                                                <span className="ml-auto"><QtyStepper product={product} /></span>
                                             </div>
                                         </li>
                                     );

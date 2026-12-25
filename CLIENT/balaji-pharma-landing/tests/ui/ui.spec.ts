@@ -257,6 +257,38 @@ test('logged in, a brand price list still fits the phone width', async ({ page }
     expect(scrollW, 'no sideways scrolling with the trade columns').toBeLessThanOrEqual(clientW);
 });
 
+// Owner's rule (25 Dec 2026): every search shows MRP, trade rate and stock to logged-in retailers;
+// brands in hideRatesFor show MRP and stock only. Logged out: MRP only.
+test('both searches show MRP, rate and stock, and no rate for the hidden brands', async ({ page }) => {
+    const docs = JSON.parse(fs.readFileSync('dist/data/search-docs.json', 'utf8')) as { groups: [string, string][]; products: [number, string, string, number, string, string][] };
+    const pick = (slug: string) => docs.products.find((p) => docs.groups[p[0]][0] === slug && p[3] > 0 && p[5] && p[1].length > 6)![1];
+    const cases = [{ slug: 'glenmark-price-list', rate: true }, ...site.hideRatesFor.map((slug) => ({ slug, rate: false }))].map((c) => ({ ...c, name: pick(c.slug), brand: docs.groups.find((g) => g[0] === c.slug)![1] }));
+    const check = async (loggedIn: boolean) => {
+        await page.goto('/wholesale-medicines-rajasthan');
+        await page.waitForLoadState('networkidle');
+        for (const where of ['page', 'pop-up']) {
+            if (where === 'pop-up') await page.getByRole('button', { name: /search/i }).filter({ visible: true }).first().click();
+            const dialog = page.getByRole('dialog', { name: 'Search medicines and brands' });
+            const box = where === 'page' ? page.getByLabel('Search brands, products or compositions') : dialog.getByLabel('Search medicines, brands or compositions');
+            for (const c of cases) {
+                await box.fill(c.name);
+                const rows = where === 'page' ? page.locator('main li') : dialog.locator('[id^="cmd-product-"]');
+                const row = rows.filter({ hasText: c.name }).filter({ hasText: c.brand }).first();
+                await expect(row, `${where}: ${c.name}`).toContainText(/MRP ₹/, { timeout: 15_000 });
+                if (loggedIn) await expect(row).toContainText(/\d+ in stock|Out of stock/, { timeout: 15_000 });
+                else await expect(row).not.toContainText(/in stock|Out of stock/i);
+                await expect(row.locator('[data-trade-rate]')).toHaveCount(loggedIn && c.rate ? 1 : 0);
+                if (loggedIn && c.rate) await expect(row).toContainText(/Rate ₹/);
+            }
+            const { over } = await page.evaluate(() => ({ over: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+            expect(over, 'no sideways scrolling').toBeLessThanOrEqual(0);
+        }
+    };
+    await check(false);
+    await signUp(page, 'search');
+    await check(true);
+});
+
 // Owner's rule (23 Dec 2026): the brands in site.config.json hideRatesFor show MRP and stock, never the trade rate.
 test('brands with hidden trade rates show MRP and stock only, logged in or not', async ({ page }) => {
     for (const slug of site.hideRatesFor) {
