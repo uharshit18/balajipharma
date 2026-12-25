@@ -191,9 +191,9 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Glenmark Pharma | GLENCRI | GLENMARK CRITICA | 17 | 17 |
 | Glenmark Pharma | GLAN001 | GLENMARK COSMA CARE | 11 | 11 |
 | Glenmark Pharma | GY22 | GLENMARK SYNERG | 7 | 7 |
+| Glenmark Pharma | GLENDR | GLENMARK DERMAX | 22 | 22 |
 | Glenmark Pharma | GLHELTH | GLENMARK HEATHON | 18 | 18 |
 | Glenmark Pharma | GLEO | GLENMARK OLMAX | 30 | 30 |
-| Glenmark Pharma | GLENDR | GLENMARK DERMAX | 22 | 22 |
 | Glenmark Pharma | GLENMC | GLENMARKCANDID | 16 | 16 |
 | Glenmark Pharma | GLENOTC | GLENMARK CONSUMER CARE | 10 | 10 |
 | Glenmark Pharma | GLENMZ | GLENMARKZOLTAN | 8 | 8 |
