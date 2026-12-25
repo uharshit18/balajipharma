@@ -736,7 +736,7 @@
    "code": "UMK012",
    "name": "SERECON TAB",
    "pack": "10",
-   "mrp": 26,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -880,5 +880,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-23T04:53:21.513Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

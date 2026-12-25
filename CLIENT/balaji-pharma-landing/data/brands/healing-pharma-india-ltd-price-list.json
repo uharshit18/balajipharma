@@ -365,7 +365,7 @@
    "code": "HEAL PH161",
    "name": "ATARISE SYP 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 84,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2514,7 +2514,7 @@
    "code": "HEAL PH049",
    "name": "HEALING OK SYRUP 200ML",
    "pack": "1 × 200 ml",
-   "mrp": 185,
+   "mrp": 169.06,
    "composition": ""
   },
   {
@@ -3823,7 +3823,7 @@
    "code": "HEAL983",
    "name": "MULTIBROOK FORTE TAB",
    "pack": "1 × 30 tab",
-   "mrp": 50,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

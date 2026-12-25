@@ -120,7 +120,7 @@
    "code": "PFZ010",
    "name": "DOLONEX INJ 2ML",
    "pack": "52 ml",
-   "mrp": null,
+   "mrp": 79.83,
    "composition": ""
   },
   {
@@ -215,5 +215,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

@@ -43,7 +43,7 @@
    "code": "GLE136",
    "name": "AIRZ - 25F",
    "pack": "1 v",
-   "mrp": 470.62,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -113,7 +113,7 @@
    "code": "ALEXBL01",
    "name": "ALEX -BL SYP",
    "pack": "1 × 100 ml",
-   "mrp": 144.84,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -414,7 +414,7 @@
    "code": "GLEN065",
    "name": "ASCORIL FLU DROP",
    "pack": "15 ml",
-   "mrp": 81.56,
+   "mrp": 89,
    "composition": ""
   },
   {
@@ -701,7 +701,7 @@
    "code": "GLENIN011",
    "name": "BON DK SHOT 5ML",
    "pack": "1 × 4",
-   "mrp": 106.4,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -939,7 +939,7 @@
    "code": "GLEN029",
    "name": "CANDID V GEL",
    "pack": "30 g",
-   "mrp": 164.06,
+   "mrp": 164.04,
    "composition": ""
   },
   {
@@ -1667,7 +1667,7 @@
    "code": "GLENCRI015",
    "name": "GLENFERR FCM 10ML",
    "pack": "1 × 10 ml",
-   "mrp": 4105.31,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2367,7 +2367,7 @@
    "code": "GLEN01",
    "name": "NEBZMART B0.5MG",
    "pack": "1 each",
-   "mrp": null,
+   "mrp": 204.56,
    "composition": ""
   },
   {
@@ -2430,7 +2430,7 @@
    "code": "NHAIR",
    "name": "NEW HAIR4U 5  60ML",
    "pack": "1 × 60 ml",
-   "mrp": 826.41,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3841,5 +3841,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-23T04:53:21.513Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

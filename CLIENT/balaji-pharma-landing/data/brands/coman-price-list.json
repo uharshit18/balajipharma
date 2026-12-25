@@ -372,7 +372,7 @@
    "code": "COM61",
    "name": "BETADINE-OINT 10",
    "pack": "15 g",
-   "mrp": null,
+   "mrp": 132.3,
    "composition": ""
   },
   {
@@ -2136,7 +2136,7 @@
    "code": "COM22",
    "name": "NEUROBION FORT TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 47.53,
    "composition": ""
   },
   {
@@ -2287,10 +2287,17 @@
    "composition": ""
   },
   {
+   "code": "JKJKL",
+   "name": "OMNACORTIL SUS.30ML",
+   "pack": "1 × 30 ml",
+   "mrp": 31.39,
+   "composition": ""
+  },
+  {
    "code": "COM",
    "name": "OMNACORTIL-10MG",
    "pack": "1 × 10",
-   "mrp": 12.8,
+   "mrp": 12.88,
    "composition": ""
   },
   {
@@ -3372,5 +3379,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-23T04:53:21.513Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

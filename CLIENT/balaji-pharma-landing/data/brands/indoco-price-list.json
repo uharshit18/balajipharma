@@ -92,7 +92,7 @@
    "code": "COM19",
    "name": "CYCLOPAM SYP",
    "pack": "1 × 30",
-   "mrp": null,
+   "mrp": 71,
    "composition": ""
   },
   {
@@ -148,7 +148,7 @@
    "code": "INDC003",
    "name": "FEBREX PLUS DROPS",
    "pack": "15 ml",
-   "mrp": null,
+   "mrp": 104.7,
    "composition": ""
   },
   {
@@ -271,5 +271,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T10:00:05.030Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

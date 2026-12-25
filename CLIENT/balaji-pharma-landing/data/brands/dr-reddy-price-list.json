@@ -603,7 +603,7 @@
    "code": "DR L053",
    "name": "OMEZ LAX L SYP 200ML",
    "pack": "1 × 200 ml",
-   "mrp": null,
+   "mrp": 264.2,
    "composition": ""
   },
   {
@@ -652,14 +652,14 @@
    "code": "DR L003",
    "name": "PODOXIM-200MG TAB",
    "pack": "1010",
-   "mrp": null,
+   "mrp": 236.41,
    "composition": ""
   },
   {
    "code": "DR L025",
    "name": "PODOXIM-CV TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 408.37,
    "composition": ""
   },
   {
@@ -1111,5 +1111,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

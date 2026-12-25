@@ -29,14 +29,14 @@
    "code": "GER03",
    "name": "DERIPHYLLIN RET. 150M",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 41.85,
    "composition": ""
   },
   {
    "code": "GER04",
    "name": "DERIPHYLLIN RET.300",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 70.87,
    "composition": ""
   },
   {
@@ -50,7 +50,7 @@
    "code": "GER05",
    "name": "DERIPHYLLIN TAB.",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 28.19,
    "composition": ""
   },
   {
@@ -68,5 +68,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-19T05:06:11.920Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

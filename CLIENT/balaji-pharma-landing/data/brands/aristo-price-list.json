@@ -659,7 +659,7 @@
    "code": "Q",
    "name": "MEGAHEAL 50GM",
    "pack": "1 × 50 g",
-   "mrp": null,
+   "mrp": 375,
    "composition": ""
   },
   {
@@ -1331,7 +1331,7 @@
    "code": "WFW",
    "name": "TELVAS 3D",
    "pack": "1010",
-   "mrp": null,
+   "mrp": 125,
    "composition": ""
   },
   {
@@ -1475,5 +1475,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T12:53:29.912Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

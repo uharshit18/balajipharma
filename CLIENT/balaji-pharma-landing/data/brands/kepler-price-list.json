@@ -204,7 +204,7 @@
    "code": "KPEL043",
    "name": "CHILKEP SUSP",
    "pack": "1 × 200 ml",
-   "mrp": 205,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -358,7 +358,7 @@
    "code": "KEP SKI021",
    "name": "GLAMBAK OC",
    "pack": "1 × 100 m",
-   "mrp": 600,
+   "mrp": 550,
    "composition": ""
   },
   {
@@ -652,7 +652,7 @@
    "code": "KEP SKI029",
    "name": "MOISER FM GEL",
    "pack": "1 × 50 g",
-   "mrp": 750,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -950,5 +950,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T05:08:34.564Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }

@@ -82,6 +82,13 @@
    "composition": ""
   },
   {
+   "code": "KLM027",
+   "name": "KENZ CREAM",
+   "pack": "1 × 1",
+   "mrp": 195.5,
+   "composition": ""
+  },
+  {
    "code": "",
    "name": "KENZ CREAM 0",
    "pack": "",
@@ -107,6 +114,13 @@
    "name": "KLM KLIN AHA FACE WA 1 *",
    "pack": "100 ml",
    "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "KLM003",
+   "name": "KLM KLIN FASH WASH 100GM",
+   "pack": "1 × 100 g",
+   "mrp": 345,
    "composition": ""
   },
   {
@@ -383,5 +397,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-25T04:53:43.386Z"
 }
