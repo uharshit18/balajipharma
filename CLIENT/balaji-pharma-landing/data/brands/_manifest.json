@@ -1327,9 +1327,9 @@
   },
   "coman-price-list": {
    "name": "Coman Pharma",
-   "count": 482,
-   "hash": "c8711c7417f1c7050758a100922b19d44a182345",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "count": 483,
+   "hash": "5f91b7090a6c82276ddfeb499b81520f4ccf0e35",
+   "updatedAt": "2026-12-25T08:53:44.766Z",
    "codes": [
     "00",
     "000D",
@@ -1577,6 +1577,7 @@
     "CNM78788",
     "CNM8693",
     "CNM87989",
+    "CNM897",
     "CNM8976",
     "CNM8978",
     "CNM8979",
@@ -9394,5 +9395,5 @@
    ]
   }
  },
- "logHash": "8f9332b75f49c1f97c2cd16c031f8a38e201bd78"
+ "logHash": "3a0ec702370021f5a69476debef1f1f6d0e5495b"
 }

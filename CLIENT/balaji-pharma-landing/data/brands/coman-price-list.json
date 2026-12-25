@@ -3267,6 +3267,13 @@
    "composition": ""
   },
   {
+   "code": "CNM897",
+   "name": "VYMADA FCT 24 26 MG",
+   "pack": "1 × 14",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "532",
    "name": "WALLET",
    "pack": "1 card",
@@ -3379,5 +3386,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-25T08:53:44.766Z"
 }
