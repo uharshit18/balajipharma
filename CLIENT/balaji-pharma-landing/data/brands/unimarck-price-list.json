@@ -190,7 +190,7 @@
    "code": "UMK088",
    "name": "COZYMIN DX JUNIORS",
    "pack": "60 ml",
-   "mrp": 94,
+   "mrp": 86.25,
    "composition": ""
   },
   {
@@ -736,7 +736,7 @@
    "code": "UMK012",
    "name": "SERECON TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 26,
    "composition": ""
   },
   {
@@ -820,7 +820,7 @@
    "code": "UMK084",
    "name": "VENTIREX-A  TABS",
    "pack": "10",
-   "mrp": 119,
+   "mrp": 108.75,
    "composition": ""
   },
   {
@@ -880,5 +880,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

@@ -1037,7 +1037,7 @@
    "code": "UNQ84",
    "name": "RANTEC-Dom TAB",
    "pack": "10",
-   "mrp": 113.38,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1090,5 +1090,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

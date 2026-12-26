@@ -589,7 +589,7 @@
    "code": "BLC029",
    "name": "EXTACEF-1GM-INJ.  H",
    "pack": "1",
-   "mrp": 66.56,
+   "mrp": 66.95,
    "composition": "CEFIXIME"
   },
   {
@@ -813,7 +813,7 @@
    "code": "KB21",
    "name": "LIPONORM-F TAB",
    "pack": "10",
-   "mrp": null,
+   "mrp": 112,
    "composition": ""
   },
   {
@@ -939,7 +939,7 @@
    "code": "BLC013",
    "name": "MEFTAL-500-TAB.",
    "pack": "1 × 10",
-   "mrp": 31.87,
+   "mrp": 35,
    "composition": ""
   },
   {
@@ -967,7 +967,7 @@
    "code": "KKXX",
    "name": "MEFTAL-P SYP 100ml",
    "pack": "1 × 100 ml",
-   "mrp": 58.12,
+   "mrp": 58.45,
    "composition": ""
   },
   {
@@ -1254,7 +1254,7 @@
    "code": "BLC231",
    "name": "TUSQ -DX DT TAB",
    "pack": "1 × 10",
-   "mrp": 56.25,
+   "mrp": 61.5,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

@@ -3263,14 +3263,14 @@
    "code": "CNM239",
    "name": "VYMADA 49 51 MG 100",
    "pack": "1 × 14",
-   "mrp": null,
+   "mrp": 1038,
    "composition": ""
   },
   {
    "code": "CNM897",
    "name": "VYMADA FCT 24 26 MG",
    "pack": "1 × 14",
-   "mrp": null,
+   "mrp": 805,
    "composition": ""
   },
   {
@@ -3386,5 +3386,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T08:53:44.766Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

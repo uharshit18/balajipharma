@@ -925,7 +925,7 @@
    "code": "GLENDR005",
    "name": "CANDID TOTAL CREAM 20GM0",
    "pack": "1 × 20 g",
-   "mrp": null,
+   "mrp": 126.5,
    "composition": ""
   },
   {
@@ -2794,7 +2794,7 @@
    "code": "GLHELTH013",
    "name": "REMO- M  100+500  TAB",
    "pack": "1 × 10",
-   "mrp": 169.22,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3841,5 +3841,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

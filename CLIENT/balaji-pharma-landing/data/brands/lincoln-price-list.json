@@ -1226,7 +1226,7 @@
    "code": "LINCON201",
    "name": "NAMCOLD NEW TAB",
    "pack": "1 × 10",
-   "mrp": 72,
+   "mrp": 65.53,
    "composition": ""
   },
   {
@@ -1296,7 +1296,7 @@
    "code": "LINCON245",
    "name": "NASONASE SACHET",
    "pack": "1 × 15 sachet",
-   "mrp": null,
+   "mrp": 20.29,
    "composition": ""
   },
   {
@@ -1555,7 +1555,7 @@
    "code": "LINCON108",
    "name": "PROTOSOL POWDER   CHOCOLATE FLAVOR",
    "pack": "1 × 200 g",
-   "mrp": null,
+   "mrp": 399.8,
    "composition": ""
   },
   {
@@ -1590,7 +1590,7 @@
    "code": "LINCON085",
    "name": "RYNO AZ NASAL SPRAY",
    "pack": "1",
-   "mrp": null,
+   "mrp": 517.1,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

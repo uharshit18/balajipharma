@@ -204,7 +204,7 @@
    "code": "KPEL043",
    "name": "CHILKEP SUSP",
    "pack": "1 × 200 ml",
-   "mrp": null,
+   "mrp": 205,
    "composition": ""
   },
   {
@@ -414,7 +414,7 @@
    "code": "KPEL022",
    "name": "KEP X SYP",
    "pack": "100 ml",
-   "mrp": 128.91,
+   "mrp": 141.8,
    "composition": ""
   },
   {
@@ -946,9 +946,9 @@
    "code": "KPEL027",
    "name": "ZAFLART TAB",
    "pack": "10",
-   "mrp": 155.39,
+   "mrp": 170.9,
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }

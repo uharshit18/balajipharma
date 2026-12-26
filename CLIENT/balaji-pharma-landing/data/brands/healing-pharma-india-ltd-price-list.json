@@ -680,7 +680,7 @@
    "code": "HEAL PH377",
    "name": "BONEFINE D3 SHOTS KIT",
    "pack": "5",
-   "mrp": 28.25,
+   "mrp": 68.25,
    "composition": ""
   },
   {
@@ -1030,7 +1030,7 @@
    "code": "HEALCILI",
    "name": "CILINIHEAL-5",
    "pack": "1 × 10",
-   "mrp": 56,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-26T05:04:43.576Z"
 }
