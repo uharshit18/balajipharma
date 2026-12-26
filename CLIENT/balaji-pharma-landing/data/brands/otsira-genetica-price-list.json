@@ -6,16 +6,16 @@
  "legacy": true,
  "products": [
   {
-   "code": "CADL14      ",
+   "code": "",
    "name": "AMLOSAFE 2.5MG TAB",
    "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "2SS2        ",
+   "code": "2SS2",
    "name": "AMLOSAFE-3D TAB",
-   "pack": "1 × 7",
+   "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
@@ -62,7 +62,7 @@
    "composition": ""
   },
   {
-   "code": "ARIST065    ",
+   "code": "ARIST065",
    "name": "MEGANEURON CAP",
    "pack": "1 × 10",
    "mrp": null,

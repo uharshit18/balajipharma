@@ -39,12 +39,19 @@ const logoFor = (b) => {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'brands'), { recursive: true });
 
+// Billing sends MRP 0 for sold-out products, and a product can be listed on two pages: use the MRP another
+// page has for the same code, then the last MRP seen (data/last-mrp.json, see remember-mrp.mjs).
+const files = fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort();
+const knownMrp = new Map(Object.entries(read(path.join(APP, 'data', 'last-mrp.json'))));
+for (const file of files) for (const p of read(path.join(src, file)).products) if (p.code && p.mrp) knownMrp.set(p.code, p.mrp);
+
 const index = [];
 // Search documents: groups = [slug, name] (brands, then companies without a page); products = [groupIdx, name, pack, mrp, composition, code]
 const groups = [];
 const products = [];
-for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort()) {
+for (const file of files) {
     const b = read(path.join(src, file));
+    for (const p of b.products) p.mrp ||= knownMrp.get(p.code) || 0;
     const copy = readCopy(b.slug);
     copyStatus.push({ slug: b.slug, name: b.name, count: b.products.length, legacy: Boolean(b.legacy), words: copy?.words || 0 });
     const compact = {
@@ -54,7 +61,7 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.s
         updatedAt: b.updatedAt,
         ...(b.legacy ? { legacy: true } : {}),
         ...(hideRates.has(b.slug) ? { hideRates: true } : {}),
-        products: b.products.map((p) => [p.code, p.name, p.pack, p.mrp || 0, p.composition]),
+        products: b.products.map((p) => [p.code, p.name, p.pack, p.mrp, p.composition]),
         ...(copy?.paragraphs.length ? { about: copy.paragraphs } : {}),
     };
     const body = JSON.stringify(compact);
@@ -69,7 +76,7 @@ for (const file of fs.readdirSync(src).filter((f) => f.endsWith('.json') && !f.s
         ...(b.aliases?.length ? { aliases: b.aliases } : {}),
     });
     const g = groups.push([b.slug, b.name]) - 1;
-    for (const p of b.products) products.push([g, p.name, p.pack, p.mrp || 0, p.composition, p.code]);
+    for (const p of b.products) products.push([g, p.name, p.pack, p.mrp, p.composition, p.code]);
 }
 index.sort((a, b) => a.name.localeCompare(b.name));
 fs.writeFileSync(path.join(out, 'brands', 'index.json'), JSON.stringify(index));
