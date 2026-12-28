@@ -456,7 +456,7 @@
    "code": "BLC0112",
    "name": "DOLOSTAT-PC TAB",
    "pack": "1",
-   "mrp": 33,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2026-12-28T05:22:37.681Z"
 }

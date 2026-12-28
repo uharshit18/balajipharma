@@ -5255,17 +5255,17 @@
    "composition": ""
   },
   {
+   "code": "HEALINGTAMX",
+   "name": "TAMOXICAN 10",
+   "pack": "1 × 10",
+   "mrp": 23.62,
+   "composition": ""
+  },
+  {
    "code": "HEAL PH381",
    "name": "TAMOXICAN-20",
    "pack": "15",
    "mrp": 31.5,
-   "composition": ""
-  },
-  {
-   "code": "HEALINGTAMX",
-   "name": "TAMOXIN 10 TAB",
-   "pack": "1 × 10",
-   "mrp": 23.62,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2026-12-28T05:22:37.681Z"
 }

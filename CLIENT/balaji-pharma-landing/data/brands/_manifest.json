@@ -766,8 +766,8 @@
   "blucross-price-list": {
    "name": "Blucross Pharma",
    "count": 200,
-   "hash": "6b275fa7f31ff23c25765744cae1feb973e91ecc",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "a5f6653f26d282590604e0e31d5fb596677b310d",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "13BLUL",
     "1J  MK1",
@@ -1172,8 +1172,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "797bf41f3acf20917aea483c4d23e82c5ddf2a1a",
-   "updatedAt": "2026-12-24T04:49:39.695Z",
+   "hash": "277da79bda9084c506ac23fcb17c22fd3e6c8a54",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1328,8 +1328,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 483,
-   "hash": "720609fd5b842c941084194d9c45ceb6fe77f327",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "d6ac608d58edbe69ec8f752a612990e0440045b4",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "00",
     "000D",
@@ -2027,8 +2027,8 @@
   "dakshinamurti-pharma-pvt-ltd-price-list": {
    "name": "Dakshinamurti Pharma Pvt Ltd",
    "count": 73,
-   "hash": "151852b842393a197e755d5cd2ce0a6b5ec8b8f5",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "hash": "37797b8a3330587412a5c6a44ab11a42a21cda6b",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "DPL001",
     "DPL002",
@@ -2262,8 +2262,8 @@
   "egregore-healthcare-price-list": {
    "name": "Egregore Healthcare",
    "count": 8,
-   "hash": "764aaa7d9f397110ecbcac371a050e86b4e05379",
-   "updatedAt": "2026-12-22T06:47:07.797Z",
+   "hash": "32b061701cf8799d47691b900e632fc7234e445f",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "EGREG001",
     "EGREG002",
@@ -3311,8 +3311,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "6e2b989aaab5d6649fae2b44f599694f17c236f3",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "0eec2f9138c98a31a47cb7d8657757a318a40ebc",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     ".",
     "0049F",
@@ -5763,8 +5763,8 @@
   "khandelwal-laboratories-price-list": {
    "name": "Khandelwal Laboratories",
    "count": 46,
-   "hash": "a366d47275b02a59a192cbecd246a3905b420eaf",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "hash": "ca8a7025a73700d5e8c419777ce4b8a914a0e0f5",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "23KLAB001",
     "23KLAB002",
@@ -6005,8 +6005,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 316,
-   "hash": "2ffa203580b7dbefc1761bd1fb9255a906170805",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "a4f021e1f3021d2a8d57054bbe53c7c449d3b38a",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -7533,8 +7533,8 @@
   "research-pharma-price-list": {
    "name": "Research Pharma",
    "count": 58,
-   "hash": "ef19c5eea161109d11fc5b737f68ccd0bb8f2471",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "9f0729b43ea8af708918811074c106b320817b73",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "ACCU005",
     "ACCU018",
@@ -7851,8 +7851,8 @@
   "shreya-price-list": {
    "name": "Shreya Life Sciences",
    "count": 48,
-   "hash": "ef684e58f64655fdc2a1b9321a258d5b05217b42",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "hash": "402de70a3570be81c137a39526815d28002415cc",
+   "updatedAt": "2026-12-28T05:22:37.681Z",
    "codes": [
     "625SHRE",
     "CNM23653",
@@ -9395,5 +9395,5 @@
    ]
   }
  },
- "logHash": "3a0ec702370021f5a69476debef1f1f6d0e5495b"
+ "logHash": "b505b88f57d6cb9ffe77216e9acbd273b7123584"
 }

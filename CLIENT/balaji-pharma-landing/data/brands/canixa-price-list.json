@@ -57,7 +57,7 @@
    "code": "CAN004",
    "name": "BENZONIX GEL WASH 60GM",
    "pack": "20 g",
-   "mrp": 276,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -992,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-28T05:22:37.681Z"
 }

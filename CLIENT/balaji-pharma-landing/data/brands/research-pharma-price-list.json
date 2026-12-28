@@ -204,7 +204,7 @@
    "code": "SER051",
    "name": "RECHCEF-S 1.5GM INJ",
    "pack": "1 vial",
-   "mrp": 154,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -411,5 +411,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T12:53:29.912Z"
+ "updatedAt": "2026-12-28T05:22:37.681Z"
 }

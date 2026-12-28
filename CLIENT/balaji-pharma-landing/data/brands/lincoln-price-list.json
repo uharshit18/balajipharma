@@ -1639,7 +1639,7 @@
    "code": "LINCON048",
    "name": "SALPHYLIN PAED DROP",
    "pack": "1 × 15 ml",
-   "mrp": 64.8,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2217,5 +2217,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2026-12-28T05:22:37.681Z"
 }

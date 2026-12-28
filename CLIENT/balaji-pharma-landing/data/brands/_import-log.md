@@ -253,7 +253,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Med Manor Organics Pvt Ltd | MED | MED MANOR ORGANICS PVT LTD | 58 | 56 |
 | Med Manor Organics Pvt Ltd | MEDG | MED MANOR ORGANICS GLORIA | 35 | 35 |
 | MEDELY | MDL | MEDLEY PHARMA | 59 | 2 |
-| Meksun Biotec Pvt | MEK | MAKSUN BIOTECH PAT LTD | 159 | 155 |
+| Meksun Biotec Pvt | MEK | MAKSUN BIOTECH PAT LTD | 161 | 155 |
 | Merion Pharma | MERI | MERION CARE | 109 | 109 |
 | Micro | MIC | MICRO GEN RIC DIV | 15 | 14 |
 | Nabarun Life Sciences | NABA | NABARUN LIFE SCIENCES | 41 | 41 |
