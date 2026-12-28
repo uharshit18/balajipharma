@@ -6,7 +6,7 @@ and **waiting for a decision** otherwise. Only allowed companies appear on the w
 
 - Allowed: 185 CRM companies/divisions, 8293 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
-- Waiting for a decision (hidden): 83 companies, 5 active products hidden
+- Waiting for a decision (hidden): 83 companies, 6 active products hidden
 
 "Active" = has stock, an MRP or a trade rate in the CRM.
 
@@ -18,6 +18,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 |---|---|---|---|---|---|
 | LAB | LA PRISTINE BIOCEUTICALS PVT.L | 3 | 3 | - | SUNBLESS-OC AQUA GEL 50GM; MELANO-TX CREAM PG3; MELANO-TX HQ 2 ULTRA 15GM |
 | SGL | (no name) | 39 | 1 | - | ZOBID-VIAL. |
+| SUND | SUNRISE REMEDIES PVT AHMBEDABA | 30 | 1 | - | CLONAFIT -.025MD TAB |
 | MEDIL01 | MEDILL PHARMA | 1 | 1 | - | ADDFERT F TAB |
 | 12SHS | SUPERLATIVE HEALTHCARE PVT.LTD | 132 | 0 | - | (no name) |
 | RNB | RANBAXY PHARMACEUTICALS LTD. | 114 | 0 | - | (no name) |
@@ -37,7 +38,6 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | CBG | (no name) | 31 | 0 | - | (no name) |
 | RCV. | RANBAXY CV.DIV. | 31 | 0 | - | (no name) |
 | ROYA0 | ROYAL SAPPHIRE REMEDIES | 30 | 0 | - | (no name) |
-| SUND | SUNRISE REMEDIES PVT AHMBEDABA | 30 | 0 | - | (no name) |
 | AFIVE | AFIVE PHARMACEUTICALS | 29 | 0 | - | (no name) |
 | ZTA | ZOTA PHARMACEUTICALS | 29 | 0 | - | (no name) |
 | ARNEE | ARNEE LIFESCIENCES LLP | 27 | 0 | - | (no name) |
