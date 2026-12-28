@@ -323,8 +323,8 @@
   "aristo-price-list": {
    "name": "Aristo Pharma",
    "count": 210,
-   "hash": "8f5bf0b68021134c981867c3084f85571a9ec2d3",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "f7ce25c3b2821397be77c7616cbbe97d840ac7dd",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "00WFWDX",
     "2SS2",
@@ -977,8 +977,8 @@
   "cachet-price-list": {
    "name": "Cachet Pharmaceuticals",
    "count": 133,
-   "hash": "5ab6cad4b8c418d8368e045f3dc221747ed3c246",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "bf3b02459fd7252e60af8345a9b20d257aabcf5d",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "22QQW",
     "CACHET",
@@ -1172,8 +1172,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "277da79bda9084c506ac23fcb17c22fd3e6c8a54",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "b0d6af0d3e7569fbee496b7f3406d41d44abe942",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -3311,8 +3311,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "0eec2f9138c98a31a47cb7d8657757a318a40ebc",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "3f5c891f2bd399864e8f4f8cd8610d1fee3b4ce5",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     ".",
     "0049F",
@@ -7014,8 +7014,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "a7d8bc289862f084bbab8febb9bdb57dd1d99899",
-   "updatedAt": "2026-12-23T04:53:21.513Z",
+   "hash": "0f9aa1a73aab042e3147a96d19ee3cd330a973c0",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7533,8 +7533,8 @@
   "research-pharma-price-list": {
    "name": "Research Pharma",
    "count": 58,
-   "hash": "9f0729b43ea8af708918811074c106b320817b73",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "838f99dec767b69098fb84ea1c91253b237eedff",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "ACCU005",
     "ACCU018",
@@ -8390,8 +8390,8 @@
   "torrent-pharma-price-list": {
    "name": "Torrent Pharma",
    "count": 82,
-   "hash": "316fd7a459d66d39755b2eaa4a47162ac3a4a8d8",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "bec7a8934255371de8a8b05f0f60911fb30ddd1a",
+   "updatedAt": "2026-12-28T08:37:37.441Z",
    "codes": [
     "TRNT",
     "TRNT1",
@@ -9395,5 +9395,5 @@
    ]
   }
  },
- "logHash": "15e39b2a52251d9c4c75b45291db3708653f5fdb"
+ "logHash": "4c95a8cda7b524768e3675d78fb07d5b6fdbcc65"
 }

@@ -232,7 +232,7 @@
    "code": "SER003",
    "name": "RECHCOF-L SYP",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 130,
    "composition": ""
   },
   {
@@ -365,7 +365,7 @@
    "code": "SNP024",
    "name": "RESIPRO POW.",
    "pack": "200 g",
-   "mrp": 270,
+   "mrp": 280,
    "composition": ""
   },
   {
@@ -407,9 +407,9 @@
    "code": "SER012",
    "name": "VTRACON  100MG cap",
    "pack": "1 × 4",
-   "mrp": null,
+   "mrp": 70,
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2026-12-28T08:37:37.441Z"
 }

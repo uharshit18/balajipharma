@@ -1030,7 +1030,7 @@
    "code": "HEALCILI",
    "name": "CILINIHEAL-5",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 56,
    "composition": ""
   },
   {
@@ -1373,7 +1373,7 @@
    "code": "HEAL PH661",
    "name": "DAPASMART TRIO 500",
    "pack": "1 × 10",
-   "mrp": 204,
+   "mrp": 186,
    "composition": ""
   },
   {
@@ -6007,7 +6007,7 @@
    "code": "QDQ  C",
    "name": "X HEAL SHILAJIT GOLD RESIN 20GM",
    "pack": "1 × 20 g",
-   "mrp": 1217,
+   "mrp": 1217.81,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2026-12-28T08:37:37.441Z"
 }

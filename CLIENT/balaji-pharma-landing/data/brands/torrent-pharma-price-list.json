@@ -183,7 +183,7 @@
    "code": "TRNT1",
    "name": "DROXYL-500 TAB.",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 72.06,
    "composition": ""
   },
   {
@@ -579,5 +579,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2026-12-28T08:37:37.441Z"
 }

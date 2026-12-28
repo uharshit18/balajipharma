@@ -6,7 +6,7 @@ and **waiting for a decision** otherwise. Only allowed companies appear on the w
 
 - Allowed: 185 CRM companies/divisions, 8293 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
-- Waiting for a decision (hidden): 83 companies, 6 active products hidden
+- Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
 "Active" = has stock, an MRP or a trade rate in the CRM.
 
@@ -16,7 +16,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 
 | CRM code | CRM name | Products | Active | Looks like | Examples |
 |---|---|---|---|---|---|
-| LAB | LA PRISTINE BIOCEUTICALS PVT.L | 3 | 3 | - | SUNBLESS-OC AQUA GEL 50GM; MELANO-TX CREAM PG3; MELANO-TX HQ 2 ULTRA 15GM |
+| LAB | LA PRISTINE BIOCEUTICALS PVT.L | 3 | 2 | - | MELANO-TX CREAM PG3; MELANO-TX HQ 2 ULTRA 15GM |
 | SGL | (no name) | 39 | 1 | - | ZOBID-VIAL. |
 | SUND | SUNRISE REMEDIES PVT AHMBEDABA | 30 | 1 | - | CLONAFIT -.025MD TAB |
 | MEDIL01 | MEDILL PHARMA | 1 | 1 | - | ADDFERT F TAB |
