@@ -6004,9 +6004,9 @@
   },
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
-   "count": 316,
-   "hash": "a4f021e1f3021d2a8d57054bbe53c7c449d3b38a",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "count": 317,
+   "hash": "6f33b7046cd29f21c6a2411a904ccb8b3ea3284f",
+   "updatedAt": "2026-12-28T08:52:37.533Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6173,6 +6173,7 @@
     "LINCON121",
     "LINCON122",
     "LINCON123",
+    "LINCON1234",
     "LINCON124",
     "LINCON125",
     "LINCON126",
@@ -9395,5 +9396,5 @@
    ]
   }
  },
- "logHash": "4c95a8cda7b524768e3675d78fb07d5b6fdbcc65"
+ "logHash": "11086424672b66cdbf54f9cc055f5267ea847d3a"
 }

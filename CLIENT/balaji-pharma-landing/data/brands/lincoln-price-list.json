@@ -313,6 +313,13 @@
    "composition": ""
   },
   {
+   "code": "LINCON1234",
+   "name": "CALBONE D3 FORTE DROPS",
+   "pack": "1 × 4",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "LINCON241",
    "name": "CALBONE D3 NANO SHOTS",
    "pack": "45",
@@ -2217,5 +2224,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2026-12-28T08:52:37.533Z"
 }
