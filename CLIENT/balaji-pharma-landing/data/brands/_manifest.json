@@ -8231,8 +8231,8 @@
   "swiss-medicare-pvt-ltd-price-list": {
    "name": "Swiss Medicare Pvt Ltd",
    "count": 63,
-   "hash": "b663920f356b76c1523373e17a905d01f9f53555",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "0330558afd00accf19b3d14573573de615928618",
+   "updatedAt": "2026-12-29T06:45:27.544Z",
    "codes": [
     "SWISS24001",
     "SWISS24002",
@@ -8676,8 +8676,8 @@
   "unimarck-price-list": {
    "name": "Unimarck Pharma",
    "count": 125,
-   "hash": "1e5b7dfd5fe2c1e447e47a71c66004af07ad83f5",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "99e2b6ea27c8b26949cc7f83b7bd5455c0a1a0ef",
+   "updatedAt": "2026-12-29T06:45:27.544Z",
    "codes": [
     "21WEL23",
     "3UMK",
