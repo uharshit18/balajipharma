@@ -50,7 +50,7 @@
    "code": "PFZ02",
    "name": "COREX DX 100ML SYP.",
    "pack": "100 ml",
-   "mrp": 159.83,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -215,5 +215,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-29T13:15:32.600Z"
 }

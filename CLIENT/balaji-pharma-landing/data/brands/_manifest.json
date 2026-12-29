@@ -979,8 +979,8 @@
   "cachet-price-list": {
    "name": "Cachet Pharmaceuticals",
    "count": 133,
-   "hash": "5ab6cad4b8c418d8368e045f3dc221747ed3c246",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "a443f52311ea238fcd990e406f89b2565f32ae01",
+   "updatedAt": "2026-12-29T13:15:32.600Z",
    "codes": [
     "22QQW",
     "CACHET",
@@ -1174,8 +1174,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "d305f9c1f55adfaae58f0ee03af3ac8379c33e45",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "80a7002873d2cba22a901d3031c3470c2bc8f86b",
+   "updatedAt": "2026-12-29T13:15:32.600Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -3107,8 +3107,8 @@
   "glowderma-lab-pvt-ltd-price-list": {
    "name": "Glowderma Lab Pvt Ltd",
    "count": 77,
-   "hash": "fe87b386eea7e98f2981d89a417089e525a7bdc9",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "86491746a680210132637e31bb40cb6165526716",
+   "updatedAt": "2026-12-29T13:15:32.600Z",
    "codes": [
     "GLD001",
     "GLD002",
@@ -6667,8 +6667,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 157,
-   "hash": "5a1792a9adc988e859704444707859882298ee45",
-   "updatedAt": "2026-12-29T09:00:27.602Z",
+   "hash": "a186ca28fc2f2ce9cd25289c733a2701e5c3ceb2",
+   "updatedAt": "2026-12-29T13:15:32.600Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -7296,8 +7296,8 @@
   "pfizer-price-list": {
    "name": "Pfizer",
    "count": 30,
-   "hash": "03a5a8870a5bd58e857aa0fc991b65de969db62b",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "c58a0ca5f74d38cb9938151d493ac8f9bd2a11b7",
+   "updatedAt": "2026-12-29T13:15:32.600Z",
    "codes": [
     "PF-07",
     "PFZ-08",
