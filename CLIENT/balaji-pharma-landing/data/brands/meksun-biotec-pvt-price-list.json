@@ -376,6 +376,13 @@
    "composition": ""
   },
   {
+   "code": "MEK161",
+   "name": "GENSI-EX SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "MEK114",
    "name": "GENSICOLD -DX SYP",
    "pack": "1 × 100 ml",
@@ -518,6 +525,13 @@
   {
    "code": "MEK022",
    "name": "HOXAPRED -M16 TAB",
+   "pack": "1 × 10",
+   "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "MEK162",
+   "name": "ITGEN-200 CAP",
    "pack": "1 × 10",
    "mrp": null,
    "composition": ""
@@ -1090,5 +1104,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2026-12-29T08:30:27.421Z"
 }

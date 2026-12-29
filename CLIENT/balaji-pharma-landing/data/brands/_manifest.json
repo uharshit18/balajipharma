@@ -6664,9 +6664,9 @@
   },
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
-   "count": 155,
-   "hash": "c6effd8a3be5ed2399746fcfaaea662445a20dd8",
-   "updatedAt": "2026-12-24T04:49:39.695Z",
+   "count": 157,
+   "hash": "d511bdf0b6ac87929bb429728f366151a9053ba5",
+   "updatedAt": "2026-12-29T08:30:27.421Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -6822,7 +6822,9 @@
     "MEK154",
     "MEK155",
     "MEK156",
-    "MEK159"
+    "MEK159",
+    "MEK161",
+    "MEK162"
    ]
   },
   "merion-price-list": {
@@ -9397,5 +9399,5 @@
    ]
   }
  },
- "logHash": "604fe2110b3aa4012acbbd36f08cbdb5de184aea"
+ "logHash": "4c1f5aefd7e26ad934dc50d1f03d0543c657076a"
 }

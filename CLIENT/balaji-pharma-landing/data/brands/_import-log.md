@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8295 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8297 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -253,7 +253,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Med Manor Organics Pvt Ltd | MED | MED MANOR ORGANICS PVT LTD | 58 | 56 |
 | Med Manor Organics Pvt Ltd | MEDG | MED MANOR ORGANICS GLORIA | 35 | 35 |
 | MEDELY | MDL | MEDLEY PHARMA | 59 | 2 |
-| Meksun Biotec Pvt | MEK | MAKSUN BIOTECH PAT LTD | 161 | 155 |
+| Meksun Biotec Pvt | MEK | MAKSUN BIOTECH PAT LTD | 161 | 157 |
 | Merion Pharma | MERI | MERION CARE | 109 | 109 |
 | Micro | MIC | MICRO GEN RIC DIV | 15 | 14 |
 | Nabarun Life Sciences | NABA | NABARUN LIFE SCIENCES | 41 | 41 |
