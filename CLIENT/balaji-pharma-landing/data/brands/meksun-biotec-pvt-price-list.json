@@ -379,7 +379,7 @@
    "code": "MEK161",
    "name": "GENSI-EX SYP 100ML",
    "pack": "1 × 100 ml",
-   "mrp": null,
+   "mrp": 120,
    "composition": ""
   },
   {
@@ -533,7 +533,7 @@
    "code": "MEK162",
    "name": "ITGEN-200 CAP",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 220,
    "composition": ""
   },
   {
@@ -1104,5 +1104,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T08:30:27.421Z"
+ "updatedAt": "2026-12-29T09:00:27.602Z"
 }

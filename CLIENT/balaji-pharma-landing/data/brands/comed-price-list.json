@@ -148,7 +148,7 @@
    "code": "CMD029",
    "name": "CODOX-L CAP",
    "pack": "10",
-   "mrp": 106.73,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -978,5 +978,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T05:00:26.232Z"
+ "updatedAt": "2026-12-29T09:00:27.602Z"
 }

@@ -848,7 +848,7 @@
    "code": "HEAL PH003",
    "name": "CANDIFACE 200CAP",
    "pack": "1 × 10",
-   "mrp": 237.82,
+   "mrp": 232.26,
    "composition": ""
   },
   {
@@ -988,7 +988,7 @@
    "code": "HEAL PH421",
    "name": "CEPODOL-200",
    "pack": "1 × 10",
-   "mrp": 253,
+   "mrp": 253.13,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T05:00:26.232Z"
+ "updatedAt": "2026-12-29T09:00:27.602Z"
 }

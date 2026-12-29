@@ -33,6 +33,13 @@
    "composition": ""
   },
   {
+   "code": "ALFABIO011",
+   "name": "ED RIDE TAB",
+   "pack": "1 × 10",
+   "mrp": 450,
+   "composition": ""
+  },
+  {
    "code": "ALFABIO007",
    "name": "HEMOID CREAM 30GM",
    "pack": "1 × 30 g",
@@ -73,7 +80,14 @@
    "pack": "1 × 10",
    "mrp": 910,
    "composition": ""
+  },
+  {
+   "code": "ALFABIO012",
+   "name": "PALMIHEAL TAB",
+   "pack": "1 × 10",
+   "mrp": 630,
+   "composition": ""
   }
  ],
- "updatedAt": "2026-12-17T06:42:00.166Z"
+ "updatedAt": "2026-12-29T09:00:27.602Z"
 }

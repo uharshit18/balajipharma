@@ -213,9 +213,9 @@
   },
   "alfa-biomed-price-list": {
    "name": "Alfa Biomed International",
-   "count": 10,
-   "hash": "d6685a47e7e7d0745a6a93d0d1fd0a8ecdd470a7",
-   "updatedAt": "2026-12-17T06:42:00.166Z",
+   "count": 12,
+   "hash": "2f61bdc774f9828f876c6d5a3a454bf9c1fe6cdf",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     "ALFABIO001",
     "ALFABIO002",
@@ -226,7 +226,9 @@
     "ALFABIO007",
     "ALFABIO008",
     "ALFABIO009",
-    "ALFABIO010"
+    "ALFABIO010",
+    "ALFABIO011",
+    "ALFABIO012"
    ]
   },
   "alkem-price-list": {
@@ -1819,8 +1821,8 @@
   "comed-price-list": {
    "name": "Comed Pharmaceuticals",
    "count": 139,
-   "hash": "902224b4e12b211c870843e809c148b10454abba",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "378595b7ad8c9209fe65f14c972fe63b5864d956",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     "13",
     "22",
@@ -3311,8 +3313,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "3c4f1c97215f9e5b1ce854848741122a3067a903",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "c1b9a0b515353c7fba8eb7e661e7ed4c51b2800f",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     ".",
     "0049F",
@@ -5309,8 +5311,8 @@
   "j-b-chemicals-pvt-ltd-price-list": {
    "name": "J B Chemicals Pvt Ltd",
    "count": 155,
-   "hash": "def31d58b2326e799dd7b47f44966096a7e8b35a",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "e695ba7300b77599c3d928b32ea0ea4a192346b7",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     "00JN",
     "13211",
@@ -6665,8 +6667,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 157,
-   "hash": "d511bdf0b6ac87929bb429728f366151a9053ba5",
-   "updatedAt": "2026-12-29T08:30:27.421Z",
+   "hash": "5a1792a9adc988e859704444707859882298ee45",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -8376,8 +8378,8 @@
   "tablet-india-price-list": {
    "name": "Tablet India",
    "count": 11,
-   "hash": "aca4c43c2f738bfe2d38df75c24daa1e3c31e6dd",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "ff4d4e04f0d6705e921f4422cbdcf3128d984480",
+   "updatedAt": "2026-12-29T09:00:27.602Z",
    "codes": [
     "TABLETS001",
     "TABLETS002",
@@ -9399,5 +9401,5 @@
    ]
   }
  },
- "logHash": "4c1f5aefd7e26ad934dc50d1f03d0543c657076a"
+ "logHash": "9724e90448f01baa41f8f6ed478bebfa7c736d6e"
 }
