@@ -29,7 +29,7 @@
    "code": "EGREG001",
    "name": "LIZAMONT TAB",
    "pack": "1 × 10",
-   "mrp": 135,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -61,5 +61,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }

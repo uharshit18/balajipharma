@@ -344,7 +344,7 @@
    "code": "IND*12",
    "name": "CLARIE-500 TAB",
    "pack": "1 × 10",
-   "mrp": 425.56,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1727,5 +1727,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }

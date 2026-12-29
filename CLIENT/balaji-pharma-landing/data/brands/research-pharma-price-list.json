@@ -316,7 +316,7 @@
    "code": "SER049",
    "name": "RECHNAC-SR TAB",
    "pack": "1 × 10",
-   "mrp": 85,
+   "mrp": 75,
    "composition": ""
   },
   {
@@ -411,5 +411,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T08:37:37.441Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }

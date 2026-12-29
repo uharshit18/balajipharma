@@ -680,7 +680,7 @@
    "code": "HEAL PH377",
    "name": "BONEFINE D3 SHOTS KIT",
    "pack": "5",
-   "mrp": 68.25,
+   "mrp": 28.25,
    "composition": ""
   },
   {
@@ -1373,7 +1373,7 @@
    "code": "HEAL PH661",
    "name": "DAPASMART TRIO 500",
    "pack": "1 × 10",
-   "mrp": 186,
+   "mrp": 204,
    "composition": ""
   },
   {
@@ -1625,7 +1625,7 @@
    "code": "HEAL PH467",
    "name": "DULATA-20",
    "pack": "1 × 10",
-   "mrp": 99,
+   "mrp": 90,
    "composition": ""
   },
   {
@@ -2514,7 +2514,7 @@
    "code": "HEAL PH049",
    "name": "HEALING OK SYRUP 200ML",
    "pack": "1 × 200 ml",
-   "mrp": 169.06,
+   "mrp": 185,
    "composition": ""
   },
   {
@@ -3354,7 +3354,7 @@
    "code": "HEAL PH146",
    "name": "LIPIDATOR GOLD 20MG",
    "pack": "10 tab",
-   "mrp": 73,
+   "mrp": 80,
    "composition": ""
   },
   {
@@ -3424,7 +3424,7 @@
    "code": "HEAL2349",
    "name": "LORABROOK 10",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 129,
    "composition": ""
   },
   {
@@ -3767,7 +3767,7 @@
    "code": "HEAL PH011",
    "name": "MONTAHEAL-LC TAB",
    "pack": "1 × 15",
-   "mrp": 231,
+   "mrp": 210,
    "composition": ""
   },
   {
@@ -4040,7 +4040,7 @@
    "code": "HEAL235",
    "name": "OLANA-5 TAB",
    "pack": "1 × 10",
-   "mrp": 32.81,
+   "mrp": 35.2,
    "composition": ""
   },
   {
@@ -6098,7 +6098,7 @@
    "code": "HEAL PH645",
    "name": "ZBD 400",
    "pack": "1 × 10",
-   "mrp": 7.51,
+   "mrp": 7.5,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T08:37:37.441Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }

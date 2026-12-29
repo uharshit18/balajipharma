@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8294 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8295 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -214,8 +214,8 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Ind-Swift Laboratories | INS CAR | INDSWIFT CARIDEC DIV | 42 | 42 |
 | Ind-Swift Laboratories | INDWUFS | INDSWIFT SIMS DIV | 34 | 34 |
 | Ind-Swift Laboratories | INSFT | IND-SWIFT LIMITED | 88 | 87 |
-| Ind-Swift Laboratories | INDS0 | IND-SWIFT  PVT LTD | 4 | 4 |
 | Ind-Swift Laboratories | INDS | INDSIFT  PVT LTD SI | 7 | 6 |
+| Ind-Swift Laboratories | INDS0 | IND-SWIFT  PVT LTD | 4 | 4 |
 | Indchemie | IND 22 | INDCHEMIE HEALTHCARE | 44 | 44 |
 | Indchemie | OR | INDCHEMIE HEALTH SPE.PVT.LTD | 68 | 68 |
 | Indoco Remedies | INDC | INDOCO REMEDIES | 28 | 28 |
@@ -242,7 +242,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Kovex Life Sciences | NEWKOVE | KOVEX LIFE SCIENCES | 8 | 6 |
 | Laures Pharmaceutical Pvt Ltd | LPLP | LAURES PHARMACETICAL PVT LTD | 116 | 116 |
 | Lincoln Pharma | LINCON | LINCOLN PHARMACEUTICAL LTD | 232 | 229 |
-| Lincoln Pharma | LINCOL2 | LINCOLN PHARMACEUTICAL PC | 99 | 87 |
+| Lincoln Pharma | LINCOL2 | LINCOLN PHARMACEUTICAL PC | 100 | 88 |
 | Lupin Pharma | LUPI GE | LUPIN GENRICES | 6 | 1 |
 | Magnix Healthcare | MAGNIX | MAGNIX HEALTHCARE PVT LTD | 10 | 10 |
 | Mankind Pharma | MKD | MANKIND PHARMA LTD. | 66 | 64 |

@@ -316,7 +316,7 @@
    "code": "LINCON1234",
    "name": "CALBONE D3 FORTE DROPS",
    "pack": "1 × 4",
-   "mrp": null,
+   "mrp": 93,
    "composition": ""
   },
   {
@@ -561,7 +561,7 @@
    "code": "LINCON176",
    "name": "DOMI UP SPRAY",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 166.88,
    "composition": ""
   },
   {
@@ -1587,6 +1587,13 @@
    "composition": ""
   },
   {
+   "code": "LINCOL2049",
+   "name": "RIFAFIX SUSP",
+   "pack": "1",
+   "mrp": 192.8,
+   "composition": ""
+  },
+  {
    "code": "LINCOL2025",
    "name": "ROBILINK DSR",
    "pack": "1 × 10",
@@ -1947,7 +1954,7 @@
    "code": "LINCON041",
    "name": "TRIXON PLUS KID TABLET",
    "pack": "10 × 1",
-   "mrp": null,
+   "mrp": 114.5,
    "composition": "CEFTRIAXONE"
   },
   {
@@ -2224,5 +2231,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T08:52:37.533Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }

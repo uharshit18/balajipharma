@@ -134,7 +134,7 @@
    "code": "NEUBLFS106",
    "name": "CALCIBORN SUSP.200ML",
    "pack": "1 × 200 ml",
-   "mrp": 112.5,
+   "mrp": 140,
    "composition": ""
   },
   {
@@ -281,7 +281,7 @@
    "code": "NEUBLFS036",
    "name": "LIZOSAFE TAB",
    "pack": "1 × 10",
-   "mrp": 380.63,
+   "mrp": 383,
    "composition": ""
   },
   {
@@ -302,7 +302,7 @@
    "code": "NEUBLFS005",
    "name": "MF-P SYP",
    "pack": "1 × 60 ml",
-   "mrp": 75,
+   "mrp": 78,
    "composition": ""
   },
   {
@@ -589,7 +589,7 @@
    "code": "NEUBLFS082",
    "name": "POLYGERMINA GG DUO SACHET",
    "pack": "1-10",
-   "mrp": null,
+   "mrp": 52,
    "composition": ""
   },
   {
@@ -824,5 +824,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T08:37:37.441Z"
+ "updatedAt": "2026-12-29T05:00:26.232Z"
 }
