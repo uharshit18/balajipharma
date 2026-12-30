@@ -442,7 +442,7 @@
    "code": "LINCON124",
    "name": "CHARGE UP CAP",
    "pack": "",
-   "mrp": 327.64,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -2231,5 +2231,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2026-12-30T10:14:53.223Z"
 }
