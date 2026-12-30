@@ -834,7 +834,7 @@
    "code": "MEK001",
    "name": "PROTOMAK-4G CAP",
    "pack": "1 × 10",
-   "mrp": 234.73,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1104,5 +1104,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T13:15:32.600Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

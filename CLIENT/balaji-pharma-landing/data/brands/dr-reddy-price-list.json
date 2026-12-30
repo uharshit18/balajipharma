@@ -99,7 +99,7 @@
    "code": "UCB003",
    "name": "ATARAX SYP",
    "pack": "100 ml",
-   "mrp": null,
+   "mrp": 151.07,
    "composition": ""
   },
   {
@@ -1111,5 +1111,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

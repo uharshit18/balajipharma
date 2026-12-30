@@ -5818,7 +5818,7 @@
    "code": "HEALING .PR",
    "name": "UROFLOZIN PR 10",
    "pack": "1 × 10",
-   "mrp": 239,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T09:00:27.602Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

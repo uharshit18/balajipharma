@@ -189,7 +189,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Glenmark Pharma | GRECE | GLENAMRK GRACWEEL SPL | 35 | 31 |
 | Glenmark Pharma | GLENGRA | GLENMARK GRACEWELL | 43 | 43 |
 | Glenmark Pharma | GLENCRI | GLENMARK CRITICA | 17 | 17 |
-| Glenmark Pharma | GLAN001 | GLENMARK COSMA CARE | 11 | 11 |
+| Glenmark Pharma | GLAN001 | GLENMARK COSMA CARE | 12 | 11 |
 | Glenmark Pharma | GY22 | GLENMARK SYNERG | 7 | 7 |
 | Glenmark Pharma | GLENDR | GLENMARK DERMAX | 22 | 22 |
 | Glenmark Pharma | GLHELTH | GLENMARK HEATHON | 18 | 18 |

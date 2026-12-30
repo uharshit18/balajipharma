@@ -106,7 +106,7 @@
    "code": "GLD002",
    "name": "GLOCIN GEL 30GM TUBE",
    "pack": "tube",
-   "mrp": 184.69,
+   "mrp": 202,
    "composition": ""
   },
   {
@@ -295,7 +295,7 @@
    "code": "GLD021",
    "name": "MOIZ MM150GM",
    "pack": "jar",
-   "mrp": null,
+   "mrp": 521,
    "composition": ""
   },
   {
@@ -316,7 +316,7 @@
    "code": "GLD060",
    "name": "MOIZ-XL 200GM",
    "pack": "1 × 200 g",
-   "mrp": null,
+   "mrp": 627,
    "composition": ""
   },
   {
@@ -544,5 +544,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T13:15:32.600Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

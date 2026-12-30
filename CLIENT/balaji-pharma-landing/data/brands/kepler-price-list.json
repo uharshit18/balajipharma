@@ -358,7 +358,7 @@
    "code": "KEP SKI021",
    "name": "GLAMBAK OC",
    "pack": "1 × 100 m",
-   "mrp": 550,
+   "mrp": 600,
    "composition": ""
   },
   {
@@ -652,7 +652,7 @@
    "code": "KEP SKI029",
    "name": "MOISER FM GEL",
    "pack": "1 × 50 g",
-   "mrp": null,
+   "mrp": 750,
    "composition": ""
   },
   {
@@ -950,5 +950,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

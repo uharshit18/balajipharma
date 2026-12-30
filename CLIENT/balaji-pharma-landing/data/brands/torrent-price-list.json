@@ -526,7 +526,7 @@
    "code": "TORENT035",
    "name": "PANSPED D 40TAB",
    "pack": "1 × 10",
-   "mrp": 102.14,
+   "mrp": 112.3,
    "composition": ""
   },
   {
@@ -834,7 +834,7 @@
    "code": "TORENT037",
    "name": "TRICUTITIS 200CAP",
    "pack": "0 × 10",
-   "mrp": 236.25,
+   "mrp": 237.78,
    "composition": ""
   },
   {
@@ -1139,5 +1139,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

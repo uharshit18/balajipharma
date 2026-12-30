@@ -197,7 +197,7 @@
    "code": "UMK066",
    "name": "COZYMIN FORTE SUS",
    "pack": "60 ml",
-   "mrp": 103.12,
+   "mrp": 113,
    "composition": ""
   },
   {
@@ -421,7 +421,7 @@
    "code": "UMK090",
    "name": "KALZIN NANO",
    "pack": "5 ml",
-   "mrp": null,
+   "mrp": 80,
    "composition": ""
   },
   {
@@ -862,7 +862,7 @@
    "code": "UMK056",
    "name": "VENTIREX-PD DROP",
    "pack": "15 ml",
-   "mrp": 69.8,
+   "mrp": 76.5,
    "composition": ""
   },
   {
@@ -880,5 +880,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T06:45:27.544Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

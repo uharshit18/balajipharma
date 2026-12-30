@@ -862,7 +862,7 @@
    "code": "LINCON167",
    "name": "ITRALIN 100CAP",
    "pack": "1 × 10",
-   "mrp": 178.08,
+   "mrp": 179.23,
    "composition": ""
   },
   {
@@ -890,7 +890,7 @@
    "code": "LINCON004",
    "name": "JINK SYRUP 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 86.25,
+   "mrp": 94.8,
    "composition": ""
   },
   {
@@ -1233,7 +1233,7 @@
    "code": "LINCON201",
    "name": "NAMCOLD NEW TAB",
    "pack": "1 × 10",
-   "mrp": 65.53,
+   "mrp": 72,
    "composition": ""
   },
   {
@@ -1653,7 +1653,7 @@
    "code": "LINCON048",
    "name": "SALPHYLIN PAED DROP",
    "pack": "1 × 15 ml",
-   "mrp": null,
+   "mrp": 64.8,
    "composition": ""
   },
   {
@@ -2231,5 +2231,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T05:00:26.232Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }

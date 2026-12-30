@@ -768,8 +768,8 @@
   "blucross-price-list": {
    "name": "Blucross Pharma",
    "count": 200,
-   "hash": "a5f6653f26d282590604e0e31d5fb596677b310d",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "9311db8c0bb79937dba4cab259c878a324bebcd3",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "13BLUL",
     "1J  MK1",
@@ -2131,8 +2131,8 @@
   "dr-reddy-price-list": {
    "name": "Dr Reddy",
    "count": 158,
-   "hash": "6d45ad465f2b1f22db548a14e617aa7e5be460c8",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "bc29a7975f3776edbb10bb220d97ca5704964080",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "300",
     "32DWDC",
@@ -3107,8 +3107,8 @@
   "glowderma-lab-pvt-ltd-price-list": {
    "name": "Glowderma Lab Pvt Ltd",
    "count": 77,
-   "hash": "86491746a680210132637e31bb40cb6165526716",
-   "updatedAt": "2026-12-29T13:15:32.600Z",
+   "hash": "c6810d72827171a78c622740b4ab81ac475f30bc",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "GLD001",
     "GLD002",
@@ -3313,8 +3313,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "c1b9a0b515353c7fba8eb7e661e7ed4c51b2800f",
-   "updatedAt": "2026-12-29T09:00:27.602Z",
+   "hash": "5767a17dcb50b828464c73395ac8fd9ebd01794c",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     ".",
     "0049F",
@@ -5622,8 +5622,8 @@
   "kepler-price-list": {
    "name": "Kepler Pharma",
    "count": 135,
-   "hash": "b727ceda2ca5ff0600d2f12c154d04e85674dd9a",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "3b3aeaa7909f1701fb6c674cfcdc410b3ec29a63",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "121S125S",
     "23KAP23",
@@ -6007,8 +6007,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 318,
-   "hash": "4b7e0a51b101072e41ba50e2a446e74d6c75736a",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "b75f4eb9eaa2be729bede2dfb87a74e8ff9c0a70",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6667,8 +6667,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 157,
-   "hash": "a186ca28fc2f2ce9cd25289c733a2701e5c3ceb2",
-   "updatedAt": "2026-12-29T13:15:32.600Z",
+   "hash": "b49481610716c75e4b4909a5a7096f54a76c9fcb",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -8485,8 +8485,8 @@
   "torrent-price-list": {
    "name": "Torrent Generic Division",
    "count": 162,
-   "hash": "96ac85304ece5d86d186e9cddd93779733bfa0aa",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "5fbf57a5313d5213324b488124fc9449a8041386",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "DMK020",
     "GTL076",
@@ -8680,8 +8680,8 @@
   "unimarck-price-list": {
    "name": "Unimarck Pharma",
    "count": 125,
-   "hash": "99e2b6ea27c8b26949cc7f83b7bd5455c0a1a0ef",
-   "updatedAt": "2026-12-29T06:45:27.544Z",
+   "hash": "83fa1c178f4c6450f1113abf2efdc5eab4bd5e7d",
+   "updatedAt": "2026-12-30T09:29:53.655Z",
    "codes": [
     "21WEL23",
     "3UMK",
@@ -9401,5 +9401,5 @@
    ]
   }
  },
- "logHash": "9724e90448f01baa41f8f6ed478bebfa7c736d6e"
+ "logHash": "2f9d6b5f8fbc7ac2680f6a0f8097a452110d5cb7"
 }

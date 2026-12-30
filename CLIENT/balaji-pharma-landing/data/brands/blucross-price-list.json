@@ -1366,7 +1366,7 @@
    "code": "BLC112",
    "name": "XSTAN -H  TAB",
    "pack": "1",
-   "mrp": 87.5,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2026-12-30T09:29:53.655Z"
 }
