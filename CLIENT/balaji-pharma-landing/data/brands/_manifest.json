@@ -1330,8 +1330,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 483,
-   "hash": "d6ac608d58edbe69ec8f752a612990e0440045b4",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "361e009264a7febe76ac2d5141affe4c8defdc57",
+   "updatedAt": "2026-12-31T07:00:05.825Z",
    "codes": [
     "00",
     "000D",
@@ -4603,8 +4603,8 @@
   "indswift-price-list": {
    "name": "Ind-Swift Laboratories",
    "count": 246,
-   "hash": "5924156e415c110bb405d2436f69467d663c82f5",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "6d38c4cc87188e96f00b9420fb70c5a70fcb59e0",
+   "updatedAt": "2026-12-31T07:00:05.825Z",
    "codes": [
     "000IND09",
     "001IND",
