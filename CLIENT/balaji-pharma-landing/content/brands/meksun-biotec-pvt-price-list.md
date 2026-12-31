@@ -1,0 +1,5 @@
+Gensicold is one of the names you will meet several times on the Meksun Biotec page. There is a tablet in 10s, Gensicold-DS syrup in 60 ml and Gensicold-DX syrup in 100 ml, so the letters after the name matter when you write an order. Suncort works in a similar way, with Suncort-6 and Suncort-12 in packs of 10 and a 30 ml Suncort-6 suspension.
+
+Most of the other products are tablets and capsules. GNX-CV 625MG tablets have a matching 30 ml GNX-CV dry form, Pantob-DSR and Itgen-200 are capsules in 10s, and Faroyard-200 comes as 6 tablets. For regular repeat orders, look at the Teltril group too: it includes Teltril-40, Teltril-80, Teltril-H and Teltril-AH. A few injections, drops and a 100 ml Makfresh mouth wash complete the page.
+
+You may see this company written as Maksun Biotech on a bill. It is the same range. The pack and MRP are open to everyone, while live stock and the trade rate need a retailer login. Some lines are brought in only when a chemist asks, so add them to the order list as well and send it on WhatsApp. Besides local stores, we supply chemists in Ajmer, Udaipur and more cities of Rajasthan.

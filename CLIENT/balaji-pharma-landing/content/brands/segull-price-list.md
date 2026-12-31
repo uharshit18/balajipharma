@@ -1,0 +1,5 @@
+Superspas appears on this page in several forms: a tablet in 10s, 15 ml drops, a 2 ml Superspas RF injection and a 20 ml Superspas-RF vial. NVM is the other large family here. NVM tablets come in a pack of 30, NVM-LC and NVM M12 OD in 10s, and NVM-M12 is a 2 ml injection.
+
+We have joined two billing names on one page, Segull Pharma and Seagull Labs, so you do not need to search twice when a customer brings an old strip or bill. Apart from these two families, chemists can find Nimprex P tablets in 15s, Figolax drops in 15 ml, Kidocid suspension in 60 ml and Zerub Ayur cream in 25 g. Tablets and syrups are the two biggest groups. Clinics may also want to look at the injections, and should check the ml size there, because one name can have a small and a large pack.
+
+Several items are not kept on the shelf every day. Utrowel Forte syrup in 300 ml, for example, is among the products we arrange on request. After login, a retailer sees present stock and the trade rate for each line. Fill the order list with the quantities you need and share it through WhatsApp. Balaji Pharma holds drug licences on Form 20B and 21B.

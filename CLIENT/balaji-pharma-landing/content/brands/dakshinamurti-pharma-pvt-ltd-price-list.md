@@ -1,0 +1,5 @@
+Tablets make up the larger part of the Dakshinamurti list, with a smaller number of capsules, syrups and dry syrups. All of these products are billed under a single division, so one page covers the full list.
+
+Gestopure and Safpodaks are two names to read slowly. Gestopure 200 and 400 are SG capsules, but Gestopure SR 200 and SR 300 are tablets. Safpodaks is listed as a 100 DT, a 200 tablet, CV tablets in 100 and 200, and dry syrups of 30 ml. The CV 200 tablet is a pack of 6, while the CV 100 is a pack of 10. Many of the other brand names also end in "daks". Pantodaks 40 is a tablet, Rabidaks DSR is a capsule, Moxydaks has two dry syrup strengths, and Neurodaks is a syrup with a 100 ml and a 200 ml bottle. Compare the first part of the name and the strength with the entry on this page. Not everything here is a strip of ten. Daxical 1000 has 15 tablets, Esstria cream is a 50 g pack, Xceclo gel is 30 g, and LC-Ara Kid syrup is a 60 ml bottle.
+
+You will find the pack and MRP beside the items, and an item with no MRP can still be asked for. Our supply covers Bhilwara and also cities such as Kota, Ajmer and Jodhpur.

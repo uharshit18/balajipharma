@@ -1,0 +1,5 @@
+Liv-52 has more packs on this page than any other Himalaya product. Tablets come in 100s and Liv-52 DS tablets in 60s. The syrup is listed in 100 ml and 200 ml, the DS syrup in the same two sizes, and there are drops as well. When you order, please write DS clearly if that is the one you want.
+
+Tablet packs are larger here than the usual strip of 10. Septilin, Cystone, Gasex and Rumalaya tablets are in 60s, Geriforte is in 100s, and Koflet has a jar of 250. Several names also have a second form: Septilin syrup is 200 ml, Cystone syrup is 100 ml, and Pilex comes both as tablets and as a 30 g ointment. Bonnisan is available as drops and syrup.
+
+Most Himalaya items are supplied on request and not held in stock all the time. Use the page to check the correct name, pack and MRP, then send us the quantities on WhatsApp so that we can confirm what we can arrange. A logged-in retailer will see any stock that is ready, with the trade rate. We serve chemists in Bhilwara as well as Udaipur, Ajmer and other parts of Rajasthan.

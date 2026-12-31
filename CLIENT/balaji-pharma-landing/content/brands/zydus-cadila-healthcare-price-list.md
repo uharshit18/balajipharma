@@ -1,0 +1,5 @@
+Nucoxia, Oflin or Ocid on a prescription? You can look up the pack here before you call us. This is a small Zydus Cadila Healthcare page of around 40 products, made up of tablets, infusions, injections and a few liquids.
+
+Nucoxia is the largest family on it. Nucoxia-60, Nucoxia 90, Nucoxia 120, Nucoxia MR and Nucoxia P are separate entries, so please write the number or letters after the name. Oflin 200 mg and Oflin O tablets come in packs of 10, and Oflin is also listed as a 100 ml injection. Hospitals and nursing homes can check Linid in two forms, a 300 ml infusion and a tablet pack of 10. Ocid IV is a single vial, Falcigo Plus tablets come in a pack of 6, and Oxalgin Nano Gel is a 30 g pack.
+
+Most of these lines are not regular shelf stock, so ask for them. Write the full name, strength and quantity to us on WhatsApp, and we will confirm what is available and the current MRP. A store login shows the day's stock and the trade rate for items we hold. Balaji Pharma is licensed on Form 20B and 21B and supplies hospitals, clinics and retail chemists from Nagori Garden in Bhilwara.

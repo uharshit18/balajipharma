@@ -1,0 +1,5 @@
+Names in the Lincoln Pharma list often stand for several different items, so the strength and form after the name matter as much as the name itself. Trixon is a good example. The page has Trixon 1000 injection, Trixon S 1.5 g and Trixon T 562.5 mg, all in single packs, and an order that only says "Trixon" does not tell us which one to pack.
+
+The list is long, with over 300 items from two billing sections, Lincoln Pharmaceutical Ltd and Lincoln Pharmaceutical PC. Tablets are the largest group, followed by syrups, injections and drops. G-Forlin 1 and G-Forlin 2 come as 15 tablets, while M-Forlin 500 is a pack of 10. Emika injection is there in 250 mg and 500 mg. For the liquid shelf, check the bottle size: Ibun Plus suspension is sold in both 60 ml and 100 ml, Salphylin paediatric drops are 15 ml, and Otolin has several ear drops with different letters after the name. Nasal sprays, creams, ointments and lotions are on the same page.
+
+Find the name first, then compare pack and MRP line by line. Registered retailers who log in also see live stock and their trade rate. When the list is ready, send it to us on WhatsApp from the order list.

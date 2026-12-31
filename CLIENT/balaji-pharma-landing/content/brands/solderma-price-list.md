@@ -1,0 +1,5 @@
+Soap, gel, serum or cream: Solderma Pharma sells several names in more than one of these forms, so a prescription that gives only the name is not enough to place an order. Kozisol, for instance, is on this page as a 15 g gel, a 15 ml serum and a soap, and Kozisol Plus gel is one more entry. Glymax comes as a 200 ml lotion, a 150 g cream and a soap.
+
+Actame needs a second look because it covers two kinds of product. There are Actame capsules in 5, 10 and 20, each in a pack of 10, and there are Actame face washes, including Actame C in a 70 g pack. Vizitra 100 and Vizitra 200 are both packs of 4 capsules. Other skin and hair items include Raystop, Lulisol cream in 30 g, Staymoist cream in 100 g and Pronuries shampoo in 100 ml.
+
+The list has over 50 entries and combines the main Sol Derma section with the Corium division. Much of it is supplied on request, so please use this page as a request list: choose the form and size, send us the quantity, and we will check supply for you. Stores close to a skin specialist in Bhilwara, Jodhpur or Jaipur can use it to prepare for regular prescriptions.

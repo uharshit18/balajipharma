@@ -1,0 +1,5 @@
+Meftal is the name with the most versions in the Blucross list. There are Meftal Spas tablets, Meftal Forte, Meftal 500, Meftal 250 DT, and Meftal P syrup in 60 ml and 100 ml bottles, as well as drops and an injection under Meftal Spas. Each one is a separate entry, so choose by the full name.
+
+Strips of 15 are common on this page, which matters when you count tablets for a monthly order. Xstan 40, Angicam 5 and Lostat 50 are all packed 1 x 15, while most Meftal tablets come in tens. Azibest 500 is a pack of 3 and Azibest 250 is a pack of 6. Other forms are easy to find too. Blumox is listed as 500 capsules, and Blumox CA as a dry syrup of 30 ml and a 1.2 g injection. Diclotal has tablets, injections and a 30 g gel. Tusq DX syrup is a 100 ml bottle, and Tusq D lozenges come in packs of 6.
+
+In our billing, Blue Cross is split into more than one division, including a life sciences list. We have put them together here, so you can search by product name without knowing the division. Live stock and the trade rate are shown for each item once a retailer logs in. To talk about a long list in person, come to our Bhilwara shop in Fateh Tower.

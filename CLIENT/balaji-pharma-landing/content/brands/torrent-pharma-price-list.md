@@ -1,0 +1,5 @@
+Unichem products are on this page too, because we list Unichem Laboratories and Torrent Pharmaceutical together. Most of the entries are in fact billed under Unichem, so a chemist who searches by either company name reaches the same list.
+
+Before ordering Losar, check both the strength and the letter after it. Losar 25 mg and Losar 50 are packs of 15 tablets, Losar H is a pack of 10, and Losar A and Losar Beta are different items. Corbis follows a similar pattern, with 2.5 mg and 5 mg in packs of 15 and Corbis AM in a pack of 10. Droxyl 250 and Droxyl 500 are both 10 tablets. Zyncet is available as tablets and as a 60 ml syrup, and Lezyncet is a separate name, so please do not shorten either one. Vizylac comes in three forms: capsules, DT tablets and a 60 ml dry syrup.
+
+Many of these products are brought in on request, so tell us the quantity you need and we will confirm. If you have a login, look at the live stock first. Besides Bhilwara, we supply Ajmer, Udaipur, Kota and other cities of Rajasthan.

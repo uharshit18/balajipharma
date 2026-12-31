@@ -1,0 +1,5 @@
+B-Folcin is probably the name to begin with on the West Coast Pharma page, because it is sold in so many forms. There are B-Folcin tablets and B-Folcin Plus tablets in 10s, a syrup, 30 ml drops and a 10 g gel. HB-Folcin is a separate name with its own tablet, syrup and drop, so take care not to mix the two when you order.
+
+The page brings together the general products and the derma division of the company. Kozicare soap is 75 g, sold singly or as a pack of 3, and there are several creams and lotions too. Among the tablets, Cal-Vitan comes in 30 tablets, with a mint version in the same size, and R-Col is packed as 60 tablets. Crampnil has two forms, a tablet and a 180 g powder. Salin nasal drop is a 20 ml bottle.
+
+Clinics and hospitals can note Stericlean-M, listed in four sizes from 60 ml to 500 ml and supplied on request. Many creams and lotions are also request items, so tell us early if you need them. The MRP is shown where we have it, and stock and trade rate open after a retailer logs in. Orders come to us as a WhatsApp list from Bhilwara, Kota, Jaipur and other places in Rajasthan.

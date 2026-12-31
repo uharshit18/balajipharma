@@ -1,0 +1,5 @@
+Cream, lotion or ointment? For Canixa Pharma this is usually the first question, because much of the page is skin and hair products and one name is often sold in more than one base. Halonext shows it well: the cream, the lotion and the ointment are each a 30 g or 30 ml pack, and Halonext S and Halonext 3S ointments are separate items again.
+
+Numbers in the name need the same care. Curlzmin-AT 2 and Curlzmin-AT 5 are both 60 ml lotions. Averzine 25 and Averzine SR 50 both come in packs of 15, and Averzine is also listed as a 75 ml lotion and a 100 ml syrup. Itin 6 and Itin 12 are small packs of 2 tablets. Among the daily skin care items you will find Cuvia Ultra sunscreen gel in 50 g, Cutinix cleanser in 100 ml and Logifeel moisturising lotion in 100 ml and 250 ml.
+
+We have joined three Canixa lists here, the main Canixa Lifesciences one, SC 2 and Clarkia, so a medical store near a skin clinic can match a prescription without opening separate pages. Each line gives the pack and MRP, and your trade rate appears after login. We have been supplying medicines from Bhilwara since 2008. If a pack size is not clear from the list, ask us before you order.

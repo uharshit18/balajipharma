@@ -1,0 +1,5 @@
+Electral, Zifi, Zocon and Vitcofol are all on our FDC list. It is a small page, with over 30 products, but the forms are very mixed: tablets, powders, syrups, drops, a cream and injections.
+
+Vitcofol has the most forms. You can order it as 15 ml drops, as a syrup or as a 10 ml vial, and the 200 ml syrup and a capsule pack of 30 are listed as well. Zifi is shown as 50 DT and 100 DT tablets, 200 mg tablets, Zifi-O and a 30 ml dry syrup. Pack sizes need care with Zocon: the 50 tablet comes in a pack of 4, the 200 in a pack of 2, and the 150 as a single tablet. Ocuvir 400 and 800 have 5 tablets each. Among powders there are Mycoderm in 100 g and Enerzal Orange in 100 g, and Cotaryl cream is a 50 g pack.
+
+Many FDC items are arranged when a store asks for them, so it is a good idea to order a little before your shelf is empty. The page gives the pack and, where we have it, the MRP. Retail customers can log in for the trade rate and stock, and shops in Ajmer, Kota or any nearby town can send us their order list on WhatsApp.

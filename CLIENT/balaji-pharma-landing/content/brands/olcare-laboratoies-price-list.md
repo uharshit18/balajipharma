@@ -1,0 +1,5 @@
+Olcare Laboratories products are listed here with pack and MRP, including the product we bill under its Evacare division. The list is short enough to read from top to bottom, with over 70 products, and tablets are more than half of it.
+
+Several packs here are not the usual 10, which matters when you plan shelf stock. Eva-35 has 21 tablets, Fullcal Strong has 30, and Hypobeta-100 and Oldilan have 15. E-Gest 300 SR, Evadrone 10 mg, Punto-40 and Oxim tablets in 250 and 500 come in packs of 10. Creams are the next largest group. Cumeth cream is a 30 g pack, and you can also find Dercrol, Derlutic, Cubina and Mupibit creams. There are few liquids; Manoberry syrup in 100 ml is one of them.
+
+Many names on this list look alike, for example Evaglow-1000 and Evaglow-ZXT, or Cumet-F and Cumeth. Please copy the full name into your order so that we pack the correct one. You can send the order list on WhatsApp or bring it to our shop in Fateh Tower, Bhilwara. Stock and trade rates open up once your medical store has logged in, and products that are not on the shelf can be requested.

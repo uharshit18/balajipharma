@@ -1,0 +1,5 @@
+Galcare Pharmaceutical is a page for clinics and chemists who need creams, lotions, face and hair serums, and some tablets. Over 50 products are listed, all from a single division.
+
+Pynomax is the name with the most forms. There is Pynomax-TX cream, a 100 ml Pynomax-TX lotion, a 30 ml face serum, and Pynomax-OD in a pack of 10. Galo-E is simpler, with a 100 g cream and a 100 ml lotion. Fusirose comes as a 10 g cream and a 15 ml lotion. Prutrax SR has three strengths, 10, 25 and 50, so a prescription that only says Prutrax needs a second look. Other items to know are Nax face wash 75 ml, Sunkage Pro sunscreen 50 ml and Redo Plus hair serum 60 ml.
+
+Creams and lotions in this range differ a lot in size, and the pack column helps you compare them before you order. Tacrovin Forte ointment, for instance, is listed in both 10 g and 30 g, and these are normally brought in on request. Once signed in, a retail store can check live stock with its trade rate. We have been in the medicine trade since 2008 and send goods to Udaipur, Jodhpur and other cities in the state as well as local shops.

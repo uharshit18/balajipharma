@@ -1,0 +1,5 @@
+Comed Pharmaceuticals has over 130 products on this page. There are more tablets than anything else, then syrups and capsules, and a smaller number of creams, drops, dry syrups and injections. A store that sells Lyser, Medler or Com-D3 will find every version we list in one place.
+
+Lyser-D alone takes several lines: tablets in a pack of 15, a 55 g spray, a 30 g nanotech gel and a 1 ml AQ injection. Medler is available as tablets, as drops of 15 ml and as a syrup of 60 ml. Com-D3 includes the MD tablet in a pack of 4, Com-D3 Strong capsules, a 5 ml Nanoshot, and 15 ml drops marked 400 or 800. For Compod, look at both the number and the form, because there are 100 DT and 200 tablets as well as 50 and 100 dry syrups. L-Candi cream has three tube sizes, 10 g, 30 g and 50 g. Thyromed 25, 50 and 100 are all packs of 100 tablets, not 10. Zacy MR is listed in 4 mg and 8 mg.
+
+The products come from three billing divisions, namely Comed Chemicals, Alteza and Arise, and all of them are in one table. Retailers with a login can see the trade rate and present stock at any hour, even when our counter in Nagori Garden is closed.

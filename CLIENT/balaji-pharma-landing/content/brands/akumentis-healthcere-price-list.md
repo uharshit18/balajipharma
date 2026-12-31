@@ -1,0 +1,5 @@
+A clinic ordering from Akumentis Healthcare will probably check volume first. Floxo IV and Metromax IV are both 100 ml, Gelogene MPS suspension is a 170 ml bottle, and Rescodyl syrup is 100 ml. Aqvafast gel is a 30 g tube, and Lactab-DS comes in packs of 15 tablets.
+
+For a retail counter, Joyclav needs the closest reading. Joyclav 625 mg is a pack of 10 tablets and Joyclav ODT is also 10, but the same name appears as 10 ml drops, a 30 ml syrup and a 1.2 g injection. Write the form next to the name and there is no confusion. Magicthro is similar: the 100 mg and 200 mg syrups are both 15 ml, so only the strength on the label is different. Rescodyl and Rescodyl DX syrups also share one bottle size.
+
+The page holds over 60 products under a single Akumentis list, with tablets and syrups making up the larger part and a few injections, capsules and sachets beside them. A good number of these are supplied against your request. Put them in the order list anyway and send it on WhatsApp, and we will reply about availability. MRP and pack are visible without a login.

@@ -1,0 +1,5 @@
+Babymol comes in three strengths on the Swiss Medicare page: 250 DT, 500 and 650, all in packs of 10. Colitab has even more choices, with a plain tablet, Colitab-MF, Colitab-DMF, a 15 ml drop and the 1 ml Colitab-AQ injection. Seeing them in one place makes it easier to match what is written on a prescription.
+
+This is a compact range of just over 60 products, and tablets lead it. Vertilet is listed in 8 and 16 strengths, and Citizen has versions such as Citizen-DT, Citizen-L MD and Citizen-H, the last one in 15s instead of 10s. For liquids, look at Cozytab-Plus syrup in 60 ml, Ibulet Plus suspension in 60 ml and Mucoryl EXP in 100 ml. Swivit-60K has a small pack of 4. Diclotab is another name with several forms, including an MR tablet, a 1 ml AQ injection and a gel in 10 g and 30 g that we bring on request.
+
+Because the list is short, you can check every line in a few minutes and prepare one order. Log in first if you want to see the trade rate and what is available now, then add your items and share the list on WhatsApp. You can also visit our counter at Fateh Tower, Nagori Garden, from Monday to Saturday.

@@ -1,0 +1,5 @@
+Kepler Pharma has tablets, liquids and skin products side by side on this page. We have joined three billing groups here: Kepler Healthcare, Kepler Healthcare Opel and Kepler Skin Infinity. A store that buys from more than one of them does not need to search three times.
+
+Admol has the most versions. It is listed as 30 ml drops, 60 ml suspensions of 120 mg and 250 mg, a 250 DT tablet, a 650 mg tablet and a 1 gm SR tablet. Kepodil comes as 50 and 100 dry syrups of 30 ml, plus Kepodil 200 and Kepodil CV 200 tablets in packs of 10. Bi-Folate is another name with many forms: drops, 100 ml syrup, tablets in packs of 15, a 15 g gel and a 1 ml injection. On the skin side you will find Kepfin cream 30 g, Moiser lotion 250 ml, Glambak face wash 100 g and Skotos 360 sunscreen gel 50 g.
+
+Pack and MRP are open for anyone to read. Registered chemists who log in also get the trade rate and the stock position for that day. Our wholesale shop in Bhilwara holds Form 20B and 21B licences and supplies shops in towns across Rajasthan.

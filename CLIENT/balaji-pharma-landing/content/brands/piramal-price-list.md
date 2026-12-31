@@ -1,0 +1,5 @@
+Piramal Pharma has a short page with us, a little over 30 products, all from the section we bill as Tru Care 2. Because the list is small, a chemist can go through it line by line and mark the strength, pack and form needed.
+
+Ertycin shows why that is worth doing. Ertycin 250 is a pack of 6 tablets, Ertycin 500 is a pack of 15, and Ertycin 100 is a 15 ml syrup. Megamox CV 625 mg and Megamox CV Kid both come in packs of 6. Pirazole is sold plain, as Pirazole D and as Pirazole DSR, all three in packs of 10. For injections, look at the volume: Genticyn vials are 10 ml and 20 ml, and Topac is there as a 3 ml injection and a 30 ml vial, apart from the 20 g Topac Fast gel.
+
+The I-Know pregnancy kit is on the same list. Most of these products are ordered for you when you request them, so please send your requirement a little before your shelf is empty. If you need a Piramal medicine that is missing here, ask us by name. You can build the order list on this page and forward it on WhatsApp, and we will answer with what is available.

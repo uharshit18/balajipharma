@@ -1,0 +1,5 @@
+Febrinil shows how the Svizera list is built. One name covers Febrinil 650 tablets, a 60 ml syrup, 15 ml drops, a 2 ml injection and a 100 ml IV vial. The name alone is not enough on an order, so please copy the form and strength from the table.
+
+The same is true of several other names. Boostim is sold as Boostim LB 625, as a 50 ml syrup, as Boostim DS suspension of 30 ml and as injection vials. Si-Fixim has 100 and 200 tablets and a 50 mg syrup of 30 ml. Duoflam gel comes in 15 g and 30 g, next to the Duoflam tablets. Flanzen tablets go from 2.5 to 20. With Doxinate the difference is mostly in the version and the pack: plain Doxinate, Doxinate OD and Doxinate Plus are packs of 30, but Doxinate 24, Forte and XT are packs of 15.
+
+We have put three Svizera billing divisions together on this page: Svizera Healthcare, Manav Care and the gynae division. You do not need to know which one a product belongs to; just search by name. Tablets lead the list, followed by capsules, syrups and injections, with a few sachets and gels. Pack and MRP are given in the table, and our shop at Fateh Tower, Bhilwara also supplies medical stores in Ajmer and Udaipur.

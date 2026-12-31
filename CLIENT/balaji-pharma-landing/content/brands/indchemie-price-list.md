@@ -1,0 +1,5 @@
+Indclav is a useful place to begin on the Indchemie page. The 375, 625 and DT tablets are all packs of 10, and the two syrups, Indclav BID and Indclav DS, are both 30 ml. Pack size will not help you tell them apart, so the number or letters after the name must be on your order.
+
+Other names change pack along with the version. Lipiles 10 mg and Lipiles 20 come as 15 tablets, but Lipiles F is a pack of 10. Cheri syrup is 200 ml and Cheri Kid is 100 ml, while New Cheri is sold as 15 capsules. In the Zecal group, New Zecal 500 has 15 tablets and New Zecal Gold has 30. Codesoft is another family with many endings, from Codesoft Plus and Codesoft XT capsules to the 50 g Codesoft Clear cream. Vonchamp is simpler, with 10 mg and 20 mg in the same pack of 10.
+
+Two Indchemie billing lists are shown together, over 100 products in all, mostly tablets, capsules and syrups. The page suits a chemist who has a prescription in hand and wants to match the full name, see the MRP and add it to the order list. Items without an MRP can still be requested. You can also visit our Bhilwara shop on any day from Monday to Saturday.

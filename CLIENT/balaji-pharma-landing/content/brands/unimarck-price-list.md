@@ -1,0 +1,5 @@
+Creams, ointments, gels and sprays give the Unimarck page its character. Adonia is listed as a cream in 50 g and 100 g, a 75 g soap and a 100 ml lotion. Clin-3 has a 20 g pack and a 100 ml face wash. Luliyes cream comes in 10 g and 30 g packs, and Melanorm HC ointment in 15 g. Mouth and gum products form a small group of their own. Pyogin Plus mouth wash is a 150 ml bottle, Pyogin gum paint is an 18 g pack, and Saliwash gel is 100 g. A dental clinic can go straight to these names.
+
+Tablets, capsules and liquids fill the other half of the list. Look for Nervic NT and Nervic PEA tablets, Kalzin M soft capsules in strips of 15, Itrasmart capsules in 100mg and 200mg, Ventirex LS syrup of 100 ml, and the Cozymin syrups and drops. Similar names with different endings are separate products, so match the full name with the strip or bottle you already have.
+
+If an entry has no MRP printed beside it, it is available on request. Chemists in Bhilwara, Chittorgarh and other cities of Rajasthan can put both kinds of item in the same list and share it with us through WhatsApp.

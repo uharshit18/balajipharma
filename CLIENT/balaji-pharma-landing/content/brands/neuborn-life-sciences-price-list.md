@@ -1,0 +1,5 @@
+How many Votriz products are there, and which one did the doctor write? A chemist can settle that quickly here. Our Neuborn Life Sciences list has Votriz Cold tablets, Votriz Cold drops in 15 ml, a 60 ml Votriz Cold liquid, Votriz-M in tablet and suspension form, Votriz-3D tablets and the 20 ml Votriz-N spray.
+
+Liquids and drops have a large place in this range, along with tablets and capsules. Asthaborn-LS is sold in three sizes: 100 ml, a 60 ml junior syrup and 30 ml drops. Calciborn also comes in different forms, with a 200 ml suspension, Calciborn-D3 drops of 30 ml and Calciborn One Shot in a pack of 4. Neofer XT is available as a 200 ml syrup and 30 ml drops. Among tablets, Htrex-10 and Htrex-25 mg have 15 in a pack, while Triptogesic and Neumol-SP have 10.
+
+The whole Neuborn range is on this single page. Pick products into your order list as you read, then share it on WhatsApp. If you have a retailer login, look at live stock first; it saves a phone call when a clinic nearby asks you for something. Items without an MRP can still be asked for.

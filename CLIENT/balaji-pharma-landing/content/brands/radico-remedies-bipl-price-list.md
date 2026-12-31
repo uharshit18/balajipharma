@@ -1,0 +1,5 @@
+Aquafix is the main family on the Radico Remedies page. The tablets are listed as Aquafix 100 and Aquafix-200 in 10s, there is a 30 ml oral suspension, and two more versions carry the names Aquafix-AZ and Aquafix-200LB. If you want the plain 200 tablet, write it that way in your order, because the LB pack is a different product.
+
+The whole range is under 30 products, so it is quick to read. Cevik 200 follows the same pattern as Aquafix, with a plain tablet and an LB version. Opax-OZ and Dolonim-P come in 10s, and Polizyme syrup comes in 200 ml. For smaller packs, see Mycozil cream in 15 g, D-Forte gel in 30 g and Silvomi-P drop in 30 ml. Ceemox 500 and Rabetrol-DSR are capsules in packs of 10.
+
+Many Radico items are arranged after a chemist confirms the need. It is therefore sensible to look at live stock after login, where the trade rate is also shown, before promising a product to a customer. New to this brand? Start with a small list, send it on WhatsApp, and ask us about any item that has no MRP. Deliveries go to stores in Bhilwara and to cities such as Kota and Ajmer.

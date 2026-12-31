@@ -1,0 +1,5 @@
+Aventis products are billed to us under four divisions: Channel Sales, Primary, Chronic Care and Acute. This page puts them together, so Combiflam and Avil are in the same list as Cardace, Amaryl and Clexane.
+
+Two dosage forms cover most of the products, tablets first and injections second. Some names are found in both, so the form must be clear in your order. Avil 25 is a pack of 15 tablets and Avil 50 a pack of 10, while the Avil vial is a 10 ml injection. Lasix is listed as a tablet and as a 4 ml ampoule. With Insuman, write clearly if you want the 10 ml injection or the 3 ml Optiset. Cardace tablets run from 1.25 mg to 10 mg, and Amaryl is listed in 1 mg, 2 mg and 3 mg, all in packs of 10. Among the creams, Soframycin skin cream has a 30 g and a 100 g size.
+
+Many of the injections and higher strengths are supplied on request. Hospitals and clinics should send us those names early, with the strength and quantity, so that we can reply about availability. For the regular tablets, look up the pack and MRP here, add them to the order list and send it by WhatsApp. Our deliveries go to Bhilwara and to other cities of Rajasthan, including Jaipur and Jodhpur.

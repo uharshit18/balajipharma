@@ -1,0 +1,5 @@
+Zerodol, Pacimol, HCQS and Lariago each have several versions on our Ipca Laboratories page. That makes it most useful when you need to match the right one to a prescription.
+
+Zerodol is listed as Zerodol-P, Zerodol SP, Zerodol MR, Zerodol-PT, Zerodol-CR, Zerodol-Spas and Zerodol-TH 4, in packs of 10. Pacimol covers a 650 mg tablet, 15 ml drops, a 60 ml DS syrup and the Pacimol MF tablet and syrups. HCQS appears in 200, 300 and 400 strengths. Lariago DS tablets come in a pack of 5, not 10, and Lumerax 20, 40 and 80 come in packs of 6, so count packs carefully when you fill your order list. There is also the Solvin Cold line, with tablets, 60 ml syrup and 15 ml drops. Perinorm is there as a tablet, a 30 ml syrup and a 2 ml ampoule for clinics.
+
+Not everything on the page is on our shelves every day. Folitrax and Azibact, for example, are usually arranged on request. Sign in with your retailer account to check today's stock and trade rate, then send your list on WhatsApp. The shop in Nagori Garden, Bhilwara, opens Monday to Saturday from 10 am.

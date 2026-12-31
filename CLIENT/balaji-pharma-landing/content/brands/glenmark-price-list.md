@@ -1,0 +1,5 @@
+Glenmark products reach a chemist under many division names: Magest, Respicare, Respiratory, Synerg, Gracewell, Olmax, Dermax, Cosma Care and more. We have joined them on this one page, so you can search over 500 items by product name without first finding out which division a product belongs to.
+
+Tablets are the largest group, followed by creams, syrups and capsules. In such a long list, the small letters after a name matter. Telma 40 comes in a pack of 30, Telma AM and Telma H in packs of 15, and Telma Beta 50 in a pack of 10. Airz FB is listed as a DPI, an MDI and a Smartule, so please mention the form when you order it. Skin products need the same care with size: Candid B cream and Tacroz ointment are both listed in 10 g and 20 g, while most La Shield sunscreens are 50 g.
+
+Each entry shows its pack and MRP. If you are a retailer with a login, you can also check the trade rate and live stock before you decide the quantity. One order list on WhatsApp can hold items from all the divisions together. Our supply covers Bhilwara, and also Ajmer, Udaipur and Kota.

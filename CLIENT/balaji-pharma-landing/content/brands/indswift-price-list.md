@@ -1,0 +1,5 @@
+A prescription says Swiftclav 625 or Swiglip VG Forte 0.2, and it is not on your shelf. This page lets a medical store find the exact Ind-Swift item, see its pack and MRP, and add it to an order. It brings together the products we bill under Ind-Swift Limited, Indswift SR, Indswift Sims and the smaller Indswift divisions, so one search covers over 240 listed products.
+
+Tablets make up the largest group, followed by syrups, capsules and injections. Look closely at the ending of each name, because one name often has many versions. Teliswift alone comes as Teliswift 40, Teliswift AM, Teliswift CP and Teliswift-H 40, all in packs of 15. Aclovin has plain, SP, MR, RB and TH forms in packs of 10. In liquids there are Indilac syrup in 100 ml and 200 ml, Agivit syrup in 200 ml and Agicof-LS in 100 ml. Clinics that keep injections can check Nervate 1500 in a 1 ml prefilled pack.
+
+After login, a retailer sees live stock and the trade rate next to each product. Our shop is at Fateh Tower, Nagori Garden, Bhilwara, and we also send orders to Ajmer and Udaipur. Some items show no MRP yet; ask us for those before you order.

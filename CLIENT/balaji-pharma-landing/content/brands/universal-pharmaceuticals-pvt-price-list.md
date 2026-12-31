@@ -1,0 +1,5 @@
+Tablets are the largest group on the Universal Pharmaceuticals page, but skin creams, capsules, syrups and drops are not far behind. Add the lotions, soaps, gels and hair oils, and you have a list that a counter with both prescription and skin care customers can use. It runs to over 200 products.
+
+Many names here come in more than one form, so read the full line before you order. Aloesoft is a lotion of 100 ml, a moisturising cream of 50 g and a gel of 120 g. Ketz is a 75 g soap, a 7 ml shampoo pouch and a 15 ml lotion under the name Ketz-B. Gentacol is listed as eye drops, as a 2 ml injection and as a 10 ml vial. Albd 400 is the tablet, while Albd suspension is a 10 ml pack. For Azicin, the pack changes with the strength: 6 for Azicin 250 and 3 for Azicin 500. Cefopod 200 is a tablet, and Cefopod 50 is a dry syrup of 30 ml. Unliv DS syrup is packed as 200 ml.
+
+Stock moves every day, so log in as a retailer to see what is on the shelf now, together with the trade rate. Products without an MRP can be requested in the same way as the others. Just include them when you send your order list by WhatsApp.

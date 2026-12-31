@@ -1,0 +1,5 @@
+Injections and capsules make up most of the Jagsonpal page, and for the injections the strength is the detail to confirm. Metadec 25 mg and Metadec 50 mg are both 1 ml, and so are Maintane 250 mg and Maintane 500 mg. The volume is the same in each pair, so an order that says only "1 ml" can bring the wrong one.
+
+With capsules, look at the count and the letters. Doxypal DR is a pack of 8, which is easy to miss when most others are packs of 10. Indocap and Indocap SR are both 10 capsules but are two separate items. J.P. Tone is a 200 ml syrup, while J.P. Tone TR comes as 15 capsules. Amplus is a capsule and Amplus Kid is a tablet. Lycored Softcap completes the group with 10 in a pack.
+
+There are only about 20 products here, nearly all from Jagsonpal Pharmaceuticals Ltd, so you can check the complete list in a minute or two. Several of them are arranged on request, so send us the names with the number of packs. Nursing homes and medical stores may find it convenient to add these few lines to a larger order with other companies. After login you can see the trade rate for each item together with the MRP.

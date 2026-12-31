@@ -1,0 +1,5 @@
+Intas appears in our billing under a single name, so there are no divisions to compare. What you need to sort out here is the strength. At least half of the page is tablets, and many of the names come in three or four versions.
+
+Monit is a good example. Monit 10 is packed in 15 tablets, Monit 20 in 20, Monit 30 SR in 10 and Monit GTN 2.6 in 30, so an order that says only "Monit" is not enough for us to pack. Lipicure is simpler, with 10, 20 and 40 all in packs of 15. Amtas 5 has 10 tablets, but Amtas AT has 15. Other names a chemist may search for are Voglitab 0.2, Nilol, Clavix 75 and Carca 6.25. The few items that are not tablets or capsules include Looz syrup in 150 ml and Lomela cream in 15 g.
+
+A large part of this range is ordered on request, so it is better to send your requirement before your own shelf is empty. In your WhatsApp order, write the name, the strength and the number of packs. If you prefer to talk about it in person, our shop is in Fateh Tower, Bhilwara, open Monday to Saturday.

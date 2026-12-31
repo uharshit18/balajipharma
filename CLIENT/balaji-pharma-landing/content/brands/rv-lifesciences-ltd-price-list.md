@@ -1,0 +1,5 @@
+Septran DS, Septran Peadiatric suspension 60 ml and Celin chewable tablets are three of the products you can look up on the RV Lifesciences page. Chemists in Rajasthan can check the pack and MRP here before adding them to a regular order.
+
+Celin chewable and Celin Gold are both listed with 15 tablets in a pack, while Septran DS and Septran CV have 10. There is also a Cepod group, with RV Cepod 200 and RV Cepod-O tablets in packs of 10. For liquids, look at BC-Z Gold syrup in 200 ml and Ibu-C suspension in 60 ml. The page has a few products that a store may keep near the counter too, such as Smyle Mouth Ulcer Gel 10 g and Chocopro Gold powder 200 g. Wocal K2-7 tablets come in a pack of 10.
+
+This company reaches us under two spellings of its name, RV and R V Lifesciences. We have put both on the same page, so you may see two similar entries for one product name. Compare the pack before choosing. Balaji Pharma sells wholesale to licensed medical stores, clinics and hospitals, from Bhilwara to Kota and Jaipur. Log in to view the trade rate and current stock. Products that show no MRP are still available on request.

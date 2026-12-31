@@ -1,0 +1,5 @@
+In the Research Pharma list, about half of the names start with the same four letters, Rech, and this is where ordering mistakes can happen. Rechcef, Rechcet, Rechcof and Rechcold look close to each other in handwriting, but each is a different product. We suggest copying the name from this page with its ending, strength and pack.
+
+Take Rechdox as an example. Rechdox 200 mg is a pack of 10 tablets, Rechdox 325 is a pack of 6, and Rechdox CV is a suspension. Rechnac SR and Rechnac SP are both tablets in packs of 10, while Rechnac gel is a 30 g pack. Rechcof L and Rechcof D are 100 ml syrups that differ only by one letter. Rechcef-O is listed as a 30 ml syrup and also as tablets.
+
+Some items do not follow the Rech pattern at all, such as Picofid syrup in 100 ml, Ipon syrup in 200 ml and Resipro powder in a 200 g pack. Altogether there are over 50 products, chiefly tablets, syrups and capsules, so the full list can be read in a few minutes. A small medical store can use it to compare MRP and pack before trying a new line. We are licensed on Form 20B and 21B. Live stock with trade rate is shown to retailers who sign in.

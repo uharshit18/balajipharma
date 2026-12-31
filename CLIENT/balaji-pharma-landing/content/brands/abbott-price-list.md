@@ -1,0 +1,5 @@
+Anafortan is the name with the most forms on our Abbott page: tablets in a pack of 15, 10 ml drops, syrup in 60 ml and 100 ml, a 2 ml injection and a vial. Anafortan-N and Anafortan-MF tablets are separate lines again.
+
+The rest of the page is just as mixed. Tablets, injections and capsules make up most of it, and syrups and dry syrups come next. Stemetil MD is a pack of 21 tablets, and Stemetil is also listed as a 1 ml injection. Wymox can be a 60 ml suspension or the 500 mg capsule, which is packed in fifteens. Alinfec injection has 100, 250 and 500 strengths. Other names to look for are Limcee 500, Bactrim DS tablets, Phenergan injection of 2 ml, Digene Mint syrup of 200 ml and Acigon New suspension of 170 ml.
+
+Some of these products are billed to us under Rhone Poulenc and not under Abbott. We show both on this page, so a hospital or chemist can check them in one place. The table gives the pack, and the MRP when we have one. To place an order, add what you need to the order list and pass it to us through WhatsApp, or bring your list to our shop in Fateh Tower, Bhilwara.

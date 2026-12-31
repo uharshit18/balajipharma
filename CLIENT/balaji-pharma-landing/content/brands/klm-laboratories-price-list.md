@@ -1,0 +1,5 @@
+Creams are the biggest group on the Klm Laboratories page. Lotions and gels follow, and there are only a few tablets and capsules. A store near a skin clinic is likely to use this page more than others.
+
+Size is often the only difference between two lines. Nevlon cream is sold in 50 g and 100 g, Nevlon lotion is 100 ml, and Nevlon Intense is a 150 ml pack. Lulizol cream is 30 g, but Lulizol XL cream is 50 g. Ekran has an Aqua Gel of 50 g and also a lotion. Desosoft is another name with both a cream and a lotion. Single-form items include GA 6 cream of 30 g, Sofidew cream of 100 g and Niosalic 3 lotion of 50 ml. Among the capsules, Onitraz and Oxidox are both packs of 10.
+
+You may notice that a few names appear twice in the table with different pack details. When that happens, tell us the size you want in grams or ml, and we will confirm it before billing. Some lines have no MRP at present; these can still be ordered on request. After login, a retailer can see today's stock and trade rate for each product. We answer orders from Monday to Saturday between 10 am and 8 pm.

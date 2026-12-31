@@ -1,0 +1,5 @@
+Syrups have a large place in the Mclean Laboratories list. There are almost as many of them as tablets, and several are the large 200 ml bottle. Capsules, suspensions, a sachet and a powder complete the page, which has over 30 products.
+
+Among the 200 ml syrups are Nephrin, Heptin DS and Neurobal-L. Neurobal is also a tablet, Neurobal Forte, in a pack of 10. Stanpro-XT works the same way, with tablets in tens and a 150 ml syrup. Rolef-OZ can be a tablet or a 30 ml syrup, while Rolef-R is a 60 ml suspension. Conquer has a plain tablet and a Plus tablet. If you stock Cucef, choose between 100 and 200; both are packs of 10. The Mcvit name covers three different packs: Mcvit-D3 sachets, Mcvit-Z capsules and a 200 g Mcvit-Z powder.
+
+Most products of this company are arranged on request, so this page is useful for checking the correct name, strength and pack before you ask. Make your list here, send it through WhatsApp, and we will reply about availability. Balaji Pharma is a licensed wholesaler, with Form 20B and 21B in Bhilwara, and we also supply Udaipur, Kota and other cities of the state.

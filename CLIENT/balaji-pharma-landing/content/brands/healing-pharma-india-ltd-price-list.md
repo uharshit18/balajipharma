@@ -1,0 +1,5 @@
+Dermifree shows how Healing Pharma builds a product family: the same name covers a 15 g cream, a 100 g dusting powder, a 75 g soap and Dermifree 5X in 10 tablets. Bisocor is another example. It goes from Bisocor 5mg to combinations such as Bisocor AM 5 and Bisocor T 2.5 40. Amoxyheal CV is listed as a 625 tablet, a 1000 strength and a 30 ml syrup.
+
+With over 800 items, this is a long page. Tablets are the biggest group, and there are also syrups, capsules, creams, gels, drops, soaps and face washes. Pack sizes differ more than you may expect: Amloheal 5 comes in 30s, Esoheal 40 in 15s and Azeetop 500MG in 5s, while Digeheal MPS mint syrup is a 200 ml bottle. Many names look alike, so read the strength and the letters after the name before you add an item.
+
+Pack and MRP are given on the page, and anything without an MRP can still be requested. Log in to check what is in stock today. The trade rate for Healing Pharma is not displayed, so please ask us for it when you send your order list on WhatsApp. We send medicines from Bhilwara to Jaipur, Kota and other cities in Rajasthan.

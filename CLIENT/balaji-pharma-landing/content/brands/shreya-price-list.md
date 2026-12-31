@@ -1,0 +1,5 @@
+Xtum is the name hospitals and clinics will notice first on the Shreya Life Sciences page. It is listed as 187.5 MG, 375 MG, 750 MG and 1.5 injections, together with the separate Xtum T and Xtum CS injections. For retail counters there is Xtum-O 50 and Xtum-O 100, both dry syrups of 30 ml.
+
+Imferon is the second family to know. It is listed as tablets in 10s, a 200 ml suspension, a 2 ml injection and a 10 ml pack. Relyte covers a 21.5 g ORS, a smaller 4.2 g sachet, and ready liquids of 200 ml, including an apple energy drink. Among the tablets, Dolcera-650MG comes in 15s and Hibrid-625MG in 10s, with Hibrid dry syrup also in 30 ml.
+
+Shreya products reach us under more than one billing name, mainly Shreya Life Sciences and Shreya Sciences, and we show them on a single page. Quantities change every day, so log in to see the position today along with your trade rate. If an item has no MRP next to it, ask us and we will check. Medical stores and nursing homes in Bhilwara, Udaipur and Jodhpur can send the finished order list by WhatsApp.

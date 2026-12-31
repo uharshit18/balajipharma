@@ -1,0 +1,5 @@
+Injections are a large part of the Cachet page, and Traxol is the main name among them. Traxol injection contains ceftriaxone and is listed in vials from 125mg to 2gm. Traxol S and Traxol T are separate vials with their own strengths, while Traxol O is the oral side of the name, with tablets, dry syrup and drops. Read the letter after the name before you add it to an order.
+
+Capritaz injection is another entry for hospitals, in 1.125, 2.25 and 4.5 gm vials. PNZ is listed as a 40mg injection, as 20mg and 40mg tablets and as PNZ D capsules. Lysoflam shows how many forms one brand can have here: plain, MR and Forte tablets, a 30 g gel and injections. For a retail store there are also Spid Cold tablets, Spid DX syrup in 100 ml, Hiliv 150 and 300 tablets in strips of 15, and Cachlax powder of 100 g.
+
+The page joins the main Cachet Pharmaceuticals list with its life care and Intiva divisions. Pack and MRP are given for the items, and one without an MRP is supplied on request. Balaji Pharma holds wholesale drug licences on Form 20B and 21B and has been working since 2008. If you want to confirm an item before ordering, contact us between Monday and Saturday.

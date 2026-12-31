@@ -1,0 +1,5 @@
+Nizral, Stugeron, Sibelium and Daktarin are some of the names on our Johnson & Johnson page. Nizral is listed in three forms: a 15 g cream, a 50 ml shampoo and tablets. Stugeron has a 25mg tablet in strips of 25 and a Forte tablet in strips of 20. Sibelium is shown in 5 and 10, both with 10 tablets. Daktarin gel and the two Retino-A entries are 20 g packs.
+
+Pack sizes are the main thing to note, since many of these products do not follow the usual strip of ten. Imodium capsules are a pack of 4, and Motilium M is a pack of 30 tablets. Enter the number of packs you want, not the number of tablets, so that there is no confusion when we bill the order.
+
+Most of this list is supplied on request. We suggest checking with us before you promise a product to a customer, and giving the strength and pack along with the name. Stock changes daily, so the public page does not show it. Log in with your retailer account to look at the live stock and trade rate beside each item. Balaji Pharma has been supplying medicines from Bhilwara since 2008, and you can send us a list with only one or two items on it.
