@@ -1,0 +1,5 @@
+Taxim, Pan, Clavam, A to Z, Ondem and Uprise D3 fill most of the Alkem Laboratories page. Each of these is a family of products, so an order needs more than the brand name.
+
+Taxim injection is listed in 250 mg, 500 mg and 1 g vials. Taxim-O is separate, with a 200 mg strip of 10 and 10 ml drops. Pan tablets are 20 and 40, Pan-D is a capsule, and Pan MPS is a 70 ml syrup. Clavam has 375 and 625 tablets, plus Clavam Forte and Clavam-BID syrups of 30 ml each. A to Z tablets are packed as 10 strips of 15, whereas the A to Z Gold capsule is a single strip of 15. With Uprise D3, check the volume: drops are 15 ml, but the syrup comes in both 30 ml and 100 ml. Ondem-MD is there in 4 and 8.
+
+We arrange Alkem products on request instead of promising them from the shelf. Make your order list on this page with the exact strength and send it to us on WhatsApp. The trade rate is visible once your retailer login is active. Our counter is in Fateh Tower, Bhilwara, and we supply chemists in Jaipur, Ajmer and Jodhpur too.

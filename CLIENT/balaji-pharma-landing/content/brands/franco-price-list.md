@@ -1,0 +1,5 @@
+Tablets, syrups and capsules fill most of the Franco Pharma page, but some of its names run across many forms. Relaxyl shows this well. The gel, the ointment and Relaxyl DA cream are 30 g each, the spray is sold in 35 g and 100 ml, and there are several tablets too, including Relaxyl SR and Relaxyl Plus. Please write the form on your order, because the name Relaxyl alone is not enough.
+
+Dexorange also needs a second look: the syrup is 200 ml, the paediatric syrup is 60 ml and the capsules come 30 to a pack. Glyciphage 500 is a pack of 20 tablets, while Glyciphage SR 500 and the G 1 and G 2 versions are in tens. Among the liquids, Sorbiline syrup is listed in two sizes, 100 ml and 200 ml, and Grilinctus BM is there both as syrup and as tablets. For the skin shelf, look at Melanocyl, Surfaz and Topifort, which come as creams, solutions, an ointment or a powder.
+
+We supply the Franco range on request. Put the items and quantities in an order list, share it by WhatsApp, and wait for us to confirm what can be arranged. You can also bring the list to our Fateh Tower shop in Bhilwara any day from Monday to Saturday.

@@ -1,0 +1,5 @@
+Decdan accounts for a good part of the Wockhardt page, and it comes in three forms. There is a 2 ml injection, a 0.5 mg tablet in a strip of 10, and Decdan Lite cream in 15 g. Decdan B is different from plain Decdan and has its own 1 ml injection and its own tablet. When you order the injection, mention both the letter B, if needed, and the ml size. That is enough to separate the two.
+
+Wokderm+ is the other cream in the list, also in a 15 g pack. Woktyon and Spasmofirst are tablets, both in strips of 10. With so few products, this page is mainly a quick reference for a chemist or clinic that wants to confirm a pack before sending an order.
+
+Prices in the table are MRP. To see our trade rate and the stock position of the day, please log in as a retailer. Some Wockhardt items are arranged only on request, so if a product shows no stock, you can still add it to your order list and ask us on WhatsApp. Our shop is in Nagori Garden, Bhilwara. Outside the city, we supply stores in Udaipur and Kota, among other places in Rajasthan.

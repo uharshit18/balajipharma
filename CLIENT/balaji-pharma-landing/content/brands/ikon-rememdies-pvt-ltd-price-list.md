@@ -1,0 +1,5 @@
+Ikon Remedies has a short page here, with both injection vials and strips. It can be useful to a hospital pharmacy as well as a retail counter. The vials are Enoxidon 40 mg, Enoxidon 60 mg and Tavera 4.5 g, and each is listed as a single vial. When you order Enoxidon, please write the strength clearly, because the two entries differ only in that number.
+
+On the tablet and capsule side, the usual pack is 10. This covers names such as Aclozest MR, Pantiac L, Doxyzone LB, Predzen 8 and Zincomax. Vertag has two entries, Vertag 16 and Vertag CR 24. Two items have smaller packs: Itradec 200 comes as 4 capsules and Iverzide 12 as a single tablet. For a quantity of ten tablets of Iverzide, you would therefore order ten packs and not one. The page also lists Cyprozide syrup in a 200 ml bottle and Orthomol gel in 15 g.
+
+We bring in Ikon products on request. Check the pack and MRP in the table, prepare one order list with the products and quantities, and send it to us on WhatsApp. After login, retailers can see our trade rate for these items. Deliveries from our Bhilwara shop also go to other cities, including Udaipur and Jodhpur.

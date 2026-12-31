@@ -1,0 +1,5 @@
+Nabarun Life Sciences has something for almost every shelf: strips of tablets, bottles of syrup, dry syrups, capsules, drops, a cream and a good number of vials. Most names begin with Nabi, so it is easy to pick the wrong line when you are in a hurry.
+
+Nabitax needs the most care. Its vials start at 250 mg and go up through 500 mg to 1 g, and Nabitax-S is a separate set of vials in 375 mg, 750 mg and 1.5 g. Nabitax-O 200 is not a vial at all but a strip of 10 tablets. Nabiclav 625 is packed in sixes, and its dry syrup is 30 ml. Nabifer-XT can be ordered as tablets, as a 50 ml syrup or as drops. In the Qmol group there is a plain 60 ml suspension, and two syrups of the same size called Qmol-Cold and Qmol-MF.
+
+These products are not regular shelf stock with us; they are supplied on request. A clinic that needs vials, or a medical store that needs strips and syrups, can use this page to note the exact name and pack before asking. We are a licensed wholesaler (Form 20B and 21B) and supply Bhilwara, Ajmer, Kota and other cities of Rajasthan.

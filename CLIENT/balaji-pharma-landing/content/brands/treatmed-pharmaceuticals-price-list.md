@@ -1,0 +1,5 @@
+Dumed is the one name on the Treatmed Pharmaceuticals page that comes in two forms. There is a 30 g ointment and a strip of 10 tablets, so "Dumed" alone on an order will always bring a question back from us.
+
+The other products are easier to order because each has a single entry. Healmed, Dezatreat, Mednergy and Painfix ASP are tablets in strips of 10. Check the pack column all the same, because one tablet on the list has 15 in a strip, and that matters when you compare its MRP with the others. Esogerd is the capsule on the list, again in 10s. Bactimup is a small 10 g pack.
+
+You can go through the full page quickly and pick a few strips to add to a bigger order. There is no need to send a separate message for this company. Put the items in the same order list as your other brands and share it with us on WhatsApp. Because stock moves every day, retailers should log in to see the present quantity and trade rate. Balaji Pharma is a licensed wholesaler in Bhilwara, and medical stores in Udaipur and Jodhpur can also order from us.

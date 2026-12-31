@@ -181,8 +181,8 @@ const CommandSearch: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                         ref={inputRef}
                         type="search"
                         aria-describedby="cmd-count"
-                        aria-label="Search medicines, brands or compositions"
-                        placeholder="Search medicines, brands or salts…"
+                        aria-label="Search medicines or brands"
+                        placeholder="Search medicines or brands…"
                         value={query}
                         onChange={(e) => setQuery(e.target.value)}
                         className="flex-1 h-14 px-1 text-base text-ink placeholder:text-slate-500 bg-transparent rounded-control [outline-offset:-2px]"
@@ -211,7 +211,7 @@ const CommandSearch: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                     </button>
                                 );
                             })}
-                            <p className="px-3 pt-4 text-sm text-muted">Type at least 2 letters: a medicine (Dolo 650), a brand (Glenmark) or a salt (paracetamol).</p>
+                            <p className="px-3 pt-4 text-sm text-muted">Type at least 2 letters: a medicine (Dolo 650) or a brand (Glenmark).</p>
                         </>
                     ) : failed ? (
                         <p className="p-6 text-center text-sm text-danger">Search is unavailable right now. Please try again.</p>

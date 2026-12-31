@@ -36,11 +36,10 @@ const seoFor = (name: string, products: SearchProduct[]) => {
 };
 
 export function brandViewFromFile(file: BrandFile): BrandView {
-    const products: SearchProduct[] = file.products.map(([code, name, pack, mrp, composition]) => ({
+    const products: SearchProduct[] = file.products.map(([code, name, pack, mrp]) => ({
         productName: name,
         packing: pack,
         mrp: mrp ? String(mrp) : '',
-        composition,
         productCode: code,
         saleRate: '',
         division: file.name,

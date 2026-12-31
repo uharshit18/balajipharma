@@ -29,11 +29,10 @@ const BrandCard: React.FC<{ brand: ShowcaseBrand; hidden?: boolean }> = ({ brand
 );
 
 export const BrandShowcase: React.FC = () => {
-  // ... brands array ...
+  // Ethical brands only: the owner does not promote generic companies (site.config.json hideRatesFor).
   const allBrands: ShowcaseBrand[] = [
     // Original Brands
     { name: "Sun Pharma", slug: "sun-pharmaceutical-price-list", logo: "/brands/sun_pharmaceutical.png" },
-    { name: "Dr. Reddy’s", slug: "dr-reddy-price-list", logo: "/brands/dr_reddy.png" },
     { name: "Cipla", slug: "cipla-price-list", logo: "/brands/cipla.png" },
     { name: "Mankind", slug: "mankind-price-list", logo: "/brands/mankind_pharma.png" },
     { name: "Zydus", slug: "zydus-cadila-healthcare-price-list", logo: "/brands/zydus_cadila_healthcare.png" },
@@ -49,7 +48,6 @@ export const BrandShowcase: React.FC = () => {
     { name: "Kepler Healthcare", slug: "kepler-price-list", logo: "/brands/kepler_pharma.png" },
     { name: "Svizera", slug: "svizera-price-list", logo: "/brands/svizera_healthcare.jpg" },
     { name: "Blue Cross", slug: "blucross-price-list", logo: "/brands/blucross_pharma.jpg" },
-    { name: "Healing Pharma", slug: "healing-pharma-india-ltd-price-list", logo: "/brands/healing_pharma_india_ltd.png" },
     { name: "Cachet Pharma", slug: "cachet-price-list", logo: "/brands/cachet_pharmaceuticals.png" },
     { name: "Unimarck Pharma", slug: "unimarck-price-list", logo: "/brands/unimarck_pharma.png" },
     { name: "Indchemie Health", slug: "indchemie-price-list", logo: "/brands/indchemie.jpg" },

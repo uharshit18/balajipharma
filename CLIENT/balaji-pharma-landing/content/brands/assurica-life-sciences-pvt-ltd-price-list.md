@@ -1,0 +1,5 @@
+Tablets, capsules and suspensions are what you will find under Assurica Life Sciences. The liquids to note are Strawcal suspension and Mintpine Orange suspension. Mintpine MF is a separate entry, so mention "Orange" or "MF" when you ask for Mintpine.
+
+The strips are less uniform than they look. Citra Daily and Assurfol are tablets in tens, but Clinswift has 7 tablets, Ricaceff CV 625 has 6, Fentaget has 5 and Endoprime-Q has just 2. If you order by strip, those numbers change how many you need. Assurfol-D is a capsule and plain Assurfol is a tablet, which is another easy mistake. Irosure is also a capsule, in a pack of 10.
+
+This is a small range, and some of it is supplied on request. Log in to see the current stock and trade rate, or simply ask us about the names you do not see in stock. To order, add each product to the order list with its quantity and send the list to us on WhatsApp. Balaji Pharma is a licensed medicine wholesaler, holding Form 20B and 21B, and supplies retail chemists in Bhilwara, Kota, Ajmer and Jaipur.

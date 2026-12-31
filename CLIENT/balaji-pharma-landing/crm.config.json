@@ -18,6 +18,11 @@
     "stockCode": "ProductCode",
     "stockQty": "TotalStock"
   },
+  "hideProducts": {
+    "_note": "Non-medicine items kept off the website: any product whose name holds one of these words, or is exactly one of these names. Names under 3 letters (test entries) are hidden too.",
+    "words": ["GIFT", "PROM TOR", "PROM TORR", "PROM TORG", "BED SHEET", "BEDSHEET", "TOWEL", "BLANKET", "CHOPPER", "CHOPER", "JUICER", "BLENDER", "KETTLE", "COOKER", "TOASTER", "HAIRDRYER", "DINNER SET", "BOWL SET", "KITCHEN SET", "STORAGE SET", "FLASK SET", "LUNCH BOX", "WATER BOTTLE", "COPPER BOTTLE", "STOOL", "UMBRELLA", "WALLET", "HANDBAG", "DUFFLE", "SCHOLL BAG", "CANVAS BAG", "SMART WATCH", "EARBUDS", "AIRPODS", "SPEAKER", "TROLLY", "RICE", "MASALA", "ALMONDS", "RAINSUIT", "RAIN COAT", "PERFUME", "PHENYLE", "CHARGING CABLE", "SUNGLASS", "TOOTHBRUSH", "COLGATE", "COLGET"],
+    "names": ["BAGPACL AMERICAN HEALING", "BOTTLE TEA CANDY", "FOLDING CHATAI", "FOLDING STUL", "GLASS 6 PIECE SET", "JUG 2.1", "STAND HEALING CLOTH", "STOLE HEALING", "STUDY TABLE", "TOOTH PEST", "TOWER FAN", "TOY CAR", "CONTAINER SET OF 5", "IRON JAIPAN", "JAKET", "LEATHER BELT", "NAYASA CANE 5L", "PACKING CLIP", "PATI ROLL 5KG", "PEN SET", "REALME C25S", "REEM ALL70GSM", "SHOLAPURI CHORSA", "SHOWER PICKLEY", "STRIP PAKING", "T-BULB", "TEA", "TEA HEALING DUO", "UMBRELA", "SMYLE CANDY JAR", "FJJGHJGH"]
+  },
   "excludeCompanies": [
     "GIFT",
     "II7I",

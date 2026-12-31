@@ -1,0 +1,5 @@
+Combiflam, Avil, Lasix, Buscogast, Dulcoflax and Soframycin are the six names on our Sanofi India page. Four of them are listed in two forms or sizes, and that is where an order can go wrong. Combiflam is a strip of 15 tablets and also a 60 ml syrup. Avil is entered as a 2 ml ampoule and as a 10 ml pack marked RC. Lasix has a 40 mg tablet and an injection. Buscogast has a tablet in 10 and a 1 ml ampoule.
+
+The remaining two are simpler. Dulcoflax is a strip of 10 tablets, and Soframycin skin is 30 g. A medical store may need only the strips and the skin product, while a nursing home or hospital may be looking for the ampoules. Both can use the same page to note the correct form and pack.
+
+Use this page as a reference only. The products are from our earlier Sanofi list, so contact us to ask about availability and rate before you promise anything to a buyer. A WhatsApp message with the product name, form and number of packs is enough for us to check. We are medicine wholesalers in Nagori Garden, Bhilwara, and we also supply retailers in Ajmer, Jaipur and other cities of Rajasthan.

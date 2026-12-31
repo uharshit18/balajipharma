@@ -6,7 +6,7 @@ import { SITE, factText } from '../config/site';
 // Three steps from "what do I need?" to "order sent".
 export const HowItWorks: React.FC = () => {
     const steps = [
-        { icon: Search, title: 'Search', text: `Find medicines by name, brand or salt across ${factText(SITE.counts.products, 'product count')} products.` },
+        { icon: Search, title: 'Search', text: `Find medicines by name or brand across ${factText(SITE.counts.products, 'product count')} products.` },
         { icon: ClipboardList, title: 'Add to your order list', text: 'Set quantities as you browse. The list stays on this phone or computer until you send it.' },
         { icon: Send, title: 'Send on WhatsApp', text: 'Add your shop name and drug licence number and send. We confirm availability and dispatch.' },
     ];

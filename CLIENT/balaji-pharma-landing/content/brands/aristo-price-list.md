@@ -1,4 +1,4 @@
-Monocef takes up more lines than any other name on this Aristo page. The injection, which contains ceftriaxone, is listed in single vials from 125 up to 2 gm, and Monocef O follows with tablets, syrups and drops. Mikacin vials in 100, 250 and 500, Megapen and Maxicef add to the injection part of the list, which hospitals and clinics may want to check first.
+Monocef takes up more lines than any other name on this Aristo page. The injection is listed in single vials from 125 up to 2 gm, and Monocef O follows with tablets, syrups and drops. Mikacin vials in 100, 250 and 500, Megapen and Maxicef add to the injection part of the list, which hospitals and clinics may want to check first.
 
 For the medical store counter there are many tablets and syrups. Flexon is listed as a strip of 10 tablets, as Flexon MR and as a 60 ml syrup. Telvas starts with plain 20 and 40 tablets and goes on to combinations such as Telvas AM, Telvas H and Telvas Beta 25. Hopecard capsules have four strengths, Aristozyme syrup is a 200 ml bottle, and Smuth Cream is a 30 g pack.
 

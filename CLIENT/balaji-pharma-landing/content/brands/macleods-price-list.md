@@ -1,0 +1,5 @@
+Omnacortil and Thyrox are the two names with the most strengths on our Macleods Pharma page. Omnacortil runs from 5 mg through 10, 20 and 30 up to 40 mg, and there are also Omnacortil drops and a suspension, both in 5 ml packs.
+
+Thyrox needs more care because the pack changes too. Thyrox 12.5, 75, 100 and 150 are listed in packs of 100, but Thyrox 50 is shown as a pack of 30. Macbery is the main syrup name. Macbery, Macbery DX, Macbery XT and Macbery-LS are 100 ml bottles, while Macbery Junior and Macbery PD are 60 ml. Polyclav 625 is a pack of 6 tablets, not 10. Amlovas 2.5, Amlovas-5, Amlovas-AT and Montemac-L are regular strips of 10. Panderm++ is the one cream on the page.
+
+These products are from our earlier list. Packs may have changed since then, so please contact us for availability and the current rate before you confirm anything to your customer. A WhatsApp message with the product name, strength and number of strips is enough for us to check. You can also ask at our shop in Nagori Garden, Bhilwara, on any working day, Monday to Saturday.

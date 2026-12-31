@@ -1,0 +1,5 @@
+Tocshot is written in five ways on the Kenmed page: Tocshot capsules, Tocshot LC, Tocshot MG, Tocshot NP and Tocshot Plus. Each one is a pack of 10, which means the pack size will not help you find a mistake. Only the letters at the end will. Keep the old strip or a photo of it beside you when you make a repeat order.
+
+K-Joint needs the same attention, with a plain tablet, K-Joint DN and K-Joint HD. Tocfem is listed as a regular capsule and as Tocfem 1000. Kenfol is a capsule, but Kenfol Max is a tablet. Candycal and Candycal K2 are also two separate tablets. Livken and Ligaflex are simpler, as each has only one entry.
+
+There are no syrups, creams or injections named in this list. It is a compact set of tablets and capsules that you can read from top to bottom in a minute. MRP is printed next to each pack where we have it, and you can ask us for any item that has no MRP. Stock changes daily, so log in as a retailer to check it along with the trade rate. If you prefer to talk in person, our shop is at Fateh Tower in Nagori Garden, Bhilwara.

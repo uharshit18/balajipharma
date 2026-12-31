@@ -224,7 +224,7 @@ test('Ctrl+K opens the medicine search', async ({ page }) => {
     await page.keyboard.press('Control+k');
     const dialog = page.getByRole('dialog', { name: 'Search medicines and brands' });
     await expect(dialog).toBeVisible();
-    await dialog.getByLabel('Search medicines, brands or compositions').fill('glenmark');
+    await dialog.getByLabel('Search medicines or brands').fill('glenmark');
     await expect(dialog.getByRole('button', { name: /Glenmark/ }).first()).toBeVisible({ timeout: 15_000 });
     await page.keyboard.press('Escape');
     await expect(dialog).toHaveCount(0);
@@ -260,8 +260,8 @@ test('logged in, a brand price list still fits the phone width', async ({ page }
 // Owner's rule (25 Dec 2026): every search shows MRP, trade rate and stock to logged-in retailers;
 // brands in hideRatesFor show MRP and stock only. Logged out: MRP only.
 test('both searches show MRP, rate and stock, and no rate for the hidden brands', async ({ page }) => {
-    const docs = JSON.parse(fs.readFileSync('dist/data/search-docs.json', 'utf8')) as { groups: [string, string][]; products: [number, string, string, number, string, string][] };
-    const pick = (slug: string) => docs.products.find((p) => docs.groups[p[0]][0] === slug && p[3] > 0 && p[5] && p[1].length > 6)![1];
+    const docs = JSON.parse(fs.readFileSync('dist/data/search-docs.json', 'utf8')) as { groups: [string, string][]; products: [number, string, string, number, string][] };
+    const pick = (slug: string) => docs.products.find((p) => docs.groups[p[0]][0] === slug && p[3] > 0 && p[4] && p[1].length > 6)![1];
     const cases = [{ slug: 'glenmark-price-list', rate: true }, ...site.hideRatesFor.map((slug) => ({ slug, rate: false }))].map((c) => ({ ...c, name: pick(c.slug), brand: docs.groups.find((g) => g[0] === c.slug)![1] }));
     const check = async (loggedIn: boolean) => {
         await page.goto('/wholesale-medicines-rajasthan');
@@ -269,7 +269,7 @@ test('both searches show MRP, rate and stock, and no rate for the hidden brands'
         for (const where of ['page', 'pop-up']) {
             if (where === 'pop-up') await page.getByRole('button', { name: /search/i }).filter({ visible: true }).first().click();
             const dialog = page.getByRole('dialog', { name: 'Search medicines and brands' });
-            const box = where === 'page' ? page.getByLabel('Search brands, products or compositions') : dialog.getByLabel('Search medicines, brands or compositions');
+            const box = where === 'page' ? page.getByLabel('Search brands or products') : dialog.getByLabel('Search medicines or brands');
             for (const c of cases) {
                 await box.fill(c.name);
                 const rows = where === 'page' ? page.locator('main li') : dialog.locator('[id^="cmd-product-"]');

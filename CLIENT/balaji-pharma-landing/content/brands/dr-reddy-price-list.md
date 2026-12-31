@@ -1,5 +1,0 @@
-Telmista 20 mg, 40 mg and 80 mg all come in packs of 15 tablets, so the strength is the only thing that separates them on a shelf or on an order slip. Many Dr Reddy lines work this way, and this page lets you confirm the exact one before you send an order.
-
-Form is the next check. Atarax is listed as 10 mg and 25 mg tablets, 15 ml drops and 100 ml syrup. Nise D comes as a 30 g gel and as a spray in 35 g and 55 g. Zedex syrup and Zedex SF are both 100 ml bottles, and there are Zedex lozenges in ginger and orange. Rebalanz ORS is listed in apple and orange, and also as a 21 g powder. Omez has several versions too, among them Omez-20 capsules and the 200 ml Omez Lax L syrup, so please read the full name.
-
-Over 150 products are here, including the Dr Reddy generic division and the UCB India list, which we keep together on one page. Pack and MRP are open to everyone. Stock is visible once you log in, and for this company we give the rate when you ask for it. Send your quantities on WhatsApp or visit us at Fateh Tower, Nagori Garden, Bhilwara.

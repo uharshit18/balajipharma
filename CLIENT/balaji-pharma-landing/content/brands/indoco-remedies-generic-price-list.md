@@ -1,5 +1,0 @@
-Clavunom, Flucogold and Formochek are good examples of how the Indoco generic list is arranged, with each strength as its own entry. Clavunom is listed as 375 and 625 tablets and as a 30 ml dry syrup. Flucogold comes as 150, 200 and 400, with only a single tablet in the 400 pack, so check the count before you enter a quantity. Formochek 200 and 400 capsules are in packs of 30.
-
-Tablets make up much of the rest. Farochek 300 ER is a strip of 6, while Montularg LC, Ceporock CV and Sevelatum 800 are strips of 10. Among liquids, there is Cremacheck Plus syrup in a 225 ml bottle, Bidical D3 syrup in 200 ml and Tussol DX syrup in 100 ml.
-
-Our other Indoco Remedies page is separate from this one. If you do not see a product here, search that page too. One point about prices: the MRP and pack are printed on the page, and logged-in retailers can view live stock, but the rate for this generic range is not displayed. Ask us for it with your list, and we will reply with the rate for the items you need. Hospitals, clinics and medical stores in Udaipur, Jaipur and other parts of Rajasthan can enquire in the same way as shops in Bhilwara.

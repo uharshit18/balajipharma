@@ -1,0 +1,5 @@
+Many names on the Merion Pharma page begin with "Meri", so they look alike at first glance. Merizithro, Meriflox, Merihist, Meriliv and Merivit are five separate lines, and it helps to write the full name and strength when you order.
+
+Tablets and syrups make up most of this list of over 100 products, which we bill under Merion Care. Pack counts change with strength in some places. Merizithro 250 is a pack of 6 tablets, while Merizithro 500 is a pack of 3. Meriflox tablets come as 100 and 200, and there is a 30 ml Meriflox dry syrup as well. Inflameri has the most versions, with plain, MR, SP, TH and XL tablets. Zymeri is sold as 30 ml drops and as a 200 ml syrup. For the skin counter you will find Dano lotion of 60 ml and Nacser gel of 30 g.
+
+This range is supplied on request, so please tell us what you need before you promise it to a customer. The table gives the pack and MRP. If the MRP is blank, ask us and we will check. The trade rate shows once a retailer has logged in. We have been working from Bhilwara since 2008 and also supply Ajmer, Udaipur and Kota.

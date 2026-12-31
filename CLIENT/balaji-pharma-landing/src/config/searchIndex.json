@@ -1,9 +1,8 @@
 {
-  "_readme": "MiniSearch settings for the site search (src/utils/catalogSearch.ts). Documents come from /data/search-docs.json built by scripts/build-data-files.mjs: n = name, b = brand/company, c = composition.",
+  "_readme": "MiniSearch settings for the site search (src/utils/catalogSearch.ts). Documents come from /data/search-docs.json built by scripts/build-data-files.mjs: n = name, b = brand/company.",
   "idField": "id",
   "fields": [
     "n",
-    "b",
-    "c"
+    "b"
   ]
 }

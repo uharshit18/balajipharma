@@ -1,5 +1,0 @@
-Topcef, which contains cefixime, takes up a good part of the Torrent Generic Division page. You can pick Topcef 50DT, 100DT or 200DT tablets in 10s, 30 ml syrups in the 50DS and 100DS strengths, or the combinations Topcef O 200MG and Topcef Clav 200. Uvacef, with cefpodoxime, is arranged in the same manner: 100DT and 200 tablets, plus 30 ml syrups in the 50 and 100 strengths.
-
-Nearly everything here is billed under one Torrent division, the generic one, with tablets first in number and syrups next. Check the pack before ordering Torthrocin, because the 250 tablet comes in 6s and the 500 in 5s. Unienzyme is kept as a 200 ml syrup and a 15 ml drop, and Moxif eye drop is 10 ml. Etoxib is listed in 60, 90 and 120 MG tablets. Shelcal-500 in 15s and Topcid-40 in 14s can be ordered on request.
-
-The page is useful for comparing strengths and MRP before you call. Stock is visible once you log in, but the rate for this division is given only on request. Send us your list on WhatsApp and ask for the rates together. Besides Bhilwara, we supply stores in Udaipur, Jodhpur and Ajmer.

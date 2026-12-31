@@ -1,0 +1,5 @@
+Hemoid is the one name on the Alfa Biomed page that you must order by form. It is listed as a tablet in a pack of 10 and as a cream in a 30 g pack, so "Hemoid, 10" is not clear enough. Please write "tablet" or "cream" with the quantity.
+
+The other names are mostly single tablets with no strengths to compare. Alfaova, Hepatoshine, Ligalfa, LCMC, Oamove and Palmiheal each have one entry, and each is a strip of 10. This makes the list quick to use. Find the name, check the MRP, and enter the number of strips. Do take care with Alfaova and Ligalfa if you are reading from a handwritten note, because both names contain "alfa" and a partial search will show them together.
+
+Alfa Biomed International has a small list with us, about ten products, so a retailer may need only two or three strips at a time. You can add those to a larger order with other companies' medicines instead of sending a separate message. Live stock and trade rate are visible to retailers after login, and stock changes from day to day. Balaji Pharma has supplied medical stores from Bhilwara since 2008, and our supply area includes Ajmer and Jodhpur.

@@ -1,0 +1,5 @@
+Chymera is the main name on the Willcare Life Sciences page. It appears as Chymera tablets, Chymera BR tablets, Chymera XL injection, a 30 g Chymera gel and Chymera 4X gel. The two gels are separate products, so write "4X" on the order if that is the one you need.
+
+Neurobid is the second name with more than one form: capsules in a pack of 10, an injection, and Neurobid D, also in 10. After these two, the list becomes simple. Cefquin, Clavexil, Febexure, Flexor C and Tendoplus are tablets in strips of 10, each with a single entry. Livowill is a suspension.
+
+Use the table to check the pack and MRP before you reorder. Most of the range is brought in on request, so please ask us early and not on the day you need the goods. A retailer login shows which items are in stock on that day, together with the trade rate. For anything else, add the product to the order list and send us the list on WhatsApp. We are a licensed medicine wholesaler, with Form 20B and 21B, and we supply Bhilwara as well as cities such as Kota and Jaipur.

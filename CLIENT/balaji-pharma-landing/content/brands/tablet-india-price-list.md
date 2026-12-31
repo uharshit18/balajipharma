@@ -1,0 +1,5 @@
+Astymin is the largest name on the Tablets India page, and it has several entries that are not interchangeable on an order. Astymin C is listed as drops of 15 ml. Astymin Forte and Astymin M Forte are capsules. Astymin 3 is an injection in two sizes, 20 ml and 200 ml, so a clinic or hospital should always write the volume next to the name.
+
+Ecoviva and Sarcoviva make up the next group. Ecoviva is listed as 10 ml drops and as a dry syrup of 10 g. Sarcoviva tablets are in strips of 10, while Sarcoviva Plus is a sachet, sold in a pack of 10 sachets. Because the names end in the same way, check the first half before you add either one. The page also has Bifilac capsules in 10 and Astyfer XT tablets in 15, which we supply on request.
+
+So this is a short list, but it includes capsules, tablets, drops, sachets and injections. If the pack of a capsule is not clear to you from the table, ask us before you fix the quantity. Retailers can log in to view live stock and the trade rate. Our shop is at Fateh Tower in Bhilwara, and we also supply medical stores in Jodhpur and Udaipur.

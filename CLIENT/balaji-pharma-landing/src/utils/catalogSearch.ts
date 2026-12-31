@@ -3,7 +3,7 @@ import options from '../config/searchIndex.json';
 import type { SearchProduct } from '../types';
 import { fetchJson } from './load';
 
-// Typo-tolerant search over brands, products and compositions (MiniSearch).
+// Typo-tolerant search over brands and products (MiniSearch).
 // Nothing loads until the first search box focus: then /data/search-docs.json (~100 KB gzipped)
 // is fetched and the index is built in small chunks so the page stays responsive.
 
@@ -11,14 +11,13 @@ interface SearchDocsFile {
     brandCount: number;
     /** [slug, name]: brands first (with a page), then companies without a page (slug "") */
     groups: [string, string][];
-    /** [groupIndex, name, pack, mrp, composition, code] */
-    products: [number, string, string, number, string, string][];
+    /** [groupIndex, name, pack, mrp, code] */
+    products: [number, string, string, number, string][];
 }
 interface Doc {
     id: number;
     n: string;
     b: string;
-    c: string;
 }
 
 export interface BrandHit {
@@ -41,11 +40,11 @@ export function loadSearchIndex() {
             const mini = new MiniSearch<Doc>({
                 idField: options.idField,
                 fields: options.fields,
-                searchOptions: { boost: { n: 3, b: 2, c: 1 }, prefix: true, fuzzy: 0.2 },
+                searchOptions: { boost: { n: 3, b: 2 }, prefix: true, fuzzy: 0.2 },
             });
-            const docs: Doc[] = data.products.map(([g, name, , , composition], id) => ({ id, n: name, b: data.groups[g][1], c: composition }));
+            const docs: Doc[] = data.products.map(([g, name], id) => ({ id, n: name, b: data.groups[g][1] }));
             // Brand documents get ids after the products.
-            for (let g = 0; g < data.brandCount; g++) docs.push({ id: data.products.length + g, n: data.groups[g][1], b: data.groups[g][1], c: '' });
+            for (let g = 0; g < data.brandCount; g++) docs.push({ id: data.products.length + g, n: data.groups[g][1], b: data.groups[g][1] });
             await mini.addAllAsync(docs, { chunkSize: 400 });
             return { mini, data };
         })().catch((err) => {
@@ -69,13 +68,12 @@ export async function searchCatalog(query: string, limit = 60): Promise<CatalogR
             const [slug, name] = data.groups[id - data.products.length];
             if (brands.length < 20) brands.push({ slug, name });
         } else if (products.length < limit) {
-            const [g, name, pack, mrp, composition, code] = data.products[id];
+            const [g, name, pack, mrp, code] = data.products[id];
             const [slug, brand] = data.groups[g];
             products.push({
                 productName: name,
                 packing: pack,
                 mrp: mrp ? String(mrp) : '',
-                composition,
                 productCode: code,
                 saleRate: '',
                 division: brand,

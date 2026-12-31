@@ -1,0 +1,5 @@
+Arinna Lifesciences Pvt Ltd products are nearly all packed in 10s on this page, which makes counting easy. Read the strength closely, and also any letters that follow the name.
+
+Paroxta is listed as 12.5 mg and 25 mg. Taloprex 10 mg has two companions, Taloprex LS and Taloprex Plus, and these are different products, not different packs. Migiplex comes in 5 mg and 10 mg. Voxinix is a 50 mg tablet, but the 100 mg version is Voxinix CR, so please write "CR" when you want that one. Samion is another pair to separate: Samion D3 is a tablet and Samion OD is a capsule. The page also has Fortinerv capsules and Valrope Chrono 200 tablets.
+
+It is a short, focused list, mostly useful to medical stores that already receive prescriptions for these names. We supply this range on request. Search the page, add the strips you need to your order list, and we will reply on WhatsApp after checking. A registered retailer can log in to view the trade rate next to the MRP. Balaji Pharma is a wholesaler in Bhilwara, and stores in Jaipur and Jodhpur can order from us as well.

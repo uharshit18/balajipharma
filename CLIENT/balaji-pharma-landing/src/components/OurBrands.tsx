@@ -97,7 +97,7 @@ const OurBrands: React.FC = () => {
                     </h1>
                     {!isSearch && (
                         <p className="text-base md:text-lg text-slate-300 mb-7 leading-relaxed">
-                            {factText(SITE.counts.brands, 'brand count')} pharmaceutical companies. Search brands, medicines or salts; logged-in retailers also see trade rates and live stock.
+                            {factText(SITE.counts.brands, 'brand count')} pharmaceutical companies. Search brands or medicines; logged-in retailers also see trade rates and live stock.
                         </p>
                     )}
                     <form role="search" onSubmit={(e) => { e.preventDefault(); resultsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} className="relative">
@@ -105,9 +105,9 @@ const OurBrands: React.FC = () => {
                             <Search className="ml-3 text-slate-500 w-5 h-5 shrink-0" aria-hidden="true" />
                             <input
                                 type="search"
-                                aria-label="Search brands, products or compositions"
+                                aria-label="Search brands or products"
                                 className="flex-1 min-w-0 h-12 px-3 text-base text-ink placeholder:text-slate-500 bg-transparent outline-none focus-visible:outline-none"
-                                placeholder="Glenmark, Dolo 650 or paracetamol"
+                                placeholder="Glenmark, Meftal or Dolo 650"
                                 value={searchQuery}
                                 onFocus={() => { loadSearchIndex().catch(() => {}); }}
                                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -175,7 +175,6 @@ const OurBrands: React.FC = () => {
                                                     <span className="shrink-0 text-xs font-semibold text-muted">{product.brandName}</span>
                                                 )}
                                             </div>
-                                            {product.composition && <p className="text-xs text-muted mb-2 line-clamp-2">{product.composition}</p>}
                                             <div className="mt-auto pt-2"><TradeInfo product={product} stockLoaded={stockLoaded} /></div>
                                             <div className="pt-3 flex items-center gap-3">
                                                 <span className="inline-flex items-center gap-1 text-sm text-muted">

@@ -27,7 +27,6 @@ export interface FooterLink {
 /** A product as the UI and cart use it. saleRate/stock come from the private /api/stock feed. */
 export interface SearchProduct {
   productName: string;
-  composition: string;
   packing: string;
   mrp: string;
   saleRate: string;
@@ -57,8 +56,8 @@ export interface BrandFile {
   legacy?: boolean;
   /** Trade rate kept off the website (site.config.json hideRatesFor) */
   hideRates?: boolean;
-  /** [code, name, pack, mrp (0 = none), composition] */
-  products: [string, string, string, number, string][];
+  /** [code, name, pack, mrp (0 = none)] */
+  products: [string, string, string, number][];
   /** Owner-written copy about this brand (content/brands/<slug>.md), one string per paragraph */
   about?: string[];
 }

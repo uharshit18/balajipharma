@@ -1,0 +1,5 @@
+Silocare-8 and Silocare-D8 differ by a single letter on our Demorbus India Pvt Ltd page. They are separate lines, and so are Tamace-0.4 and Tamace-D. When you order, please copy the name exactly as it is printed on the prescription or the old strip.
+
+This is a small list, and nearly all of it is in packs of 10. There are two packs to remember. Alfucare-10 is a pack of 15, and L-Fixin 500 is a pack of 5. Dutros 0.5, Drobus-A and Bethcol follow the usual count of 10. Panbus-DSR and Rabibus-DSR share the same ending, so the first half of the name matters there.
+
+We do not keep this range ready as a regular item; it is supplied on request. The simplest way is to add the strips you want to the order list and send that to us on WhatsApp. We then check and reply with the items that can be arranged. You can compare pack and MRP on the page without an account, while the trade rate is for logged-in retailers. If you prefer to speak in person, come to B-6, Fateh Tower, Nagori Garden, Bhilwara, on any day from Monday to Saturday.

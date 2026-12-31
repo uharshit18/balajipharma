@@ -1,0 +1,5 @@
+Knoll Pharmaceuticals is a small page, but packs of 6, 10, 15, 20 and 100 all appear on it. For this brand, quantity mistakes are easier to make than name mistakes.
+
+Take Brufen first. Brufen 400 is a strip of 15, Brufen 600 is a strip of 10, and Brufen P is a strip of 20. Brufen Rapid 200 is again 10 tablets, and Brufen Power Spray is a 20 g pack. Thyronorm is simpler, since the 25, 50 and 100 strengths are all shown in packs of 100 tablets. Novonorm in 0.5, 1 and 2 mg comes as 15 tablets each time. Arinach-AH has only 6 tablets in a pack, while Obimet and Surbex T have 10.
+
+You can use the page to compare pack and MRP before writing an order. Tell us the number of tablets as well as the number of packs, especially for Brufen and Thyronorm, and there will be no confusion at billing. All Knoll items here are supplied on request, and any product without an MRP can be asked for in the same way. The trade rate appears for retailers who sign in. We are a licensed wholesaler, with drug licences on Form 20B and 21B, serving Bhilwara and nearby cities such as Ajmer.

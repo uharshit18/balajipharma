@@ -1,0 +1,5 @@
+Afen-P, Afen-MR and Afen-SP sit together at the top of our Sunwin Healthcare Pvt Ltd page, and they show how this brand is arranged. One name is followed by two or three letters, and those letters decide which tablet you receive.
+
+Suncox works in a similar way, with Suncox-90, Suncox-120 and Suncox-PG. Topzin has an AM and an M version. Topfin-M is spelt almost like Topzin-M but is a separate product, so a handwritten order should be very clear here. Claright-250 and Tripsun-DS are other tablets on the page. Only a couple of capsules are listed, one of them being Surab-DSR. Strips of 10 are the normal pack, and Afen-P is marked as an Alu-Alu strip.
+
+You can read the whole list in a minute and use it to plan a small mixed order of tablets. Stock changes daily, so log in to see what is available today along with your trade rate. Epiclav-625 and Levogain-OZ are normally arranged on request, so please give us some notice for them. Once your list is ready, send it by WhatsApp or bring it to Fateh Tower in Nagori Garden, Bhilwara. We are open from Monday to Saturday.

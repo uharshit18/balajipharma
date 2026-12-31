@@ -1,0 +1,5 @@
+Ossopan has more entries than any other name on the TTK Pharma page. Plain Ossopan tablets are a pack of 30, while Ossopan 500, Ossopan 1000 and Ossopan Forte are strips of 10. There are also Ossopan Alfa capsules and Ossopan D syrup in 200 ml. Two similar names, Ossofez and Ossogems, are separate products, so read the whole word before you copy it.
+
+Nurobest and Tefroliv follow the same pattern on a smaller scale. Nurobest is listed as capsules, as OD and XL capsules, and as a 1 ml injection. Tefroliv tablets are packed in 30 and Tefroliv Forte tablets in 20, and both have a 200 ml syrup. Other liquids on the page are Oricitral syrup in 100 ml and Utronorm syrup in 200 ml. Lactare is available to order as capsules of 15 or as granules.
+
+This is a request range for us: we arrange TTK products after a chemist asks for them. Send the names and quantities together, and we will reply about supply. The table gives the pack and MRP of the listed items, and a retailer login adds the trade rate. You can also ask at our Bhilwara shop between 10 am and 8 pm, from Monday to Saturday.

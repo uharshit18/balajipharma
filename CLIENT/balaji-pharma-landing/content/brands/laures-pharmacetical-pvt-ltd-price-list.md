@@ -1,0 +1,5 @@
+Creslaur, Laurtel, Rozmet, Toroz and Etilaur are the names you will meet most often on the Laures page. Each is a small family with several versions, so the ending of the name tells you what you are ordering. Creslaur 10 and Creslaur 20 sit beside Creslaur Gold 10, Creslaur F 10 and Creslaur A 75. Rozmet runs through G1, G1 Forte, G2 and G2 Forte. The Laurtel range has H, AM, AMH and Beta 25, and a few of its entries are spelt Lauratel, so try both spellings in the search box.
+
+Almost everything comes as a strip of 10. The exceptions are worth remembering: Dilnit 2.6 is a pack of 30, Nicoroz 5 is 20, Caldico is 15, Itroderm is 4, and Azocal 60K is also 4. Away from tablets and capsules, the page has Dermaket cream in 15 g, Otoshine ear drops in 5 ml and Flutishine nasal spray.
+
+We supply the Laures range on request. Add the items you need to your order list, share it on WhatsApp, and wait for our reply on what can be arranged. The MRP is open to everyone, and the trade rate is added once a retailer logs in. We have worked from Bhilwara since 2008 and also supply Jodhpur and Jaipur.

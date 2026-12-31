@@ -119,7 +119,7 @@ const BrandPriceList: React.FC = () => {
     const products = useMemo(() => (view ? (feed ? applyStock(view.products, feed) : view.products) : []), [view, feed]);
     const term = searchTerm.trim().toLowerCase();
     const filteredProducts = useMemo(
-        () => sortProducts(term ? products.filter((p) => p.productName.toLowerCase().includes(term) || p.composition.toLowerCase().includes(term)) : products, sort),
+        () => sortProducts(term ? products.filter((p) => p.productName.toLowerCase().includes(term)) : products, sort),
         [products, term, sort],
     );
     const paginate = filteredProducts.length > PAGINATE_ABOVE;
@@ -226,7 +226,7 @@ const BrandPriceList: React.FC = () => {
                             <input
                                 type="search"
                                 aria-label={`Search ${brandName} products`}
-                                placeholder="Search medicines or salts"
+                                placeholder="Search medicines"
                                 className="w-full h-11 pl-10 pr-3 bg-surface-alt border border-line rounded-control outline-none focus:ring-2 focus:ring-brandBlue/40 focus:border-brandBlue"
                                 value={searchTerm}
                                 onChange={(e) => setSearchTerm(e.target.value)}
@@ -338,8 +338,7 @@ const BrandPriceList: React.FC = () => {
                                                 <td className="px-2 md:px-4 py-2.5 align-middle">
                                                     <div className="font-semibold text-ink text-sm md:text-base leading-snug [overflow-wrap:anywhere]">{product.productName}</div>
                                                     <div className="text-xs text-muted mt-0.5 leading-snug [overflow-wrap:anywhere]">
-                                                        <span className="md:hidden">{product.packing}{product.composition ? ' · ' : ''}</span>
-                                                        {product.composition}
+                                                        <span className="md:hidden">{product.packing}</span>
                                                     </div>
                                                     {canSeeTrade && <div className="md:hidden mt-1">{stock}</div>}
                                                 </td>
