@@ -6,16 +6,16 @@
  "products": [
   {
    "code": "",
-   "name": "ACE-PROXYVON CR TAB",
+   "name": "ACE-PROXYVON TAB",
    "pack": "1 × 10",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "",
-   "name": "ACE-PROXYVON TAB",
+   "code": "ACEPROXY",
+   "name": "ACE-PROXYVON-CR TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 196.44,
    "composition": ""
   },
   {
@@ -1111,5 +1111,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-01T08:21:54.798Z"
 }

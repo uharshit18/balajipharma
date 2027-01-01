@@ -1329,9 +1329,9 @@
   },
   "coman-price-list": {
    "name": "Coman Pharma",
-   "count": 483,
-   "hash": "a219eb39edfd4924a8778abfe5f6e97ad186613c",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "count": 482,
+   "hash": "308c715e2d80e2e0fcba7eeecf3c46a3069a0417",
+   "updatedAt": "2027-01-01T08:21:54.798Z",
    "codes": [
     "00",
     "000D",
@@ -1399,7 +1399,6 @@
     "639",
     "AAA1A3.A",
     "ABHNL",
-    "ACEPROXY",
     "ALWIK",
     "AMNKL",
     "APEX ZINCOVI",
@@ -2131,11 +2130,12 @@
   "dr-reddy-price-list": {
    "name": "Dr Reddy",
    "count": 158,
-   "hash": "bc29a7975f3776edbb10bb220d97ca5704964080",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "2403146a6037788bd6a3c2e8a4dea3a042c774b5",
+   "updatedAt": "2027-01-01T08:21:54.798Z",
    "codes": [
     "300",
     "32DWDC",
+    "ACEPROXY",
     "CNM89765",
     "DR L001",
     "DR L002",
