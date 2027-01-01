@@ -22,7 +22,7 @@ export const NAV_ITEMS: NavItem[] = [
 export const FEATURES: FeatureItem[] = [
   {
     title: 'Top Wholesale Medical Supplier',
-    description: `Recognized as a premier wholesale medical supplier in Rajasthan, we stock ${factText(SITE.counts.brands, 'brand count')} reputable brands to meet every pharmacy and hospital requirement with precision.`,
+    description: `${factText(SITE.counts.brands, 'brand count')} brands from one wholesaler, for pharmacies and hospitals across Rajasthan.`,
     icon: 'box',
     stats: [
       { value: factText(SITE.counts.brands, 'brand count'), label: 'Top Brands' },

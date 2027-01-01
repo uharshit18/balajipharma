@@ -5,15 +5,16 @@ import { RajasthanMap } from './RajasthanMap';
 import { BrandShowcase } from './BrandShowcase';
 import { BalajiJourneySection } from './BalajiJourneySection';
 import { SITE, Fact, factText, yearsInBusiness } from '../config/site';
+import { PHARMACY_PHOTO } from '../utils/heroPhoto';
 
 export const About: React.FC = () => {
     return (
         <div className="bg-white">
             {/* 1. Hero Section */}
-            <section className="relative bg-slate-900 py-24 lg:py-32 overflow-hidden">
+            <section className="relative bg-slate-900 pt-24 pb-12 md:py-24 lg:py-32 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img
-                        src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp"
+                        {...PHARMACY_PHOTO}
                         alt=""
                         width="1200"
                         height="800"
@@ -62,7 +63,7 @@ export const About: React.FC = () => {
             </section>
 
             {/* 3. The Balaji Pharma Growth Story (Redesigned) */}
-            <section className="py-24 lg:py-32 bg-slate-50 relative">
+            <section className="py-12 md:py-24 lg:py-32 bg-slate-50 relative">
                 {/* Subtle Background Pattern */}
                 <div className="absolute inset-0 opacity-40 pointer-events-none overflow-hidden"
                     style={{ backgroundImage: 'radial-gradient(#cbd5e1 1px, transparent 1px)', backgroundSize: '32px 32px' }}>
@@ -110,7 +111,7 @@ export const About: React.FC = () => {
                             {/* Timeline Track */}
                             <div className="absolute left-8 top-8 bottom-8 w-1 bg-gradient-to-b from-brandBlue via-cyan-400 to-slate-200 hidden md:block rounded-full"></div>
 
-                            <div className="space-y-12">
+                            <div className="space-y-4 md:space-y-12">
                                 {[
                                     {
                                         year: factText(SITE.foundingYear, 'founding year'),
@@ -146,11 +147,11 @@ export const About: React.FC = () => {
                                         <div className={`absolute left-[26px] top-8 w-4 h-4 rounded-full border-4 border-white shadow-sm z-10 hidden md:block transition-colors duration-300 ${item.color}`}></div>
 
                                         {/* Card */}
-                                        <div className="bg-white p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:border-blue-100 transition-all duration-300 transform hover:-translate-y-1 relative overflow-hidden">
+                                        <div className="bg-white p-5 md:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:border-blue-100 transition-all duration-300 transform hover:-translate-y-1 relative overflow-hidden">
                                             {/* Hover Accent Line */}
                                             <div className={`absolute top-0 left-0 w-1 h-full ${item.color} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}></div>
 
-                                            <div className="flex flex-col sm:flex-row gap-6 items-start">
+                                            <div className="flex gap-4 sm:gap-6 items-start">
                                                 {/* Icon Box */}
                                                 <div className={`flex-shrink-0 w-16 h-16 rounded-2xl ${item.color} bg-opacity-10 flex flex-col items-center justify-center text-center`}>
                                                     <item.icon className={`w-6 h-6 ${item.color.replace('bg-', 'text-')} mb-1`} />
@@ -175,9 +176,9 @@ export const About: React.FC = () => {
             </section>
 
             {/* 4. Our Team Structure */}
-            <section className="py-20 bg-white border-y border-gray-100">
+            <section className="py-12 md:py-20 bg-white border-y border-gray-100">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
+                    <div className="text-center mb-8 md:mb-16">
                         <div className="inline-block mb-4 px-4 py-1 rounded-full bg-blue-50 text-blue-600 font-bold text-sm tracking-wide uppercase">
                             Our People
                         </div>
@@ -189,12 +190,12 @@ export const About: React.FC = () => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
                         {/* 1. Our Team (Leadership) */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-brandBlue rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-blue-100 text-brandBlue rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-blue-100 text-brandBlue rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <Quote size={32} />
                                 </div>
                             </div>
@@ -206,10 +207,10 @@ export const About: React.FC = () => {
                         </div>
 
                         {/* 2. Quality & Compliance (New E-E-A-T Signal) */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-emerald-500 rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <ShieldCheck size={32} />
                                 </div>
                             </div>
@@ -221,10 +222,10 @@ export const About: React.FC = () => {
                         </div>
 
                         {/* 3. Supply Team (Logistics) */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-orange-500 rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-orange-100 text-orange-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <Truck size={32} />
                                 </div>
                             </div>
@@ -236,10 +237,10 @@ export const About: React.FC = () => {
                         </div>
 
                         {/* 4. Marketing Team */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-purple-500 rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <TrendingUp size={32} />
                                 </div>
                             </div>
@@ -251,10 +252,10 @@ export const About: React.FC = () => {
                         </div>
 
                         {/* 5. Customer Success (Support) */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-cyan-500 rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-cyan-100 text-cyan-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <HeartHandshake size={32} />
                                 </div>
                             </div>
@@ -266,10 +267,10 @@ export const About: React.FC = () => {
                         </div>
 
                         {/* 6. The Extended Family */}
-                        <div className="group relative bg-slate-50 rounded-2xl p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
+                        <div className="group relative bg-slate-50 rounded-2xl p-5 md:p-8 hover:bg-slate-900 hover:text-white transition-all duration-300 shadow-sm hover:shadow-2xl">
                             <div className="absolute top-0 left-0 w-2 h-full bg-pink-500 rounded-l-2xl"></div>
-                            <div className="mb-6">
-                                <div className="w-16 h-16 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
+                            <div className="mb-4 md:mb-6">
+                                <div className="w-12 h-12 md:w-16 md:h-16 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center group-hover:bg-white/10 group-hover:text-white transition-colors">
                                     <Users size={32} />
                                 </div>
                             </div>
@@ -284,24 +285,24 @@ export const About: React.FC = () => {
             </section>
 
             {/* 5. Company Fundamentals (Values) */}
-            <section className="py-24 bg-white">
+            <section className="py-12 md:py-24 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
+                    <div className="text-center mb-8 md:mb-16">
                         <h2 className="text-3xl font-bold text-slate-900 mb-4">Why We Are Different</h2>
                         <p className="text-slate-600 max-w-2xl mx-auto">
                             Our core values define who we are and how we serve our partners.
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
                         {[
                             { title: "Reliability", icon: Truck, desc: "We pride ourselves on consistent stock availability and dependable schedules that pharmacies can count on." },
                             { title: "Integrity", icon: ShieldCheck, desc: "100% Authentic products sourced directly from trusted manufacturers. Zero compromise on quality." },
                             { title: "Cold Chain Infrastructure", icon: Thermometer, desc: "State-of-the-art temperature-controlled warehousing ensures potency of sensitive vaccines and injectables." },
                             { title: "Partnership", icon: HeartHandshake, desc: "We act as a growth partner, offering market insights and support to help our retailers thrive." }
                         ].map((item, i) => (
-                            <div key={i} className="bg-slate-50 p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
-                                <div className="bg-white w-14 h-14 rounded-xl flex items-center justify-center shadow-sm mb-6 group-hover:scale-110 transition-transform duration-300">
+                            <div key={i} className="bg-slate-50 p-5 md:p-8 rounded-2xl border border-gray-100 hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group">
+                                <div className="bg-white w-14 h-14 rounded-xl flex items-center justify-center shadow-sm mb-4 md:mb-6 group-hover:scale-110 transition-transform duration-300">
                                     <item.icon className="text-brandBlue w-7 h-7" />
                                 </div>
                                 <h3 className="text-xl font-bold text-slate-900 mb-3">{item.title}</h3>
@@ -315,7 +316,7 @@ export const About: React.FC = () => {
             </section>
 
             {/* 6. Expanding Network Map */}
-            <section className="py-20 bg-slate-900 text-white relative overflow-hidden">
+            <section className="py-12 md:py-20 bg-slate-900 text-white relative overflow-hidden">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
                     <div className="text-center mb-12">
                         <h2 className="text-3xl font-bold mb-4">Expanding Across Rajasthan</h2>
@@ -323,7 +324,7 @@ export const About: React.FC = () => {
                             From our headquarters in Bhilwara, we now serve districts across the entire state.
                         </p>
                     </div>
-                    <div className="h-[500px] w-full bg-white/5 rounded-3xl border border-white/10 overflow-hidden">
+                    <div className="h-[340px] md:h-[500px] w-full p-4 bg-white/5 rounded-3xl border border-white/10 overflow-hidden">
                         <RajasthanMap />
                     </div>
                 </div>
@@ -335,7 +336,7 @@ export const About: React.FC = () => {
             </div>
 
             {/* 8. CTA Section */}
-            <section className="py-20 bg-brandBlue text-white text-center">
+            <section className="py-12 md:py-20 bg-brandBlue text-white text-center">
                 <div className="max-w-4xl mx-auto px-4">
                     <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to Partner with Us?</h2>
                     <p className="text-white text-lg mb-10 max-w-2xl mx-auto">

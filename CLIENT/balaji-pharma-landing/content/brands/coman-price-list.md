@@ -1,5 +1,0 @@
-Coman is the mixed section of our price list. It is where we keep single products from many different companies, the items a medical store asks for by name even when it does not order the rest of that company's range. If you cannot find a familiar name on its maker's own page, look here next.
-
-Betadine is a good example: the 100 ml solution, the 100 ml gargle and the 15 g ointment are all on this page. So are Omnacortil 5 and 10 tablets with the 30 ml suspension, Concor 5, Concor AM 2.5 and Concor T 2.5, Odoxil 250 and 500, and Evion in 200 and 400 capsules. Foracort 200 is listed as an inhaler, and Foracort 400 as rotacaps in a pack of 30. You will also see several injections and syrups.
-
-Because the products come from different makers, compare the full name, strength and pack before you add a line to your order. The search box above the table is quicker than scrolling. Retailers who log in see live stock and the trade rate, and anything marked "On request" can still go on your order list. Send the list on WhatsApp and our counter at Nagori Garden, Bhilwara will reply with availability.

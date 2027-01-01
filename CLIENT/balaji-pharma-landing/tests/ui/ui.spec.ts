@@ -113,7 +113,7 @@ for (const p of PAGES) {
 
         const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
         const serious = axe.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
-        expect(serious.map((v) => `${v.id}: ${v.nodes.length} nodes`), 'no serious or critical axe violations').toEqual([]);
+        expect(serious.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target} (${n.any[0]?.message})`)), 'no serious or critical axe violations').toEqual([]);
     });
 }
 
@@ -137,9 +137,10 @@ test('the order list opens from the page at every width', async ({ page }) => {
     const dialog = page.getByRole('dialog', { name: 'Your order list' });
     await expect(dialog).toBeVisible();
     // Fully on screen once it has slid in (a bottom sheet on phones, a right-hand drawer from tablets up).
-    await page.waitForTimeout(600);
-    const box = (await dialog.boundingBox())!;
+    // The slide waits while the homepage is still starting up, so wait for its end, not for a fixed time.
     const v = page.viewportSize()!;
+    await expect.poll(async () => { const b = (await dialog.boundingBox())!; return Math.max(b.x + b.width - v.width, b.y + b.height - v.height); }, { timeout: 3_000 }).toBeLessThanOrEqual(1);
+    const box = (await dialog.boundingBox())!;
     expect(box.x).toBeGreaterThanOrEqual(-1);
     expect(box.x + box.width).toBeLessThanOrEqual(v.width + 1);
     expect(box.y + box.height).toBeLessThanOrEqual(v.height + 1);
@@ -174,6 +175,51 @@ test('search, add two medicines, open the order list and send', async ({ page })
     await expect(dialog.getByText('Order list ready in WhatsApp')).toBeVisible();
     const opened = await page.evaluate(() => (window as unknown as { __opened: string[] }).__opened);
     expect(opened[0]).toContain('wa.me/');
+});
+
+test('browse by type: the catalogue lists as many medicines as the homepage tile says', async ({ page }) => {
+    const { forms } = JSON.parse(fs.readFileSync('public/data/home.json', 'utf8')) as { forms: Record<string, number> };
+    await page.goto('/');
+    await page.getByRole('link', { name: /^Syrups/ }).click();
+    await expect(page).toHaveURL(/\?type=syrups$/);
+    await expect(page.getByRole('heading', { level: 1, name: /^Syrups/ })).toBeVisible();
+    await expect(page.getByText(`${forms.syrups.toLocaleString('en-IN')} found`, { exact: true })).toBeVisible({ timeout: 15_000 });
+    const cards = page.locator('main li h3');
+    await expect(cards).toHaveCount(60);
+    await page.getByRole('button', { name: /^Show more/ }).click();
+    await expect(cards).toHaveCount(120);
+    await page.getByRole('link', { name: 'Back to all brands' }).click();
+    await expect(page.getByRole('heading', { level: 2, name: 'All brands' })).toBeVisible();
+});
+
+test('"syrup" and its short form "SYP" find the same medicines, and a lone dash changes nothing', async ({ page }) => {
+    const results = async (q: string) => {
+        await page.goto(`/wholesale-medicines-rajasthan?q=${encodeURIComponent(q)}`);
+        await expect(page.getByText(/^[\d,]+ found$/)).toBeVisible({ timeout: 15_000 });
+        await expect(page.locator('main li h3').first()).toBeVisible();
+        return [await page.getByText(/^[\d,]+ found$/).innerText(), ...(await page.locator('main li h3').allInnerTexts()).sort()];
+    };
+    const syrups = await results('zinc syrup');
+    expect(syrups).toEqual(await results('zinc syp'));
+    expect(syrups.some((n) => /\bSYP\b/i.test(n)) && syrups.some((n) => /SYRUP/i.test(n))).toBe(true);
+    expect(await results('dolo - 650')).toEqual(await results('dolo 650'));
+});
+
+test('the coverage map names every city inside the map, without overlaps', async ({ page }) => {
+    test.skip(isPhone(page), 'phones show the city links only');
+    await page.goto('/');
+    const map = page.getByRole('img', { name: /^Map of Rajasthan/ });
+    await map.scrollIntoViewIfNeeded();
+    const problems = await map.evaluate((el) => {
+        const box = el.getBoundingClientRect();
+        const names = [...el.querySelectorAll('span')].map((s) => ({ t: s.textContent, r: s.getBoundingClientRect() }));
+        const out = names.filter(({ r }) => r.left < box.left || r.right > box.right || r.top < box.top || r.bottom > box.bottom).map((n) => `${n.t} outside`);
+        names.forEach((a, i) => names.slice(i + 1).forEach((b) => {
+            if (Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left) > 0 && Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top) > 0) out.push(`${a.t} over ${b.t}`);
+        }));
+        return names.length === 10 ? out : [`${names.length} names`];
+    });
+    expect(problems).toEqual([]);
 });
 
 test('a mistyped brand URL shows the 404 page with status 404', async ({ page }) => {
@@ -287,6 +333,20 @@ test('both searches show MRP, rate and stock, and no rate for the hidden brands'
     await check(false);
     await signUp(page, 'search');
     await check(true);
+});
+
+// Owner's rule (1 Jan 2027): products that billing keeps in the Common group show under their real company.
+test('a medicine from the Common group is on its company page, with stock; there is no Common page', async ({ page }) => {
+    await page.goto('/wholesale-medicines-rajasthan?q=ecosprin');
+    await expect(page.locator('main li').filter({ hasText: 'ECOSPRIN' }).first().getByRole('link', { name: 'USV' })).toBeVisible({ timeout: 15_000 });
+    await page.goto('/wholesale-medicines-rajasthan?q=karlop'); // company not known: no company is named
+    await expect(page.locator('main li').filter({ hasText: 'KARLOP' }).first()).toBeVisible({ timeout: 15_000 });
+    await expect(page.locator('main li').filter({ hasText: 'KARLOP' }).first().getByRole('link')).toHaveCount(0);
+    expect((await page.goto('/wholesale-medicines/pharmaceutical-brands/coman-price-list'))!.status()).toBe(404); // Vercel redirects it
+    await signUp(page, 'common');
+    await page.goto('/wholesale-medicines/pharmaceutical-brands/usv-price-list');
+    await expect(page.getByRole('img', { name: 'USV logo' })).toBeVisible();
+    await expect(page.getByText(/ in stock$|^Out of stock$/).filter({ visible: true }).first()).toBeVisible({ timeout: 15_000 });
 });
 
 // Owner's rule (23 Dec 2026): the brands in site.config.json hideRatesFor show MRP and stock, never the trade rate.

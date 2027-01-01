@@ -2,11 +2,7 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, MessageCircle, ShieldCheck, CalendarRange, Package, FileBadge, Clock, CheckCircle2 } from 'lucide-react';
 import { SITE, Fact, waLink, formatDate, yearsInBusiness } from '../config/site';
-
-// Background warehouse photo (same image, 20% opacity and gradients as before Chunk 10). Home.tsx preloads it.
-export const HERO_BG = 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=30&fm=webp';
-export const HERO_BG_SRCSET = `${HERO_BG}&w=400 400w, ${HERO_BG}&w=800 800w, ${HERO_BG}&w=1200 1200w`;
-export const HERO_BG_SIZES = '(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 1200px';
+import { WAREHOUSE_PHOTO } from '../utils/heroPhoto';
 
 // Homepage hero: one promise, one big search box, a WhatsApp order button and a row of real facts from
 // site.config.json, over the warehouse photo; the original collage on the right (large screens).
@@ -32,9 +28,7 @@ export const Hero: React.FC = () => {
         <section className="relative bg-slate-900 overflow-hidden pt-24 pb-10 md:pt-36 md:pb-20">
             <div className="absolute inset-0 z-0 bg-slate-900" aria-hidden="true">
                 <img
-                    src={`${HERO_BG}&w=1200`}
-                    srcSet={HERO_BG_SRCSET}
-                    sizes={HERO_BG_SIZES}
+                    {...WAREHOUSE_PHOTO}
                     alt=""
                     className="w-full h-full object-cover opacity-20"
                     width="1200"
@@ -55,7 +49,7 @@ export const Hero: React.FC = () => {
                     </p>
 
                     <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-[1.08] mb-5">
-                        Wholesale Pharmaceuticals <span className="text-blue-300">in Rajasthan</span>
+                        Wholesale Pharmaceuticals <span className="text-blue-300 whitespace-nowrap">in Rajasthan</span>
                     </h1>
 
                     <p className="text-lg md:text-xl text-slate-300 mb-7 max-w-xl leading-relaxed">
@@ -70,7 +64,7 @@ export const Hero: React.FC = () => {
                                 id="hero-search"
                                 name="q"
                                 type="search"
-                                placeholder={`Search ${SITE.counts.products || ''} medicines or ${SITE.counts.brands || ''} brands`.replace(/\s+/g, ' ')}
+                                placeholder="Medicine or brand"
                                 className="flex-1 min-w-0 h-12 px-3 text-base text-ink placeholder:text-slate-500 bg-transparent outline-none focus-visible:outline-none"
                                 autoComplete="off"
                                 enterKeyHint="search"
@@ -92,11 +86,11 @@ export const Hero: React.FC = () => {
                         </a>
                     </div>
 
-                    <ul className="mt-6 md:mt-8 grid sm:grid-cols-3 gap-3 text-sm text-slate-300 max-w-2xl">
+                    <ul className="mt-6 md:mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-x-6 gap-y-3 text-sm text-slate-300 max-w-2xl">
                         {trust.map(({ icon: Icon, text }, i) => (
                             <li key={i} className="flex items-start gap-2">
                                 <Icon size={18} className="text-blue-300 shrink-0 mt-0.5" aria-hidden="true" />
-                                <span>{text}</span>
+                                <span className="sm:whitespace-nowrap">{text}</span>
                             </li>
                         ))}
                     </ul>
@@ -105,7 +99,7 @@ export const Hero: React.FC = () => {
                 {/* The original collage (resized WebP copies of /assets/BANNER-IAMGE.png, 36-96 KB instead of 6 MB) */}
                 <div className="relative hidden lg:block">
                     <div className="relative flex justify-end">
-                        <div className="absolute -top-6 right-8 z-20 bg-white/95 backdrop-blur-md p-3 rounded-card shadow-overlay border border-white/20 flex items-center gap-3">
+                        <div className="absolute -top-10 left-6 z-20 bg-white/95 backdrop-blur-md p-3 rounded-card shadow-overlay border border-white/20 flex items-center gap-3">
                             <span className="bg-orange-50 p-2 rounded-full shrink-0" aria-hidden="true">
                                 <Clock className="w-5 h-5 text-orange-600" />
                             </span>
@@ -130,7 +124,7 @@ export const Hero: React.FC = () => {
                             <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-slate-900 via-slate-900/20 to-transparent opacity-60" aria-hidden="true"></div>
                         </div>
 
-                        <div className="absolute -bottom-6 left-8 z-20 bg-white/95 backdrop-blur-md p-3 rounded-card shadow-overlay border border-white/20 flex items-center gap-3">
+                        <div className="absolute -bottom-10 left-6 z-20 bg-white/95 backdrop-blur-md p-3 rounded-card shadow-overlay border border-white/20 flex items-center gap-3">
                             <span className="bg-emerald-50 p-2 rounded-full shrink-0" aria-hidden="true">
                                 <CheckCircle2 className="w-5 h-5 text-emerald-600" />
                             </span>

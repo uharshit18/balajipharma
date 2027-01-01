@@ -47,6 +47,13 @@ export interface BrandSummary {
   legacy?: boolean;
 }
 
+/** Homepage data (/data/home.json). */
+export interface HomeData {
+  /** Medicines per type, keyed as in config/medicineForms.json */
+  forms: Record<string, number>;
+  updated: BrandSummary[];
+}
+
 /** Compact public brand file (/data/brands/<slug>.json): only the columns the page shows. */
 export interface BrandFile {
   slug: string;

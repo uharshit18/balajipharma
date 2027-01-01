@@ -67,13 +67,13 @@ export const BusinessDetails: React.FC = () => {
                 <div className="mb-2 p-2 rounded-full bg-slate-800/50 group-hover:bg-brandBlue/20 transition-colors">
                   <item.icon className="w-5 h-5 text-slate-400 group-hover:text-brandBlue transition-colors" />
                 </div>
-                <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1 md:mb-2 group-hover:text-brandBlue transition-colors">
+                <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1 md:mb-2 group-hover:text-brandBlue transition-colors">
                   {item.label}
                 </h3>
-                <p className="text-base md:text-lg font-bold text-white mb-1 whitespace-nowrap leading-tight">
+                <p className="text-sm min-[400px]:text-base md:text-lg font-bold text-white mb-1 whitespace-nowrap leading-tight">
                   <Fact value={item.value} label={item.todo} />
                 </p>
-                <p className="text-xs font-medium text-slate-500">
+                <p className="text-xs font-medium text-slate-400">
                   {item.subtext}
                 </p>
               </m.div>
@@ -110,9 +110,9 @@ export const BusinessDetails: React.FC = () => {
                 <div className="mb-3 p-3 rounded-full bg-blue-500/10 group-hover:bg-blue-500/20 transition-colors">
                   <FileBadge className="w-6 h-6 text-blue-400" />
                 </div>
-                <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">Drug License</h3>
+                <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Drug License</h3>
                 <div className="text-sm md:text-base font-bold text-white mb-0.5">20B & 21B</div>
-                <div className="text-xs text-slate-500">Rajasthan Govt. Approved</div>
+                <div className="text-xs text-slate-400">Rajasthan Govt. Approved</div>
               </m.div>
 
               {/* Badge 2: FSSAI */}
@@ -123,9 +123,9 @@ export const BusinessDetails: React.FC = () => {
                 <div className="mb-3 p-3 rounded-full bg-orange-500/10 group-hover:bg-orange-500/20 transition-colors">
                   <CheckCircle className="w-6 h-6 text-orange-400" />
                 </div>
-                <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">FSSAI License</h3>
+                <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">FSSAI License</h3>
                 <div className="text-sm md:text-base font-bold text-white mb-0.5"><Fact value={SITE.licences.fssai} label="FSSAI number" /></div>
-                <div className="text-xs text-slate-500">Food Safety India</div>
+                <div className="text-xs text-slate-400">Food Safety India</div>
               </m.div>
 
               {/* Badge 3: ISO (hidden when certifications.iso9001 is null) */}
@@ -137,9 +137,9 @@ export const BusinessDetails: React.FC = () => {
                 <div className="mb-3 p-3 rounded-full bg-purple-500/10 group-hover:bg-purple-500/20 transition-colors">
                   <Award className="w-6 h-6 text-purple-400" />
                 </div>
-                <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">Quality Standard</h3>
+                <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Quality Standard</h3>
                 <div className="text-sm md:text-base font-bold text-white mb-0.5">{SITE.certifications.iso9001 ? 'ISO 9001:2015' : <Fact label="ISO 9001 certificate" />}</div>
-                <div className="text-xs text-slate-500">Certified Operations</div>
+                <div className="text-xs text-slate-400">Certified Operations</div>
               </m.div>
               )}
 
@@ -151,9 +151,9 @@ export const BusinessDetails: React.FC = () => {
                 <div className="mb-3 p-3 rounded-full bg-emerald-500/10 group-hover:bg-emerald-500/20 transition-colors">
                   <ShieldCheck className="w-6 h-6 text-emerald-400" />
                 </div>
-                <h3 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-1">Sourcing</h3>
+                <h3 className="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Sourcing</h3>
                 <div className="text-sm md:text-base font-bold text-white mb-0.5">100% Genuine</div>
-                <div className="text-xs text-slate-500">Direct from Company</div>
+                <div className="text-xs text-slate-400">Direct from Company</div>
               </m.div>
             </div>
           </m.div>
@@ -194,7 +194,7 @@ export const BusinessDetails: React.FC = () => {
                 <h3 className="text-sm md:text-base font-bold text-white mb-1 leading-tight">
                   {item.value}
                 </h3>
-                <p className="text-xs text-slate-500 uppercase tracking-wider">
+                <p className="text-xs text-slate-400 uppercase tracking-wider">
                   {item.label}
                 </p>
               </m.div>

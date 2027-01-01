@@ -17,7 +17,7 @@ export const Features: React.FC = () => {
     <section aria-labelledby="why-title" className="py-10 md:py-20 bg-white border-t border-line">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8 md:mb-10">
-          <h2 id="why-title" className="text-2xl md:text-4xl font-bold text-ink mb-2">Why retailers choose Balaji Pharma</h2>
+          <h2 id="why-title" className="text-2xl md:text-4xl font-bold text-ink mb-2">Why retailers choose us</h2>
           <p className="text-muted max-w-2xl">
             Partner with Balaji Pharma, your dedicated <strong>pharma distributors in Bhilwara</strong>, for uncompromised quality, genuine stock, and seamless service.
           </p>
@@ -25,7 +25,7 @@ export const Features: React.FC = () => {
 
         {/* Phones: a row you swipe sideways (keeps the page short); larger screens: three columns. */}
         <div
-          className="flex md:grid md:grid-cols-3 gap-3 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory -mx-4 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:px-0 pb-2"
+          className="flex md:grid md:grid-cols-3 gap-3 md:gap-6 overflow-x-auto md:overflow-visible snap-x snap-mandatory scroll-px-4 sm:scroll-px-6 -mx-4 px-4 sm:-mx-6 sm:px-6 md:mx-0 md:px-0 pb-2"
           role="region"
           aria-label="Reasons to choose Balaji Pharma (swipe for more)"
           tabIndex={0}

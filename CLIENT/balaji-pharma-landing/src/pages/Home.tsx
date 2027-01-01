@@ -1,14 +1,16 @@
 import React, { useEffect, Suspense } from 'react';
 import { useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { Hero, HERO_BG, HERO_BG_SRCSET, HERO_BG_SIZES } from '../components/Hero';
+import { Hero } from '../components/Hero';
 import { GoogleReviewsBar } from '../components/GoogleReviewsBar';
+import { StartOrder } from '../components/StartOrder';
 import { BrandShowcase } from '../components/BrandShowcase';
 import { HowItWorks } from '../components/HowItWorks';
 import SEOHead from '../components/SEOHead';
 import { SITE, absoluteUrl } from '../config/site';
 import { LoadErrorBoundary } from '../components/LoadErrorBoundary';
 import { lazyPage } from '../utils/load';
+import { WAREHOUSE_PHOTO } from '../utils/heroPhoto';
 
 // Lazy Load Below-the-Fold Components
 const Features = lazyPage(() => import('../components/Features').then(module => ({ default: module.Features })));
@@ -62,8 +64,8 @@ const Home: React.FC = () => {
                 <link
                     rel="preload"
                     as="image"
-                    href={`${HERO_BG}&w=1200`}
-                    {...{ imagesrcset: HERO_BG_SRCSET, imagesizes: HERO_BG_SIZES, fetchpriority: 'high' }}
+                    href={WAREHOUSE_PHOTO.src}
+                    {...{ imagesrcset: WAREHOUSE_PHOTO.srcSet, imagesizes: WAREHOUSE_PHOTO.sizes, fetchpriority: 'high' }}
                 />
             </Helmet>
             <SEOHead
@@ -73,10 +75,11 @@ const Home: React.FC = () => {
                 schema={websiteSchema}
             />
 
-            {/* Six sections (Chunk 10): hero with search, brands, how ordering works, why us, coverage, contact.
+            {/* Seven sections: hero with search, browse by type + latest price lists, brands, how ordering works, why us, coverage, contact.
                 The corporate profile and licence cards live on /about and /compliance. */}
             <Hero />
             <GoogleReviewsBar />
+            <StartOrder />
             <BrandShowcase />
             <HowItWorks />
 

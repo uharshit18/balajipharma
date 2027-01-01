@@ -1,0 +1,10 @@
+[
+  { "key": "tablets", "label": "Tablets", "words": ["tablet", "tablets", "tab", "tabs"] },
+  { "key": "capsules", "label": "Capsules", "words": ["capsule", "capsules", "cap", "caps"] },
+  { "key": "syrups", "label": "Syrups", "words": ["syrup", "syrups", "syp", "suspension", "susp"] },
+  { "key": "injections", "label": "Injections", "words": ["injection", "injections", "inj"] },
+  { "key": "creams", "label": "Creams and gels", "words": ["cream", "gel", "ointment", "oint", "lotion"] },
+  { "key": "drops", "label": "Drops", "words": ["drop", "drops"] },
+  { "key": "inhalers", "label": "Inhalers", "words": ["inhaler", "inhalers", "inh", "inhal", "rotacap", "rotacaps", "respules", "dpi"] },
+  { "key": "powders", "label": "Powders", "words": ["powder", "powders", "sachet", "sachets"] }
+]

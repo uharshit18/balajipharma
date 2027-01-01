@@ -4,7 +4,7 @@
     "regions": ["bom1"],
     "functions": {
         "api/stock.js": {
-            "includeFiles": "{data/brands/_manifest.json,site.config.json}"
+            "includeFiles": "{data/brands/*.json,product-companies.json,site.config.json}"
         },
         "api/google-rating.js": {
             "includeFiles": "site.config.json"
@@ -21,6 +21,11 @@
         }
     ],
     "redirects": [
+        {
+            "source": "/wholesale-medicines/pharmaceutical-brands/coman-price-list",
+            "destination": "/wholesale-medicines-rajasthan",
+            "statusCode": 301
+        },
         {
             "source": "/wholesale-medicines/pharmaceutical-brands/radical-div-of-pil-price-list",
             "destination": "/wholesale-medicines/pharmaceutical-brands/pil-psychotropics-india-ltd-price-list",

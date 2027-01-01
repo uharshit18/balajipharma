@@ -4,6 +4,7 @@ import SEOHead from '../components/SEOHead';
 import { Building2, Stethoscope, Truck, Phone, ArrowRight, CheckCircle2, ShieldCheck, Users, Activity } from 'lucide-react';
 import { SITE, Fact, factText, waLink, yearsInBusiness } from '../config/site';
 import { m } from 'framer-motion';
+import { PHARMACY_PHOTO, WAREHOUSE_PHOTO } from '../utils/heroPhoto';
 
 const CustomerSegmentPage: React.FC = () => {
     const { segment } = useParams<{ segment: string }>();
@@ -15,7 +16,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Wholesale Medicines for Retail Chemists',
                     target: 'Retailers',
-                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp",
+                    heroImage: PHARMACY_PHOTO,
                     desc: `Maximize your pharmacy margins with Balaji Pharma. We are the preferred wholesale partner for ${SITE.counts.retailers ? `${SITE.counts.retailers} ` : ''}retail chemists in Rajasthan, offering a complete range of ethical and generic medicines.`,
                     stats: [
                         { label: "Margins", value: "Best in Market", icon: <Activity className="w-5 h-5 text-green-400" /> },
@@ -34,7 +35,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Pharmaceutical Supply for Hospitals',
                     target: 'Hospitals',
-                    heroImage: "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&q=50&w=1200&fm=webp",
+                    heroImage: PHARMACY_PHOTO,
                     desc: 'Reliable bulk medicine supply for hospitals and nursing homes across Rajasthan. We ensure steady availability of critical care, surgicals, and general medicines at special institutional rates.',
                     stats: [
                         { label: "Availability", value: "99.9%", icon: <CheckCircle2 className="w-5 h-5 text-green-400" /> },
@@ -54,7 +55,7 @@ const CustomerSegmentPage: React.FC = () => {
                 return {
                     title: 'Pharmaceutical Wholesale Solutions',
                     target: 'Partners',
-                    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp",
+                    heroImage: WAREHOUSE_PHOTO,
                     desc: 'Comprehensive pharmaceutical distribution services for all healthcare providers in Rajasthan.',
                     stats: [
                         { label: "Experience", value: yearsInBusiness() ? `${yearsInBusiness()} Years` : factText('', 'founding year'), icon: <Activity className="w-5 h-5" /> },
@@ -102,7 +103,7 @@ const CustomerSegmentPage: React.FC = () => {
                 {/* Background Image with Overlay */}
                 <div className="absolute inset-0 z-0">
                     <img
-                        src={data.heroImage}
+                        {...data.heroImage}
                         alt={data.title}
                         className="w-full h-full object-cover opacity-20 scale-105 animate-slow-zoom"
                     />

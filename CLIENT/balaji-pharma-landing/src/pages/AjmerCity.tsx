@@ -2,7 +2,9 @@ import React from 'react';
 import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 import { MapPin } from 'lucide-react';
+import { CityOrderPanel } from '../components/CityOrderPanel';
 import { SITE, Fact, telHref, MOBILE } from '../config/site';
+import { WAREHOUSE_PHOTO } from '../utils/heroPhoto';
 
 export const AjmerCity: React.FC = () => {
     return (
@@ -17,7 +19,7 @@ export const AjmerCity: React.FC = () => {
             {/* City Hero */}
             <section className="relative pt-32 pb-20 bg-slate-900 overflow-hidden">
                 <div className="absolute inset-0 opacity-20">
-                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=50&w=1200&fm=webp" alt="Ajmer Sharif" className="w-full h-full object-cover" />
+                    <img {...WAREHOUSE_PHOTO} alt="" fetchPriority="high" className="w-full h-full object-cover" />
                 </div>
                 <div className="relative z-10 max-w-7xl mx-auto px-4 text-center">
                     <span className="inline-block py-1 px-3 rounded-full bg-emerald-900/50 border border-emerald-500/30 text-emerald-300 text-sm font-semibold mb-4">
@@ -39,7 +41,7 @@ export const AjmerCity: React.FC = () => {
 
             {/* Local Stats */}
             <section className="py-12 bg-white border-b border-gray-100">
-                <div className="max-w-7xl mx-auto px-4">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid grid-cols-2 md:grid-cols-none md:grid-flow-col md:auto-cols-fr gap-8">
                         <div className="text-center group hover:-translate-y-1 transition-transform duration-300">
                             <div className="text-3xl font-bold text-emerald-600 mb-1">Fast</div>
@@ -67,7 +69,7 @@ export const AjmerCity: React.FC = () => {
 
             {/* Main Content Section */}
             <section className="py-20 bg-slate-50">
-                <div className="max-w-7xl mx-auto px-4">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-start">
 
                         {/* LEFT: Coverage Map Card */}
@@ -141,6 +143,7 @@ export const AjmerCity: React.FC = () => {
                                     Join Our Ajmer Network
                                 </a>
                             </div>
+                            <CityOrderPanel city="Ajmer" />
                         </div>
 
                     </div>

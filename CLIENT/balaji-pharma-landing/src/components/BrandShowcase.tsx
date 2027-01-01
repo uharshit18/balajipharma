@@ -81,7 +81,7 @@ export const BrandShowcase: React.FC = () => {
             {paused ? <Play size={16} aria-hidden="true" /> : <Pause size={16} aria-hidden="true" />}
             {paused ? 'Play' : 'Pause'}
           </button>
-          <Link to="/wholesale-medicines-rajasthan" className="inline-flex items-center gap-1 h-11 px-4 rounded-control bg-ink text-white text-sm font-semibold hover:bg-slate-800">
+          <Link to="/wholesale-medicines-rajasthan" className="inline-flex items-center gap-1 h-11 px-4 rounded-control bg-ink text-white text-sm font-semibold whitespace-nowrap hover:bg-slate-800">
             See all brands <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>

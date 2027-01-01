@@ -37,6 +37,7 @@ Only the `1…` set is refreshed. It is rewritten several times a day during bus
 - A brand page lists every product the owner's sheet puts on it (`data/sheet-products.json`, uncoded rows by name) and **adds a product automatically once it is active** in the CRM (has stock, an MRP or a trade rate).
 - `productBrand` places single products on the page the sheet files them under, when that differs from their division's page.
 - `excludeCompanies` are **not allowed**, so they are never shown (gift items, retired groups, and brands you do not serve).
+- **Mixed groups ("Common", COM):** billing keeps many companies' products in one group. That group never gets a page: on every site build, and in `/api/stock`, `companies.mjs` puts each of its products on its maker's page, following `product-companies.json` (brand names, billing code starts, companies that only have products there). This needs nothing on the office machine and holds for every sync. Products whose company is not known show in search without a company and are named in every build log; `content/brands/COMPANY-CHECK.md` holds the list of the last local build.
 - Any other CRM company is **waiting for a decision**: it is hidden until you add it to a brand or to `excludeCompanies`.
 - Brands with `"companies": []` are no longer in the CRM. Their page keeps the last-known product names and shows "contact us for availability".
 

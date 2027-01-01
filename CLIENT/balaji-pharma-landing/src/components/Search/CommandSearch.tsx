@@ -248,7 +248,7 @@ const CommandSearch: React.FC<{ onClose: () => void }> = ({ onClose }) => {
                                         <button type="button" onClick={() => choose(opt)} className="flex-1 min-w-0 text-left min-h-11">
                                             <span className="block text-sm font-semibold text-ink truncate">{p.productName}</span>
                                             <span className="block text-xs text-muted truncate mb-1">
-                                                {p.brandName} · {p.packing}
+                                                {[p.brandName, p.packing].filter(Boolean).join(' · ')}
                                             </span>
                                             <TradeInfo product={p} stockLoaded={stockLoaded} />
                                         </button>

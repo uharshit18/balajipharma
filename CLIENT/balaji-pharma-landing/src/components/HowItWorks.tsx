@@ -7,7 +7,7 @@ import { SITE, factText } from '../config/site';
 export const HowItWorks: React.FC = () => {
     const steps = [
         { icon: Search, title: 'Search', text: `Find medicines by name or brand across ${factText(SITE.counts.products, 'product count')} products.` },
-        { icon: ClipboardList, title: 'Add to your order list', text: 'Set quantities as you browse. The list stays on this phone or computer until you send it.' },
+        { icon: ClipboardList, title: 'Add to your order list', text: 'Set quantities as you browse. The list stays saved until you send it.' },
         { icon: Send, title: 'Send on WhatsApp', text: 'Add your shop name and drug licence number and send. We confirm availability and dispatch.' },
     ];
     return (
@@ -18,7 +18,7 @@ export const HowItWorks: React.FC = () => {
                         <h2 id="how-title" className="text-2xl md:text-4xl font-bold text-ink mb-2">How ordering works</h2>
                         <p className="text-muted max-w-xl">No app to install. Approved retailers also see trade rates and live stock after logging in.</p>
                     </div>
-                    <Link to="/wholesale-medicines-rajasthan" className="inline-flex items-center gap-1 min-h-11 text-sm font-semibold text-brandBlue hover:underline">
+                    <Link to="/wholesale-medicines-rajasthan" className="hidden md:inline-flex items-center gap-1 min-h-11 text-sm font-semibold text-brandBlue hover:underline whitespace-nowrap">
                         Browse the catalogue <ArrowRight size={16} aria-hidden="true" />
                     </Link>
                 </div>

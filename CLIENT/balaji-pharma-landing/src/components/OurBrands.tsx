@@ -1,10 +1,11 @@
 import React, { useState, useEffect, useRef, startTransition } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { Search, Pill, X, MessageCircle } from "lucide-react";
+import { Search, Pill, X, MessageCircle, ArrowLeft } from "lucide-react";
 import { useAccount } from "../context/AccountContext";
 import { usePageData } from "../context/PageData";
 import { SITE, factText, openWhatsApp } from "../config/site";
-import { loadSearchIndex, searchCatalog, BrandHit } from "../utils/catalogSearch";
+import { loadSearchIndex, searchCatalog, browseType, BrandHit } from "../utils/catalogSearch";
+import FORMS from "../config/medicineForms.json";
 import { fetchJson, openFromServer } from "../utils/load";
 import { track } from "../utils/analytics";
 import { QtyStepper } from "./Cart/QtyStepper";
@@ -12,6 +13,7 @@ import { TradeInfo, useTradeResults } from "./Search/TradeInfo";
 import type { BrandSummary, SearchProduct } from "../types";
 
 const SEARCH_DELAY_MS = 250;
+const PAGE_SIZE = 60;
 const LETTERS = [null, ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ#'.split('')] as (string | null)[];
 
 const OurBrands: React.FC = () => {
@@ -21,9 +23,16 @@ const OurBrands: React.FC = () => {
     // ?q= opens the page with a search (the hero search box and the WebSite SearchAction point here).
     const [params] = useSearchParams();
     const [searchQuery, setSearchQuery] = useState("");
+    // ?type= lists one type of medicine (the homepage tiles); typing in the box searches everything again.
+    const [type, setType] = useState<(typeof FORMS)[number] | null>(null);
+    const [limit, setLimit] = useState(PAGE_SIZE);
+    const [total, setTotal] = useState(0);
     useEffect(() => {
         const q = params.get("q");
-        if (q) startTransition(() => setSearchQuery(q)); // after hydration: the pre-rendered page has no query
+        startTransition(() => { // after hydration: the pre-rendered page has no query
+            setSearchQuery(q || '');
+            setType(FORMS.find((f) => f.key === params.get("type")) || null);
+        });
     }, [params]);
     // A-Z filter for the brand grid ("#" = names that do not start with a letter).
     const [letter, setLetter] = useState<string | null>(null);
@@ -46,10 +55,12 @@ const OurBrands: React.FC = () => {
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, []);
 
+    useEffect(() => setLimit(PAGE_SIZE), [searchQuery, type]);
+
     // Debounced, typo-tolerant search; the index itself loads on first focus (or first search).
     useEffect(() => {
         const q = searchQuery.trim();
-        if (q.length < 2) {
+        if (q.length < 2 && !type) {
             setBrandHits(null);
             setProductHits([]);
             setSearching(false);
@@ -59,12 +70,13 @@ const OurBrands: React.FC = () => {
         setSearching(true);
         const timer = setTimeout(async () => {
             try {
-                const res = await searchCatalog(q);
+                const res = await (q.length >= 2 ? searchCatalog(q, limit) : browseType(type!.key, limit));
                 if (cancelled) return;
                 setBrandHits(res.brands);
                 setProductHits(res.products);
+                setTotal(res.total);
                 setSearchError('');
-                track('search', { search_term: q, results: res.products.length + res.brands.length });
+                if (limit === PAGE_SIZE) track('search', { search_term: q || type!.key, results: res.products.length + res.brands.length });
             } catch {
                 if (!cancelled) setSearchError('Search is unavailable right now. Please try again.');
             } finally {
@@ -75,12 +87,14 @@ const OurBrands: React.FC = () => {
             cancelled = true;
             clearTimeout(timer);
         };
-    }, [searchQuery]);
+    }, [searchQuery, type, limit]);
 
     const brandBySlug = new Map(allBrands.map((b) => [b.slug, b]));
     const initialOf = (name: string) => (/^[a-z]/i.test(name) ? name[0].toUpperCase() : '#');
     const lettersInUse = new Set(allBrands.map((b) => initialOf(b.name)));
-    const isSearch = searchQuery.trim().length >= 2;
+    const hasQuery = searchQuery.trim().length >= 2;
+    const isSearch = hasQuery || !!type;
+    const loading = searching || (isSearch && brandHits === null && !searchError); // also the moment before the search starts
     const matchedBrands: BrandSummary[] = (brandHits || [])
         .filter((h) => h.slug)
         .map((h) => brandBySlug.get(h.slug) || { slug: h.slug, name: h.name, logo: null, count: 0, updatedAt: '' });
@@ -93,7 +107,7 @@ const OurBrands: React.FC = () => {
                 <div className="absolute top-24 -right-56 w-[640px] h-[640px] bg-brandBlue/15 rounded-full blur-[120px] pointer-events-none" aria-hidden="true"></div>
                 <div className="relative z-10 text-center max-w-3xl mx-auto">
                     <h1 className={`font-bold text-white tracking-tight ${isSearch ? 'text-2xl md:text-3xl mb-4' : 'text-3xl md:text-5xl mb-4'}`}>
-                        Pharma Brands We Supply <span className="text-blue-300">Across Rajasthan</span>
+                        {type && !hasQuery ? type.label : 'Pharma Brands We Supply'} <span className="text-blue-300">Across Rajasthan</span>
                     </h1>
                     {!isSearch && (
                         <p className="text-base md:text-lg text-slate-300 mb-7 leading-relaxed">
@@ -124,7 +138,7 @@ const OurBrands: React.FC = () => {
                 </div>
             </section>
 
-            <div ref={resultsRef} className="scroll-mt-20 max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 md:py-12">
+            <div ref={resultsRef} className="scroll-mt-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
                 {isSearch ? (
                     <div aria-live="polite">
                         {/* Brands that match, as a compact row of chips */}
@@ -136,7 +150,7 @@ const OurBrands: React.FC = () => {
                                         <li key={b.slug}>
                                             <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="inline-flex items-center gap-2 min-h-11 px-3 rounded-control bg-white border border-line hover:border-brandBlue text-sm font-semibold text-ink">
                                                 {b.name}
-                                                {b.count > 0 && <span className="text-xs font-normal text-muted">{b.count} products</span>}
+                                                {b.count > 0 && <span className="text-xs font-normal text-muted">{b.count} {b.count === 1 ? 'product' : 'products'}</span>}
                                             </Link>
                                         </li>
                                     ))}
@@ -144,12 +158,19 @@ const OurBrands: React.FC = () => {
                             </div>
                         )}
 
-                        <h2 className="text-lg md:text-xl font-bold text-ink mb-4 flex items-center gap-3">
-                            Medicines
-                            <span className="text-sm font-normal text-muted">{searching ? 'Searching…' : `${productHits.length} found`}</span>
-                        </h2>
+                        <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4">
+                            <h2 className="text-lg md:text-xl font-bold text-ink flex items-center gap-3">
+                                Medicines
+                                <span className="text-sm font-normal text-muted">{loading ? 'Searching…' : `${total.toLocaleString('en-IN')} found`}</span>
+                            </h2>
+                            {type && !hasQuery && (
+                                <Link to="/wholesale-medicines-rajasthan" className="inline-flex items-center gap-1 min-h-11 text-sm font-semibold text-brandBlue hover:underline">
+                                    <ArrowLeft size={16} aria-hidden="true" /> Back to all brands
+                                </Link>
+                            )}
+                        </div>
 
-                        {searching && productHits.length === 0 ? (
+                        {loading && productHits.length === 0 ? (
                             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" aria-hidden="true">
                                 {Array.from({ length: 6 }, (_, i) => (
                                     <div key={i} className="h-[132px] rounded-card border border-line bg-white p-4 space-y-3">
@@ -198,6 +219,11 @@ const OurBrands: React.FC = () => {
                                     <MessageCircle size={18} aria-hidden="true" /> Ask on WhatsApp
                                 </button>
                             </div>
+                        )}
+                        {total > productHits.length && productHits.length > 0 && (
+                            <button type="button" onClick={() => setLimit((n) => n + PAGE_SIZE)} disabled={searching} className="mt-6 mx-auto flex items-center justify-center min-h-12 px-6 rounded-control border border-brandBlue text-brandBlue font-semibold hover:bg-brandBlue hover:text-white transition-colors duration-fast">
+                                Show more ({(total - productHits.length).toLocaleString('en-IN')} left)
+                            </button>
                         )}
                         {!canSeeTrade && productHits.length > 0 && (
                             <p className="mt-6 text-sm text-muted">
@@ -251,7 +277,7 @@ const OurBrands: React.FC = () => {
                                             )}
                                         </span>
                                         <span className="text-xs md:text-sm font-semibold text-ink leading-tight group-hover:text-brandBlue">{brand.name}</span>
-                                        {brand.count > 0 && <span className="text-xs text-muted">{brand.count} products</span>}
+                                        {brand.count > 0 && <span className="text-xs text-muted">{brand.count} {brand.count === 1 ? 'product' : 'products'}</span>}
                                     </Link>
                                 </li>
                             ))}

@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
                <p className="text-slate-400 mb-0 text-sm">Connect with Balaji Pharma today for reliable supply and service in Rajasthan.</p>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-x-6 gap-y-8 md:gap-12 mb-10 md:mb-12">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-8 md:gap-12 mb-10 md:mb-12">
                <div className="col-span-2 md:col-span-1">
                   <div className="flex items-center gap-4 mb-6">
                      <img
@@ -82,13 +82,25 @@ export const Footer: React.FC = () => {
                   </ul>
                </div>
 
-               {/* Own cell so brand names fit on one line on phones */}
+               <div className="md:order-1">
+                  <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contact Info</h3>
+                  <ul className="space-y-1 text-sm break-words">
+                     <li><Fact value={ADDRESS_LINE_1} label="street address" /></li>
+                     <li>{ADDRESS_LINE_2}{!SITE.address.postalCode && <> <Fact label="PIN code" /></>}</li>
+                     <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="inline-block py-1.5 hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
+                     <li>{MOBILE ? <a href={telHref(MOBILE)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
+                     {MOBILE_ALT && <li><a href={telHref(MOBILE_ALT)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE_ALT)}</a></li>}
+                     <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="inline-block py-1.5 text-xs tracking-tight md:text-sm md:tracking-normal hover:text-white break-all">{SITE.email}</a> : <Fact label="email" />}</li>
+                  </ul>
+               </div>
+
+               {/* Two columns on phones, to keep the footer short */}
                <div className="col-span-2 md:col-span-1">
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Top Brands</h3>
-                  <ul className="space-y-0.5 text-sm">
+                  <ul className="grid grid-cols-2 md:block gap-x-6 md:space-y-0.5 text-sm">
                      {topBrands.map((b) => (
                         <li key={b.slug}>
-                           <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="inline-block py-1.5 hover:text-white transition-colors">{b.name} price list</Link>
+                           <Link to={`/wholesale-medicines/pharmaceutical-brands/${b.slug}`} className="inline-block py-1.5 hover:text-white transition-colors">{b.name}<span className="hidden md:inline"> price list</span></Link>
                         </li>
                      ))}
                      <li>
@@ -97,19 +109,7 @@ export const Footer: React.FC = () => {
                   </ul>
                </div>
 
-               <div>
-                  <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Contact Info</h3>
-                  <ul className="space-y-1 text-sm break-words">
-                     <li><Fact value={ADDRESS_LINE_1} label="street address" /></li>
-                     <li>{ADDRESS_LINE_2}{!SITE.address.postalCode && <> <Fact label="PIN code" /></>}</li>
-                     <li>{LANDLINE ? <a href={telHref(LANDLINE)} className="inline-block py-1.5 hover:text-white">{displayPhone(LANDLINE)}</a> : <Fact label="landline" />}</li>
-                     <li>{MOBILE ? <a href={telHref(MOBILE)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE)}</a> : <Fact label="mobile number" />}</li>
-                     {MOBILE_ALT && <li><a href={telHref(MOBILE_ALT)} className="inline-block py-1.5 hover:text-white">{displayPhone(MOBILE_ALT)}</a></li>}
-                     <li>{SITE.email ? <a href={`mailto:${SITE.email}`} className="inline-block py-1.5 hover:text-white break-all">{SITE.email}</a> : <Fact label="email" />}</li>
-                  </ul>
-               </div>
-
-               <div className="col-span-2 md:col-span-1">
+               <div className="col-span-2 md:col-span-1 md:order-2">
                   <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Social</h3>
                   <div className="flex gap-2">
                      {SITE.profileUrls.length === 0 && <Fact label="profile URLs" />}

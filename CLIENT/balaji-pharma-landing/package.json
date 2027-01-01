@@ -28,7 +28,6 @@
     "better-auth": "^1.7.30",
     "framer-motion": "^12.23.26",
     "googleapis": "^129.0.0",
-    "gsap": "^3.12.5",
     "kysely": "^0.29.9",
     "lucide-react": "^0.292.0",
     "minisearch": "^7.2.0",

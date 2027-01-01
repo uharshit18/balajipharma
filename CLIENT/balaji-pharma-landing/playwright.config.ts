@@ -2,7 +2,7 @@ import { defineConfig, devices } from '@playwright/test';
 
 // UI quality gates (Chunk 10): the same checks on every device class from the UI/UX audit.
 // Local run against an already-running server: BASE_URL=http://127.0.0.1:4173 npm run test:ui
-// Without BASE_URL the built site (dist/) is served by scripts/serve-dist.mjs.
+// Without BASE_URL the built site (dist/) is served by scripts/serve-dist.mjs, with test logins (--accounts).
 // PW_CHANNEL=msedge (or chrome) uses an installed browser instead of Playwright's own Chromium.
 const baseURL = process.env.BASE_URL || 'http://127.0.0.1:4173';
 const channel = process.env.PW_CHANNEL || undefined;
@@ -25,7 +25,7 @@ export default defineConfig({
     use: { baseURL, trace: 'retain-on-failure' },
     webServer: process.env.BASE_URL
         ? undefined
-        : { command: 'node scripts/serve-dist.mjs 4173', url: 'http://127.0.0.1:4173', reuseExistingServer: true },
+        : { command: 'node scripts/serve-dist.mjs 4173 --accounts', url: 'http://127.0.0.1:4173', reuseExistingServer: true },
     projects: [
         phone('phone-320', 320, 568),
         phone('phone-360', 360, 800),

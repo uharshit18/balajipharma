@@ -21,7 +21,7 @@ const CITIES = [
 export const CoverageArea: React.FC = () => (
     <section id="coverage" aria-labelledby="coverage-title" className="py-10 md:py-20 bg-surface-alt border-y border-line">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            {/* The map is a picture of the city links beside it: shown from tablet width up, to keep phones short */}
+            {/* The map shows the cities linked beside it: shown from tablet width up, to keep phones short */}
             <div className="hidden sm:block order-2 lg:order-1 h-96 lg:h-[460px] rounded-card bg-surface-dark p-3 shadow-raised">
                 <RajasthanMap />
             </div>
@@ -46,7 +46,7 @@ export const CoverageArea: React.FC = () => (
                         <span className="w-10 h-10 rounded-full bg-teal-50 text-teal-700 flex items-center justify-center shrink-0" aria-hidden="true"><Store size={20} /></span>
                         <span>
                             <span className="block font-bold text-ink group-hover:text-brandBlue">Retail chemists</span>
-                            <span className="block text-sm text-muted"><Fact value={SITE.counts.retailers} label="retailer count" /> pharmacies, credit for regular retailers.</span>
+                            <span className="block text-sm text-muted"><Fact value={SITE.counts.retailers} label="retailer count" /> pharmacies, credit for regular retailers. <ArrowRight size={14} className="inline" aria-hidden="true" /></span>
                         </span>
                     </Link>
                     <Link to="/medical-distributor/hospital-pharmaceutical-supply" className="group flex items-start gap-3 p-4 rounded-card bg-white border border-line hover:border-brandBlue transition-colors duration-fast">

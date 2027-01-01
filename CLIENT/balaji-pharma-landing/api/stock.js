@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createClient } from '@libsql/client';
 import { currentUser, canSeeTrade } from './_auth.js';
+import { loadBrandLists } from '../scripts/crm/companies.mjs';
 
 // Trade rate + stock per CRM product code: { syncedAt, items: { [code]: [stock, rate] } }.
 // The office sync agent (scripts/crm/sync.mjs) writes it to a PRIVATE Turso database of its own
@@ -11,17 +12,14 @@ import { currentUser, canSeeTrade } from './_auth.js';
 const TTL_MS = 60 * 1000;
 let cache = { at: 0, feed: null };
 
-// ?brand=<slug>: only that brand's products (codes from the committed manifest, bundled via vercel.json).
+// ?brand=<slug>: only the products its page lists (committed brand lists and product-companies.json, bundled via vercel.json).
 // Paths relative to this file: on Vercel the app sits in a subfolder of the repo, so process.cwd() is not the app folder.
 const APP_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Brands whose trade rate is kept off the website (site.config.json): stock only, no rate, for every account.
 const HIDE_RATES_FOR = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'site.config.json'), 'utf8')).hideRatesFor;
 let brandCodes = null;
 const codesFor = (slug) => {
-    if (!brandCodes) {
-        const manifest = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'data', 'brands', '_manifest.json'), 'utf8'));
-        brandCodes = new Map(Object.entries(manifest.brands).map(([s, b]) => [s, b.codes || []]));
-    }
+    brandCodes ||= new Map(loadBrandLists(APP_DIR).lists.map((b) => [b.slug, b.products.map((p) => p.code).filter(Boolean)]));
     return brandCodes.get(slug);
 };
 

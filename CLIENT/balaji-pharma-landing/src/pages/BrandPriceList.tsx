@@ -205,7 +205,7 @@ const BrandPriceList: React.FC = () => {
                     <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-300">
                         <span>Licensed wholesaler</span>
                         <span aria-hidden="true">·</span>
-                        <span>{view ? `${view.products.length} products listed` : ' '}</span>
+                        <span>{view ? `${view.products.length} ${view.products.length === 1 ? 'product' : 'products'} listed` : ' '}</span>
                         {lastUpdated && (
                             <>
                                 <span aria-hidden="true">·</span>

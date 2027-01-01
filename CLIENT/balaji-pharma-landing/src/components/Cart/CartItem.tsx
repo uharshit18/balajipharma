@@ -11,6 +11,8 @@ interface CartItemProps {
 export const CartItem: React.FC<CartItemProps> = ({ item }) => {
     const { updateQuantity, setQuantity, removeItem } = useCart();
     const [localQty, setLocalQty] = useState(String(item.quantity));
+    // Saved while the mixed Common list still had a page: its company name was wrong and its rate is old.
+    const fromCommon = item.brandSlug === 'coman-price-list';
 
     useEffect(() => {
         setLocalQty(String(item.quantity));
@@ -56,11 +58,11 @@ export const CartItem: React.FC<CartItemProps> = ({ item }) => {
                     </button>
                 </div>
 
-                <p className="text-xs text-slate-600 mb-3">{item.brandName} • {item.packing}</p>
+                <p className="text-xs text-slate-600 mb-3">{[!fromCommon && item.brandName, item.packing].filter(Boolean).join(' • ')}</p>
 
                 <div className="flex items-center justify-between">
                     <div className="font-semibold text-slate-700 text-sm">
-                        {(!ratesHidden(item.brandSlug) && formatINR(item.saleRate)) || (formatINR(item.mrp) ? `MRP ${formatINR(item.mrp)}` : 'Rate on request')}
+                        {(!fromCommon && !ratesHidden(item.brandSlug) && formatINR(item.saleRate)) || (formatINR(item.mrp) ? `MRP ${formatINR(item.mrp)}` : 'Rate on request')}
                     </div>
 
                     <div className="flex items-center gap-2 bg-slate-50 rounded-lg p-1 border border-slate-200">
