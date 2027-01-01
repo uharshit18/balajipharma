@@ -1,0 +1,33 @@
+# Every night (01:30 IST): remembers the MRP of every product now in billing, so the website can still
+# show it after the product sells out (billing then sends MRP 0). Commits only when an MRP is new or changed.
+# Needs no secret: it uses the repository's own token.
+name: Remember MRPs
+
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  remember:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Update last-mrp.json
+        run: |
+          FILE=CLIENT/balaji-pharma-landing/data/last-mrp.json
+          node CLIENT/balaji-pharma-landing/scripts/remember-mrp.mjs
+          if git diff --quiet -- "$FILE"; then echo "No new MRPs"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data(mrp): remember latest MRPs" -- "$FILE"
+          # The office sync may commit at the same moment: take its commit first, then push.
+          git push || { git pull --rebase origin main && git push; }

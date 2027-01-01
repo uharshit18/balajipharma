@@ -9,7 +9,7 @@
 | Healing Pharma India Ltd | `content/brands/healing-pharma-india-ltd-price-list.md` | 851 |
 | Dr Reddy | `content/brands/dr-reddy-price-list.md` | 185 |
 | Torrent Generic Division | `content/brands/torrent-price-list.md` | 156 |
-| Indoco Remedies Generic | `content/brands/indoco-remedies-generic-price-list.md` | 54 |
+| Indoco Remedies Generic | `content/brands/indoco-remedies-generic-price-list.md` | 56 |
 | Lupin Pharma | `content/brands/lupin-price-list.md` | 35 |
 | E Merck | `content/brands/e-merck-price-list.md` | 24 |
 | Alembic Pharma | `content/brands/alembic-price-list.md` | 21 |

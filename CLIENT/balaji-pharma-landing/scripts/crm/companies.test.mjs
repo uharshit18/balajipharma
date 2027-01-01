@@ -57,11 +57,11 @@ test("a real company's page keeps its own products and loses only the ones liste
 });
 
 test('a company without a page gets one; an old list becomes current and its old rows lose their code', () => {
-    const r = placeProducts([list('common', [p('C1', 'ECOSPRIN 75'), p('C2', 'MONTAIR LC TAB')], { updatedAt: 'T9' }), list('old', [p('X1  ', 'MONTAIR-LC TAB 1X'), p('C2  ', 'MONTAIR SYP')], { legacy: true })], rules);
+    const r = placeProducts([list('common', [p('C1', 'ECOSPRIN 75'), p('C2', 'MONTAIR LC TAB'), p('C3', 'R-CINEX KID')], { updatedAt: 'T9' }), list('old', [p('', 'MONTAIR-LC TAB 1X'), p('C3', 'R CINEX KID TAB'), p('X7', 'MONTAIR SYP')], { legacy: true })], rules);
     const [gamma, old] = r.lists;
     assert.deepEqual([gamma.slug, gamma.name, gamma.updatedAt, gamma.legacy], ['gamma-price-list', 'Gamma & Sons', 'T9', undefined]);
     assert.equal(old.legacy, undefined);
-    assert.deepEqual(old.products.map((x) => [x.code, x.name]), [['C2', 'MONTAIR LC TAB'], ['', 'MONTAIR SYP']], 'the same product is listed once');
+    assert.deepEqual(old.products.map((x) => [x.code, x.name]), [['C2', 'MONTAIR LC TAB'], ['', 'MONTAIR SYP'], ['C3', 'R-CINEX KID']], 'the same product is listed once');
 });
 
 test('a page that no longer exists never stops a billing update: the product counts as unknown', (t) => {
@@ -70,7 +70,7 @@ test('a page that no longer exists never stops a billing update: the product cou
     assert.deepEqual(r.unplaced.map((x) => x.name), ['ECOSPRIN 75']);
 });
 
-test('the real lists: every page in product-companies.json exists and no product is on two pages', () => {
+test('the real lists: every page in product-companies.json exists and no billing product is on two pages', () => {
     const app = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
     const { lists, placed } = loadBrandLists(app);
     const real = JSON.parse(fs.readFileSync(path.join(app, 'product-companies.json'), 'utf8'));
@@ -78,6 +78,7 @@ test('the real lists: every page in product-companies.json exists and no product
     assert.deepEqual([...Object.keys(real.products), ...Object.values(real.billingCodes)].filter((slug) => !pages.has(slug)), []);
     assert.ok(!lists.some((b) => b.slug === 'coman-price-list'));
     assert.ok(placed.length > 300);
-    const codes = lists.flatMap((b) => b.products.map((x) => x.code)).filter(Boolean);
+    // Old lists (no longer in billing) may repeat another page's product.
+    const codes = lists.filter((b) => !b.legacy).flatMap((b) => b.products.map((x) => x.code)).filter(Boolean);
     assert.deepEqual(codes.filter((c, i) => codes.indexOf(c) !== i), []);
 });

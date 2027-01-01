@@ -160,14 +160,14 @@
    "composition": ""
   },
   {
-   "code": "CMN02       ",
+   "code": "",
    "name": "DYTOR PLUS 10 TAB",
    "pack": "1 × 15",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "CMN02       ",
+   "code": "",
    "name": "DYTOR PLUS 5 TAB",
    "pack": "1 × 10",
    "mrp": null,
@@ -258,7 +258,7 @@
    "composition": ""
   },
   {
-   "code": "CNM043      ",
+   "code": "CNM043",
    "name": "IBUGESIC PLUS TAB",
    "pack": "1 × 15",
    "mrp": null,
@@ -307,14 +307,14 @@
    "composition": ""
   },
   {
-   "code": "CNM130      ",
+   "code": "",
    "name": "MONTAIR LC KID SYP 6 1 *",
    "pack": "60 ml",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "CMD123      ",
+   "code": "CMD123",
    "name": "MONTAIR LC KID TAB",
    "pack": "1 × 10",
    "mrp": null,
@@ -342,7 +342,7 @@
    "composition": ""
   },
   {
-   "code": "COM43       ",
+   "code": "COM43",
    "name": "NORFLOX-TZ TAB",
    "pack": "1 × 10",
    "mrp": null,

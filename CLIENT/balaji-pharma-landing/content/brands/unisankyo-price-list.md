@@ -1,6 +1,6 @@
-Sporlac-DS tablets are on this Unisankyo Pharma page in two packs, 20 and 15. The pack of 20 is the one in our current billing. The pack of 15 comes from an earlier list, and we have left it here so that you can ask about it. If you order by the strip, please use the pack of 20 for your calculation.
+Sporlac takes up most of this Unisankyo Pharma page, so the letters after the name decide what you receive. Sporlac-DS is a tablet in a pack of 20. If you order by the strip, please use that pack size for your calculation and not the count you remember from another brand.
 
-Plain Sporlac tablets also have two rows. The current row shows only a single unit as the pack, and the earlier row shows 15, so confirm the strip size with us when you order. Sporlac powder is simpler, because it is 7 g in both rows.
+Plain Sporlac tablets are a separate row. Their pack is shown only as a single unit, so confirm the strip size with us when you order. Sporlac powder is 7 g. It has two rows, one from our current billing and one from an earlier list, and the current row is the one to choose.
 
 Pubergen HP NU 500 IU is the product that does not belong to the Sporlac group. It is a single vial in our current billing. Write the complete name with the 500 IU, and count it by the vial.
 

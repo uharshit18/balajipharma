@@ -73,9 +73,9 @@ export function placeProducts(allLists, rules) {
             }
             const maker = lists.get(to);
             if (maker.legacy) Object.assign(maker, { legacy: undefined, updatedAt: mixed.updatedAt, fromMixed: true });
-            // An old row gives way to the same product from billing. By name: old lists repeat codes across strengths.
+            // An old row gives way to the same product from billing.
             const old = (q) => !moved.has(q) && (maker.fromMixed || !q.code);
-            maker.products = maker.products.filter((q) => !(old(q) && plainName(q.name) === plainName(p.name)));
+            maker.products = maker.products.filter((q) => !(old(q) && ((q.code && q.code === p.code) || plainName(q.name) === plainName(p.name))));
             maker.products.push(p);
             moved.add(p);
             placed.push({ name: p.name, from, to });
@@ -91,9 +91,11 @@ export function placeProducts(allLists, rules) {
     return { lists: [...lists.values()].sort((a, b) => a.slug.localeCompare(b.slug)), unplaced, placed };
 }
 
-/** The brand lists of the app folder, with every product on its maker's page. */
-export function loadBrandLists(app) {
+/** The brand lists as billing has them. */
+export const readLists = (app) => {
     const dir = path.join(app, 'data', 'brands');
-    const lists = fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort().map((f) => read(path.join(dir, f)));
-    return placeProducts(lists, read(path.join(app, 'product-companies.json')));
-}
+    return fs.readdirSync(dir).filter((f) => f.endsWith('.json') && !f.startsWith('_')).sort().map((f) => read(path.join(dir, f)));
+};
+
+/** The brand lists of the app folder, with every product on its maker's page. */
+export const loadBrandLists = (app, lists = readLists(app)) => placeProducts(lists, read(path.join(app, 'product-companies.json')));

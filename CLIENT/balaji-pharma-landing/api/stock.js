@@ -17,11 +17,9 @@ let cache = { at: 0, feed: null };
 const APP_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Brands whose trade rate is kept off the website (site.config.json): stock only, no rate, for every account.
 const HIDE_RATES_FOR = JSON.parse(fs.readFileSync(path.join(APP_DIR, 'site.config.json'), 'utf8')).hideRatesFor;
-let brandCodes = null;
-const codesFor = (slug) => {
-    brandCodes ||= new Map(loadBrandLists(APP_DIR).lists.map((b) => [b.slug, b.products.map((p) => p.code).filter(Boolean)]));
-    return brandCodes.get(slug);
-};
+// Read when the function starts, so a missing file shows at once and not only for logged-in retailers.
+const BRAND_CODES = new Map(loadBrandLists(APP_DIR).lists.map((b) => [b.slug, b.products.map((p) => p.code).filter(Boolean)]));
+const codesFor = (slug) => BRAND_CODES.get(slug);
 
 function withoutHiddenRates(feed) {
     for (const slug of HIDE_RATES_FOR)

@@ -6,21 +6,21 @@
  "legacy": true,
  "products": [
   {
-   "code": "",
+   "code": "BETADINE2",
    "name": "BETADINE GARGALE 100 1X",
    "pack": "100 ml",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "",
+   "code": "BETADF2",
    "name": "BETADINE GARGALE 50m 1X",
    "pack": "50 ml",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "COM61       ",
+   "code": "COM61",
    "name": "BETADINE OINT 1X",
    "pack": "15 g",
    "mrp": null,

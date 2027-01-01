@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadBrandLists } from './crm/companies.mjs';
+import { loadBrandLists, readLists } from './crm/companies.mjs';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const out = path.join(APP, 'public', 'data');
@@ -62,11 +62,18 @@ const nameTile = (name) => {
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(path.join(out, 'brands'), { recursive: true });
 
+// Billing sends MRP 0 for sold-out products, and a product can be listed on two pages: use the MRP another
+// page has for the same code, then the last MRP seen (data/last-mrp.json, see remember-mrp.mjs).
+const billingLists = readLists(APP);
+const knownMrp = new Map(Object.entries(read(path.join(APP, 'data', 'last-mrp.json'))));
+for (const b of billingLists) for (const p of b.products) if (p.code && p.mrp) knownMrp.set(p.code, p.mrp);
+for (const b of billingLists) for (const p of b.products) p.mrp ||= knownMrp.get(p.code) || 0;
+
 const index = [];
 // Search documents: groups = [slug, name] (brands, then companies without a page); products = [groupIdx, name, pack, mrp, code]
 const groups = [];
 const products = [];
-const { lists, unplaced, placed } = loadBrandLists(APP);
+const { lists, unplaced, placed } = loadBrandLists(APP, billingLists);
 for (const b of lists) {
     hidden.push(...b.products.filter(isHidden).map((p) => `${b.name}: ${p.name}`));
     b.products = b.products.filter((p) => !isHidden(p));

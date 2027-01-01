@@ -6,7 +6,7 @@
  "legacy": true,
  "products": [
   {
-   "code": "26666.      ",
+   "code": "",
    "name": "AMLOVAS 2.5 TAB",
    "pack": "1 × 10",
    "mrp": null,
@@ -118,7 +118,7 @@
    "composition": ""
   },
   {
-   "code": "",
+   "code": "COM",
    "name": "OMNACORTIL-10MG",
    "pack": "1 × 10",
    "mrp": null,
@@ -216,14 +216,14 @@
    "composition": ""
   },
   {
-   "code": "CNM23698    ",
+   "code": "",
    "name": "THYROX-50 TAB",
    "pack": "1 × 30",
    "mrp": null,
    "composition": ""
   },
   {
-   "code": "CNM23698    ",
+   "code": "",
    "name": "THYROX-75 TAB",
    "pack": "1 × 100",
    "mrp": null,
