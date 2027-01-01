@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8299 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8301 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -159,7 +159,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
 | Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 56 | 55 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
-| Coman Pharma | COM | coman | 527 | 482 |
+| Coman Pharma | COM | coman | 528 | 482 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
 | Comed Pharmaceuticals | COMGA | COMED CHEMICALS ALTEZA | 49 | 49 |
 | Comed Pharmaceuticals | COMED A | COMED ARISE DIV | 7 | 7 |
@@ -219,7 +219,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Indchemie | IND 22 | INDCHEMIE HEALTHCARE | 44 | 44 |
 | Indchemie | OR | INDCHEMIE HEALTH SPE.PVT.LTD | 68 | 68 |
 | Indoco Remedies | INDC | INDOCO REMEDIES | 28 | 28 |
-| Indoco Remedies Generic | INDCH | INDOCO REMEDIES GENRIC LTD | 55 | 54 |
+| Indoco Remedies Generic | INDCH | INDOCO REMEDIES GENRIC LTD | 57 | 56 |
 | Innovcare Pharma | INF | INNOVCARE LIFE SCINENCEFORTIU | 33 | 32 |
 | Innovcare Pharma | INN SE | INNOVCARE SERENITY DIV | 20 | 20 |
 | Innovcare Pharma | INV | INNOVECARE LIFESCIENCES PVT LT | 22 | 22 |

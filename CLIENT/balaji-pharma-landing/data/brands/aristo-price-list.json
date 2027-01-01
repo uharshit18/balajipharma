@@ -540,7 +540,7 @@
    "code": "AP157",
    "name": "HATRIC 3 SYRUP",
    "pack": "60 ml",
-   "mrp": null,
+   "mrp": 37.75,
    "composition": ""
   },
   {
@@ -1475,5 +1475,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T08:37:37.441Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }

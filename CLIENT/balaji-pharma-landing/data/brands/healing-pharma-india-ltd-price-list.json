@@ -337,7 +337,7 @@
    "code": "HEAL021",
    "name": "ASTHACAN 200MG",
    "pack": "1 × 30 rotoc",
-   "mrp": null,
+   "mrp": 184.59,
    "composition": ""
   },
   {
@@ -421,7 +421,7 @@
    "code": "HEAL PH036",
    "name": "AZEETOP 500MG TAB",
    "pack": "1 × 5",
-   "mrp": 125.88,
+   "mrp": 126.73,
    "composition": ""
   },
   {
@@ -988,7 +988,7 @@
    "code": "HEAL PH421",
    "name": "CEPODOL-200",
    "pack": "1 × 10",
-   "mrp": 253.13,
+   "mrp": 253,
    "composition": ""
   },
   {
@@ -1282,7 +1282,7 @@
    "code": "HEAL PH654",
    "name": "CYNOSMART-CZ",
    "pack": "1 × 10",
-   "mrp": 105,
+   "mrp": 115,
    "composition": ""
   },
   {
@@ -1408,7 +1408,7 @@
    "code": "HEAL PH041",
    "name": "DARD MR TAB",
    "pack": "1 × 10",
-   "mrp": 90,
+   "mrp": 99,
    "composition": ""
   },
   {
@@ -1723,7 +1723,7 @@
    "code": "EMOADD",
    "name": "EMPASMART-10",
    "pack": "1 × 10",
-   "mrp": 542,
+   "mrp": 596,
    "composition": ""
   },
   {
@@ -2710,7 +2710,7 @@
    "code": "HEAL PH248",
    "name": "HEALTUSS ADULSA 100M",
    "pack": "1 × 120 ml",
-   "mrp": 120,
+   "mrp": 132,
    "composition": ""
   },
   {
@@ -4278,7 +4278,7 @@
    "code": "HEAL PH275",
    "name": "PANTODICE -DSR CAP.",
    "pack": "1 × 10",
-   "mrp": 140,
+   "mrp": 141.56,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }

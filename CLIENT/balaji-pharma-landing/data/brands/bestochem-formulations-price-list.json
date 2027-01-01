@@ -22,7 +22,7 @@
    "code": "BCFL021",
    "name": "ASTHA 4  SYP",
    "pack": "1 × 100 ml",
-   "mrp": 135,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -313,5 +313,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }

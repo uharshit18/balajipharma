@@ -29,7 +29,7 @@
    "code": "GALCARE050",
    "name": "DUTAMAX-M TABLET",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 115,
    "composition": ""
   },
   {
@@ -106,7 +106,7 @@
    "code": "GALCARE025",
    "name": "GALVATE LOTION 50ML",
    "pack": "1 × 50 ml",
-   "mrp": null,
+   "mrp": 215,
    "composition": ""
   },
   {
@@ -134,7 +134,7 @@
    "code": "GALCARE042",
    "name": "GLYBEST-6 FACE SERUM 30ML",
    "pack": "1 × 30 ml",
-   "mrp": null,
+   "mrp": 438,
    "composition": ""
   },
   {
@@ -246,7 +246,7 @@
    "code": "GALCARE021",
    "name": "PRUTRAX SR 25",
    "pack": "1 × 10",
-   "mrp": 57.19,
+   "mrp": 74,
    "composition": ""
   },
   {
@@ -376,5 +376,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }
