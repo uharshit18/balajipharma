@@ -325,8 +325,8 @@
   "aristo-price-list": {
    "name": "Aristo Pharma",
    "count": 210,
-   "hash": "f7ce25c3b2821397be77c7616cbbe97d840ac7dd",
-   "updatedAt": "2026-12-28T08:37:37.441Z",
+   "hash": "8f5bf0b68021134c981867c3084f85571a9ec2d3",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "00WFWDX",
     "2SS2",
@@ -568,8 +568,8 @@
   "aventis-price-list": {
    "name": "Aventis Pharma",
    "count": 83,
-   "hash": "9ba49f6c0d2741da2d1640f4d15aa7fcb9e5ec46",
-   "updatedAt": "2026-12-21T12:53:29.912Z",
+   "hash": "3f89f03524a6362abaed1f172c22ab68031a1ad6",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "AAD001",
     "AAD002",
@@ -709,8 +709,8 @@
   "bestochem-formulations-price-list": {
    "name": "Bestochem Formulations",
    "count": 44,
-   "hash": "7c2a29bf92e4e57a99d39b98333d1817aaf5ee85",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "3456b4481a3b5f68cec376ab56cc94224ff80009",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "BCFL001",
     "BCFL002",
@@ -768,8 +768,8 @@
   "blucross-price-list": {
    "name": "Blucross Pharma",
    "count": 200,
-   "hash": "9311db8c0bb79937dba4cab259c878a324bebcd3",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "c892103bad930adc3e0430c487b7c1170f199d31",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "13BLUL",
     "1J  MK1",
@@ -1174,8 +1174,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "80a7002873d2cba22a901d3031c3470c2bc8f86b",
-   "updatedAt": "2026-12-29T13:15:32.600Z",
+   "hash": "b0d6af0d3e7569fbee496b7f3406d41d44abe942",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1330,8 +1330,8 @@
   "coman-price-list": {
    "name": "Coman Pharma",
    "count": 483,
-   "hash": "361e009264a7febe76ac2d5141affe4c8defdc57",
-   "updatedAt": "2026-12-31T07:00:05.825Z",
+   "hash": "a219eb39edfd4924a8778abfe5f6e97ad186613c",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "00",
     "000D",
@@ -2427,8 +2427,8 @@
   "galcare-pharmaceutical-pvt-ltd-price-list": {
    "name": "Galcare Pharmaceutical Pvt Ltd",
    "count": 53,
-   "hash": "b67b2600e7535a85f114ff72b6e5babb97dbc695",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "hash": "8fdb45c0f47b7123300ea7d0d0f0ed3b2dbde8d9",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "GALCARE001",
     "GALCARE002",
@@ -3313,8 +3313,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "5767a17dcb50b828464c73395ac8fd9ebd01794c",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "341ce2fded725d1a5692eaff670f037accccc131",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     ".",
     "0049F",
@@ -4540,9 +4540,9 @@
   },
   "indoco-remedies-generic-price-list": {
    "name": "Indoco Remedies Generic",
-   "count": 54,
-   "hash": "69a4c799e168931e27b9a81dbf078bfa480645c7",
-   "updatedAt": "2026-12-21T05:08:34.564Z",
+   "count": 56,
+   "hash": "a50229ccbfde32fdd4be8b8c46c234b249806a80",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "INDCH001",
     "INDCH002",
@@ -4597,7 +4597,9 @@
     "INDCH052",
     "INDCH053",
     "INDCH054",
-    "INDCH055"
+    "INDCH055",
+    "INDCH056",
+    "INDCH057"
    ]
   },
   "indswift-price-list": {
@@ -5622,8 +5624,8 @@
   "kepler-price-list": {
    "name": "Kepler Pharma",
    "count": 135,
-   "hash": "3b3aeaa7909f1701fb6c674cfcdc410b3ec29a63",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "d1e7bbd308c5cfc1bfa7fedeeb82a3a45ab2b556",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "121S125S",
     "23KAP23",
@@ -7020,8 +7022,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "f36b0eebd57771f7a75cd7fb1807c89c70cea49b",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "d3a17492bc614fe02b0dc520192c144da37a17ca",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -7145,8 +7147,8 @@
   "nicholas-price-list": {
    "name": "Nicholas Pharma",
    "count": 52,
-   "hash": "ee6e26da2c25e78eba1630e77cd45034e52c7e05",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "53d2d60bc86ef9ccfd7c363939f165c2f71d5935",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "NCD001",
     "NEX004",
@@ -7624,8 +7626,8 @@
   "rv-lifesciences-ltd-price-list": {
    "name": "Rv Lifesciences Ltd",
    "count": 59,
-   "hash": "59d297b5b93599f77445813f84ab19853bbe1def",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "55ef9426bde3ac2b04279e058a30cdb8ba7aa9fc",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "001001",
     "113223",
@@ -8028,8 +8030,8 @@
   "svizera-price-list": {
    "name": "Svizera Healthcare",
    "count": 200,
-   "hash": "4baad89fdfe40a2b22895d38bb6d0c8ab45df6d8",
-   "updatedAt": "2026-12-15T14:15:03.317Z",
+   "hash": "04b4d99c863fbecbbc1cee8209ae17922e215196",
+   "updatedAt": "2027-01-01T05:06:54.510Z",
    "codes": [
     "SVIG",
     "SVIG001",
@@ -9401,5 +9403,5 @@
    ]
   }
  },
- "logHash": "2f9d6b5f8fbc7ac2680f6a0f8097a452110d5cb7"
+ "logHash": "85f79e5fda8def79bf5e88d7bd75528acff90ce1"
 }

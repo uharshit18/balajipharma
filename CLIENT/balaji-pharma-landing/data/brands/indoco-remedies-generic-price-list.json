@@ -19,6 +19,13 @@
    "composition": ""
   },
   {
+   "code": "INDCH056",
+   "name": "BIDICAL DS K27 CAP",
+   "pack": "1 × 10",
+   "mrp": 309.2,
+   "composition": ""
+  },
+  {
    "code": "INDCH031",
    "name": "BIDICAL-D3 SYP 200ML",
    "pack": "1 × 200 ml",
@@ -176,7 +183,7 @@
    "code": "INDCH040",
    "name": "ETORIPOWER-90",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 117,
    "composition": ""
   },
   {
@@ -190,7 +197,7 @@
    "code": "INDCH009",
    "name": "ETORIPOWER-TH 4",
    "pack": "1 × 10",
-   "mrp": 234.3,
+   "mrp": 275.75,
    "composition": ""
   },
   {
@@ -351,14 +358,14 @@
    "code": "INDCH025",
    "name": "OFLOREN-OZ TAB",
    "pack": "1 × 10",
-   "mrp": 130.97,
+   "mrp": 143.98,
    "composition": ""
   },
   {
    "code": "INDCH035",
    "name": "PRAZTAC-DSR CAP",
    "pack": "1 × 10",
-   "mrp": 150.56,
+   "mrp": 165.5,
    "composition": ""
   },
   {
@@ -376,6 +383,13 @@
    "composition": ""
   },
   {
+   "code": "INDCH057",
+   "name": "TUSSOL-BR SYP 100ML",
+   "pack": "1 × 100 ml",
+   "mrp": 122.4,
+   "composition": ""
+  },
+  {
    "code": "INDCH026",
    "name": "TUSSOL-DX SYP 100ML",
    "pack": "1 × 100 ml",
@@ -383,5 +397,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-21T05:08:34.564Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }

@@ -449,14 +449,14 @@
    "code": "BLC0110",
    "name": "DOLOSTAT + R CAP",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 79.68,
    "composition": ""
   },
   {
    "code": "BLC0112",
    "name": "DOLOSTAT-PC TAB",
    "pack": "1",
-   "mrp": null,
+   "mrp": 33,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }

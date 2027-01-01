@@ -771,7 +771,7 @@
    "code": "KEPL238",
    "name": "PPBEST-DSR CAP",
    "pack": "1 × 10",
-   "mrp": 46.41,
+   "mrp": 56.7,
    "composition": ""
   },
   {
@@ -950,5 +950,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-01T05:06:54.510Z"
 }
