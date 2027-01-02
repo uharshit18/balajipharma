@@ -726,6 +726,13 @@
    "composition": ""
   },
   {
+   "code": "GLAN001012",
+   "name": "BONTRESS PRO + Hair SCALP SERUM 60 ML",
+   "pack": "1 × 60 ml",
+   "mrp": null,
+   "composition": ""
+  },
+  {
    "code": "GLENCRI016",
    "name": "BRUXALBIM 20  SOLUTION 100ML",
    "pack": "1 × 100 ml",
@@ -1367,6 +1374,13 @@
    "name": "EPISOFT AC SPF50+",
    "pack": "1 × 50 g",
    "mrp": 899,
+   "composition": ""
+  },
+  {
+   "code": "GRECE009",
+   "name": "EPISOFT CLEANSING LOTION 125ML",
+   "pack": "1 × 125 ml",
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3841,5 +3855,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-26T05:04:43.576Z"
+ "updatedAt": "2027-01-02T06:39:41.042Z"
 }

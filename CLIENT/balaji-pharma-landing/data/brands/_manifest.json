@@ -2565,9 +2565,9 @@
   },
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
-   "count": 548,
-   "hash": "a96823badba8bda91a08568976e301b2771bd61b",
-   "updatedAt": "2026-12-26T05:04:43.576Z",
+   "count": 550,
+   "hash": "1f3153f411eb9a4a2fa5f707b2e22011fc6f4869",
+   "updatedAt": "2027-01-02T06:39:41.042Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -2600,6 +2600,7 @@
     "GLAN001009",
     "GLAN001010",
     "GLAN001011",
+    "GLAN001012",
     "GLCLP001",
     "GLCLP002",
     "GLD031",
@@ -3039,6 +3040,7 @@
     "GRECE006",
     "GRECE007",
     "GRECE008",
+    "GRECE009",
     "GRECE010",
     "GRECE011",
     "GRECE012",
@@ -9406,5 +9408,5 @@
    ]
   }
  },
- "logHash": "d3b05a1dd2b420b5b65a2db1487c04940f731bb0"
+ "logHash": "6362beda0e864e1545865328d5616d3958d57e78"
 }

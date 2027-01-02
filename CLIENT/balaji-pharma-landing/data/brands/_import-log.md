@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8304 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8306 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -185,11 +185,11 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Glenmark Pharma | GLENMAL | GLENMARK RESPICARE | 58 | 58 |
 | Glenmark Pharma | GLEN0 | GLENMARK  SYNERG | 43 | 42 |
 | Glenmark Pharma | GLENRE | GLENMARK RESPIRATORY | 33 | 33 |
+| Glenmark Pharma | GRECE | GLENAMRK GRACWEEL SPL | 35 | 32 |
 | Glenmark Pharma | GLENIN | GLENMNARK INTRGRACE | 55 | 54 |
-| Glenmark Pharma | GRECE | GLENAMRK GRACWEEL SPL | 35 | 31 |
 | Glenmark Pharma | GLENGRA | GLENMARK GRACEWELL | 43 | 43 |
 | Glenmark Pharma | GLENCRI | GLENMARK CRITICA | 17 | 17 |
-| Glenmark Pharma | GLAN001 | GLENMARK COSMA CARE | 12 | 11 |
+| Glenmark Pharma | GLAN001 | GLENMARK COSMA CARE | 12 | 12 |
 | Glenmark Pharma | GY22 | GLENMARK SYNERG | 7 | 7 |
 | Glenmark Pharma | GLENDR | GLENMARK DERMAX | 22 | 22 |
 | Glenmark Pharma | GLHELTH | GLENMARK HEATHON | 18 | 18 |
