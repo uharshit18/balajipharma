@@ -232,7 +232,7 @@
    "code": "MEK012",
    "name": "CRIZOL-SP TAB",
    "pack": "1 × 1.0",
-   "mrp": null,
+   "mrp": 110,
    "composition": ""
   },
   {
@@ -421,7 +421,7 @@
    "code": "MEK066",
    "name": "GENSIPOD-50 SYP",
    "pack": "1 × 30 ml",
-   "mrp": 90,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -435,7 +435,7 @@
    "code": "MEK037",
    "name": "GENSIPRO PLUS POWDER",
    "pack": "1 × 200 g",
-   "mrp": null,
+   "mrp": 350,
    "composition": ""
   },
   {
@@ -1104,5 +1104,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

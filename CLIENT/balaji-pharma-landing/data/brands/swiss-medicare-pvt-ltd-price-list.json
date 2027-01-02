@@ -87,7 +87,7 @@
    "code": "SWISS24043",
    "name": "BRICALINE-PLUS  TAB",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 32,
    "composition": ""
   },
   {
@@ -448,5 +448,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T06:45:27.544Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

@@ -15,7 +15,7 @@
    "code": "NEWKOVE003",
    "name": "KO-ENDO",
    "pack": "1 × 10",
-   "mrp": 250,
+   "mrp": 260,
    "composition": ""
   },
   {
@@ -40,6 +40,13 @@
    "composition": ""
   },
   {
+   "code": "NEWKOVE005",
+   "name": "MIOSLIM SACHET",
+   "pack": "1 × 1",
+   "mrp": 55,
+   "composition": ""
+  },
+  {
    "code": "NEWKOVE006",
    "name": "OXFERT-RV",
    "pack": "1 × 10",
@@ -47,5 +54,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T07:59:09.559Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

@@ -260,7 +260,7 @@
    "code": "KLM008",
    "name": "NIOCLEAN AD GEL",
    "pack": "10",
-   "mrp": 221.5,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -397,5 +397,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

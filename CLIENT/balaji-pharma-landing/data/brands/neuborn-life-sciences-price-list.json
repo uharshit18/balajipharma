@@ -211,7 +211,7 @@
    "code": "NEUBLFS101",
    "name": "FOXIZINE-10",
    "pack": "1 × 10",
-   "mrp": 50,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -673,7 +673,7 @@
    "code": "NEUBLFS081",
    "name": "URSOBORN-300 TAB",
    "pack": "1 × 10",
-   "mrp": 550,
+   "mrp": 487.5,
    "composition": ""
   },
   {
@@ -824,5 +824,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-01T05:06:54.510Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

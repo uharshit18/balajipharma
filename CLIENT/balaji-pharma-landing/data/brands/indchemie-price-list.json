@@ -162,7 +162,7 @@
    "code": "INDCM074",
    "name": "DV 60K CAP",
    "pack": "4 c",
-   "mrp": 393.75,
+   "mrp": 397.12,
    "composition": ""
   },
   {
@@ -183,7 +183,7 @@
    "code": "INDCM060",
    "name": "DV400",
    "pack": "1 × 30 ml",
-   "mrp": 83.63,
+   "mrp": 84.17,
    "composition": ""
   },
   {
@@ -197,7 +197,7 @@
    "code": "311QQ",
    "name": "EVICTAL 200ML SYP",
    "pack": "1 × 200 ml",
-   "mrp": 254.06,
+   "mrp": 279,
    "composition": ""
   },
   {
@@ -789,5 +789,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-02T05:09:40.754Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

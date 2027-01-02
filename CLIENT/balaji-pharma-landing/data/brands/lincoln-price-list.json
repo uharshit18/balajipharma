@@ -225,7 +225,7 @@
    "code": "LINCON211",
    "name": "AZILIN-XL 200",
    "pack": "1 × 5",
-   "mrp": 108.98,
+   "mrp": 109.68,
    "composition": ""
   },
   {
@@ -1919,7 +1919,7 @@
    "code": "LINCON193",
    "name": "TRIFLAME TAB",
    "pack": "0 × 10",
-   "mrp": null,
+   "mrp": 228.94,
    "composition": ""
   },
   {
@@ -2038,7 +2038,7 @@
    "code": "LINCON177",
    "name": "TRIXONE T INJ 281.25MG",
    "pack": "",
-   "mrp": 68.06,
+   "mrp": 74.8,
    "composition": "CEFTRIAXONE"
   },
   {
@@ -2231,5 +2231,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T10:14:53.223Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

@@ -288,7 +288,7 @@
    "code": "SVIG100",
    "name": "CLOFERT MAX KIT",
    "pack": "55 tab",
-   "mrp": null,
+   "mrp": 1508.62,
    "composition": ""
   },
   {
@@ -764,7 +764,7 @@
    "code": "SVIG122",
    "name": "FEMARELLE RECHARGE CAP",
    "pack": "1 × 15",
-   "mrp": 488.43,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1405,5 +1405,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-02T05:09:40.754Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

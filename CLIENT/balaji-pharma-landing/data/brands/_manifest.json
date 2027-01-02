@@ -659,8 +659,8 @@
   "avitude-pharmaceutical-price-list": {
    "name": "Avitude Pharmaceutical",
    "count": 3,
-   "hash": "d96c1faf12144b6614de852d39c4f45a54aceebb",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "hash": "140961f6ef66df44e0d950ace34a75376bc2a72f",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "AVIT001",
     "AVIT002",
@@ -1174,8 +1174,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "1c2935fb99a9188b6cb373171ac7aa7a34b23482",
-   "updatedAt": "2027-01-02T05:09:40.754Z",
+   "hash": "86276ac9e9f174f81d345d8f0ed41a7c30a52049",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -1820,8 +1820,8 @@
   "comed-price-list": {
    "name": "Comed Pharmaceuticals",
    "count": 139,
-   "hash": "378595b7ad8c9209fe65f14c972fe63b5864d956",
-   "updatedAt": "2026-12-29T09:00:27.602Z",
+   "hash": "d80ab19012ee15bfc1b5cb4d6522f91aebe9a27d",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "13",
     "22",
@@ -2028,8 +2028,8 @@
   "dakshinamurti-pharma-pvt-ltd-price-list": {
    "name": "Dakshinamurti Pharma Pvt Ltd",
    "count": 73,
-   "hash": "5691f0349a0162aa72d02b3c5d8da922ab961d3d",
-   "updatedAt": "2027-01-02T05:09:40.754Z",
+   "hash": "e1d2e03104e3415ac6b631ecf28375eaa626b562",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "DPL001",
     "DPL002",
@@ -2566,8 +2566,8 @@
   "glenmark-price-list": {
    "name": "Glenmark Pharma",
    "count": 550,
-   "hash": "1f3153f411eb9a4a2fa5f707b2e22011fc6f4869",
-   "updatedAt": "2027-01-02T06:39:41.042Z",
+   "hash": "6a95097783151b8323ac0364e0f6d201fdfef355",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "21KK",
     "21NEW 23",
@@ -3194,8 +3194,8 @@
   "grenitta-pharmaceuticals-pvt-l-price-list": {
    "name": "Grenitta Pharmaceuticals Pvt L",
    "count": 17,
-   "hash": "19c9dc9b1ef4dbc3b719517aabad619916c59a86",
-   "updatedAt": "2026-12-29T05:00:26.232Z",
+   "hash": "21abfe4c8e2b77870e78abc03f8ec3c336a70de6",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "GPH24001",
     "GPH24002",
@@ -3315,8 +3315,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "18c296869f75c4996f7ce1426d1949877aff7dba",
-   "updatedAt": "2027-01-02T05:09:40.754Z",
+   "hash": "78cf51c25a45f030d67caaa51ffec4b3115702ba",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     ".",
     "0049F",
@@ -4390,8 +4390,8 @@
   "indchemie-price-list": {
    "name": "Indchemie",
    "count": 112,
-   "hash": "25124a4620b1f54a114fa2e1aac35413cf97fa67",
-   "updatedAt": "2027-01-02T05:09:40.754Z",
+   "hash": "9924ddcaf7e89b6d41514b5c48dab7adc19b5714",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "21Q",
     "222SS",
@@ -5826,8 +5826,8 @@
   "klm-laboratories-price-list": {
    "name": "Klm Laboratories",
    "count": 56,
-   "hash": "1f16435db3eae3436beea05bbde68753d8f25adb",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "73df819620140685ef0483878ff375df9b5b83bb",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "KLM001",
     "KLM003",
@@ -5877,14 +5877,15 @@
   },
   "kovex-life-sciences-price-list": {
    "name": "Kovex Life Sciences",
-   "count": 6,
-   "hash": "69ae6c1e3cdecb2ed208b20e924f505e88232c87",
-   "updatedAt": "2026-12-15T07:59:09.559Z",
+   "count": 7,
+   "hash": "010c7bb07539f15dc49991d038a1e0e2d11b983d",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "NEWKOVE001",
     "NEWKOVE002",
     "NEWKOVE003",
     "NEWKOVE004",
+    "NEWKOVE005",
     "NEWKOVE006",
     "NEWKOVE007"
    ]
@@ -6014,8 +6015,8 @@
   "lincoln-price-list": {
    "name": "Lincoln Pharma",
    "count": 318,
-   "hash": "39885b0224d2ccbdf329f456e52633f05518ee65",
-   "updatedAt": "2026-12-30T10:14:53.223Z",
+   "hash": "30a38059908c965ed9bafe2e26e445889ee10fdf",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "LIN12",
     "LINBTC",
@@ -6674,8 +6675,8 @@
   "meksun-biotec-pvt-price-list": {
    "name": "Meksun Biotec Pvt",
    "count": 157,
-   "hash": "b49481610716c75e4b4909a5a7096f54a76c9fcb",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "1376ab8b3784c6632eb965f88df0e4ae5d16f30c",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "MEK001",
     "MEK002",
@@ -7027,8 +7028,8 @@
   "neuborn-life-sciences-price-list": {
    "name": "Neuborn Life Sciences",
    "count": 117,
-   "hash": "d3a17492bc614fe02b0dc520192c144da37a17ca",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "hash": "416eebe16c251d6db635719229df15117c1c3fb2",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "12SHS055",
     "HEAL PH365",
@@ -8035,8 +8036,8 @@
   "svizera-price-list": {
    "name": "Svizera Healthcare",
    "count": 200,
-   "hash": "bd7f189690438118230771da8113fc5589cec1cd",
-   "updatedAt": "2027-01-02T05:09:40.754Z",
+   "hash": "aecb6992d21b4e841a298a11ad015175e3d781f4",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "SVIG",
     "SVIG001",
@@ -8242,8 +8243,8 @@
   "swiss-medicare-pvt-ltd-price-list": {
    "name": "Swiss Medicare Pvt Ltd",
    "count": 63,
-   "hash": "0330558afd00accf19b3d14573573de615928618",
-   "updatedAt": "2026-12-29T06:45:27.544Z",
+   "hash": "07d1cadcb82ab9f684284cce6fa3fe3a4cab1081",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "SWISS24001",
     "SWISS24002",
@@ -8385,8 +8386,8 @@
   "tablet-india-price-list": {
    "name": "Tablet India",
    "count": 11,
-   "hash": "ff4d4e04f0d6705e921f4422cbdcf3128d984480",
-   "updatedAt": "2026-12-29T09:00:27.602Z",
+   "hash": "0aa981cc5738cbbe97677901d815138e8c468239",
+   "updatedAt": "2027-01-02T15:09:41.980Z",
    "codes": [
     "TABLETS001",
     "TABLETS002",
@@ -9408,5 +9409,5 @@
    ]
   }
  },
- "logHash": "6362beda0e864e1545865328d5616d3958d57e78"
+ "logHash": "d3e944d17c5eabfc833c2e21fd5f1cebcb0a9adc"
 }

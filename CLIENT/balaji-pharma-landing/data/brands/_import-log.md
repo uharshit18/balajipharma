@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8306 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8307 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -239,7 +239,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Khandelwal Laboratories | 23KLAB | KHANDELWAL LABORATORIES | 46 | 46 |
 | Klm Laboratories | KLM | KLM LABORATRIES PVT LTD | 27 | 16 |
 | Knoll Pharmaceuticals | KN | KNOLL | 20 | 20 |
-| Kovex Life Sciences | NEWKOVE | KOVEX LIFE SCIENCES | 8 | 6 |
+| Kovex Life Sciences | NEWKOVE | KOVEX LIFE SCIENCES | 8 | 7 |
 | Laures Pharmaceutical Pvt Ltd | LPLP | LAURES PHARMACETICAL PVT LTD | 116 | 116 |
 | Lincoln Pharma | LINCON | LINCOLN PHARMACEUTICAL LTD | 232 | 229 |
 | Lincoln Pharma | LINCOL2 | LINCOLN PHARMACEUTICAL PC | 100 | 88 |

@@ -239,7 +239,7 @@
    "code": "CAN236",
    "name": "FACEMOIST CREAM 60GM",
    "pack": "1 × 60 g",
-   "mrp": 540,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -992,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-02T05:09:40.754Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }

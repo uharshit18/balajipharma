@@ -50,7 +50,7 @@
    "code": "GLENRE007",
    "name": "AIRZ 50MCG DPI CAP",
    "pack": "1 × 30",
-   "mrp": 661.41,
+   "mrp": 724,
    "composition": ""
   },
   {
@@ -414,7 +414,7 @@
    "code": "GLEN065",
    "name": "ASCORIL FLU DROP",
    "pack": "15 ml",
-   "mrp": 89,
+   "mrp": 81.56,
    "composition": ""
   },
   {
@@ -729,14 +729,14 @@
    "code": "GLAN001012",
    "name": "BONTRESS PRO + Hair SCALP SERUM 60 ML",
    "pack": "1 × 60 ml",
-   "mrp": null,
+   "mrp": 1500,
    "composition": ""
   },
   {
    "code": "GLENCRI016",
    "name": "BRUXALBIM 20  SOLUTION 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 8999,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -1380,7 +1380,7 @@
    "code": "GRECE009",
    "name": "EPISOFT CLEANSING LOTION 125ML",
    "pack": "1 × 125 ml",
-   "mrp": null,
+   "mrp": 450,
    "composition": ""
   },
   {
@@ -2381,7 +2381,7 @@
    "code": "GLEN01",
    "name": "NEBZMART B0.5MG",
    "pack": "1 each",
-   "mrp": 204.56,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -3855,5 +3855,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-02T06:39:41.042Z"
+ "updatedAt": "2027-01-02T15:09:41.980Z"
 }
