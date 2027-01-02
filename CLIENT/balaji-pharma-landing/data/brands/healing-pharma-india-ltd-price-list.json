@@ -2696,7 +2696,7 @@
    "code": "HEAL PH468",
    "name": "HEALTROXIN-75",
    "pack": "1",
-   "mrp": 186.48,
+   "mrp": 180,
    "composition": ""
   },
   {
@@ -4271,7 +4271,7 @@
    "code": "HHE2",
    "name": "PANCREZYME HP 25000",
    "pack": "1 × 10 tab",
-   "mrp": 725,
+   "mrp": 679.69,
    "composition": ""
   },
   {
@@ -4796,7 +4796,7 @@
    "code": "HEAL PH419",
    "name": "ROSUFREE CV20 75",
    "pack": "1 × 10",
-   "mrp": 208,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -5426,7 +5426,7 @@
    "code": "HEAL PH256",
    "name": "TELMIBROOK-40 TAB",
    "pack": "1 × 15",
-   "mrp": 108.99,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6021,7 +6021,7 @@
    "code": "HEAL PH678",
    "name": "X-HEAL CALLYSOFT 100ML",
    "pack": "1 × 100 ml",
-   "mrp": 210,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -6200,5 +6200,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-01T05:06:54.510Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

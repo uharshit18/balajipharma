@@ -330,7 +330,7 @@
    "code": "OL233",
    "name": "MENOR -10CR TAB",
    "pack": "1 × 10",
-   "mrp": 165,
+   "mrp": 150,
    "composition": ""
   },
   {
@@ -519,7 +519,7 @@
    "code": "WFWFW",
    "name": "RUSH-DSR CAP",
    "pack": "1 × 10",
-   "mrp": 123.7,
+   "mrp": 112.5,
    "composition": ""
   },
   {
@@ -537,5 +537,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-25T04:53:43.386Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

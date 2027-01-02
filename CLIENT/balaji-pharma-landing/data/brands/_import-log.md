@@ -4,7 +4,7 @@ Written by the CRM importer on every run (scripts/crm/core.mjs). Rules are in cr
 a company is **allowed** when it is listed under a brand, **not allowed** when it is in `excludeCompanies`,
 and **waiting for a decision** otherwise. Only allowed companies appear on the website.
 
-- Allowed: 185 CRM companies/divisions, 8301 products on brand pages
+- Allowed: 185 CRM companies/divisions, 8304 products on brand pages
 - Not allowed: 16 companies, 30 active products hidden
 - Waiting for a decision (hidden): 83 companies, 5 active products hidden
 
@@ -159,7 +159,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Canixa Pharma | CAN | CANIXA LIFESCIENCES PVT LTD. | 64 | 62 |
 | Canixa Pharma | CANIXA | CANIXA LIFECE SC 2 | 56 | 55 |
 | Canixa Pharma | CANIXA3 | CANIXA LIFESCIENCESCLARKIA | 24 | 24 |
-| Coman Pharma | COM | coman | 528 | 482 |
+| Coman Pharma | COM | coman | 529 | 482 |
 | Comed Pharmaceuticals | CMD | COMED CHEMICALS PVT LTD. | 83 | 83 |
 | Comed Pharmaceuticals | COMGA | COMED CHEMICALS ALTEZA | 49 | 49 |
 | Comed Pharmaceuticals | COMED A | COMED ARISE DIV | 7 | 7 |
@@ -207,7 +207,7 @@ Add the code to a brand's `companies` in crm.config.json to show it, or to `excl
 | Hbl Lifesciences | HBLL001 | HBL LIFESCIENCES    S | 19 | 19 |
 | Healing Pharma India Ltd | HEAL PH | HEALING PHARMA INDIA LTD | 896 | 886 |
 | Himalaya | HML | HIMALAYA DRUG COMPANY | 55 | 55 |
-| Hll Lifecare Ltd | HLL | HINDUSTAN LATEX LTD. | 45 | 44 |
+| Hll Lifecare Ltd | HLL | HINDUSTAN LATEX LTD. | 48 | 47 |
 | Ignited India Pharmaceutical P | IGNITED | IGNITED INDIA PHARMACEUTICAL P | 20 | 20 |
 | Ikon Remedies Pvt Ltd | IKON | IKON REMEMDIES PVT LTD | 21 | 21 |
 | Ind-Swift Laboratories | INS SR | INDSWIFT SR | 71 | 71 |

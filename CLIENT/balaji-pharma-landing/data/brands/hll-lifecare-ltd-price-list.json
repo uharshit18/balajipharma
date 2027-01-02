@@ -56,6 +56,13 @@
    "composition": ""
   },
   {
+   "code": "HLLMM",
+   "name": "ETOJET-MR TAB",
+   "pack": "1 × 10",
+   "mrp": 260.78,
+   "composition": ""
+  },
+  {
    "code": "HLL004",
    "name": "FERROPLUS TAB",
    "pack": "30",
@@ -95,6 +102,13 @@
    "name": "HELIOS D3 TAB",
    "pack": "1 × 10",
    "mrp": null,
+   "composition": ""
+  },
+  {
+   "code": "HLLREA",
+   "name": "HEMOLOCK RAPID GEL 15GM",
+   "pack": "1 × 15 g",
+   "mrp": 186.6,
    "composition": ""
   },
   {
@@ -161,6 +175,13 @@
    "composition": ""
   },
   {
+   "code": "HLLLEZ",
+   "name": "LENZETTO SPRAY ESTRADIOL 1.53",
+   "pack": "1 × 1",
+   "mrp": 2812.5,
+   "composition": ""
+  },
+  {
    "code": "HLL2",
    "name": "LUVLE-M TAB",
    "pack": "1 × 15",
@@ -171,7 +192,7 @@
    "code": "HLL010",
    "name": "M-CARE CU250",
    "pack": "pl",
-   "mrp": null,
+   "mrp": 250,
    "composition": ""
   },
   {
@@ -192,7 +213,7 @@
    "code": "HLL011",
    "name": "MCARE CU-375",
    "pack": "pcs",
-   "mrp": null,
+   "mrp": 250,
    "composition": ""
   },
   {
@@ -315,5 +336,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-15T06:54:45.203Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

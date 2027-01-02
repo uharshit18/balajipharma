@@ -876,7 +876,7 @@
    "code": "CAN123",
    "name": "STACTIV HAIR GROWTH SERUM 60ML",
    "pack": "1 × 60 ml",
-   "mrp": 1600,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -992,5 +992,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-01T05:06:54.510Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

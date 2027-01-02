@@ -92,7 +92,7 @@
    "code": "CIL015",
    "name": "CADBE TABLET  FOOD",
    "pack": "1 × 10",
-   "mrp": null,
+   "mrp": 140.14,
    "composition": ""
   },
   {
@@ -624,7 +624,7 @@
    "code": "CIL180",
    "name": "PNZ RAFT SUSP",
    "pack": "1 × 150 ml",
-   "mrp": null,
+   "mrp": 173.44,
    "composition": ""
   },
   {
@@ -652,7 +652,7 @@
    "code": "CIL170",
    "name": "SPID COLD P SYP.60ML",
    "pack": "1 × 60 ml",
-   "mrp": 109,
+   "mrp": 119.5,
    "composition": ""
   },
   {
@@ -666,7 +666,7 @@
    "code": "CIL171",
    "name": "SPID DX SYP.100ML",
    "pack": "1 × 100 ml",
-   "mrp": 116.25,
+   "mrp": 116,
    "composition": ""
   },
   {
@@ -771,7 +771,7 @@
    "code": "CIL047",
    "name": "TRAXOL INJ 250MG",
    "pack": "1 vial",
-   "mrp": 30.27,
+   "mrp": 30.46,
    "composition": "CEFTRIAXONE"
   },
   {
@@ -936,5 +936,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-29T13:15:32.600Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

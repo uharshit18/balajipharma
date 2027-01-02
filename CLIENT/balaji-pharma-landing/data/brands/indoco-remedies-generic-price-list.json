@@ -253,7 +253,7 @@
    "code": "INDCH041",
    "name": "FLUCOGOLD-150",
    "pack": "1 × 2",
-   "mrp": 25.74,
+   "mrp": null,
    "composition": ""
   },
   {
@@ -397,5 +397,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2027-01-01T05:06:54.510Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

@@ -979,8 +979,8 @@
   "cachet-price-list": {
    "name": "Cachet Pharmaceuticals",
    "count": 133,
-   "hash": "a443f52311ea238fcd990e406f89b2565f32ae01",
-   "updatedAt": "2026-12-29T13:15:32.600Z",
+   "hash": "07eb186f1ecdd7081a93659f4e1c8e329a3beb92",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "22QQW",
     "CACHET",
@@ -1120,8 +1120,8 @@
   "cadila-price-list": {
    "name": "Cadila Pharma",
    "count": 50,
-   "hash": "88b57ce97bdec818c5fb43c5c625ddc80d26ce40",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "f3859854a43668ce905827e10a460dce24342ee1",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "BNMLK",
     "CAD75",
@@ -1174,8 +1174,8 @@
   "canixa-price-list": {
    "name": "Canixa Pharma",
    "count": 141,
-   "hash": "b0d6af0d3e7569fbee496b7f3406d41d44abe942",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "hash": "1c2935fb99a9188b6cb373171ac7aa7a34b23482",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "00CANIXA",
     "01CANIXA",
@@ -2028,8 +2028,8 @@
   "dakshinamurti-pharma-pvt-ltd-price-list": {
    "name": "Dakshinamurti Pharma Pvt Ltd",
    "count": 73,
-   "hash": "37797b8a3330587412a5c6a44ab11a42a21cda6b",
-   "updatedAt": "2026-12-28T05:22:37.681Z",
+   "hash": "5691f0349a0162aa72d02b3c5d8da922ab961d3d",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "DPL001",
     "DPL002",
@@ -3313,8 +3313,8 @@
   "healing-pharma-india-ltd-price-list": {
    "name": "Healing Pharma India Ltd",
    "count": 885,
-   "hash": "341ce2fded725d1a5692eaff670f037accccc131",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "hash": "18c296869f75c4996f7ce1426d1949877aff7dba",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     ".",
     "0049F",
@@ -4268,9 +4268,9 @@
   },
   "hll-lifecare-ltd-price-list": {
    "name": "Hll Lifecare Ltd",
-   "count": 44,
-   "hash": "db4a8e4fb0a772a0d0314ebc6617e27aa5673887",
-   "updatedAt": "2026-12-15T06:54:45.203Z",
+   "count": 47,
+   "hash": "007ee4c89dd45c0a0e110dfaef4e566b4fcedbf8",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "3XSX",
     "AML1",
@@ -4313,8 +4313,11 @@
     "HLL24",
     "HLL26",
     "HLL3",
+    "HLLLEZ",
+    "HLLMM",
     "HLLNEW",
     "HLLOXY",
+    "HLLREA",
     "WZ2SZ"
    ]
   },
@@ -4385,8 +4388,8 @@
   "indchemie-price-list": {
    "name": "Indchemie",
    "count": 112,
-   "hash": "0140a19318246e816b943a271a3d9fbe3f325eee",
-   "updatedAt": "2026-12-24T04:49:39.695Z",
+   "hash": "25124a4620b1f54a114fa2e1aac35413cf97fa67",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "21Q",
     "222SS",
@@ -4541,8 +4544,8 @@
   "indoco-remedies-generic-price-list": {
    "name": "Indoco Remedies Generic",
    "count": 56,
-   "hash": "a50229ccbfde32fdd4be8b8c46c234b249806a80",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "hash": "c6962850e4640b0acf86a69a60c29149ed7e2e6d",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "INDCH001",
     "INDCH002",
@@ -7207,8 +7210,8 @@
   "olcare-laboratoies-price-list": {
    "name": "Olcare Laboratories",
    "count": 76,
-   "hash": "c8435eeae081f80acfc5dd752548a2408ef7bf49",
-   "updatedAt": "2026-12-25T04:53:43.386Z",
+   "hash": "4b5735eea44eb12c90f532a10ffdf1f5c449319f",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "004OLL",
     "0OLE",
@@ -8030,8 +8033,8 @@
   "svizera-price-list": {
    "name": "Svizera Healthcare",
    "count": 200,
-   "hash": "04b4d99c863fbecbbc1cee8209ae17922e215196",
-   "updatedAt": "2027-01-01T05:06:54.510Z",
+   "hash": "bd7f189690438118230771da8113fc5589cec1cd",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "SVIG",
     "SVIG001",
@@ -8682,8 +8685,8 @@
   "unimarck-price-list": {
    "name": "Unimarck Pharma",
    "count": 125,
-   "hash": "83fa1c178f4c6450f1113abf2efdc5eab4bd5e7d",
-   "updatedAt": "2026-12-30T09:29:53.655Z",
+   "hash": "313eab1c38a78cbe67faff12ec8cd8e2a8963698",
+   "updatedAt": "2027-01-02T05:09:40.754Z",
    "codes": [
     "21WEL23",
     "3UMK",
@@ -9403,5 +9406,5 @@
    ]
   }
  },
- "logHash": "85f79e5fda8def79bf5e88d7bd75528acff90ce1"
+ "logHash": "d3b05a1dd2b420b5b65a2db1487c04940f731bb0"
 }

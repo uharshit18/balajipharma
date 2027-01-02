@@ -211,7 +211,7 @@
    "code": "DPL040",
    "name": "GESTOPURE SR 200TAB",
    "pack": "1 × 10",
-   "mrp": 336.56,
+   "mrp": 370,
    "composition": ""
   },
   {
@@ -516,5 +516,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-28T05:22:37.681Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

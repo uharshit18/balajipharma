@@ -71,7 +71,7 @@
    "code": "UMK062",
    "name": "AMBULAX-ETM TAB",
    "pack": "1 × 15",
-   "mrp": 83.44,
+   "mrp": 91,
    "composition": ""
   },
   {
@@ -169,7 +169,7 @@
    "code": "UMK094",
    "name": "CLIN-3 FACE WASH",
    "pack": "1 × 100 ml",
-   "mrp": 495,
+   "mrp": 549,
    "composition": ""
   },
   {
@@ -820,7 +820,7 @@
    "code": "UMK084",
    "name": "VENTIREX-A  TABS",
    "pack": "10",
-   "mrp": 108.75,
+   "mrp": 119,
    "composition": ""
   },
   {
@@ -880,5 +880,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-30T09:29:53.655Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }

@@ -750,7 +750,7 @@
    "code": "IND 22003",
    "name": "ZECAL XT TAB",
    "pack": "1 × 15",
-   "mrp": null,
+   "mrp": 404,
    "composition": ""
   },
   {
@@ -789,5 +789,5 @@
    "composition": ""
   }
  ],
- "updatedAt": "2026-12-24T04:49:39.695Z"
+ "updatedAt": "2027-01-02T05:09:40.754Z"
 }
